@@ -3834,6 +3834,19 @@
   },
   "size": 68
  },
+ "winmgr:winMgrMain": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "label-only diffs, matched first try",
+   "pct": 100.0,
+   "ref": "02f0af6"
+  },
+  "size": 244
+ },
  "winmgr:winMgrOpen": {
   "builds": 1,
   "cap": 1,

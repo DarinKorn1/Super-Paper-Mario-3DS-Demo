@@ -549,3 +549,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1395 | winmgr.c | winMgrInit | small | 68 | yes | 100 | 1 | 521cfb8 | straight |
 | 1396 | winmgr.c | func_8003c90c | medium | 196 | yes | 100 | 1 | a3cf842 | matched first try |
 | 1397 | winmgr.c | winMgrEntry | medium | 228 | yes | 100 | 3 | 20ef3bb | needed system.h include; entry declared before i; flags=0 then /=1 |
+| 1398 | winmgr.c | winMgrMain | medium | 244 | yes | 100 | 1 | 02f0af6 | label-only diffs, matched first try |
