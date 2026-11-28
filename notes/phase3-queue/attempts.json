@@ -1520,6 +1520,19 @@
   },
   "size": 12
  },
+ "npcdrv:func_801cab2c": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register allocation off (skip/is2d regs, hoisted zero); inline asserts/cmd lookups modelled",
+   "pct": 95.107994,
+   "ref": "wip/func_801cab2c 3675592"
+  },
+  "size": 1852
+ },
  "npcdrv:func_801cb268": {
   "builds": 2,
   "cap": 2,
