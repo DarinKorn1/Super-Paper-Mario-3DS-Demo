@@ -12,6 +12,110 @@
   },
   "size": 16
  },
+ "charpixlitemwin:charPixlItemWinIsClosed": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "c8b2b5c"
+  },
+  "size": 20
+ },
+ "charpixlitemwin:charPixlItemWinReInit": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "283cd7a"
+  },
+  "size": 16
+ },
+ "charpixlitemwin:deleteCharTab": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "d93424d"
+  },
+  "size": 60
+ },
+ "charpixlitemwin:deleteItemTab": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "cd9cffe"
+  },
+  "size": 60
+ },
+ "charpixlitemwin:deletePixlTab": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "3935f3f"
+  },
+  "size": 60
+ },
+ "charpixlitemwin:dispCharTab": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "e76f771"
+  },
+  "size": 16
+ },
+ "charpixlitemwin:dispItemTab": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "84f8360"
+  },
+  "size": 16
+ },
+ "charpixlitemwin:dispPixlTab": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "d20caef"
+  },
+  "size": 16
+ },
  "charpixlitemwin:func_801969dc": {
   "builds": 1,
   "cap": 1,
@@ -63,6 +167,19 @@
    "ref": "09ae457"
   },
   "size": 4
+ },
+ "charpixlitemwin:func_80198294": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "r3 vs r4 register",
+   "pct": 98.333336,
+   "ref": "wip/func_80198294 0d6bef5"
+  },
+  "size": 24
  },
  "charpixlitemwin:func_801982ac": {
   "builds": 3,

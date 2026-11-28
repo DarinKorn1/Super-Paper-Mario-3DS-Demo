@@ -568,3 +568,12 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1414 | charpixlitemwin.c | func_801982b4 | tiny | 12 | yes | 100 | 1 | 14fde70 | x |
 | 1415 | charpixlitemwin.c | func_801982c0 | tiny | 4 | yes | 100 | 1 | 1e256e6 | empty |
 | 1416 | charpixlitemwin.c | func_801984f0 | tiny | 4 | yes | 100 | 1 | d97fc3b | empty |
+| 1417 | charpixlitemwin.c | charPixlItemWinIsClosed | tiny | 20 | yes | 100 | 1 | c8b2b5c | trivial |
+| 1418 | charpixlitemwin.c | charPixlItemWinReInit | tiny | 16 | yes | 100 | 1 | 283cd7a | trivial |
+| 1419 | charpixlitemwin.c | deleteCharTab | tiny | 60 | yes | 100 | 1 | d93424d | trivial |
+| 1420 | charpixlitemwin.c | deleteItemTab | tiny | 60 | yes | 100 | 1 | cd9cffe | trivial |
+| 1421 | charpixlitemwin.c | deletePixlTab | tiny | 60 | yes | 100 | 1 | 3935f3f | trivial |
+| 1422 | charpixlitemwin.c | dispCharTab | tiny | 16 | yes | 100 | 1 | e76f771 | trivial |
+| 1423 | charpixlitemwin.c | dispItemTab | tiny | 16 | yes | 100 | 1 | 84f8360 | trivial |
+| 1424 | charpixlitemwin.c | dispPixlTab | tiny | 16 | yes | 100 | 1 | d20caef | trivial |
+| 1425 | charpixlitemwin.c | func_80198294 | tiny | 24 | functionally complete | 98.33 | 4 | wip/func_80198294 0d6bef5 | r3 vs r4 register |
