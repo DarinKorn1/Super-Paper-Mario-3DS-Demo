@@ -1130,6 +1130,19 @@
   },
   "size": 48
  },
+ "msgdrv:msgDispKeyWait_render": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "header sig changed to s32 arg",
+   "pct": 100.0,
+   "ref": "df4ca7b"
+  },
+  "size": 128
+ },
  "msgdrv:msgPreLoad": {
   "builds": 3,
   "cap": 3,

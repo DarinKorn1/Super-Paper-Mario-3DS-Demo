@@ -596,3 +596,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1442 | msgdrv.c | msgWindow_Delete | small | 68 | yes | 100 | 2 | 7912564 | return type void |
 | 1443 | msgdrv.c | msgWindow_Repeat | small | 116 | yes | 100 | 1 | 558a459 | easy |
 | 1444 | msgdrv.c | msg_compare | small | 72 | incomplete | 82.22 | 4 | wip/msg_compare 101c05d | sign return codegen |
+| 1445 | msgdrv.c | msgDispKeyWait_render | small | 128 | yes | 100 | 2 | df4ca7b | header sig changed to s32 arg |
