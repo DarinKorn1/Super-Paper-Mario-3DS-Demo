@@ -582,3 +582,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1428 | charpixlitemwin.c | func_80195e64 | medium | 308 | incomplete | 98.70 | 3 | wip/func_80195e64 c50434b | gave up at 3/6: string pool offset only |
 | 1429 | charpixlitemwin.c | initItemTab | medium | 332 | functionally complete | 98.80 | 3 | wip/initItemTab ad1ad88 | register numbering only |
 | 1430 | charpixlitemwin.c | func_801982c4 | medium | 556 | incomplete | 93.27 | 6 | wip/func_801982c4 381b98d | p/title r30/r31 swap persists |
+| 1431 | charpixlitemwin.c | initPixlTab | medium | 600 | incomplete | 78.37 | 5 | wip/initPixlTab 51481a1 | gave up at 5/6: sort loop uses extra saved regs (savegpr_26 vs 3 saved); swap temp/reg alloc not matched |
