@@ -12,7 +12,9 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
   `npcDelete-2`, `npcUpdateSetupFile2To3` (fixed source never built), `func_801c99b0`, `func_801c018c`, `func_801c01c0`, `func_801ca198`.
 - `itemdrv.c` (#43) **finished 2026-11-28** (33 batches): 40 checked, 17 exactly 100%, 23 not (2 huge + 21 on `wip/`).
   Closest: `func_80079814` 99.92, `func_8007d1f4` 99.93, `itemCollect` 99.63, `func_8007d684` 99.31. Not linkable.
-- Next: `hud.c` (#46, reuse `origin/wip/hudMain`), then `winmgr.c`, `charpixlitemwin.c`, `msgdrv.c`, `pausewin.c`.
+- `hud.c` (#46) **finished 2026-11-28** (9 batches): 23 checked, 17 exactly 100%, 6 not (2 huge + 4 on `wip/`:
+  `hudMain-2` 99.83, `hudReInit` 99.49 (r30/r31 swap only), `hudUpdateStats` 94.87, `func_8019af88` 89.36). Not linkable.
+- Next: `winmgr.c`, then `charpixlitemwin.c`, `msgdrv.c`, `pausewin.c`, then #51 onwards.
 - `mario_status.c` (#24) finished 2026-11-26: 156 of 212 exactly 100%; not linkable.
 
 ## Script enforcement (since 2026-11-27, user-approved)
