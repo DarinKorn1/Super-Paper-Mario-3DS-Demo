@@ -186,4 +186,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | itemEntry | itemdrv.c | 2044 | 92.13%, wip/itemEntry-2 3d6ad6f |
 | func_8019af88 | hud.c | 300 | 89.36%, wip/func_8019af88 4a02280 |
 | hudUpdateStats | hud.c | 980 | 94.87%, wip/hudUpdateStats cf2eebc |
+| func_8003e954 | winmgr.c | 504 | 78.82%, wip/func_8003e954 0df809a |
 <!-- retry-end -->

@@ -3782,6 +3782,19 @@
   },
   "size": 8
  },
+ "winmgr:func_8003e954": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "color const bytes from sdata2 unmatched; alpha reg order",
+   "pct": 78.81746,
+   "ref": "wip/func_8003e954 0df809a"
+  },
+  "size": 504
+ },
  "winmgr:winMgrAction": {
   "builds": 2,
   "cap": 2,
