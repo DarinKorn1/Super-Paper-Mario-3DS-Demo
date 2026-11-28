@@ -188,4 +188,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | hudUpdateStats | hud.c | 980 | 94.87%, wip/hudUpdateStats cf2eebc |
 | func_8003e954 | winmgr.c | 504 | 78.82%, wip/func_8003e954 0df809a |
 | winMgrSeq | winmgr.c | 764 | 99.42%, wip/winMgrSeq 9aed11a |
+| func_8003e5e0 | winmgr.c | 884 | 93.46%, wip/func_8003e5e0 dd7167f |
 <!-- retry-end -->
