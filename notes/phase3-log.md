@@ -547,3 +547,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1393 | winmgr.c | winmgrReInit | tiny | 24 | yes | 100 | 2 | 15f17d0 | needed string.h |
 | 1394 | winmgr.c | func_8003c8a8 | small | 100 | yes | 100 | 3 | 34b665a | u16 cast for lhzx |
 | 1395 | winmgr.c | winMgrInit | small | 68 | yes | 100 | 1 | 521cfb8 | straight |
+| 1396 | winmgr.c | func_8003c90c | medium | 196 | yes | 100 | 1 | a3cf842 | matched first try |

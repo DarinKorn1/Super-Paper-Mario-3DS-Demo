@@ -3756,6 +3756,19 @@
   },
   "size": 100
  },
+ "winmgr:func_8003c90c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "matched first try",
+   "pct": 100.0,
+   "ref": "a3cf842"
+  },
+  "size": 196
+ },
  "winmgr:func_8003c9d0": {
   "builds": 2,
   "cap": 2,
