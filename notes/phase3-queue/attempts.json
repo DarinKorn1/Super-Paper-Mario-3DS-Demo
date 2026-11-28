@@ -129,6 +129,19 @@
   },
   "size": 564
  },
+ "itemdrv:func_8007d1f4": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register order of cmpw only; pane compare",
+   "pct": 99.93421,
+   "ref": "wip/func_8007d1f4 69995e6"
+  },
+  "size": 608
+ },
  "itemdrv:func_8007d454": {
   "builds": 5,
   "cap": 5,

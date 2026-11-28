@@ -501,3 +501,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1347 | itemdrv.c | func_8007a598 | medium | 448 | incomplete | 97.37 | 6 | wip/func_8007a598 87bf0f8 | register alloc: entry r31 vs r30, msg/width r30 vs r31 |
 | 1348 | itemdrv.c | func_8007cfc0 | medium | 564 | yes | 100 | 1 | fd73033 | matched first build |
 | 1349 | itemdrv.c | func_800795b8 | medium | 604 | incomplete | 97.25 | 6 | wip/func_800795b8 b2dcdcc | float reg numbering of td/t0/dy; logic matches |
+| 1350 | itemdrv.c | func_8007d1f4 | medium | 608 | functionally complete | 99.93 | 4 | wip/func_8007d1f4 69995e6 | register order of cmpw only; pane compare |
