@@ -51,6 +51,19 @@
   },
   "size": 336
  },
+ "itemdrv:func_800795b8": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "float reg numbering of td/t0/dy; logic matches",
+   "pct": 97.251656,
+   "ref": "wip/func_800795b8 b2dcdcc"
+  },
+  "size": 604
+ },
  "itemdrv:func_8007a598": {
   "builds": 6,
   "cap": 6,
