@@ -233,6 +233,19 @@
   },
   "size": 240
  },
+ "itemdrv:func_8007de50": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 7/8: functionally complete; only string/float pool offsets differ",
+   "pct": 98.15151,
+   "ref": "wip/func_8007de50 e40a4d8"
+  },
+  "size": 660
+ },
  "itemdrv:func_8007e0e4": {
   "builds": 2,
   "cap": 2,
