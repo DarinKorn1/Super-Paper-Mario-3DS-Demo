@@ -1195,6 +1195,19 @@
   },
   "size": 116
  },
+ "msgdrv:msgWindow_Continue": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 2/6: assert args; only string pool/regs differ",
+   "pct": 95.916664,
+   "ref": "wip/msgWindow_Continue f294912"
+  },
+  "size": 144
+ },
  "msgdrv:msgWindow_Delete": {
   "builds": 2,
   "cap": 2,
