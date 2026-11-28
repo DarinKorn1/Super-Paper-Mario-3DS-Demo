@@ -579,3 +579,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1425 | charpixlitemwin.c | func_80198294 | tiny | 24 | functionally complete | 98.33 | 4 | wip/func_80198294 0d6bef5 | r3 vs r4 register |
 | 1426 | charpixlitemwin.c | charPixlItemWinGetNextWindow | small | 88 | yes | 100 | 1 | be88882 | first try |
 | 1427 | charpixlitemwin.c | func_80196004 | small | 88 | incomplete | 97.95 | 3 | wip/func_80196004 93b8a0d | register numbering only |
+| 1428 | charpixlitemwin.c | func_80195e64 | medium | 308 | incomplete | 98.70 | 3 | wip/func_80195e64 c50434b | gave up at 3/6: string pool offset only |

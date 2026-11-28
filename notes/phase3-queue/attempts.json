@@ -129,6 +129,19 @@
   },
   "size": 16
  },
+ "charpixlitemwin:func_80195e64": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 3/6: string pool offset only",
+   "pct": 98.7013,
+   "ref": "wip/func_80195e64 c50434b"
+  },
+  "size": 308
+ },
  "charpixlitemwin:func_80196004": {
   "builds": 3,
   "cap": 3,
