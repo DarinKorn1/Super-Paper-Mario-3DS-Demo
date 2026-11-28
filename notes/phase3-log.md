@@ -492,3 +492,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1338 | itemdrv.c | func_8007e0e4 | medium | 196 | yes | 100 | 2 | b1005c1 | stride fix and local order |
 | 1339 | itemdrv.c | func_8007dd60 | medium | 240 | yes | 100 | 3 | 7c5c049 | stride fix; pool/label only |
 | 1340 | itemdrv.c | func_8007d454 | medium | 276 | incomplete | 93.49 | 5 | wip/func_8007d454 a760634 | gave up at 5/6: flag store ordering and register numbering not matched |
+| 1341 | itemdrv.c | func_8007d568 | medium | 284 | functionally complete | 98.45 | 4 | wip/func_8007d568 02ed156 | itemDelete inline fixed by dont_inline; reg numbering remains |

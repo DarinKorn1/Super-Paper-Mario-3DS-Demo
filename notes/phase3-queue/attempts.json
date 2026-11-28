@@ -77,6 +77,19 @@
   },
   "size": 276
  },
+ "itemdrv:func_8007d568": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "itemDelete inline fixed by dont_inline; reg numbering remains",
+   "pct": 98.45071,
+   "ref": "wip/func_8007d568 02ed156"
+  },
+  "size": 284
+ },
  "itemdrv:func_8007d868": {
   "builds": 3,
   "cap": 3,
