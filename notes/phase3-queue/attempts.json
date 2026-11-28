@@ -181,6 +181,19 @@
   },
   "size": 80
  },
+ "hud:hudMain": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "ported wip; motionId+0xffe1 trick for addis",
+   "pct": 99.83193,
+   "ref": "wip/hudMain-2 f92526b"
+  },
+  "size": 1428
+ },
  "hud:hudReInit": {
   "builds": 3,
   "cap": 3,
