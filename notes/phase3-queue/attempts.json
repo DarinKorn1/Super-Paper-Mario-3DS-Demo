@@ -90,6 +90,19 @@
   },
   "size": 72
  },
+ "itemdrv:itemDelete": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "matched first build",
+   "pct": 100.0,
+   "ref": "61e6db3"
+  },
+  "size": 172
+ },
  "itemdrv:itemGetWork": {
   "builds": 3,
   "cap": 3,
