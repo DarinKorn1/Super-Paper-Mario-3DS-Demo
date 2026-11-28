@@ -51,6 +51,19 @@
   },
   "size": 160
  },
+ "itemdrv:func_8007be24": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "bf/f decl order fixed regs; fabsf compare",
+   "pct": 100.0,
+   "ref": "c07a2ad"
+  },
+  "size": 192
+ },
  "itemdrv:func_8007d868": {
   "builds": 3,
   "cap": 3,

@@ -488,3 +488,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1334 | itemdrv.c | func_8007bc2c | medium | 160 | incomplete | 97.62 | 3 | wip/func_8007bc2c a541a42 | inlined itemNameToPtr; only register numbering differs |
 | 1335 | itemdrv.c | itemSetAnim | medium | 164 | incomplete | 97.68 | 3 | wip/itemSetAnim b6c56ed | inlined itemNameToPtr; only register numbering differs |
 | 1336 | itemdrv.c | itemDelete | medium | 172 | yes | 100 | 1 | 61e6db3 | matched first build |
+| 1337 | itemdrv.c | func_8007be24 | medium | 192 | yes | 100 | 3 | c07a2ad | bf/f decl order fixed regs; fabsf compare |
