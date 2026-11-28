@@ -3,8 +3,14 @@
 Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator loop: `CLAUDE.md`.
 
 ## Current file
-- `npcdrv.c` (#26): stubs pushed 2026-11-27; 230 queued in 145 batches, 24 huge deferred. Loop: `phase3_queue.py next`,
-  subagent, then `land.py npcdrv`. Old partial work (read-only hint for subagents): `origin/wip/npcDelete`.
+- `npcdrv.c` (#26) **finished 2026-11-28** (all 145 batches). `check_matches.py --unit`: 254 checked, 134 exactly 100%, 120 not
+  (24 huge deferred + 96 on `wip/<function>` branches). Master builds, both checksums OK, pushed. Not linkable.
+  Two logged "yes" were later moved off master: `func_801adda4` (99.99%, string-pool shift from later code) and
+  `func_801cccdc` (0% after `func_801cc8d0` was decompiled; likely inlined now). land.py now re-checks the whole unit.
+  Closest retries: `func_801bcc8c` 99.93, `npcTryCatchCard` 99.90, `npcTimerDisp` 99.87, `func_801b19e4` 99.17 (registers only).
+  All 7 `npcUpdateSetupFile*` missed (28-98%): retry together. Broken (do not build) wip: `npcDispSub`, `func_801c4afc`,
+  `npcDelete-2`, `npcUpdateSetupFile2To3` (fixed source never built), `func_801c99b0`, `func_801c018c`, `func_801c01c0`, `func_801ca198`.
+- Next: `itemdrv.c` (#43, reuse `origin/wip/itemEntry`).
 - `mario_status.c` (#24) finished 2026-11-26: 156 of 212 exactly 100%; not linkable.
 
 ## Script enforcement (since 2026-11-27, user-approved)
@@ -17,6 +23,10 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
   the subagent edited all 10 at once and finish.py committed them under one name; land.py refused (guard worked), records
   repaired by hand. Fixed: build.py and finish.py now refuse while another function's stub is removed but unfinished.
   Also finish.py refuses after a failed compile while builds are left (batches 2 and 5 gave up after one).
+- Later fixes: finish.py refuses an early finish while builds are left (`--give-up` is logged); to_wip.py now finds a
+  function's end by brace counting (it once removed the next function after a one-line one; reverted, fixed).
+- Still seen: subagents run `python -` (7 times on npcdrv, always as `python - 2>/dev/null; <cmd>`); coordinator stopped each.
+  A settings deny rule would block it; asked the user, no answer yet. finish.py saves the last edit even if it does not build.
 - Known limit: the official % can read 100% with a wrong float constant (pool values compared by label only); batch 7
   caught `npcFinishFlipInstant` 1.0f vs 270.0f itself. Linking (checksums) is the final proof.
 

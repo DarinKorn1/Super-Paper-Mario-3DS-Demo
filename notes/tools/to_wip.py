@@ -33,7 +33,14 @@ def find(lines, fn):
     if len(starts) != 1:
         return None
     s = starts[0]
-    e = next((k for k in range(s, len(lines)) if lines[k].rstrip('\r\n') == '}'), None)
+    depth, opened, e = 0, False, None
+    for k in range(s, len(lines)):
+        code = re.sub(r'//.*', '', re.sub(r'"(\\.|[^"\\])*"|\'(\\.|[^\'\\])*\'', '""', lines[k]))
+        depth += code.count('{') - code.count('}')
+        opened = opened or '{' in code
+        if opened and depth == 0:
+            e = k
+            break
     if e is None:
         return None
     while s > 0 and e + 1 < len(lines) and lines[s - 1].startswith('#pragma') and lines[s - 1].rstrip().endswith(' on') \
