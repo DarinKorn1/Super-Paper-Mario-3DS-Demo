@@ -415,6 +415,19 @@
   },
   "size": 416
  },
+ "npcdrv:func_801bce2c": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 7/8: large; zero-const hoisted into f28, base Vec3 in regs vs stack, frame 0x100 vs 0x110",
+   "pct": 74.84615,
+   "ref": "wip/func_801bce2c 76156fd"
+  },
+  "size": 1664
+ },
  "npcdrv:func_801bd4ac": {
   "builds": 2,
   "cap": 2,
