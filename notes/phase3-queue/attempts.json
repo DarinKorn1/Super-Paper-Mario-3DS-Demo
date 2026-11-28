@@ -1234,6 +1234,19 @@
   },
   "size": 68
  },
+ "msgdrv:msgWindow_ForceClose": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straight copy of ForceCloseAll with strcmp",
+   "pct": 100.0,
+   "ref": "7d165bc"
+  },
+  "size": 176
+ },
  "msgdrv:msgWindow_ForceCloseAll": {
   "builds": 1,
   "cap": 1,

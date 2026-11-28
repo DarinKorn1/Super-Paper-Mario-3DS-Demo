@@ -601,3 +601,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1447 | msgdrv.c | msgWindow_ForceCloseAll | medium | 136 | yes | 100 | 1 | 37eec61 | straightforward |
 | 1448 | msgdrv.c | msgWindow_Continue | medium | 144 | incomplete | 95.92 | 2 | wip/msgWindow_Continue f294912 | gave up at 2/6: assert args; only string pool/regs differ |
 | 1449 | msgdrv.c | msgGetCommand | medium | 160 | functionally complete | 98.75 | 3 | wip/msgGetCommand e215247 | only register numbering differs (r7/r8 swap) |
+| 1450 | msgdrv.c | msgWindow_ForceClose | medium | 176 | yes | 100 | 1 | 7d165bc | straight copy of ForceCloseAll with strcmp |
