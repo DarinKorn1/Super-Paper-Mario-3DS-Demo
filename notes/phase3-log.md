@@ -511,3 +511,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1357 | itemdrv.c | func_8007c3b8 | large | 1332 | incomplete | 81.46 | 8 | wip/func_8007c3b8 54c16ca | large; stack layout fixed, fp/gpr reg alloc and scale CSE differ |
 | 1358 | itemdrv.c | func_8007c8ec | large | 1352 | incomplete | 78.03 | 7 | wip/func_8007c8ec 4d3be2a | gave up at 7/8: register pressure (extra f26), loop code shape mismatch; 260 diff lines |
 | 1359 | itemdrv.c | func_80079814 | large | 1504 | incomplete | 99.92 | 8 | wip/func_80079814 56a6831 | regs only: 0.125 fmuls operand order, last-block lha/lwz regs, fixed with s64 cast, dont_inline itemDelete, switch(state) |
+| 1360 | itemdrv.c | itemCollect | large | 1632 | incomplete | 99.63 | 7 | wip/itemCollect d6a952a | gave up at 7/8: only beq/b branch shape differs (2 lines); dont_inline needed |
