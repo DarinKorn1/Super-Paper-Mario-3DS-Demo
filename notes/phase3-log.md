@@ -494,3 +494,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1340 | itemdrv.c | func_8007d454 | medium | 276 | incomplete | 93.49 | 5 | wip/func_8007d454 a760634 | gave up at 5/6: flag store ordering and register numbering not matched |
 | 1341 | itemdrv.c | func_8007d568 | medium | 284 | functionally complete | 98.45 | 4 | wip/func_8007d568 02ed156 | itemDelete inline fixed by dont_inline; reg numbering remains |
 | 1342 | itemdrv.c | func_8007dc24 | medium | 300 | yes | 100 | 4 | 112af36 | only label diffs (wp symbol); needed per-use wp casts to avoid reg caching |
+| 1343 | itemdrv.c | func_8007d684 | medium | 320 | functionally complete | 99.31 | 3 | wip/func_8007d684 96445f6 | register numbering only; local flags var |
