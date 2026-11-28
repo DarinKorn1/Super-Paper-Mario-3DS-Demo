@@ -485,3 +485,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1331 | itemdrv.c | itemInit | small | 116 | yes | 100 | 3 | 13ba93d | label-only diffs |
 | 1332 | itemdrv.c | func_80077724 | medium | 132 | yes | 100 | 2 | d6e5425 | easy; header sig changed to (s32, ItemEntry*) |
 | 1333 | itemdrv.c | itemNameToPtr | medium | 132 | functionally complete | 99.09 | 5 | wip/itemNameToPtr 34b2a0b | register numbering of w/num swapped only |
+| 1334 | itemdrv.c | func_8007bc2c | medium | 160 | incomplete | 97.62 | 3 | wip/func_8007bc2c a541a42 | inlined itemNameToPtr; only register numbering differs |

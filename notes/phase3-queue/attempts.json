@@ -38,6 +38,19 @@
   },
   "size": 72
  },
+ "itemdrv:func_8007bc2c": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "inlined itemNameToPtr; only register numbering differs",
+   "pct": 97.625,
+   "ref": "wip/func_8007bc2c a541a42"
+  },
+  "size": 160
+ },
  "itemdrv:func_8007d868": {
   "builds": 3,
   "cap": 3,
