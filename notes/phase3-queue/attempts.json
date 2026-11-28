@@ -103,6 +103,19 @@
   },
   "size": 76
  },
+ "itemdrv:func_8007dc24": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only label diffs (wp symbol); needed per-use wp casts to avoid reg caching",
+   "pct": 100.0,
+   "ref": "112af36"
+  },
+  "size": 300
+ },
  "itemdrv:func_8007dd50": {
   "builds": 3,
   "cap": 3,
