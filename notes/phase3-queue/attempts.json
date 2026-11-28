@@ -285,6 +285,19 @@
   },
   "size": 4
  },
+ "charpixlitemwin:initItemTab": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering only",
+   "pct": 98.79518,
+   "ref": "wip/initItemTab ad1ad88"
+  },
+  "size": 332
+ },
  "hud:func_80199b0c": {
   "builds": 1,
   "cap": 1,

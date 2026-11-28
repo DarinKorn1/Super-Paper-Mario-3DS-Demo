@@ -580,3 +580,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1426 | charpixlitemwin.c | charPixlItemWinGetNextWindow | small | 88 | yes | 100 | 1 | be88882 | first try |
 | 1427 | charpixlitemwin.c | func_80196004 | small | 88 | incomplete | 97.95 | 3 | wip/func_80196004 93b8a0d | register numbering only |
 | 1428 | charpixlitemwin.c | func_80195e64 | medium | 308 | incomplete | 98.70 | 3 | wip/func_80195e64 c50434b | gave up at 3/6: string pool offset only |
+| 1429 | charpixlitemwin.c | initItemTab | medium | 332 | functionally complete | 98.80 | 3 | wip/initItemTab ad1ad88 | register numbering only |
