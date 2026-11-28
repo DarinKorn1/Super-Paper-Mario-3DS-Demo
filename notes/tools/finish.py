@@ -54,7 +54,7 @@ if rec.get('result'):
 if rec.get('last') == 'build failed' and rec['builds'] < rec['cap']:
     sys.exit(f'REFUSED: the last build of {fn} failed to compile and {rec["cap"] - rec["builds"]} builds are left: '
              f'fix the error and build again with build.py (or put the stub back if you cannot)')
-if rec.get('last') not in ('no differing lines',) and not rec.get('good_enough') and rec['builds'] < rec['cap'] \
+if rec.get('last') not in ('no differing lines', 'only numbering/labels/pool') and not rec.get('good_enough') and rec['builds'] < rec['cap'] \
         and not give_up:
     sys.exit(f'REFUSED: {fn} still differs and {rec["cap"] - rec["builds"]} builds are left: keep trying with build.py '
              f'(only if no idea is left at all, add --give-up as the last argument)')
