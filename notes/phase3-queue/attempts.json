@@ -324,6 +324,19 @@
   },
   "size": 8
  },
+ "itemdrv:itemHandlePickupEffect": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "cast hpGain to u16 for lhz",
+   "pct": 100.0,
+   "ref": "7fb6db7"
+  },
+  "size": 1184
+ },
  "itemdrv:itemInit": {
   "builds": 3,
   "cap": 3,
