@@ -1182,6 +1182,19 @@
   },
   "size": 120
  },
+ "msgdrv:msgSearchNoFallback": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "volatile MsgFile ptr to force reloads; only r30/r31 swap left",
+   "pct": 98.92157,
+   "ref": "wip/msgSearchNoFallback c8e41d2"
+  },
+  "size": 204
+ },
  "msgdrv:msgUnload": {
   "builds": 1,
   "cap": 1,
