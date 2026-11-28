@@ -298,6 +298,19 @@
   },
   "size": 4
  },
+ "charpixlitemwin:func_801984f4": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 8/8: only string-pool offset/label diffs remain (99.55%), functionally complete",
+   "pct": 99.54911,
+   "ref": "wip/func_801984f4 1ed39c9"
+  },
+  "size": 896
+ },
  "charpixlitemwin:initItemTab": {
   "builds": 3,
   "cap": 3,
