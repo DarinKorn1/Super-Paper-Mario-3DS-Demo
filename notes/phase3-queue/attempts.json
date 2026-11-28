@@ -90,6 +90,19 @@
   },
   "size": 160
  },
+ "hud:func_8019af88": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "unrolled 2x5 struct stores; output truncated, diff in loop body unclear",
+   "pct": 89.36,
+   "ref": "wip/func_8019af88 4a02280"
+  },
+  "size": 300
+ },
  "hud:func_8019be84": {
   "builds": 1,
   "cap": 1,
