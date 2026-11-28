@@ -53,6 +53,9 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_80196174 | charpixlitemwin.c | 2152 | huge (over 2,044 B): stub left |
 | func_80196c8c | charpixlitemwin.c | 2232 | huge (over 2,044 B): stub left |
 | func_801976e8 | charpixlitemwin.c | 2896 | huge (over 2,044 B): stub left |
+| msgDisp | msgdrv.c | 3276 | huge (over 2,044 B): stub left |
+| msgAnalize | msgdrv.c | 6800 | huge (over 2,044 B): stub left |
+| msgWindow_Main | msgdrv.c | 2060 | huge (over 2,044 B): stub left |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)

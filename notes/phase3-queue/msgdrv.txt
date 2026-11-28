@@ -1,0 +1,23 @@
+1 tiny msgUnload:32 dvdCb:48
+2 small msgWindow_Delete:68 msg_compare:72 msgWindow_Add:116 msgWindow_Repeat:116 msgPreLoad:120
+3 small msgDispKeyWait_render:128
+4 medium msgIconStr2ID:132
+5 medium msgWindow_ForceCloseAll:136
+6 medium msgWindow_Continue:144
+7 medium msgGetCommand:160
+8 medium msgWindow_ForceClose:176
+9 medium msgSearchNoFallback:204
+10 medium msgSearch:216
+11 medium msgSetStayPose:272
+12 medium msgSetTalkPose:272
+13 medium msgSpeakerInit:296
+14 medium msgInit:376
+15 medium msgdrvMain:488
+16 medium msgDispKeyWait:540
+17 medium msgLoad:556
+18 medium selectWindow_Disp:568
+19 large msgWindow_Clear_Main:768
+20 large msgWindow_Entry:768
+21 large selectWindow_Main:996
+22 large msgMain:1968
+23 large msgWindow_disp:2024

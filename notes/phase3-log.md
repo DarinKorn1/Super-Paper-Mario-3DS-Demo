@@ -586,3 +586,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1432 | charpixlitemwin.c | func_801984f4 | large | 896 | incomplete | 99.55 | 8 | wip/func_801984f4 1ed39c9 | gave up at 8/8: only string-pool offset/label diffs remain (99.55%), functionally complete |
 | 1433 | charpixlitemwin.c | dispTab | large | 948 | incomplete | 85.90 | 8 | wip/dispTab d57ad08 | large; hand-decoded, stuck on reg alloc (tab/type/win saved regs) and colour copy placement |
 | 1434 | charpixlitemwin.c | func_80198874 | large | 1484 | incomplete | 74.54 | 7 | wip/func_80198874 d4f21de | gave up at 7/8: frame 0x10 larger than orig, cause not found; colours/loop structure reconstructed |
+| 1435 | msgdrv.c | msgDisp | huge | 3276 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1436 | msgdrv.c | msgAnalize | huge | 6800 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1437 | msgdrv.c | msgWindow_Main | huge | 2060 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1438 | msgdrv.c | dvdCb | tiny | 48 | yes | 100 | 2 | 8899c1c | unnamed unused arg |
+| 1439 | msgdrv.c | msgUnload | tiny | 32 | yes | 100 | 1 | 21b1b3b | easy |
