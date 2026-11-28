@@ -200,4 +200,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | initPixlTab | charpixlitemwin.c | 600 | 78.37%, wip/initPixlTab 51481a1 |
 | func_801984f4 | charpixlitemwin.c | 896 | 99.55%, wip/func_801984f4 1ed39c9 |
 | dispTab | charpixlitemwin.c | 948 | 85.90%, wip/dispTab d57ad08 |
+| func_80198874 | charpixlitemwin.c | 1484 | 74.54%, wip/func_80198874 d4f21de |
 <!-- retry-end -->
