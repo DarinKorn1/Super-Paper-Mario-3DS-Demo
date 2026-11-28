@@ -103,6 +103,19 @@
   },
   "size": 116
  },
+ "itemdrv:itemNameToPtr": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering of w/num swapped only",
+   "pct": 99.09091,
+   "ref": "wip/itemNameToPtr 34b2a0b"
+  },
+  "size": 132
+ },
  "itemdrv:itemReInit": {
   "builds": 3,
   "cap": 3,
