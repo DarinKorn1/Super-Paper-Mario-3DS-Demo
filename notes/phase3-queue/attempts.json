@@ -1,4 +1,30 @@
 {
+ "hud:func_80199b0c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "simple flags",
+   "pct": 100.0,
+   "ref": "9de838b"
+  },
+  "size": 80
+ },
+ "hud:func_80199b5c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "simple flags",
+   "pct": 100.0,
+   "ref": "c8caca5"
+  },
+  "size": 76
+ },
  "hud:func_80199c74": {
   "builds": 1,
   "cap": 1,
@@ -102,6 +128,19 @@
    "ref": "c0eea8e"
   },
   "size": 60
+ },
+ "hud:hudLoadStats": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "named hud fields",
+   "pct": 100.0,
+   "ref": "1d247a2"
+  },
+  "size": 80
  },
  "hud:hudStartCountdown": {
   "builds": 3,
