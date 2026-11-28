@@ -64,6 +64,19 @@
   },
   "size": 604
  },
+ "itemdrv:func_80079df4": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "large; state machine with dead tick conversions; fpr numbering/scheduling diffs remain (scoped locals fixed dt reg)",
+   "pct": 93.88571,
+   "ref": "wip/func_80079df4 d5d96c1"
+  },
+  "size": 1260
+ },
  "itemdrv:func_8007a2e0": {
   "builds": 7,
   "cap": 7,
