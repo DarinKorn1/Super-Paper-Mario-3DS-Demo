@@ -38,9 +38,11 @@ Allowed without asking: matching work in `spm-decomp`, committing and pushing it
 (builds, refuses unless `main.dol` and `relF.rel` are both OK). Master holds only functions measured exactly 100%;
 everything else lives on its own `wip/<function>` branch (`notes/tools/to_wip.py` moves one off master).
 
-**Process safety.** objdiff only in one-shot use (never watch/interactive). Subagents never stop any process. The
-coordinator stops a leftover `objdiff-cli`/`ninja` only after
-confirming (working directory or parent process) that it is ours and runs in `spm-decomp`. Never stop anything of
+**Process safety.** objdiff only in one-shot use (never watch/interactive). Subagents never stop any process, not even
+through `stop_proc.py`. The coordinator stops a leftover process only with `python -I notes/tools/stop_proc.py PID`
+(run `--mark` at the start of a run; it checks spm-decomp, a Claude shell parent and the start time, never a shell).
+`.claude/settings.local.json` (not committed) denies `python -`/`-c`/`<`, `taskkill`/`kill`/`Stop-Process` and direct
+`ninja` for everyone; build only through build.py/finish.py/land.py/safe_push.py. Never stop anything of
 `spm-decomp-ag` or anything you cannot attribute. A `report generate` at the end of a build is normal. Never force-kill
 ninja mid-build (if `build.ninja` regenerates forever, see "Block resolved" in `notes/reference.md`).
 
@@ -84,7 +86,7 @@ The coordinator reads no build output, diffs or source, and keeps **one line** p
 
 ## Build and diff facts
 
-- `python configure.py` (EU0), then `ninja`. Compile one file: `ninja build/EU0/src/<file>.o`.
+- `python configure.py` (EU0); builds run inside the scripts (direct `ninja` is denied; `safe_push.py` builds master).
 - Official score: `fuzzy_match_percent` in `build/EU0/report.json` after a full `ninja`. 100 = matched.
 - `notes/tools/fdiff.py <file> <function>` compiles, disassembles (dtk) and prints only differing lines.
 

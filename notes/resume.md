@@ -10,7 +10,9 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
   Closest retries: `func_801bcc8c` 99.93, `npcTryCatchCard` 99.90, `npcTimerDisp` 99.87, `func_801b19e4` 99.17 (registers only).
   All 7 `npcUpdateSetupFile*` missed (28-98%): retry together. Broken (do not build) wip: `npcDispSub`, `func_801c4afc`,
   `npcDelete-2`, `npcUpdateSetupFile2To3` (fixed source never built), `func_801c99b0`, `func_801c018c`, `func_801c01c0`, `func_801ca198`.
-- Next: `itemdrv.c` (#43, reuse `origin/wip/itemEntry`).
+- `itemdrv.c` (#43) **finished 2026-11-28** (33 batches): 40 checked, 17 exactly 100%, 23 not (2 huge + 21 on `wip/`).
+  Closest: `func_80079814` 99.92, `func_8007d1f4` 99.93, `itemCollect` 99.63, `func_8007d684` 99.31. Not linkable.
+- Next: `hud.c` (#46, reuse `origin/wip/hudMain`), then `winmgr.c`, `charpixlitemwin.c`, `msgdrv.c`, `pausewin.c`.
 - `mario_status.c` (#24) finished 2026-11-26: 156 of 212 exactly 100%; not linkable.
 
 ## Script enforcement (since 2026-11-27, user-approved)
@@ -25,8 +27,13 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
   Also finish.py refuses after a failed compile while builds are left (batches 2 and 5 gave up after one).
 - Later fixes: finish.py refuses an early finish while builds are left (`--give-up` is logged); to_wip.py now finds a
   function's end by brace counting (it once removed the next function after a one-line one; reverted, fixed).
-- Still seen: subagents run `python -` (7 times on npcdrv, always as `python - 2>/dev/null; <cmd>`); coordinator stopped each.
-  A settings deny rule would block it; asked the user, no answer yet. finish.py saves the last edit even if it does not build.
+- Since 2026-11-28 (user-approved): `.claude/settings.local.json` (gitignored) denies bare/`-`/`-I -`/`-c`/`<` Python
+  (also python3, py, .exe and full paths), taskkill/kill/pkill/killall/Stop-Process, and direct ninja, for everyone.
+  Tested: all 16 blocked forms refused; build.py, check_matches.py, land.py, safe_push.py still work. Rules must start
+  with a literal word (a leading `*` did not match). `stop_proc.py` is the only way to stop a process (coordinator only;
+  never a shell; run `--mark` at run start); it refused a Claude shell in a test.
+- finish.py measures the official % first and refuses a non-100% finish while builds are left (`--give-up` logged).
+  It still saves the last edit even if that does not build.
 - Known limit: the official % can read 100% with a wrong float constant (pool values compared by label only); batch 7
   caught `npcFinishFlipInstant` 1.0f vs 270.0f itself. Linking (checksums) is the final proof.
 

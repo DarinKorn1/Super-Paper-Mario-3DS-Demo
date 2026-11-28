@@ -23,3 +23,6 @@ spm-decomp-ag/
 
 # Emulator screenshots (game frames; never commit)
 spm3ds-demo/notes-screen/
+
+# Local Claude Code settings (permission rules for this machine; never commit)
+.claude/settings.local.json
