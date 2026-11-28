@@ -3808,6 +3808,19 @@
   },
   "size": 60
  },
+ "winmgr:winMgrEntry": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "needed system.h include; entry declared before i; flags=0 then |=1",
+   "pct": 100.0,
+   "ref": "20ef3bb"
+  },
+  "size": 228
+ },
  "winmgr:winMgrInit": {
   "builds": 1,
   "cap": 1,
