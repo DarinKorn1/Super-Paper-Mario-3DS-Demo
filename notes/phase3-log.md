@@ -483,3 +483,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1329 | itemdrv.c | itemCheckForId | small | 72 | yes | 100 | 3 | b7692d6 | simple |
 | 1330 | itemdrv.c | itemReInit | small | 72 | yes | 100 | 3 | b2c2e90 | simple; only sda label diff |
 | 1331 | itemdrv.c | itemInit | small | 116 | yes | 100 | 3 | 13ba93d | label-only diffs |
+| 1332 | itemdrv.c | func_80077724 | medium | 132 | yes | 100 | 2 | d6e5425 | easy; header sig changed to (s32, ItemEntry*) |
