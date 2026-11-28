@@ -532,3 +532,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1378 | hud.c | hudUnhide | medium | 204 | yes | 100 | 1 | 8bc641d | matched first try |
 | 1379 | hud.c | hudInit | medium | 240 | yes | 100 | 2 | f8e61cf | overlay offsets via casts |
 | 1380 | hud.c | func_8019af88 | medium | 300 | incomplete | 89.36 | 6 | wip/func_8019af88 4a02280 | unrolled 2x5 struct stores; output truncated, diff in loop body unclear |
+| 1381 | hud.c | hudReInit | medium | 428 | functionally complete | 99.49 | 3 | wip/hudReInit f681123 | only r30/r31 swap of zero vs wp |

@@ -181,6 +181,19 @@
   },
   "size": 80
  },
+ "hud:hudReInit": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only r30/r31 swap of zero vs wp",
+   "pct": 99.485985,
+   "ref": "wip/hudReInit f681123"
+  },
+  "size": 428
+ },
  "hud:hudStartCountdown": {
   "builds": 3,
   "cap": 3,
