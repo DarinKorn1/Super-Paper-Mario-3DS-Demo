@@ -1208,6 +1208,19 @@
   },
   "size": 204
  },
+ "msgdrv:msgSetStayPose": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 3/6: only string pool base/offset diffs (file-wide string pool, stubs elsewhere)",
+   "pct": 95.10294,
+   "ref": "wip/msgSetStayPose f4bcfe9"
+  },
+  "size": 272
+ },
  "msgdrv:msgUnload": {
   "builds": 1,
   "cap": 1,
