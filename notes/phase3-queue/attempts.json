@@ -142,6 +142,19 @@
   },
   "size": 72
  },
+ "itemdrv:itemSetAnim": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "inlined itemNameToPtr; only register numbering differs",
+   "pct": 97.68293,
+   "ref": "wip/itemSetAnim b6c56ed"
+  },
+  "size": 164
+ },
  "npcdrv:_npcSetAnim": {
   "builds": 6,
   "cap": 6,

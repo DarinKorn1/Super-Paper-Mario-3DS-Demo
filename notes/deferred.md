@@ -163,4 +163,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_801b19e4 | npcdrv.c | 1784 | 99.17%, wip/func_801b19e4 26de28b |
 | func_801cab2c | npcdrv.c | 1852 | 95.11%, wip/func_801cab2c 3675592 |
 | func_8007bc2c | itemdrv.c | 160 | 97.62%, wip/func_8007bc2c a541a42 |
+| itemSetAnim | itemdrv.c | 164 | 97.68%, wip/itemSetAnim b6c56ed |
 <!-- retry-end -->
