@@ -1143,6 +1143,19 @@
   },
   "size": 128
  },
+ "msgdrv:msgGetCommand": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only register numbering differs (r7/r8 swap)",
+   "pct": 98.75,
+   "ref": "wip/msgGetCommand e215247"
+  },
+  "size": 160
+ },
  "msgdrv:msgIconStr2ID": {
   "builds": 4,
   "cap": 4,
