@@ -1,0 +1,9 @@
+1 tiny func_8003c9d0:8 winMgrAction:24 winmgrReInit:24 winMgrSetParam:32 winMgrSetPriority:32 winMgrOpen:48 winMgrCloseAutoDelete:60
+2 small winMgrInit:68 func_8003c8a8:100
+3 medium func_8003c90c:196
+4 medium winMgrEntry:228
+5 medium winMgrMain:244
+6 medium func_8003e954:504
+7 large winMgrSeq:764
+8 large func_8003e5e0:884
+9 large winMgrDisp:1004

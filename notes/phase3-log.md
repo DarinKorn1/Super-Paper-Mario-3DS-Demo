@@ -535,3 +535,13 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1381 | hud.c | hudReInit | medium | 428 | functionally complete | 99.49 | 3 | wip/hudReInit f681123 | only r30/r31 swap of zero vs wp |
 | 1382 | hud.c | hudUpdateStats | large | 980 | incomplete | 94.87 | 8 | wip/hudUpdateStats cf2eebc | inline step helper, per-use locals, 0x18c as u32; only string pool/lbz sched diffs |
 | 1383 | hud.c | hudMain | large | 1428 | functionally complete | 99.83 | 5 | wip/hudMain-2 f92526b | ported wip; motionId+0xffe1 trick for addis |
+| 1384 | winmgr.c | func_8003bc78 | huge | 3120 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1385 | winmgr.c | func_8003c9d8 | huge | 2260 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1386 | winmgr.c | func_8003d2ac | huge | 4916 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1387 | winmgr.c | func_8003c9d0 | tiny | 8 | yes | 100 | 2 | 3614d14 | needed prototype |
+| 1388 | winmgr.c | winMgrAction | tiny | 24 | yes | 100 | 2 | be38079 | flag bit 2, s32 return |
+| 1389 | winmgr.c | winMgrCloseAutoDelete | tiny | 60 | yes | 100 | 1 | ee995ab | trivial |
+| 1390 | winmgr.c | winMgrOpen | tiny | 48 | yes | 100 | 1 | 597d02d | named state/timer fields |
+| 1391 | winmgr.c | winMgrSetParam | tiny | 32 | yes | 100 | 1 | 5b7d495 | added id arg to header |
+| 1392 | winmgr.c | winMgrSetPriority | tiny | 32 | yes | 100 | 1 | 06663bb | trivial |
+| 1393 | winmgr.c | winmgrReInit | tiny | 24 | yes | 100 | 2 | 15f17d0 | needed string.h |

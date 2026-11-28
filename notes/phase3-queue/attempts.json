@@ -3742,5 +3742,96 @@
    "ref": "wip/npcUpdateSetupFile5To6 c497b71"
   },
   "size": 1304
+ },
+ "winmgr:func_8003c9d0": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "needed prototype",
+   "pct": 100.0,
+   "ref": "3614d14"
+  },
+  "size": 8
+ },
+ "winmgr:winMgrAction": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "flag bit 2, s32 return",
+   "pct": 100.0,
+   "ref": "be38079"
+  },
+  "size": 24
+ },
+ "winmgr:winMgrCloseAutoDelete": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "ee995ab"
+  },
+  "size": 60
+ },
+ "winmgr:winMgrOpen": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "named state/timer fields",
+   "pct": 100.0,
+   "ref": "597d02d"
+  },
+  "size": 48
+ },
+ "winmgr:winMgrSetParam": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "added id arg to header",
+   "pct": 100.0,
+   "ref": "5b7d495"
+  },
+  "size": 32
+ },
+ "winmgr:winMgrSetPriority": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "06663bb"
+  },
+  "size": 32
+ },
+ "winmgr:winmgrReInit": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "needed string.h",
+   "pct": 100.0,
+   "ref": "15f17d0"
+  },
+  "size": 24
  }
 }

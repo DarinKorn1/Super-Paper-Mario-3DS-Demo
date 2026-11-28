@@ -46,6 +46,9 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_8007a758 | itemdrv.c | 3700 | huge (over 2,044 B): stub left |
 | hudDisp | hud.c | 3612 | huge (over 2,044 B): stub left |
 | func_8019b0dc | hud.c | 3496 | huge (over 2,044 B): stub left |
+| func_8003bc78 | winmgr.c | 3120 | huge (over 2,044 B): stub left |
+| func_8003c9d8 | winmgr.c | 2260 | huge (over 2,044 B): stub left |
+| func_8003d2ac | winmgr.c | 4916 | huge (over 2,044 B): stub left |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)
