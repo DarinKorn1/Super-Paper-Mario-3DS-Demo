@@ -90,6 +90,19 @@
   },
   "size": 16
  },
+ "itemdrv:func_8007dd60": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "stride fix; pool/label only",
+   "pct": 100.0,
+   "ref": "7c5c049"
+  },
+  "size": 240
+ },
  "itemdrv:func_8007e0e4": {
   "builds": 2,
   "cap": 2,
