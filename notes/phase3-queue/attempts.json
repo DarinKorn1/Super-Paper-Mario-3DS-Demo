@@ -1,4 +1,30 @@
 {
+ "itemdrv:func_8007dd50": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "label-only diff",
+   "pct": 100.0,
+   "ref": "3378f8a"
+  },
+  "size": 16
+ },
+ "itemdrv:itemGetWork": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "static wp; label-only diff",
+   "pct": 100.0,
+   "ref": "7fefe88"
+  },
+  "size": 8
+ },
  "npcdrv:_npcSetAnim": {
   "builds": 6,
   "cap": 6,

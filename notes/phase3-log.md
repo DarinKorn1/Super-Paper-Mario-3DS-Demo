@@ -473,3 +473,7 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1319 | npcdrv.c | func_801beed4 | large | 1664 | incomplete | 60.22 | 6 | wip/func_801beed4 99e0dc3 | gave up at 6/8: large; prologue FPR count off by one (13 vs 14 saved), could not see full diff |
 | 1320 | npcdrv.c | func_801b19e4 | large | 1784 | incomplete | 99.17 | 8 | wip/func_801b19e4 26de28b | structure matches; only loop-variable register numbering differs |
 | 1321 | npcdrv.c | func_801cab2c | large | 1852 | incomplete | 95.11 | 8 | wip/func_801cab2c 3675592 | register allocation off (skip/is2d regs, hoisted zero); inline asserts/cmd lookups modelled |
+| 1322 | itemdrv.c | itemMain | huge | 3684 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1323 | itemdrv.c | func_8007a758 | huge | 3700 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1324 | itemdrv.c | func_8007dd50 | tiny | 16 | yes | 100 | 3 | 3378f8a | label-only diff |
+| 1325 | itemdrv.c | itemGetWork | tiny | 8 | yes | 100 | 3 | 7fefe88 | static wp; label-only diff |

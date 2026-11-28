@@ -1,0 +1,33 @@
+1 tiny itemGetWork:8 func_8007dd50:16
+2 small func_80077c48:72 func_80077c90:72 itemCheckForId:72 itemReInit:72 func_8007d868:76
+3 small itemInit:116
+4 medium func_80077724:132
+5 medium itemNameToPtr:132
+6 medium func_8007bc2c:160
+7 medium itemSetAnim:164
+8 medium itemDelete:172
+9 medium func_8007be24:192
+10 medium func_8007e0e4:196
+11 medium func_8007dd60:240
+12 medium func_8007d454:276
+13 medium func_8007d568:284
+14 medium func_8007dc24:300
+15 medium func_8007d684:320
+16 medium func_80079468:336
+17 medium itemTypeNameToId:344
+18 medium func_8007ce34:396
+19 medium func_8007a598:448
+20 medium func_8007cfc0:564
+21 medium func_800795b8:604
+22 medium func_8007d1f4:608
+23 large func_8007de50:660
+24 large func_8007a2e0:696
+25 large func_8007d8fc:808
+26 large itemHandlePickupEffect:1184
+27 large func_8007bee4:1236
+28 large func_80079df4:1260
+29 large func_8007c3b8:1332
+30 large func_8007c8ec:1352
+31 large func_80079814:1504
+32 large itemCollect:1632
+33 large itemEntry:2044

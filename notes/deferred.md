@@ -42,6 +42,8 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_801cdb84 | npcdrv.c | 3972 | huge (over 2,044 B): stub left |
 | func_801cf16c | npcdrv.c | 4364 | huge (over 2,044 B): stub left |
 | func_801d0640 | npcdrv.c | 2584 | huge (over 2,044 B): stub left |
+| itemMain | itemdrv.c | 3684 | huge (over 2,044 B): stub left |
+| func_8007a758 | itemdrv.c | 3700 | huge (over 2,044 B): stub left |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)
