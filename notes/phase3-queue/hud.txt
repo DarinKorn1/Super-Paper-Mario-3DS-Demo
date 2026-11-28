@@ -1,0 +1,9 @@
+1 tiny func_8019bea8:12 func_80199c74:20 func_80199c88:20 func_80199c9c:20 func_80199cb0:20 hudGetPos:28 func_8019be84:36 hudStartCountdown:52 hudHide:60 hudUnhideAlt:64
+2 small func_80199b5c:76 func_80199b0c:80 hudLoadStats:80
+3 medium func_80199cf8:160
+4 medium hudUnhide:204
+5 medium hudInit:240
+6 medium func_8019af88:300
+7 medium hudReInit:428
+8 large hudUpdateStats:980
+9 large hudMain:1428

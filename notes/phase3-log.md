@@ -513,3 +513,15 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1359 | itemdrv.c | func_80079814 | large | 1504 | incomplete | 99.92 | 8 | wip/func_80079814 56a6831 | regs only: 0.125 fmuls operand order, last-block lha/lwz regs, fixed with s64 cast, dont_inline itemDelete, switch(state) |
 | 1360 | itemdrv.c | itemCollect | large | 1632 | incomplete | 99.63 | 7 | wip/itemCollect d6a952a | gave up at 7/8: only beq/b branch shape differs (2 lines); dont_inline needed |
 | 1361 | itemdrv.c | itemEntry | large | 2044 | incomplete | 92.13 | 8 | wip/itemEntry-2 3d6ad6f | wip start; extra saved regs r20-21 vs orig; not solved |
+| 1362 | hud.c | hudDisp | huge | 3612 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1363 | hud.c | func_8019b0dc | huge | 3496 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1364 | hud.c | func_80199c74 | tiny | 20 | yes | 100 | 1 | cc1b941 | easy |
+| 1365 | hud.c | func_80199c88 | tiny | 20 | yes | 100 | 1 | d544c98 | easy |
+| 1366 | hud.c | func_80199c9c | tiny | 20 | yes | 100 | 1 | 4f06a30 | easy |
+| 1367 | hud.c | func_80199cb0 | tiny | 20 | yes | 100 | 1 | 111977c | easy |
+| 1368 | hud.c | func_8019be84 | tiny | 36 | yes | 100 | 1 | f976ce0 | easy |
+| 1369 | hud.c | func_8019bea8 | tiny | 12 | yes | 100 | 1 | 4aaf596 | easy |
+| 1370 | hud.c | hudGetPos | tiny | 28 | yes | 100 | 1 | 48ba05e | easy |
+| 1371 | hud.c | hudHide | tiny | 60 | yes | 100 | 1 | c0eea8e | easy |
+| 1372 | hud.c | hudStartCountdown | tiny | 52 | yes | 100 | 3 | ac93f25 | local ptr |
+| 1373 | hud.c | hudUnhideAlt | tiny | 64 | yes | 100 | 1 | a53e733 | easy |

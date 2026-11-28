@@ -1,4 +1,134 @@
 {
+ "hud:func_80199c74": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "cc1b941"
+  },
+  "size": 20
+ },
+ "hud:func_80199c88": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "d544c98"
+  },
+  "size": 20
+ },
+ "hud:func_80199c9c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "4f06a30"
+  },
+  "size": 20
+ },
+ "hud:func_80199cb0": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "111977c"
+  },
+  "size": 20
+ },
+ "hud:func_8019be84": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "f976ce0"
+  },
+  "size": 36
+ },
+ "hud:func_8019bea8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "4aaf596"
+  },
+  "size": 12
+ },
+ "hud:hudGetPos": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "48ba05e"
+  },
+  "size": 28
+ },
+ "hud:hudHide": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "c0eea8e"
+  },
+  "size": 60
+ },
+ "hud:hudStartCountdown": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "local ptr",
+   "pct": 100.0,
+   "ref": "ac93f25"
+  },
+  "size": 52
+ },
+ "hud:hudUnhideAlt": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "a53e733"
+  },
+  "size": 64
+ },
  "itemdrv:func_80077724": {
   "builds": 2,
   "cap": 2,
