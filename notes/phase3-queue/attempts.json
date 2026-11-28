@@ -207,6 +207,19 @@
   },
   "size": 76
  },
+ "itemdrv:func_8007d8fc": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "large; compare operand order",
+   "pct": 96.623764,
+   "ref": "wip/func_8007d8fc fe798ee"
+  },
+  "size": 808
+ },
  "itemdrv:func_8007dc24": {
   "builds": 4,
   "cap": 4,
