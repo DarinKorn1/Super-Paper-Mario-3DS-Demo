@@ -584,3 +584,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1430 | charpixlitemwin.c | func_801982c4 | medium | 556 | incomplete | 93.27 | 6 | wip/func_801982c4 381b98d | p/title r30/r31 swap persists |
 | 1431 | charpixlitemwin.c | initPixlTab | medium | 600 | incomplete | 78.37 | 5 | wip/initPixlTab 51481a1 | gave up at 5/6: sort loop uses extra saved regs (savegpr_26 vs 3 saved); swap temp/reg alloc not matched |
 | 1432 | charpixlitemwin.c | func_801984f4 | large | 896 | incomplete | 99.55 | 8 | wip/func_801984f4 1ed39c9 | gave up at 8/8: only string-pool offset/label diffs remain (99.55%), functionally complete |
+| 1433 | charpixlitemwin.c | dispTab | large | 948 | incomplete | 85.90 | 8 | wip/dispTab d57ad08 | large; hand-decoded, stuck on reg alloc (tab/type/win saved regs) and colour copy placement |

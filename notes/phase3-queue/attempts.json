@@ -129,6 +129,19 @@
   },
   "size": 16
  },
+ "charpixlitemwin:dispTab": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "large; hand-decoded, stuck on reg alloc (tab/type/win saved regs) and colour copy placement",
+   "pct": 85.898735,
+   "ref": "wip/dispTab d57ad08"
+  },
+  "size": 948
+ },
  "charpixlitemwin:func_80195e64": {
   "builds": 3,
   "cap": 3,
