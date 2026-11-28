@@ -77,6 +77,19 @@
   },
   "size": 20
  },
+ "hud:func_80199cf8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "straightforward",
+   "pct": 100.0,
+   "ref": "f4ed7a3"
+  },
+  "size": 160
+ },
  "hud:func_8019be84": {
   "builds": 1,
   "cap": 1,

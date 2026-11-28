@@ -528,3 +528,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1374 | hud.c | func_80199b0c | small | 80 | yes | 100 | 1 | 9de838b | simple flags |
 | 1375 | hud.c | func_80199b5c | small | 76 | yes | 100 | 1 | c8caca5 | simple flags |
 | 1376 | hud.c | hudLoadStats | small | 80 | yes | 100 | 1 | 1d247a2 | named hud fields |
+| 1377 | hud.c | func_80199cf8 | medium | 160 | yes | 100 | 1 | f4ed7a3 | straightforward |
