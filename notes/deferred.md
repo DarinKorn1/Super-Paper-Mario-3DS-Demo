@@ -167,4 +167,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_8007d454 | itemdrv.c | 276 | 93.49%, wip/func_8007d454 a760634 |
 | func_80079468 | itemdrv.c | 336 | 98.76%, wip/func_80079468 eea03a8 |
 | itemTypeNameToId | itemdrv.c | 344 | 98.81%, wip/itemTypeNameToId 08d07a3 |
+| func_8007a598 | itemdrv.c | 448 | 97.37%, wip/func_8007a598 87bf0f8 |
 <!-- retry-end -->

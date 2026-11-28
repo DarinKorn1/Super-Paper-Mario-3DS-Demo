@@ -51,6 +51,19 @@
   },
   "size": 336
  },
+ "itemdrv:func_8007a598": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register alloc: entry r31 vs r30, msg/width r30 vs r31",
+   "pct": 97.36607,
+   "ref": "wip/func_8007a598 87bf0f8"
+  },
+  "size": 448
+ },
  "itemdrv:func_8007bc2c": {
   "builds": 3,
   "cap": 3,

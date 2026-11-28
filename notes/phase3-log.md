@@ -498,3 +498,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1344 | itemdrv.c | func_80079468 | medium | 336 | incomplete | 98.76 | 4 | wip/func_80079468 eea03a8 | gave up at 4/6: only string pool/jumptable symbol diffs |
 | 1345 | itemdrv.c | itemTypeNameToId | medium | 344 | incomplete | 98.81 | 3 | wip/itemTypeNameToId 08d07a3 | gave up at 3/6: string pool base only; prefixes guessed |
 | 1346 | itemdrv.c | func_8007ce34 | medium | 396 | yes | 100 | 6 | 975a7fe | query struct needed enclosing struct with vec for stack alignment |
+| 1347 | itemdrv.c | func_8007a598 | medium | 448 | incomplete | 97.37 | 6 | wip/func_8007a598 87bf0f8 | register alloc: entry r31 vs r30, msg/width r30 vs r31 |
