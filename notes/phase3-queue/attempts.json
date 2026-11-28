@@ -168,6 +168,19 @@
   },
   "size": 452
  },
+ "npcdrv:func_801b19e4": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "structure matches; only loop-variable register numbering differs",
+   "pct": 99.17489,
+   "ref": "wip/func_801b19e4 26de28b"
+  },
+  "size": 1784
+ },
  "npcdrv:func_801b20dc": {
   "builds": 8,
   "cap": 8,

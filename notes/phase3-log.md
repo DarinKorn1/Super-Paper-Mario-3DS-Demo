@@ -471,3 +471,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1317 | npcdrv.c | func_801c9ae4 | large | 1644 | incomplete | 88.71 | 8 | wip/func_801c9ae4 b8baafa | structure matches; saved-reg numbering off (one fewer hoisted loop count reg, decl order tried) |
 | 1318 | npcdrv.c | func_801bce2c | large | 1664 | incomplete | 74.85 | 7 | wip/func_801bce2c 76156fd | gave up at 7/8: large; zero-const hoisted into f28, base Vec3 in regs vs stack, frame 0x100 vs 0x110 |
 | 1319 | npcdrv.c | func_801beed4 | large | 1664 | incomplete | 60.22 | 6 | wip/func_801beed4 99e0dc3 | gave up at 6/8: large; prologue FPR count off by one (13 vs 14 saved), could not see full diff |
+| 1320 | npcdrv.c | func_801b19e4 | large | 1784 | incomplete | 99.17 | 8 | wip/func_801b19e4 26de28b | structure matches; only loop-variable register numbering differs |
