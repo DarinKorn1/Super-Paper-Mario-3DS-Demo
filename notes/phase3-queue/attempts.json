@@ -155,6 +155,19 @@
   },
   "size": 1332
  },
+ "itemdrv:func_8007c8ec": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 7/8: register pressure (extra f26), loop code shape mismatch; 260 diff lines",
+   "pct": 78.03255,
+   "ref": "wip/func_8007c8ec 4d3be2a"
+  },
+  "size": 1352
+ },
  "itemdrv:func_8007ce34": {
   "builds": 6,
   "cap": 6,
