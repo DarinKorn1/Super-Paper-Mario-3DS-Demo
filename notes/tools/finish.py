@@ -54,10 +54,6 @@ if rec.get('result'):
 if rec.get('last') == 'build failed' and rec['builds'] < rec['cap']:
     sys.exit(f'REFUSED: the last build of {fn} failed to compile and {rec["cap"] - rec["builds"]} builds are left: '
              f'fix the error and build again with build.py (or put the stub back if you cannot)')
-if rec.get('last') not in ('no differing lines', 'only numbering/labels/pool') and not rec.get('good_enough') and rec['builds'] < rec['cap'] \
-        and not give_up:
-    sys.exit(f'REFUSED: {fn} still differs and {rec["cap"] - rec["builds"]} builds are left: keep trying with build.py '
-             f'(only if no idea is left at all, add --give-up as the last argument)')
 pat = r'^// NOT_DECOMPILED (\S+)'
 src_now = (dec / f'src/{unit}.c').read_text(encoding='utf-8', errors='replace')
 others = sorted(set(re.findall(pat, git('show', f'HEAD:src/{unit}.c'), re.M)) - set(re.findall(pat, src_now, re.M)) - {fn})
@@ -73,6 +69,10 @@ if changed:
     r = subprocess.run(['ninja'], cwd=dec, capture_output=True, text=True, errors='replace', timeout=3600)
     if r.returncode == 0:
         pct = official(unit, fn)
+    if pct != 100.0 and not rec.get('good_enough') and rec['builds'] < rec['cap'] and not give_up:
+        what = 'the full build failed' if pct is None else f'official {pct:.2f}%'
+        sys.exit(f'REFUSED: {fn} is not exactly 100% ({what}) and {rec["cap"] - rec["builds"]} builds are left: '
+                 f'keep trying with build.py (edits kept; only if no idea is left, add --give-up as the last argument)')
     if pct == 100.0:
         git('add', '-A')
         git('commit', '-q', '-m', f'Decompile {fn}')
