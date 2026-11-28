@@ -116,6 +116,19 @@
   },
   "size": 192
  },
+ "itemdrv:func_8007bee4": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "large float/hit func; frame 0x10 off, regs differ; vec init idiom guessed",
+   "pct": 91.97735,
+   "ref": "wip/func_8007bee4 5c54ca3"
+  },
+  "size": 1236
+ },
  "itemdrv:func_8007ce34": {
   "builds": 6,
   "cap": 6,
