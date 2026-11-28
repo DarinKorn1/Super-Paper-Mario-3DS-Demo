@@ -1273,6 +1273,19 @@
   },
   "size": 164
  },
+ "npcdrv:func_801c9ae4": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "structure matches; saved-reg numbering off (one fewer hoisted loop count reg, decl order tried)",
+   "pct": 88.70803,
+   "ref": "wip/func_801c9ae4 b8baafa"
+  },
+  "size": 1644
+ },
  "npcdrv:func_801ca150": {
   "builds": 1,
   "cap": 1,

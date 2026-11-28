@@ -468,3 +468,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1314 | npcdrv.c | func_801b7a20 | large | 1604 | incomplete | 91.58 | 8 | wip/func_801b7a20 6cdc63f | frame size off by 0x10, inlined cmd/part lookups; could not see later diff lines |
 | 1315 | npcdrv.c | func_801c4afc | large | 1604 | incomplete | - | 8 | wip/func_801c4afc d2abafd | large switch tree and ctr hoist not matched |
 | 1316 | npcdrv.c | func_801b73cc | large | 1620 | incomplete | 87.94 | 8 | wip/func_801b73cc 52f0c1f | large inline-heavy hitbox test; regalloc/frame off (extra fp const) |
+| 1317 | npcdrv.c | func_801c9ae4 | large | 1644 | incomplete | 88.71 | 8 | wip/func_801c9ae4 b8baafa | structure matches; saved-reg numbering off (one fewer hoisted loop count reg, decl order tried) |
