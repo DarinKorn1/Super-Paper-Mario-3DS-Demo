@@ -3743,6 +3743,19 @@
   },
   "size": 1304
  },
+ "winmgr:func_8003c8a8": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "u16 cast for lhzx",
+   "pct": 100.0,
+   "ref": "34b665a"
+  },
+  "size": 100
+ },
  "winmgr:func_8003c9d0": {
   "builds": 2,
   "cap": 2,
@@ -3781,6 +3794,19 @@
    "ref": "ee995ab"
   },
   "size": 60
+ },
+ "winmgr:winMgrInit": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "straight",
+   "pct": 100.0,
+   "ref": "521cfb8"
+  },
+  "size": 68
  },
  "winmgr:winMgrOpen": {
   "builds": 1,
