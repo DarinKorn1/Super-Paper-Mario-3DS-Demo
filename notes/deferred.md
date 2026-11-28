@@ -207,4 +207,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | msgPreLoad | msgdrv.c | 120 | 88.00%, wip/msgPreLoad 5642298 |
 | msg_compare | msgdrv.c | 72 | 82.22%, wip/msg_compare 101c05d |
 | msgWindow_Continue | msgdrv.c | 144 | 95.92%, wip/msgWindow_Continue f294912 |
+| msgSearch | msgdrv.c | 216 | 97.13%, wip/msgSearch dcbc194 |
 <!-- retry-end -->

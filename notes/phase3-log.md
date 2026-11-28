@@ -603,3 +603,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1449 | msgdrv.c | msgGetCommand | medium | 160 | functionally complete | 98.75 | 3 | wip/msgGetCommand e215247 | only register numbering differs (r7/r8 swap) |
 | 1450 | msgdrv.c | msgWindow_ForceClose | medium | 176 | yes | 100 | 1 | 7d165bc | straight copy of ForceCloseAll with strcmp |
 | 1451 | msgdrv.c | msgSearchNoFallback | medium | 204 | functionally complete | 98.92 | 6 | wip/msgSearchNoFallback c8e41d2 | volatile MsgFile ptr to force reloads; only r30/r31 swap left |
+| 1452 | msgdrv.c | msgSearch | medium | 216 | incomplete | 97.13 | 5 | wip/msgSearch dcbc194 | gave up at 5/6: r30/r31 swap unresolved |
