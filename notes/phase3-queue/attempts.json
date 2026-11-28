@@ -545,6 +545,19 @@
   },
   "size": 1296
  },
+ "npcdrv:func_801beed4": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 6/8: large; prologue FPR count off by one (13 vs 14 saved), could not see full diff",
+   "pct": 60.223557,
+   "ref": "wip/func_801beed4 99e0dc3"
+  },
+  "size": 1664
+ },
  "npcdrv:func_801bf554": {
   "builds": 2,
   "cap": 2,
