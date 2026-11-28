@@ -496,3 +496,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1342 | itemdrv.c | func_8007dc24 | medium | 300 | yes | 100 | 4 | 112af36 | only label diffs (wp symbol); needed per-use wp casts to avoid reg caching |
 | 1343 | itemdrv.c | func_8007d684 | medium | 320 | functionally complete | 99.31 | 3 | wip/func_8007d684 96445f6 | register numbering only; local flags var |
 | 1344 | itemdrv.c | func_80079468 | medium | 336 | incomplete | 98.76 | 4 | wip/func_80079468 eea03a8 | gave up at 4/6: only string pool/jumptable symbol diffs |
+| 1345 | itemdrv.c | itemTypeNameToId | medium | 344 | incomplete | 98.81 | 3 | wip/itemTypeNameToId 08d07a3 | gave up at 3/6: string pool base only; prefixes guessed |
