@@ -477,3 +477,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1323 | itemdrv.c | func_8007a758 | huge | 3700 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
 | 1324 | itemdrv.c | func_8007dd50 | tiny | 16 | yes | 100 | 3 | 3378f8a | label-only diff |
 | 1325 | itemdrv.c | itemGetWork | tiny | 8 | yes | 100 | 3 | 7fefe88 | static wp; label-only diff |
+| 1326 | itemdrv.c | func_80077c48 | small | 72 | yes | 100 | 3 | 2933cf9 | decl order i after entry |
+| 1327 | itemdrv.c | func_80077c90 | small | 72 | yes | 100 | 3 | 3363e4e | same |
+| 1328 | itemdrv.c | func_8007d868 | small | 76 | yes | 100 | 3 | 73d7bd7 | flag chain |
+| 1329 | itemdrv.c | itemCheckForId | small | 72 | yes | 100 | 3 | b7692d6 | simple |
+| 1330 | itemdrv.c | itemReInit | small | 72 | yes | 100 | 3 | b2c2e90 | simple; only sda label diff |

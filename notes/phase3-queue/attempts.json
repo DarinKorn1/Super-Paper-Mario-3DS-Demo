@@ -1,4 +1,43 @@
 {
+ "itemdrv:func_80077c48": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "decl order i after entry",
+   "pct": 100.0,
+   "ref": "2933cf9"
+  },
+  "size": 72
+ },
+ "itemdrv:func_80077c90": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "same",
+   "pct": 100.0,
+   "ref": "3363e4e"
+  },
+  "size": 72
+ },
+ "itemdrv:func_8007d868": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "flag chain",
+   "pct": 100.0,
+   "ref": "73d7bd7"
+  },
+  "size": 76
+ },
  "itemdrv:func_8007dd50": {
   "builds": 3,
   "cap": 3,
@@ -12,6 +51,19 @@
   },
   "size": 16
  },
+ "itemdrv:itemCheckForId": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "simple",
+   "pct": 100.0,
+   "ref": "b7692d6"
+  },
+  "size": 72
+ },
  "itemdrv:itemGetWork": {
   "builds": 3,
   "cap": 3,
@@ -24,6 +76,19 @@
    "ref": "7fefe88"
   },
   "size": 8
+ },
+ "itemdrv:itemReInit": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "simple; only sda label diff",
+   "pct": 100.0,
+   "ref": "b2c2e90"
+  },
+  "size": 72
  },
  "npcdrv:_npcSetAnim": {
   "builds": 6,
