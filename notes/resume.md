@@ -16,7 +16,9 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
   `hudMain-2` 99.83, `hudReInit` 99.49 (r30/r31 swap only), `hudUpdateStats` 94.87, `func_8019af88` 89.36). Not linkable.
 - `winmgr.c` **finished 2026-11-28** (9 batches): 20 checked, 13 exactly 100%, 7 not (3 huge + 4 on `wip/`:
   `winMgrSeq` 99.42 (entry branch beq+b vs bne only), `func_8003e5e0` 93.46, `winMgrDisp` 87.72, `func_8003e954` 78.82).
-- Next: `charpixlitemwin.c`, then `msgdrv.c`, `pausewin.c`, then #51 onwards.
+- `charpixlitemwin.c` **finished 2026-11-28** (10 batches): 33 checked, 20 exactly 100%, 13 not (4 huge + 9 on `wip/`).
+  Closest: `func_801984f4` 99.55 (pool/labels only), `initItemTab` 98.80, `func_80195e64` 98.70, `func_80198294` 98.33.
+- Next: `msgdrv.c`, then `pausewin.c`, then #51 onwards.
 - `mario_status.c` (#24) finished 2026-11-26: 156 of 212 exactly 100%; not linkable.
 
 ## Script enforcement (since 2026-11-27, user-approved)
