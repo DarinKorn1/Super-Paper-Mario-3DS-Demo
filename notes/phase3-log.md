@@ -554,3 +554,17 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1400 | winmgr.c | winMgrSeq | large | 764 | incomplete | 99.42 | 5 | wip/winMgrSeq 9aed11a | gave up at 5/8: only entry beq/b branch shape differs; tried if/else, goto, return variants |
 | 1401 | winmgr.c | func_8003e5e0 | large | 884 | incomplete | 93.46 | 8 | wip/func_8003e5e0 dd7167f | tail scheduling and fmuls order differ; strings/pool offsets only otherwise |
 | 1402 | winmgr.c | winMgrDisp | large | 1004 | incomplete | 87.72 | 8 | wip/winMgrDisp 6825891 | per-call GXColor temps/stack layout not matched |
+| 1403 | charpixlitemwin.c | charPixlItemWinOpen | huge | 3392 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1404 | charpixlitemwin.c | func_80196174 | huge | 2152 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1405 | charpixlitemwin.c | func_80196c8c | huge | 2232 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1406 | charpixlitemwin.c | func_801976e8 | huge | 2896 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1407 | charpixlitemwin.c | charPixlItemWinInit | tiny | 16 | yes | 100 | 1 | fa9efa4 | x |
+| 1408 | charpixlitemwin.c | func_801969dc | tiny | 12 | yes | 100 | 1 | a48bba1 | x |
+| 1409 | charpixlitemwin.c | func_80197544 | tiny | 12 | yes | 100 | 1 | 149df87 | x |
+| 1410 | charpixlitemwin.c | func_80198238 | tiny | 12 | yes | 100 | 1 | d90e561 | x |
+| 1411 | charpixlitemwin.c | func_80198290 | tiny | 4 | yes | 100 | 1 | 09ae457 | tail call |
+| 1412 | charpixlitemwin.c | func_801982ac | tiny | 4 | yes | 100 | 3 | 14c1233 | needed header proto |
+| 1413 | charpixlitemwin.c | func_801982b0 | tiny | 4 | yes | 100 | 1 | 8b0c47e | tail call |
+| 1414 | charpixlitemwin.c | func_801982b4 | tiny | 12 | yes | 100 | 1 | 14fde70 | x |
+| 1415 | charpixlitemwin.c | func_801982c0 | tiny | 4 | yes | 100 | 1 | 1e256e6 | empty |
+| 1416 | charpixlitemwin.c | func_801984f0 | tiny | 4 | yes | 100 | 1 | d97fc3b | empty |

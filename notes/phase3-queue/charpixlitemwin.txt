@@ -1,0 +1,10 @@
+1 tiny func_80198290:4 func_801982ac:4 func_801982b0:4 func_801982c0:4 func_801984f0:4 func_801969dc:12 func_80197544:12 func_80198238:12 func_801982b4:12 charPixlItemWinInit:16
+2 tiny charPixlItemWinReInit:16 dispCharTab:16 dispItemTab:16 dispPixlTab:16 charPixlItemWinIsClosed:20 func_80198294:24 deleteCharTab:60 deleteItemTab:60 deletePixlTab:60
+3 small charPixlItemWinGetNextWindow:88 func_80196004:88
+4 medium func_80195e64:308
+5 medium initItemTab:332
+6 medium func_801982c4:556
+7 medium initPixlTab:600
+8 large func_801984f4:896
+9 large dispTab:948
+10 large func_80198874:1484

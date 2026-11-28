@@ -1,4 +1,134 @@
 {
+ "charpixlitemwin:charPixlItemWinInit": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "x",
+   "pct": 100.0,
+   "ref": "fa9efa4"
+  },
+  "size": 16
+ },
+ "charpixlitemwin:func_801969dc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "x",
+   "pct": 100.0,
+   "ref": "a48bba1"
+  },
+  "size": 12
+ },
+ "charpixlitemwin:func_80197544": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "x",
+   "pct": 100.0,
+   "ref": "149df87"
+  },
+  "size": 12
+ },
+ "charpixlitemwin:func_80198238": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "x",
+   "pct": 100.0,
+   "ref": "d90e561"
+  },
+  "size": 12
+ },
+ "charpixlitemwin:func_80198290": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tail call",
+   "pct": 100.0,
+   "ref": "09ae457"
+  },
+  "size": 4
+ },
+ "charpixlitemwin:func_801982ac": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "needed header proto",
+   "pct": 100.0,
+   "ref": "14c1233"
+  },
+  "size": 4
+ },
+ "charpixlitemwin:func_801982b0": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tail call",
+   "pct": 100.0,
+   "ref": "8b0c47e"
+  },
+  "size": 4
+ },
+ "charpixlitemwin:func_801982b4": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "x",
+   "pct": 100.0,
+   "ref": "14fde70"
+  },
+  "size": 12
+ },
+ "charpixlitemwin:func_801982c0": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "empty",
+   "pct": 100.0,
+   "ref": "1e256e6"
+  },
+  "size": 4
+ },
+ "charpixlitemwin:func_801984f0": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "empty",
+   "pct": 100.0,
+   "ref": "d97fc3b"
+  },
+  "size": 4
+ },
  "hud:func_80199b0c": {
   "builds": 1,
   "cap": 1,

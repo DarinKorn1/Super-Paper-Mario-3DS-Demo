@@ -49,6 +49,10 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_8003bc78 | winmgr.c | 3120 | huge (over 2,044 B): stub left |
 | func_8003c9d8 | winmgr.c | 2260 | huge (over 2,044 B): stub left |
 | func_8003d2ac | winmgr.c | 4916 | huge (over 2,044 B): stub left |
+| charPixlItemWinOpen | charpixlitemwin.c | 3392 | huge (over 2,044 B): stub left |
+| func_80196174 | charpixlitemwin.c | 2152 | huge (over 2,044 B): stub left |
+| func_80196c8c | charpixlitemwin.c | 2232 | huge (over 2,044 B): stub left |
+| func_801976e8 | charpixlitemwin.c | 2896 | huge (over 2,044 B): stub left |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)
