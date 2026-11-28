@@ -530,3 +530,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1376 | hud.c | hudLoadStats | small | 80 | yes | 100 | 1 | 1d247a2 | named hud fields |
 | 1377 | hud.c | func_80199cf8 | medium | 160 | yes | 100 | 1 | f4ed7a3 | straightforward |
 | 1378 | hud.c | hudUnhide | medium | 204 | yes | 100 | 1 | 8bc641d | matched first try |
+| 1379 | hud.c | hudInit | medium | 240 | yes | 100 | 2 | f8e61cf | overlay offsets via casts |

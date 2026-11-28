@@ -142,6 +142,19 @@
   },
   "size": 60
  },
+ "hud:hudInit": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "overlay offsets via casts",
+   "pct": 100.0,
+   "ref": "f8e61cf"
+  },
+  "size": 240
+ },
  "hud:hudLoadStats": {
   "builds": 1,
   "cap": 1,
