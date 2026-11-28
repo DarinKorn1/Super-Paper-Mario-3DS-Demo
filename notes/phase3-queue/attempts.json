@@ -389,6 +389,19 @@
   },
   "size": 172
  },
+ "itemdrv:itemEntry": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "wip start; extra saved regs r20-21 vs orig; not solved",
+   "pct": 92.127205,
+   "ref": "wip/itemEntry-2 3d6ad6f"
+  },
+  "size": 2044
+ },
  "itemdrv:itemGetWork": {
   "builds": 3,
   "cap": 3,
