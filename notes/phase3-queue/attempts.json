@@ -38,6 +38,19 @@
   },
   "size": 72
  },
+ "itemdrv:func_80079468": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 4/6: only string pool/jumptable symbol diffs",
+   "pct": 98.7619,
+   "ref": "wip/func_80079468 eea03a8"
+  },
+  "size": 336
+ },
  "itemdrv:func_8007bc2c": {
   "builds": 3,
   "cap": 3,
