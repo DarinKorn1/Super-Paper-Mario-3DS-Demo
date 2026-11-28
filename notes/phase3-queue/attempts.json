@@ -77,6 +77,19 @@
   },
   "size": 8
  },
+ "itemdrv:itemInit": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "label-only diffs",
+   "pct": 100.0,
+   "ref": "13ba93d"
+  },
+  "size": 116
+ },
  "itemdrv:itemReInit": {
   "builds": 3,
   "cap": 3,
