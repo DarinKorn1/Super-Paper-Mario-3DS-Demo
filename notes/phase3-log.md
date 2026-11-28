@@ -591,3 +591,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1437 | msgdrv.c | msgWindow_Main | huge | 2060 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
 | 1438 | msgdrv.c | dvdCb | tiny | 48 | yes | 100 | 2 | 8899c1c | unnamed unused arg |
 | 1439 | msgdrv.c | msgUnload | tiny | 32 | yes | 100 | 1 | 21b1b3b | easy |
+| 1440 | msgdrv.c | msgPreLoad | small | 120 | incomplete | 88.00 | 3 | wip/msgPreLoad 5642298 | gave up at 3/4: reg/pool diffs only |
+| 1441 | msgdrv.c | msgWindow_Add | small | 116 | yes | 100 | 2 | b064217 | local sp |
+| 1442 | msgdrv.c | msgWindow_Delete | small | 68 | yes | 100 | 2 | 7912564 | return type void |
+| 1443 | msgdrv.c | msgWindow_Repeat | small | 116 | yes | 100 | 1 | 558a459 | easy |
+| 1444 | msgdrv.c | msg_compare | small | 72 | incomplete | 82.22 | 4 | wip/msg_compare 101c05d | sign return codegen |
