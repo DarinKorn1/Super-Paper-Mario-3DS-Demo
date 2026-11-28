@@ -3834,6 +3834,19 @@
   },
   "size": 60
  },
+ "winmgr:winMgrDisp": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "per-call GXColor temps/stack layout not matched",
+   "pct": 87.721115,
+   "ref": "wip/winMgrDisp 6825891"
+  },
+  "size": 1004
+ },
  "winmgr:winMgrEntry": {
   "builds": 3,
   "cap": 3,

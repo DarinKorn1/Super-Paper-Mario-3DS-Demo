@@ -553,3 +553,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1399 | winmgr.c | func_8003e954 | medium | 504 | incomplete | 78.82 | 6 | wip/func_8003e954 0df809a | color const bytes from sdata2 unmatched; alpha reg order |
 | 1400 | winmgr.c | winMgrSeq | large | 764 | incomplete | 99.42 | 5 | wip/winMgrSeq 9aed11a | gave up at 5/8: only entry beq/b branch shape differs; tried if/else, goto, return variants |
 | 1401 | winmgr.c | func_8003e5e0 | large | 884 | incomplete | 93.46 | 8 | wip/func_8003e5e0 dd7167f | tail scheduling and fmuls order differ; strings/pool offsets only otherwise |
+| 1402 | winmgr.c | winMgrDisp | large | 1004 | incomplete | 87.72 | 8 | wip/winMgrDisp 6825891 | per-call GXColor temps/stack layout not matched |
