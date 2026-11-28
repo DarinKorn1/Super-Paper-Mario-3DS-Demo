@@ -77,6 +77,19 @@
   },
   "size": 192
  },
+ "itemdrv:func_8007ce34": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "query struct needed enclosing struct with vec for stack alignment",
+   "pct": 100.0,
+   "ref": "975a7fe"
+  },
+  "size": 396
+ },
  "itemdrv:func_8007d454": {
   "builds": 5,
   "cap": 5,
