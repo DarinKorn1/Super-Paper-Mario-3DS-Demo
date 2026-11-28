@@ -233,6 +233,19 @@
   },
   "size": 64
  },
+ "hud:hudUpdateStats": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "inline step helper, per-use locals, 0x18c as u32; only string pool/lbz sched diffs",
+   "pct": 94.8653,
+   "ref": "wip/hudUpdateStats cf2eebc"
+  },
+  "size": 980
+ },
  "itemdrv:func_80077724": {
   "builds": 2,
   "cap": 2,
