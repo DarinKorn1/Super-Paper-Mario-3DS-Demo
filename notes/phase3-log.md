@@ -503,3 +503,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1349 | itemdrv.c | func_800795b8 | medium | 604 | incomplete | 97.25 | 6 | wip/func_800795b8 b2dcdcc | float reg numbering of td/t0/dy; logic matches |
 | 1350 | itemdrv.c | func_8007d1f4 | medium | 608 | functionally complete | 99.93 | 4 | wip/func_8007d1f4 69995e6 | register order of cmpw only; pane compare |
 | 1351 | itemdrv.c | func_8007de50 | large | 660 | incomplete | 98.15 | 7 | wip/func_8007de50 e40a4d8 | gave up at 7/8: functionally complete; only string/float pool offsets differ |
+| 1352 | itemdrv.c | func_8007a2e0 | large | 696 | incomplete | 98.32 | 7 | wip/func_8007a2e0 93d44ad | gave up at 7/8: large; sin/cos reg numbering f28/f29 swapped, s64 tick macros |

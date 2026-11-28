@@ -64,6 +64,19 @@
   },
   "size": 604
  },
+ "itemdrv:func_8007a2e0": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 7/8: large; sin/cos reg numbering f28/f29 swapped, s64 tick macros",
+   "pct": 98.32184,
+   "ref": "wip/func_8007a2e0 93d44ad"
+  },
+  "size": 696
+ },
  "itemdrv:func_8007a598": {
   "builds": 6,
   "cap": 6,
