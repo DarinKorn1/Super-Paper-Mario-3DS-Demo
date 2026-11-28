@@ -154,4 +154,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_801d1580 | npcdrv.c | 1564 | 90.07%, wip/func_801d1580 363bd2e |
 | func_801b7a20 | npcdrv.c | 1604 | 91.58%, wip/func_801b7a20 6cdc63f |
 | func_801c4afc | npcdrv.c | 1604 | -%, wip/func_801c4afc d2abafd |
+| func_801b73cc | npcdrv.c | 1620 | 87.94%, wip/func_801b73cc 52f0c1f |
 <!-- retry-end -->

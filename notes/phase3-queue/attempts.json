@@ -311,6 +311,19 @@
   },
   "size": 1120
  },
+ "npcdrv:func_801b73cc": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "large inline-heavy hitbox test; regalloc/frame off (extra fp const)",
+   "pct": 87.94321,
+   "ref": "wip/func_801b73cc 52f0c1f"
+  },
+  "size": 1620
+ },
  "npcdrv:func_801b7a20": {
   "builds": 8,
   "cap": 8,
