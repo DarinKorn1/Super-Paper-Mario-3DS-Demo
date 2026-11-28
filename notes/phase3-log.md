@@ -577,3 +577,5 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1423 | charpixlitemwin.c | dispItemTab | tiny | 16 | yes | 100 | 1 | 84f8360 | trivial |
 | 1424 | charpixlitemwin.c | dispPixlTab | tiny | 16 | yes | 100 | 1 | d20caef | trivial |
 | 1425 | charpixlitemwin.c | func_80198294 | tiny | 24 | functionally complete | 98.33 | 4 | wip/func_80198294 0d6bef5 | r3 vs r4 register |
+| 1426 | charpixlitemwin.c | charPixlItemWinGetNextWindow | small | 88 | yes | 100 | 1 | be88882 | first try |
+| 1427 | charpixlitemwin.c | func_80196004 | small | 88 | incomplete | 97.95 | 3 | wip/func_80196004 93b8a0d | register numbering only |

@@ -194,4 +194,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | winMgrSeq | winmgr.c | 764 | 99.42%, wip/winMgrSeq 9aed11a |
 | func_8003e5e0 | winmgr.c | 884 | 93.46%, wip/func_8003e5e0 dd7167f |
 | winMgrDisp | winmgr.c | 1004 | 87.72%, wip/winMgrDisp 6825891 |
+| func_80196004 | charpixlitemwin.c | 88 | 97.95%, wip/func_80196004 93b8a0d |
 <!-- retry-end -->
