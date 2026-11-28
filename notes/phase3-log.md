@@ -508,3 +508,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1354 | itemdrv.c | itemHandlePickupEffect | large | 1184 | yes | 100 | 6 | 7fb6db7 | cast hpGain to u16 for lhz |
 | 1355 | itemdrv.c | func_8007bee4 | large | 1236 | incomplete | 91.98 | 8 | wip/func_8007bee4 5c54ca3 | large float/hit func; frame 0x10 off, regs differ; vec init idiom guessed |
 | 1356 | itemdrv.c | func_80079df4 | large | 1260 | incomplete | 93.89 | 8 | wip/func_80079df4 d5d96c1 | large; state machine with dead tick conversions; fpr numbering/scheduling diffs remain (scoped locals fixed dt reg) |
+| 1357 | itemdrv.c | func_8007c3b8 | large | 1332 | incomplete | 81.46 | 8 | wip/func_8007c3b8 54c16ca | large; stack layout fixed, fp/gpr reg alloc and scale CSE differ |
