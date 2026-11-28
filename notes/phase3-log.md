@@ -598,3 +598,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1444 | msgdrv.c | msg_compare | small | 72 | incomplete | 82.22 | 4 | wip/msg_compare 101c05d | sign return codegen |
 | 1445 | msgdrv.c | msgDispKeyWait_render | small | 128 | yes | 100 | 2 | df4ca7b | header sig changed to s32 arg |
 | 1446 | msgdrv.c | msgIconStr2ID | medium | 132 | yes | 100 | 4 | 8a67f90 | unsigned loop counter for cmplwi; extern table |
+| 1447 | msgdrv.c | msgWindow_ForceCloseAll | medium | 136 | yes | 100 | 1 | 37eec61 | straightforward |
