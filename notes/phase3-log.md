@@ -609,3 +609,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1455 | msgdrv.c | msgSpeakerInit | medium | 296 | yes | 100 | 2 | 262b1f9 | register order fixed by declaration order |
 | 1456 | msgdrv.c | msgInit | medium | 376 | incomplete | 88.66 | 5 | wip/msgInit c843233 | gave up at 5/6: only static-name/string-pool symbol diffs; same line count |
 | 1457 | msgdrv.c | msgdrvMain | medium | 488 | incomplete | 96.64 | 6 | wip/msgdrvMain 36532cb | register numbering of p/n/offset locals in parse loops; assert string pool |
+| 1458 | msgdrv.c | msgDispKeyWait | medium | 540 | incomplete | 92.44 | 6 | wip/msgDispKeyWait 24f2294 | pool values guessed, color consts |

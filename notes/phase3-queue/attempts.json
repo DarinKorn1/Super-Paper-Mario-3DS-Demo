@@ -1130,6 +1130,19 @@
   },
   "size": 48
  },
+ "msgdrv:msgDispKeyWait": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "pool values guessed, color consts",
+   "pct": 92.44444,
+   "ref": "wip/msgDispKeyWait 24f2294"
+  },
+  "size": 540
+ },
  "msgdrv:msgDispKeyWait_render": {
   "builds": 2,
   "cap": 2,
