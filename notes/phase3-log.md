@@ -616,3 +616,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1462 | msgdrv.c | msgWindow_Entry | large | 768 | incomplete | 99.97 | 5 | wip/msgWindow_Entry 9cd4cd2 | gave up at 5/8: functionally complete: only labels/jumptable/pool differ; switch with shared default fallthrough |
 | 1463 | msgdrv.c | selectWindow_Main | large | 996 | incomplete | 89.07 | 7 | wip/selectWindow_Main f7eb4f0 | gave up at 7/8: register pressure: ours uses r28-r31 vs orig r29-r31, addis CSE not reproduced |
 | 1464 | msgdrv.c | msgMain | large | 1968 | incomplete | 93.86 | 6 | wip/msgMain ae39eb1 | gave up at 6/8: hist helper addressing and progress/target load order differ |
+| 1465 | msgdrv.c | msgWindow_disp | large | 2024 | incomplete | 81.73 | 8 | wip/msgWindow_disp 569a0aa | register allocation (window r29 vs r30) and stack layout mismatched |

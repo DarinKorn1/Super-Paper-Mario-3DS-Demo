@@ -1416,6 +1416,19 @@
   },
   "size": 116
  },
+ "msgdrv:msgWindow_disp": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register allocation (window r29 vs r30) and stack layout mismatched",
+   "pct": 81.725296,
+   "ref": "wip/msgWindow_disp 569a0aa"
+  },
+  "size": 2024
+ },
  "msgdrv:msg_compare": {
   "builds": 4,
   "cap": 4,
