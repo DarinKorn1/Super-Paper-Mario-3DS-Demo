@@ -217,4 +217,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | selectWindow_Disp | msgdrv.c | 568 | 56.26%, wip/selectWindow_Disp aa8e09c |
 | msgWindow_Clear_Main | msgdrv.c | 768 | 97.49%, wip/msgWindow_Clear_Main eaca260 |
 | msgWindow_Entry | msgdrv.c | 768 | 99.97%, wip/msgWindow_Entry 9cd4cd2 |
+| selectWindow_Main | msgdrv.c | 996 | 89.07%, wip/selectWindow_Main f7eb4f0 |
 <!-- retry-end -->

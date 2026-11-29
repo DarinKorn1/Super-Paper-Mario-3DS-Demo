@@ -1442,6 +1442,19 @@
   },
   "size": 568
  },
+ "msgdrv:selectWindow_Main": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 7/8: register pressure: ours uses r28-r31 vs orig r29-r31, addis CSE not reproduced",
+   "pct": 89.068275,
+   "ref": "wip/selectWindow_Main f7eb4f0"
+  },
+  "size": 996
+ },
  "npcdrv:_npcSetAnim": {
   "builds": 6,
   "cap": 6,
