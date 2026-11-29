@@ -1208,6 +1208,19 @@
   },
   "size": 556
  },
+ "msgdrv:msgMain": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 6/8: hist helper addressing and progress/target load order differ",
+   "pct": 93.861786,
+   "ref": "wip/msgMain ae39eb1"
+  },
+  "size": 1968
+ },
  "msgdrv:msgPreLoad": {
   "builds": 3,
   "cap": 3,
