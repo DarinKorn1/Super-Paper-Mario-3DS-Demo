@@ -215,4 +215,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | msgDispKeyWait | msgdrv.c | 540 | 92.44%, wip/msgDispKeyWait 24f2294 |
 | msgLoad | msgdrv.c | 556 | 97.19%, wip/msgLoad e923191 |
 | selectWindow_Disp | msgdrv.c | 568 | 56.26%, wip/selectWindow_Disp aa8e09c |
+| msgWindow_Clear_Main | msgdrv.c | 768 | 97.49%, wip/msgWindow_Clear_Main eaca260 |
 <!-- retry-end -->
