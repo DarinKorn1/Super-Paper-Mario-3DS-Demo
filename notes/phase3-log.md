@@ -617,3 +617,23 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1463 | msgdrv.c | selectWindow_Main | large | 996 | incomplete | 89.07 | 7 | wip/selectWindow_Main f7eb4f0 | gave up at 7/8: register pressure: ours uses r28-r31 vs orig r29-r31, addis CSE not reproduced |
 | 1464 | msgdrv.c | msgMain | large | 1968 | incomplete | 93.86 | 6 | wip/msgMain ae39eb1 | gave up at 6/8: hist helper addressing and progress/target load order differ |
 | 1465 | msgdrv.c | msgWindow_disp | large | 2024 | incomplete | 81.73 | 8 | wip/msgWindow_disp 569a0aa | register allocation (window r29 vs r30) and stack layout mismatched |
+| 1466 | pausewin.c | pluswinStatsDisp | huge | 2460 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1467 | pausewin.c | pluswinKeyItemMain | huge | 2944 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1468 | pausewin.c | pluswinChapterWinOpen | huge | 2244 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1469 | pausewin.c | pluswinChapterCtrlMain | huge | 5856 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1470 | pausewin.c | pluswinCardBgMain | huge | 3140 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1471 | pausewin.c | pluswinCardBgDisp | huge | 2960 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1472 | pausewin.c | func_8018f200 | huge | 2176 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1473 | pausewin.c | func_80190444 | huge | 2676 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1474 | pausewin.c | func_80191d54 | huge | 3396 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1475 | pausewin.c | minuswinDisp | huge | 4192 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1476 | pausewin.c | evt_pluswin_select_return_pipe | tiny | 20 | yes | 100 | 3 | d18b2ee | header proto |
+| 1477 | pausewin.c | func_8018efb0 | tiny | 4 | yes | 100 | 2 | 0294418 | trivial |
+| 1478 | pausewin.c | func_80193860 | tiny | 20 | yes | 100 | 3 | 219952f | field index order |
+| 1479 | pausewin.c | func_80193874 | tiny | 20 | yes | 100 | 1 | 63359ab | same as 60 |
+| 1480 | pausewin.c | func_801950f8 | tiny | 12 | yes | 100 | 1 | dfa2297 | trivial |
+| 1481 | pausewin.c | pausewinGetOpenButtonMask | tiny | 8 | yes | 100 | 1 | 8aebcf0 | trivial |
+| 1482 | pausewin.c | pausewinGetTpl | tiny | 12 | yes | 100 | 1 | f85716b | trivial |
+| 1483 | pausewin.c | pausewinMsgBoxDelete | tiny | 4 | yes | 100 | 1 | 3c0169c | trivial |
+| 1484 | pausewin.c | pluswinChapterCtrlDisp | tiny | 4 | yes | 100 | 1 | 5c529d9 | trivial |
+| 1485 | pausewin.c | pluswinStubButtonCheck | tiny | 8 | yes | 100 | 1 | 489f667 | trivial |

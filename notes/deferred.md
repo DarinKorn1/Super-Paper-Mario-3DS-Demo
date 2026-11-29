@@ -56,6 +56,16 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | msgDisp | msgdrv.c | 3276 | huge (over 2,044 B): stub left |
 | msgAnalize | msgdrv.c | 6800 | huge (over 2,044 B): stub left |
 | msgWindow_Main | msgdrv.c | 2060 | huge (over 2,044 B): stub left |
+| pluswinStatsDisp | pausewin.c | 2460 | huge (over 2,044 B): stub left |
+| pluswinKeyItemMain | pausewin.c | 2944 | huge (over 2,044 B): stub left |
+| pluswinChapterWinOpen | pausewin.c | 2244 | huge (over 2,044 B): stub left |
+| pluswinChapterCtrlMain | pausewin.c | 5856 | huge (over 2,044 B): stub left |
+| pluswinCardBgMain | pausewin.c | 3140 | huge (over 2,044 B): stub left |
+| pluswinCardBgDisp | pausewin.c | 2960 | huge (over 2,044 B): stub left |
+| func_8018f200 | pausewin.c | 2176 | huge (over 2,044 B): stub left |
+| func_80190444 | pausewin.c | 2676 | huge (over 2,044 B): stub left |
+| func_80191d54 | pausewin.c | 3396 | huge (over 2,044 B): stub left |
+| minuswinDisp | pausewin.c | 4192 | huge (over 2,044 B): stub left |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)

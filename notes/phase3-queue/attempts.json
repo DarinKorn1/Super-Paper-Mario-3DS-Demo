@@ -4471,6 +4471,136 @@
   },
   "size": 1304
  },
+ "pausewin:evt_pluswin_select_return_pipe": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "header proto",
+   "pct": 100.0,
+   "ref": "d18b2ee"
+  },
+  "size": 20
+ },
+ "pausewin:func_8018efb0": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "0294418"
+  },
+  "size": 4
+ },
+ "pausewin:func_80193860": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "field index order",
+   "pct": 100.0,
+   "ref": "219952f"
+  },
+  "size": 20
+ },
+ "pausewin:func_80193874": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "same as 60",
+   "pct": 100.0,
+   "ref": "63359ab"
+  },
+  "size": 20
+ },
+ "pausewin:func_801950f8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "dfa2297"
+  },
+  "size": 12
+ },
+ "pausewin:pausewinGetOpenButtonMask": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "8aebcf0"
+  },
+  "size": 8
+ },
+ "pausewin:pausewinGetTpl": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "f85716b"
+  },
+  "size": 12
+ },
+ "pausewin:pausewinMsgBoxDelete": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "3c0169c"
+  },
+  "size": 4
+ },
+ "pausewin:pluswinChapterCtrlDisp": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "5c529d9"
+  },
+  "size": 4
+ },
+ "pausewin:pluswinStubButtonCheck": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "489f667"
+  },
+  "size": 8
+ },
  "winmgr:func_8003c8a8": {
   "builds": 3,
   "cap": 3,
