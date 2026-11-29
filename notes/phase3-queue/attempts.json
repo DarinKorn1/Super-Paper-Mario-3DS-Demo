@@ -1351,6 +1351,19 @@
   },
   "size": 68
  },
+ "msgdrv:msgWindow_Entry": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 5/8: functionally complete: only labels/jumptable/pool differ; switch with shared default fallthrough",
+   "pct": 99.97396,
+   "ref": "wip/msgWindow_Entry 9cd4cd2"
+  },
+  "size": 768
+ },
  "msgdrv:msgWindow_ForceClose": {
   "builds": 1,
   "cap": 1,

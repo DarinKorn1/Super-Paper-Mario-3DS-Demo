@@ -613,3 +613,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1459 | msgdrv.c | msgLoad | medium | 556 | incomplete | 97.19 | 6 | wip/msgLoad e923191 | register numbering p r30 vs r29, string pool; caps hit |
 | 1460 | msgdrv.c | selectWindow_Disp | medium | 568 | incomplete | 56.26 | 6 | wip/selectWindow_Disp aa8e09c | stack slots of GXColor temps and sdata2 consts differ; 5th float arg of ItemBox unknown |
 | 1461 | msgdrv.c | msgWindow_Clear_Main | large | 768 | incomplete | 97.49 | 7 | wip/msgWindow_Clear_Main eaca260 | gave up at 7/8: msgMain switch layout differs (binary-search pivot); header msgMain now returns s32 |
+| 1462 | msgdrv.c | msgWindow_Entry | large | 768 | incomplete | 99.97 | 5 | wip/msgWindow_Entry 9cd4cd2 | gave up at 5/8: functionally complete: only labels/jumptable/pool differ; switch with shared default fallthrough |
