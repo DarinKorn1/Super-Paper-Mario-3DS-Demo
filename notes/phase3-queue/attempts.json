@@ -4536,6 +4536,123 @@
   },
   "size": 12
  },
+ "pausewin:pausewinCheckHaveCards": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "0e42236"
+  },
+  "size": 44
+ },
+ "pausewin:pausewinCheckHaveMaps": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "4683a99"
+  },
+  "size": 44
+ },
+ "pausewin:pausewinCheckMoveDown": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "mask 1",
+   "pct": 100.0,
+   "ref": "9c0cc96"
+  },
+  "size": 40
+ },
+ "pausewin:pausewinCheckMoveLeft": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "mask 8",
+   "pct": 100.0,
+   "ref": "9aab0ec"
+  },
+  "size": 40
+ },
+ "pausewin:pausewinCheckMoveRight": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "mask 4",
+   "pct": 100.0,
+   "ref": "03fd4bd"
+  },
+  "size": 40
+ },
+ "pausewin:pausewinCheckMoveUp": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "mask 2",
+   "pct": 100.0,
+   "ref": "ba2cfa9"
+  },
+  "size": 40
+ },
+ "pausewin:pausewinCheckPressBack": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "mask 0x200",
+   "pct": 100.0,
+   "ref": "ff1c80b"
+  },
+  "size": 40
+ },
+ "pausewin:pausewinCheckPressOk": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "mask 0x100",
+   "pct": 100.0,
+   "ref": "9128a29"
+  },
+  "size": 40
+ },
+ "pausewin:pausewinGetEntry": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "078c172"
+  },
+  "size": 20
+ },
  "pausewin:pausewinGetOpenButtonMask": {
   "builds": 1,
   "cap": 1,
@@ -4574,6 +4691,19 @@
    "ref": "3c0169c"
   },
   "size": 4
+ },
+ "pausewin:pausewinMsgBoxInit": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "header caller passes no args; renamed hdr decl via define",
+   "pct": 100.0,
+   "ref": "300e72d"
+  },
+  "size": 28
  },
  "pausewin:pluswinChapterCtrlDisp": {
   "builds": 1,

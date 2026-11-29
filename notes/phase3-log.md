@@ -637,3 +637,13 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1483 | pausewin.c | pausewinMsgBoxDelete | tiny | 4 | yes | 100 | 1 | 3c0169c | trivial |
 | 1484 | pausewin.c | pluswinChapterCtrlDisp | tiny | 4 | yes | 100 | 1 | 5c529d9 | trivial |
 | 1485 | pausewin.c | pluswinStubButtonCheck | tiny | 8 | yes | 100 | 1 | 489f667 | trivial |
+| 1486 | pausewin.c | pausewinCheckHaveCards | tiny | 44 | yes | 100 | 1 | 0e42236 | trivial |
+| 1487 | pausewin.c | pausewinCheckHaveMaps | tiny | 44 | yes | 100 | 1 | 4683a99 | trivial |
+| 1488 | pausewin.c | pausewinCheckMoveDown | tiny | 40 | yes | 100 | 1 | 9c0cc96 | mask 1 |
+| 1489 | pausewin.c | pausewinCheckMoveLeft | tiny | 40 | yes | 100 | 1 | 9aab0ec | mask 8 |
+| 1490 | pausewin.c | pausewinCheckMoveRight | tiny | 40 | yes | 100 | 1 | 03fd4bd | mask 4 |
+| 1491 | pausewin.c | pausewinCheckMoveUp | tiny | 40 | yes | 100 | 1 | ba2cfa9 | mask 2 |
+| 1492 | pausewin.c | pausewinCheckPressBack | tiny | 40 | yes | 100 | 1 | ff1c80b | mask 0x200 |
+| 1493 | pausewin.c | pausewinCheckPressOk | tiny | 40 | yes | 100 | 1 | 9128a29 | mask 0x100 |
+| 1494 | pausewin.c | pausewinGetEntry | tiny | 20 | yes | 100 | 1 | 078c172 | trivial |
+| 1495 | pausewin.c | pausewinMsgBoxInit | tiny | 28 | yes | 100 | 3 | 300e72d | header caller passes no args; renamed hdr decl via define |
