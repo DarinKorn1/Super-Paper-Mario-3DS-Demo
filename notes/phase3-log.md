@@ -606,3 +606,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1452 | msgdrv.c | msgSearch | medium | 216 | incomplete | 97.13 | 5 | wip/msgSearch dcbc194 | gave up at 5/6: r30/r31 swap unresolved |
 | 1453 | msgdrv.c | msgSetStayPose | medium | 272 | incomplete | 95.10 | 3 | wip/msgSetStayPose f4bcfe9 | gave up at 3/6: only string pool base/offset diffs (file-wide string pool, stubs elsewhere) |
 | 1454 | msgdrv.c | msgSetTalkPose | medium | 272 | incomplete | 95.10 | 2 | wip/msgSetTalkPose c1af45b | gave up at 2/6: only string-pool offsets differ (other stubs) |
+| 1455 | msgdrv.c | msgSpeakerInit | medium | 296 | yes | 100 | 2 | 262b1f9 | register order fixed by declaration order |
