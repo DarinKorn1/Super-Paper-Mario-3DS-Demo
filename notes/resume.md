@@ -18,7 +18,12 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
   `winMgrSeq` 99.42 (entry branch beq+b vs bne only), `func_8003e5e0` 93.46, `winMgrDisp` 87.72, `func_8003e954` 78.82).
 - `charpixlitemwin.c` **finished 2026-11-28** (10 batches): 33 checked, 20 exactly 100%, 13 not (4 huge + 9 on `wip/`).
   Closest: `func_801984f4` 99.55 (pool/labels only), `initItemTab` 98.80, `func_80195e64` 98.70, `func_80198294` 98.33.
-- Next: `msgdrv.c`, then `pausewin.c`, then #51 onwards.
+- `msgdrv.c` **finished 2026-11-28** (23 batches): 32 checked, 11 exactly 100%, 21 not (3 huge + 18 on `wip/`).
+  Many near-misses differ only in string-pool offsets because the file's strings are shared with functions still stubbed
+  (`msgWindow_Entry` 99.97, `msgSearchNoFallback` 98.92, `msgGetCommand` 98.75, `msgWindow_Clear_Main` 97.49, `msgLoad`
+  97.19, `msgSearch` 97.13, `msgSetStayPose`/`msgSetTalkPose` 95.10, `msgWindow_Continue` 95.92): retry them together
+  once more of msgdrv exists. Lowest: `selectWindow_Disp` 56.26.
+- Next: `pausewin.c`, then #51 onwards.
 - `mario_status.c` (#24) finished 2026-11-26: 156 of 212 exactly 100%; not linkable.
 
 ## Script enforcement (since 2026-11-27, user-approved)
