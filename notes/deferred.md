@@ -210,4 +210,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | msgSearch | msgdrv.c | 216 | 97.13%, wip/msgSearch dcbc194 |
 | msgSetStayPose | msgdrv.c | 272 | 95.10%, wip/msgSetStayPose f4bcfe9 |
 | msgSetTalkPose | msgdrv.c | 272 | 95.10%, wip/msgSetTalkPose c1af45b |
+| msgInit | msgdrv.c | 376 | 88.66%, wip/msgInit c843233 |
 <!-- retry-end -->

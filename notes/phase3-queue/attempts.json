@@ -1169,6 +1169,19 @@
   },
   "size": 132
  },
+ "msgdrv:msgInit": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 5/6: only static-name/string-pool symbol diffs; same line count",
+   "pct": 88.65958,
+   "ref": "wip/msgInit c843233"
+  },
+  "size": 376
+ },
  "msgdrv:msgPreLoad": {
   "builds": 3,
   "cap": 3,
