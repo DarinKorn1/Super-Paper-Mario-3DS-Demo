@@ -1221,6 +1221,19 @@
   },
   "size": 272
  },
+ "msgdrv:msgSetTalkPose": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 2/6: only string-pool offsets differ (other stubs)",
+   "pct": 95.10294,
+   "ref": "wip/msgSetTalkPose c1af45b"
+  },
+  "size": 272
+ },
  "msgdrv:msgUnload": {
   "builds": 1,
   "cap": 1,
