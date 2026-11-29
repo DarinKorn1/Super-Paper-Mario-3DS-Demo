@@ -1195,6 +1195,19 @@
   },
   "size": 376
  },
+ "msgdrv:msgLoad": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register numbering p r30 vs r29, string pool; caps hit",
+   "pct": 97.194244,
+   "ref": "wip/msgLoad e923191"
+  },
+  "size": 556
+ },
  "msgdrv:msgPreLoad": {
   "builds": 3,
   "cap": 3,

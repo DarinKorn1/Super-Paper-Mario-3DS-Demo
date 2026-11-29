@@ -213,4 +213,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | msgInit | msgdrv.c | 376 | 88.66%, wip/msgInit c843233 |
 | msgdrvMain | msgdrv.c | 488 | 96.64%, wip/msgdrvMain 36532cb |
 | msgDispKeyWait | msgdrv.c | 540 | 92.44%, wip/msgDispKeyWait 24f2294 |
+| msgLoad | msgdrv.c | 556 | 97.19%, wip/msgLoad e923191 |
 <!-- retry-end -->
