@@ -4913,6 +4913,19 @@
   },
   "size": 28
  },
+ "pausewin:pausewinMsgBoxMain": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only string pool offset differs",
+   "pct": 99.97222,
+   "ref": "wip/pausewinMsgBoxMain 2933d90"
+  },
+  "size": 144
+ },
  "pausewin:pausewinReInit": {
   "builds": 1,
   "cap": 1,

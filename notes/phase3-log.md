@@ -673,3 +673,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1519 | pausewin.c | func_8018c8dc | small | 128 | incomplete | 86.25 | 1 | wip/func_8018c8dc 53806b6 | gave up at 1/4: register numbering only |
 | 1520 | pausewin.c | func_8018c95c | small | 128 | incomplete | 86.25 | 1 | wip/func_8018c95c 586daa7 | gave up at 1/4: register numbering only |
 | 1521 | pausewin.c | func_8018e9cc | small | 128 | yes | 100 | 1 | 21c17ad | straightforward |
+| 1522 | pausewin.c | pausewinMsgBoxMain | medium | 144 | functionally complete | 99.97 | 3 | wip/pausewinMsgBoxMain 2933d90 | only string pool offset differs |
