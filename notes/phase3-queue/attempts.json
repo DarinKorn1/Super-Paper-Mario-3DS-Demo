@@ -4887,6 +4887,19 @@
   },
   "size": 60
  },
+ "pausewin:pausewinInit": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "label-only diffs, matched first try",
+   "pct": 100.0,
+   "ref": "3b150e4"
+  },
+  "size": 228
+ },
  "pausewin:pausewinMoveTo": {
   "builds": 2,
   "cap": 2,

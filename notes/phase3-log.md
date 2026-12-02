@@ -678,3 +678,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1524 | pausewin.c | pausewinUnpauseGame | medium | 172 | yes | 100 | 1 | 8499c67 | matched first try; local protos for arg-taking unknown funcs |
 | 1525 | pausewin.c | pluswinChapterLevelPreviewDisp | medium | 184 | incomplete | 70.59 | 6 | wip/pluswinChapterLevelPreviewDisp 7942bc6 | gxsubDrawLine header takes Mtx34, cast to Vec3 args; register/order diffs remain |
 | 1526 | pausewin.c | pluswinCloseFromSubmenu | medium | 196 | functionally complete | 99.98 | 4 | wip/pluswinCloseFromSubmenu 8216698 | only label/pool diffs; loop bound needed (u32)i<11 cast |
+| 1527 | pausewin.c | pausewinInit | medium | 228 | yes | 100 | 2 | 3b150e4 | label-only diffs, matched first try |
