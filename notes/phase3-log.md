@@ -658,3 +658,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1504 | pausewin.c | pluswinIsChapter2Unlocked | small | 72 | yes | 100 | 1 | a3eb3ac | simple |
 | 1505 | pausewin.c | pluswinIsChapter3Unlocked | small | 72 | yes | 100 | 1 | a55f0a9 | simple |
 | 1506 | pausewin.c | pluswinIsChapter4Unlocked | small | 72 | yes | 100 | 1 | 22d7f38 | simple |
+| 1507 | pausewin.c | func_8018d1ac | small | 76 | yes | 100 | 1 | 7e65238 | trivial |
+| 1508 | pausewin.c | pluswinIsChapter5Unlocked | small | 72 | yes | 100 | 2 | fe0ab77 | trivial |
+| 1509 | pausewin.c | pluswinIsChapter6Unlocked | small | 72 | yes | 100 | 1 | 9c11920 | trivial |
+| 1510 | pausewin.c | pluswinIsChapter7Unlocked | small | 72 | yes | 100 | 1 | 42200f1 | trivial |
+| 1511 | pausewin.c | pluswinIsChapter8Unlocked | small | 72 | yes | 100 | 1 | 6e0ea29 | trivial |

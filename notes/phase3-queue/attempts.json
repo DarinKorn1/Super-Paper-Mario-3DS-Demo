@@ -4484,6 +4484,19 @@
   },
   "size": 20
  },
+ "pausewin:func_8018d1ac": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "7e65238"
+  },
+  "size": 76
+ },
  "pausewin:func_8018efb0": {
   "builds": 2,
   "cap": 2,
@@ -4858,6 +4871,58 @@
    "note": "simple",
    "pct": 100.0,
    "ref": "22d7f38"
+  },
+  "size": 72
+ },
+ "pausewin:pluswinIsChapter5Unlocked": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "fe0ab77"
+  },
+  "size": 72
+ },
+ "pausewin:pluswinIsChapter6Unlocked": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "9c11920"
+  },
+  "size": 72
+ },
+ "pausewin:pluswinIsChapter7Unlocked": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "42200f1"
+  },
+  "size": 72
+ },
+ "pausewin:pluswinIsChapter8Unlocked": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "6e0ea29"
   },
   "size": 72
  },
