@@ -668,3 +668,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1514 | pausewin.c | pausewinMoveTo | small | 80 | yes | 100 | 2 | 63f8924 | straightforward |
 | 1515 | pausewin.c | pausewinReInit | small | 116 | yes | 100 | 1 | 2a0a006 | straightforward |
 | 1516 | pausewin.c | pluswinCursorDisp | small | 108 | yes | 100 | 3 | 0a991e9 | static const zero Vec3 copy, u16 cast |
+| 1517 | pausewin.c | func_8018c7dc | small | 128 | incomplete | 86.25 | 4 | wip/func_8018c7dc f308d89 | register numbering only (param/counter regs swapped) |
+| 1518 | pausewin.c | func_8018c85c | small | 128 | incomplete | 86.25 | 3 | wip/func_8018c85c a5fee44 | gave up at 3/4: register numbering only |
+| 1519 | pausewin.c | func_8018c8dc | small | 128 | incomplete | 86.25 | 1 | wip/func_8018c8dc 53806b6 | gave up at 1/4: register numbering only |
+| 1520 | pausewin.c | func_8018c95c | small | 128 | incomplete | 86.25 | 1 | wip/func_8018c95c 586daa7 | gave up at 1/4: register numbering only |
+| 1521 | pausewin.c | func_8018e9cc | small | 128 | yes | 100 | 1 | 21c17ad | straightforward |

@@ -230,4 +230,8 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | selectWindow_Main | msgdrv.c | 996 | 89.07%, wip/selectWindow_Main f7eb4f0 |
 | msgMain | msgdrv.c | 1968 | 93.86%, wip/msgMain ae39eb1 |
 | msgWindow_disp | msgdrv.c | 2024 | 81.73%, wip/msgWindow_disp 569a0aa |
+| func_8018c7dc | pausewin.c | 128 | 86.25%, wip/func_8018c7dc f308d89 |
+| func_8018c85c | pausewin.c | 128 | 86.25%, wip/func_8018c85c a5fee44 |
+| func_8018c8dc | pausewin.c | 128 | 86.25%, wip/func_8018c8dc 53806b6 |
+| func_8018c95c | pausewin.c | 128 | 86.25%, wip/func_8018c95c 586daa7 |
 <!-- retry-end -->
