@@ -4952,6 +4952,19 @@
   },
   "size": 116
  },
+ "pausewin:pausewinUnpauseGame": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "matched first try; local protos for arg-taking unknown funcs",
+   "pct": 100.0,
+   "ref": "8499c67"
+  },
+  "size": 172
+ },
  "pausewin:pluswinChapterCtrlDisp": {
   "builds": 1,
   "cap": 1,
