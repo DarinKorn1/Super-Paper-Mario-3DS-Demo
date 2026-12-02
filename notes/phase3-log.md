@@ -676,3 +676,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1522 | pausewin.c | pausewinMsgBoxMain | medium | 144 | functionally complete | 99.97 | 3 | wip/pausewinMsgBoxMain 2933d90 | only string pool offset differs |
 | 1523 | pausewin.c | pausewinEntryDisp | medium | 148 | yes | 100 | 1 | 02fdaba | matched first try |
 | 1524 | pausewin.c | pausewinUnpauseGame | medium | 172 | yes | 100 | 1 | 8499c67 | matched first try; local protos for arg-taking unknown funcs |
+| 1525 | pausewin.c | pluswinChapterLevelPreviewDisp | medium | 184 | incomplete | 70.59 | 6 | wip/pluswinChapterLevelPreviewDisp 7942bc6 | gxsubDrawLine header takes Mtx34, cast to Vec3 args; register/order diffs remain |
