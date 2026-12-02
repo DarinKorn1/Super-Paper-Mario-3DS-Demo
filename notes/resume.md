@@ -77,6 +77,10 @@ Older near-misses: rows below 100% in `archive/phase3-results.md` and `phase2-re
 - `CLAUDE.md` and `.claude/agents/decomp-matcher.md` (restructured 2026-11-25) are uncommitted until the user has seen them.
 
 ## Blockers
+- **2026-12-02 16:03 (new run): still blocked, nothing done.** `git ls-remote origin` still fails with the same "could not
+  read Username" error (no credential helper), so no push can work and land.py would refuse again. Antigravity idle check
+  failed again: last commit `f01ac29` "Log func_800d5acc" at 15:05 today, `ag-results.md` written 15:04, and uncommitted
+  edits to `src/evt_sub.c` / `evt_sub.h` in `spm-decomp-ag`. Not touched. Fix GitHub sign-in first, then re-run.
 - **2026-12-02 ~14:05 (run start 13:49): pushing to GitHub fails.** `land.py pausewin.c` (batch 1) built OK (main.dol OK,
   relF.rel OK) but `safe_push.py` got `fatal: could not read Username for 'https://github.com': terminal prompts disabled`,
   so land.py REFUSED. No git credential helper is configured (`git config --get credential.helper` is empty), so every push
