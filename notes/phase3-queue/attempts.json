@@ -4991,6 +4991,19 @@
   },
   "size": 184
  },
+ "pausewin:pluswinCloseFromSubmenu": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only label/pool diffs; loop bound needed (u32)i<11 cast",
+   "pct": 99.97959,
+   "ref": "wip/pluswinCloseFromSubmenu 8216698"
+  },
+  "size": 196
+ },
  "pausewin:pluswinCursorDisp": {
   "builds": 3,
   "cap": 3,
