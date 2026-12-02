@@ -1,53 +1,51 @@
-1 tiny func_8018efb0:4 pausewinMsgBoxDelete:4 pluswinChapterCtrlDisp:4 pausewinGetOpenButtonMask:8 pluswinStubButtonCheck:8 func_801950f8:12 pausewinGetTpl:12 evt_pluswin_select_return_pipe:20 func_80193860:20 func_80193874:20
-2 tiny pausewinGetEntry:20 pausewinMsgBoxInit:28 pausewinCheckMoveDown:40 pausewinCheckMoveLeft:40 pausewinCheckMoveRight:40 pausewinCheckMoveUp:40 pausewinCheckPressBack:40 pausewinCheckPressOk:40 pausewinCheckHaveCards:44 pausewinCheckHaveMaps:44
-3 tiny pausewinCheckHavePixls:44 pausewinCheckHaveRecipes:44 pausewinAppear:56 pausewinDisappear:56 func_8019345c:60 pausewinHide:60
-4 small pluswinIsChapter1Unlocked:68 pausewinGoNeutral:72 pluswinIsChapter2Unlocked:72 pluswinIsChapter3Unlocked:72 pluswinIsChapter4Unlocked:72
-5 small pluswinIsChapter5Unlocked:72 pluswinIsChapter6Unlocked:72 pluswinIsChapter7Unlocked:72 pluswinIsChapter8Unlocked:72 func_8018d1ac:76
-6 small pausewinMoveTo:80 pausewinCheckVisible:84 pausewinDelete:84 pluswinCursorDisp:108 pausewinReInit:116
-7 small func_8018c7dc:128 func_8018c85c:128 func_8018c8dc:128 func_8018c95c:128 func_8018e9cc:128
-8 medium pausewinMsgBoxMain:144
-9 medium pausewinEntryDisp:148
-10 medium pausewinUnpauseGame:172
-11 medium pluswinChapterLevelPreviewDisp:184
-12 medium pluswinCloseFromSubmenu:196
-13 medium pausewinInit:228
-14 medium pausewinSetMessageCard:228
-15 medium evt_pluswin_get_return_pipe_msg:252
-16 medium pausewinSetMessage:288
-17 medium pluswinChapterLevelDisp:300
-18 medium minuswinOpen:304
-19 medium pausewinPauseGame:324
-20 medium _pausewinDelete:344
-21 medium func_80193888:380
-22 medium func_80191350:384
-23 medium pluswinClose:404
-24 medium func_801936b8:424
-25 medium pausewinNumberToString:460
-26 medium pluswinChapterButtonDisp:488
-27 medium func_80193498:544
-28 medium func_80193a04:544
-29 medium func_80191128:552
-30 medium pluswinCardCtrlDisp:588
-31 medium func_80190eb8:624
-32 large func_8018cf18:660
-33 large func_801901b0:660
-34 large func_80191ac0:660
-35 large pausewinMain:660
-36 large pluswinCloseChapters:660
-37 large pluswinBgDispSub:676
-38 large pluswinChapterTitleDisp:680
-39 large pausewinMsgBoxDisp:696
-40 large func_80192a98:736
-41 large minuswinMain:836
-42 large pluswinKeyItemWinOpen:856
-43 large pluswinKeyItemDisp:1276
-44 large pluswinCardsWinOpen:1340
-45 large func_8018ea4c:1380
-46 large pluswinBgDisp:1488
-47 large pluswinMapsWinOpen:1520
-48 large pluswinOpen:1560
-49 large pausewinUpdate:1684
-50 large pausewinDisp:1744
-51 large func_80192d78:1764
-52 large pluswinRecipesWinOpen:1840
-53 large pluswinMain:2016
+1 tiny pausewinCheckHavePixls:44 pausewinCheckHaveRecipes:44 pausewinAppear:56 pausewinDisappear:56 func_8019345c:60 pausewinHide:60
+2 small pluswinIsChapter1Unlocked:68 pausewinGoNeutral:72 pluswinIsChapter2Unlocked:72 pluswinIsChapter3Unlocked:72 pluswinIsChapter4Unlocked:72
+3 small pluswinIsChapter5Unlocked:72 pluswinIsChapter6Unlocked:72 pluswinIsChapter7Unlocked:72 pluswinIsChapter8Unlocked:72 func_8018d1ac:76
+4 small pausewinMoveTo:80 pausewinCheckVisible:84 pausewinDelete:84 pluswinCursorDisp:108 pausewinReInit:116
+5 small func_8018c7dc:128 func_8018c85c:128 func_8018c8dc:128 func_8018c95c:128 func_8018e9cc:128
+6 medium pausewinMsgBoxMain:144
+7 medium pausewinEntryDisp:148
+8 medium pausewinUnpauseGame:172
+9 medium pluswinChapterLevelPreviewDisp:184
+10 medium pluswinCloseFromSubmenu:196
+11 medium pausewinInit:228
+12 medium pausewinSetMessageCard:228
+13 medium evt_pluswin_get_return_pipe_msg:252
+14 medium pausewinSetMessage:288
+15 medium pluswinChapterLevelDisp:300
+16 medium minuswinOpen:304
+17 medium pausewinPauseGame:324
+18 medium _pausewinDelete:344
+19 medium func_80193888:380
+20 medium func_80191350:384
+21 medium pluswinClose:404
+22 medium func_801936b8:424
+23 medium pausewinNumberToString:460
+24 medium pluswinChapterButtonDisp:488
+25 medium func_80193498:544
+26 medium func_80193a04:544
+27 medium func_80191128:552
+28 medium pluswinCardCtrlDisp:588
+29 medium func_80190eb8:624
+30 large func_8018cf18:660
+31 large func_801901b0:660
+32 large func_80191ac0:660
+33 large pausewinMain:660
+34 large pluswinCloseChapters:660
+35 large pluswinBgDispSub:676
+36 large pluswinChapterTitleDisp:680
+37 large pausewinMsgBoxDisp:696
+38 large func_80192a98:736
+39 large minuswinMain:836
+40 large pluswinKeyItemWinOpen:856
+41 large pluswinKeyItemDisp:1276
+42 large pluswinCardsWinOpen:1340
+43 large func_8018ea4c:1380
+44 large pluswinBgDisp:1488
+45 large pluswinMapsWinOpen:1520
+46 large pluswinOpen:1560
+47 large pausewinUpdate:1684
+48 large pausewinDisp:1744
+49 large func_80192d78:1764
+50 large pluswinRecipesWinOpen:1840
+51 large pluswinMain:2016

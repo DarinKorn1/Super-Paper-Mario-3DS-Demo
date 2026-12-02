@@ -647,3 +647,9 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1493 | pausewin.c | pausewinCheckPressOk | tiny | 40 | yes | 100 | 1 | 9128a29 | mask 0x100 |
 | 1494 | pausewin.c | pausewinGetEntry | tiny | 20 | yes | 100 | 1 | 078c172 | trivial |
 | 1495 | pausewin.c | pausewinMsgBoxInit | tiny | 28 | yes | 100 | 3 | 300e72d | header caller passes no args; renamed hdr decl via define |
+| 1496 | pausewin.c | func_8019345c | tiny | 60 | yes | 100 | 2 | 7b60af0 | reload global each use |
+| 1497 | pausewin.c | pausewinAppear | tiny | 56 | yes | 100 | 2 | c2b0a4e | simple |
+| 1498 | pausewin.c | pausewinCheckHavePixls | tiny | 44 | yes | 100 | 1 | ab0d085 | simple |
+| 1499 | pausewin.c | pausewinCheckHaveRecipes | tiny | 44 | yes | 100 | 1 | c4940bd | simple |
+| 1500 | pausewin.c | pausewinDisappear | tiny | 56 | yes | 100 | 1 | d747e75 | simple |
+| 1501 | pausewin.c | pausewinHide | tiny | 60 | yes | 100 | 1 | 589ac37 | simple |
