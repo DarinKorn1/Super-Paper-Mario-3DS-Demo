@@ -653,3 +653,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1499 | pausewin.c | pausewinCheckHaveRecipes | tiny | 44 | yes | 100 | 1 | c4940bd | simple |
 | 1500 | pausewin.c | pausewinDisappear | tiny | 56 | yes | 100 | 1 | d747e75 | simple |
 | 1501 | pausewin.c | pausewinHide | tiny | 60 | yes | 100 | 1 | 589ac37 | simple |
+| 1502 | pausewin.c | pausewinGoNeutral | small | 72 | yes | 100 | 2 | 49236f4 | simple |
+| 1503 | pausewin.c | pluswinIsChapter1Unlocked | small | 68 | yes | 100 | 1 | 1703ace | simple |
+| 1504 | pausewin.c | pluswinIsChapter2Unlocked | small | 72 | yes | 100 | 1 | a3eb3ac | simple |
+| 1505 | pausewin.c | pluswinIsChapter3Unlocked | small | 72 | yes | 100 | 1 | a55f0a9 | simple |
+| 1506 | pausewin.c | pluswinIsChapter4Unlocked | small | 72 | yes | 100 | 1 | 22d7f38 | simple |
