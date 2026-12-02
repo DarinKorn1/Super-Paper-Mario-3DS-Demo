@@ -77,4 +77,14 @@ Older near-misses: rows below 100% in `archive/phase3-results.md` and `phase2-re
 - `CLAUDE.md` and `.claude/agents/decomp-matcher.md` (restructured 2026-11-25) are uncommitted until the user has seen them.
 
 ## Blockers
-None.
+- **2026-12-02 ~14:05 (run start 13:49): pushing to GitHub fails.** `land.py pausewin.c` (batch 1) built OK (main.dol OK,
+  relF.rel OK) but `safe_push.py` got `fatal: could not read Username for 'https://github.com': terminal prompts disabled`,
+  so land.py REFUSED. No git credential helper is configured (`git config --get credential.helper` is empty), so every push
+  (spm-decomp master and notes) will fail. Needs the user: sign in to GitHub again (e.g. Git Credential Manager / `gh auth
+  login`), then re-run `python -I notes/tools/land.py pausewin.c` to push and log batch 1.
+- State: spm-decomp `master` is 6 commits ahead of origin (pausewin batch 1: all 6 tiny functions measured 100%:
+  pausewinAppear, pausewinDisappear, pausewinHide, func_8019345c, pausewinCheckHavePixls, pausewinCheckHaveRecipes).
+  Not logged yet (land.py logs only after a push). pausewin queue: 51 batches, batch 1 still shows as next until landed.
+- **Antigravity merge #5 skipped:** idle check failed at 13:49. `spm-decomp-ag` last commit `eba5a73` "Decompile
+  func_800d8700" at 13:48 today, and `notes/ag-queue.md` / `ag-results.md` are modified (uncommitted, 13:49). Antigravity
+  is still working, so its log is not unchanged since 11-28. Not touched; no ANTIGRAVITY READY.
