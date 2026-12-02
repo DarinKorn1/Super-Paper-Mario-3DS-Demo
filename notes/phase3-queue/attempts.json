@@ -4809,6 +4809,19 @@
   },
   "size": 56
  },
+ "pausewin:pausewinEntryDisp": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "matched first try",
+   "pct": 100.0,
+   "ref": "02fdaba"
+  },
+  "size": 148
+ },
  "pausewin:pausewinGetEntry": {
   "builds": 1,
   "cap": 1,
