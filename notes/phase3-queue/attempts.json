@@ -4978,6 +4978,19 @@
   },
   "size": 144
  },
+ "pausewin:pausewinPauseGame": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only string pool label diffs; needed motionId + 0xffe1 for addis",
+   "pct": 100.0,
+   "ref": "3ada54d"
+  },
+  "size": 324
+ },
  "pausewin:pausewinReInit": {
   "builds": 1,
   "cap": 1,

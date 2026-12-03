@@ -684,3 +684,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1530 | pausewin.c | pausewinSetMessage | medium | 288 | functionally complete | 99.99 | 3 | wip/pausewinSetMessage da8446d | two separate u16 width locals; only pool/label diffs |
 | 1531 | pausewin.c | pluswinChapterLevelDisp | medium | 300 | incomplete | 99.72 | 6 | wip/pluswinChapterLevelDisp c2bab42 | fmadds operand order (f3,f4 vs f4,f3) never matched; guessed format string |
 | 1532 | pausewin.c | minuswinOpen | medium | 304 | functionally complete | 98.55 | 3 | wip/minuswinOpen 878a383 | only register numbering/pool label diffs; reordered locals and init order |
+| 1533 | pausewin.c | pausewinPauseGame | medium | 324 | yes | 100 | 2 | 3ada54d | only string pool label diffs; needed motionId + 0xffe1 for addis |
