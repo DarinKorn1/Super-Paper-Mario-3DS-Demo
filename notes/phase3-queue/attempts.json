@@ -4471,6 +4471,19 @@
   },
   "size": 1304
  },
+ "pausewin:_pausewinDelete": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "matched first build",
+   "pct": 100.0,
+   "ref": "e108dff"
+  },
+  "size": 344
+ },
  "pausewin:evt_pluswin_get_return_pipe_msg": {
   "builds": 3,
   "cap": 3,
