@@ -4679,6 +4679,19 @@
   },
   "size": 660
  },
+ "pausewin:func_80192a98": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "cap already reached by earlier stalled attempt; filed leftover edits as-is",
+   "pct": 88.983696,
+   "ref": "wip/func_80192a98 59b3766"
+  },
+  "size": 736
+ },
  "pausewin:func_8019345c": {
   "builds": 2,
   "cap": 2,
