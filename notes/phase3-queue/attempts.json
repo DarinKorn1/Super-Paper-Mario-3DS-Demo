@@ -4601,6 +4601,19 @@
   },
   "size": 4
  },
+ "pausewin:func_80191350": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "mtx stack order and fmadd operand order differ; header rename trick",
+   "pct": 99.46875,
+   "ref": "wip/func_80191350 079b057"
+  },
+  "size": 384
+ },
  "pausewin:func_8019345c": {
   "builds": 2,
   "cap": 2,
