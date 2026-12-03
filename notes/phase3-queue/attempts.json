@@ -4640,6 +4640,19 @@
   },
   "size": 20
  },
+ "pausewin:func_80193888": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "scissor; header signature needed",
+   "pct": 100.0,
+   "ref": "5dc3b30"
+  },
+  "size": 380
+ },
  "pausewin:func_801950f8": {
   "builds": 1,
   "cap": 1,
