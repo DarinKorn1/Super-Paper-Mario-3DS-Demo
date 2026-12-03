@@ -4978,6 +4978,19 @@
   },
   "size": 116
  },
+ "pausewin:pausewinSetMessage": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "two separate u16 width locals; only pool/label diffs",
+   "pct": 99.986115,
+   "ref": "wip/pausewinSetMessage da8446d"
+  },
+  "size": 288
+ },
  "pausewin:pausewinSetMessageCard": {
   "builds": 6,
   "cap": 6,
