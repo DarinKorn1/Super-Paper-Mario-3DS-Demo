@@ -690,3 +690,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1536 | pausewin.c | func_80191350 | medium | 384 | functionally complete | 99.47 | 3 | wip/func_80191350 079b057 | mtx stack order and fmadd operand order differ; header rename trick |
 | 1537 | pausewin.c | pluswinClose | medium | 404 | functionally complete | 99.99 | 3 | wip/pluswinClose f5eecfa | only symbol names/string pool differ |
 | 1538 | pausewin.c | func_801936b8 | medium | 424 | incomplete | 99.54 | 6 | wip/func_801936b8 f44358d | fmadds/fnmsubs operand order of 0.5f product not matched; buf[0x100], header decl removed |
+| 1539 | pausewin.c | pausewinNumberToString | medium | 460 | functionally complete | 99.95 | 3 | wip/pausewinNumberToString 290cdf8 | only string pool/label differences |

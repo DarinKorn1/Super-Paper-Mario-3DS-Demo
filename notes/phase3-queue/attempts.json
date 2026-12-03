@@ -5030,6 +5030,19 @@
   },
   "size": 144
  },
+ "pausewin:pausewinNumberToString": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only string pool/label differences",
+   "pct": 99.94782,
+   "ref": "wip/pausewinNumberToString 290cdf8"
+  },
+  "size": 460
+ },
  "pausewin:pausewinPauseGame": {
   "builds": 2,
   "cap": 2,
