@@ -697,3 +697,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1543 | pausewin.c | func_80191128 | medium | 552 | incomplete | - | 6 | wip/func_80191128 04f7a30 | cap reached; alpha u8 kept in saved reg, extra GPR saves, colour byte loads |
 | 1544 | pausewin.c | pluswinCardCtrlDisp | medium | 588 | functionally complete | 99.71 | 3 | wip/pluswinCardCtrlDisp 0479419 | operand order of fmadd only; header signature changed |
 | 1545 | pausewin.c | func_80190eb8 | medium | 624 | incomplete | 96.32 | 6 | wip/func_80190eb8 d63f18b | frame size/mtx slots, color pool differ |
+| 1546 | pausewin.c | func_8018cf18 | large | 660 | functionally complete | 99.99 | 3 | wip/func_8018cf18 cc633dd | 99.99%, only string pool offset differs |
