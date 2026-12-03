@@ -4614,6 +4614,19 @@
   },
   "size": 4
  },
+ "pausewin:func_801901b0": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only labels/string pool offset differ",
+   "pct": 99.99394,
+   "ref": "wip/func_801901b0 cca54ad"
+  },
+  "size": 660
+ },
  "pausewin:func_80190eb8": {
   "builds": 6,
   "cap": 6,
