@@ -5602,6 +5602,19 @@
   },
   "size": 856
  },
+ "pausewin:pluswinMain": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "large switch; matched structure via inlined pausewinCheck* helpers and ternary for close check; cap reached with symbol-name diffs only visible",
+   "pct": 98.10714,
+   "ref": "wip/pluswinMain 02dc9f3"
+  },
+  "size": 2016
+ },
  "pausewin:pluswinMapsWinOpen": {
   "builds": 7,
   "cap": 7,
