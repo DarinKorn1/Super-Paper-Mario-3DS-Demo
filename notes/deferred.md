@@ -237,4 +237,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | pluswinChapterLevelPreviewDisp | pausewin.c | 184 | 70.59%, wip/pluswinChapterLevelPreviewDisp 7942bc6 |
 | pluswinChapterLevelDisp | pausewin.c | 300 | 99.72%, wip/pluswinChapterLevelDisp c2bab42 |
 | func_801936b8 | pausewin.c | 424 | 99.54%, wip/func_801936b8 f44358d |
+| pluswinChapterButtonDisp | pausewin.c | 488 | 77.26%, wip/pluswinChapterButtonDisp bf6d364 |
 <!-- retry-end -->

@@ -691,3 +691,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1537 | pausewin.c | pluswinClose | medium | 404 | functionally complete | 99.99 | 3 | wip/pluswinClose f5eecfa | only symbol names/string pool differ |
 | 1538 | pausewin.c | func_801936b8 | medium | 424 | incomplete | 99.54 | 6 | wip/func_801936b8 f44358d | fmadds/fnmsubs operand order of 0.5f product not matched; buf[0x100], header decl removed |
 | 1539 | pausewin.c | pausewinNumberToString | medium | 460 | functionally complete | 99.95 | 3 | wip/pausewinNumberToString 290cdf8 | only string pool/label differences |
+| 1540 | pausewin.c | pluswinChapterButtonDisp | medium | 488 | incomplete | 77.26 | 6 | wip/pluswinChapterButtonDisp bf6d364 | colour const pool bytes and alpha store order differ |

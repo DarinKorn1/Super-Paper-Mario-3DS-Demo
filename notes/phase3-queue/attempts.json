@@ -5108,6 +5108,19 @@
   },
   "size": 172
  },
+ "pausewin:pluswinChapterButtonDisp": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "colour const pool bytes and alpha store order differ",
+   "pct": 77.2623,
+   "ref": "wip/pluswinChapterButtonDisp bf6d364"
+  },
+  "size": 488
+ },
  "pausewin:pluswinChapterCtrlDisp": {
   "builds": 1,
   "cap": 1,
