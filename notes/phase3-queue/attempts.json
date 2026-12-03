@@ -5264,6 +5264,19 @@
   },
   "size": 172
  },
+ "pausewin:pluswinBgDisp": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register allocation too many saved regs, constants/pool, ran out of builds",
+   "pct": 58.623657,
+   "ref": "wip/pluswinBgDisp 17c63dd"
+  },
+  "size": 1488
+ },
  "pausewin:pluswinBgDispSub": {
   "builds": 3,
   "cap": 3,

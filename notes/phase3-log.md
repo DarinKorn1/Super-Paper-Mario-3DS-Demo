@@ -711,3 +711,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1557 | pausewin.c | pluswinKeyItemDisp | large | 1276 | incomplete | 95.92 | 8 | wip/pluswinKeyItemDisp 57b606f | register numbering of scissor temps (r21 vs r24), pool symbols; header protos fixed for GXGetScissor/pluswinKeyItemDisp |
 | 1558 | pausewin.c | pluswinCardsWinOpen | large | 1340 | incomplete | 97.38 | 8 | wip/pluswinCardsWinOpen 0c38ba7 | sort loop reg numbering and 8 other lines unresolved; entry pointer locals fixed size |
 | 1559 | pausewin.c | func_8018ea4c | large | 1380 | incomplete | 94.10 | 8 | wip/func_8018ea4c 4aefa5e | large GX render-to-texture fn; local layout fixed, remaining diffs pool labels, fmuls operand order, eye.z store order |
+| 1560 | pausewin.c | pluswinBgDisp | large | 1488 | incomplete | 58.62 | 8 | wip/pluswinBgDisp 17c63dd | register allocation too many saved regs, constants/pool, ran out of builds |
