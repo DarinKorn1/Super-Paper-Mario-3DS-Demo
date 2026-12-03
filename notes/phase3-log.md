@@ -702,3 +702,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1548 | pausewin.c | func_80191ac0 | large | 660 | functionally complete | 99.99 | 3 | wip/func_80191ac0 0df1707 | unrolled loop with i!=7 skip; symbol/pool diffs only |
 | 1549 | pausewin.c | pausewinMain | large | 660 | yes | 100 | 3 | 263d819 | switch needed case 0 for table from 0; decl order i before entry |
 | 1550 | pausewin.c | pluswinCloseChapters | large | 660 | functionally complete | 99.99 | 5 | wip/pluswinCloseChapters 9e333b0 | float consts 22/24 guessed (pool only); buf 0x40 fixed frame; sprintf after cursor stores |
+| 1551 | pausewin.c | pluswinBgDispSub | large | 676 | functionally complete | 98.88 | 3 | wip/pluswinBgDispSub 1f71a76 | register numbering only, 4.0 scale pool |

@@ -5212,6 +5212,19 @@
   },
   "size": 172
  },
+ "pausewin:pluswinBgDispSub": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering only, 4.0 scale pool",
+   "pct": 98.87574,
+   "ref": "wip/pluswinBgDispSub 1f71a76"
+  },
+  "size": 676
+ },
  "pausewin:pluswinCardCtrlDisp": {
   "builds": 3,
   "cap": 3,
