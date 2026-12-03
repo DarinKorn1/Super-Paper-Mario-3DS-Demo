@@ -26,3 +26,5 @@ spm3ds-demo/notes-screen/
 
 # Local Claude Code settings (permission rules for this machine; never commit)
 .claude/settings.local.json
+# Dolphin test worktree of spm-decomp (branch test/dolphin; game files + build output inside)
+spm-decomp-test/

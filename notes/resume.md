@@ -23,14 +23,19 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
   (`msgWindow_Entry` 99.97, `msgSearchNoFallback` 98.92, `msgGetCommand` 98.75, `msgWindow_Clear_Main` 97.49, `msgLoad`
   97.19, `msgSearch` 97.13, `msgSetStayPose`/`msgSetTalkPose` 95.10, `msgWindow_Continue` 95.92): retry them together
   once more of msgdrv exists. Lowest: `selectWindow_Disp` 56.26.
-- `pausewin.c` **in progress** (51 batches; 1-43 landed 2026-12-02/03): 30 exactly 100% on master, the rest on `wip/`.
+- `pausewin.c` **finished 2026-12-03** (51 batches): `check_matches.py --unit`: 104 checked, 53 exactly 100%, 51 not
+  (31 of ours exact this run incl. `pausewinMain`, `pausewinUpdate`; the rest on `wip/` or stubs). Not linkable.
+  Large ones mostly missed: `pluswinMain` 98.11, `minuswinMain` 98.96, `pluswinCardsWinOpen` 97.38, `pausewinDisp` 86.85.
   Ten at 99.90-99.99% (likely string-pool shifts; retry together): `pausewinMsgBoxMain`, `pluswinCloseFromSubmenu`,
   `evt_pluswin_get_return_pipe_msg`, `pausewinSetMessage`, `pluswinClose`, `pausewinNumberToString`, `func_8018cf18`,
   `func_801901b0`, `func_80191ac0`, `pluswinCloseChapters`. The four `func_8018c7dc/c85c/c8dc/c95c` all 86.25% (same
   difference). Broken (do not build) wip: `func_80191128`, `pausewinMsgBoxDisp`. Batch 38 subagent stalled; its edits
   are on `wip/leftover-20261203-func_80192a98` (the retry is on `wip/func_80192a98`, 88.98%).
-- Next: finish `pausewin.c` (batches 44-51), then #51 onwards.
-- Dolphin test: plan in `notes/dolphin-test-plan.md`. Phase 3 pauses after pausewin until the user reports Dolphin results.
+- Next: #51 onwards, **but phase 3 is paused until the user reports Dolphin results.**
+- Dolphin test: plan in `notes/dolphin-test-plan.md`. Worktree `spm-decomp-test` (local branch `test/dolphin`, never push,
+  never merge into master). Scripts: `notes/tools/test_build.py`, `wip_import.py`, `hybrid.py`. Sanity build OK
+  (checksums OK): `spm-decomp-test/build/dolphin/sanity/main.dol`. Hybrid build needs binutils (asked the user).
+  `hybrid/*.s` is original game assembly: locally ignored, never commit.
 - `mario_status.c` (#24) finished 2026-11-26: 156 of 212 exactly 100%; not linkable.
 
 ## Script enforcement (since 2026-11-27, user-approved)
