@@ -4666,6 +4666,19 @@
   },
   "size": 384
  },
+ "pausewin:func_80191ac0": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "unrolled loop with i!=7 skip; symbol/pool diffs only",
+   "pct": 99.99394,
+   "ref": "wip/func_80191ac0 0df1707"
+  },
+  "size": 660
+ },
  "pausewin:func_8019345c": {
   "builds": 2,
   "cap": 2,
