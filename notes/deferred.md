@@ -245,4 +245,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | pausewinMsgBoxDisp | pausewin.c | 696 | -%, wip/pausewinMsgBoxDisp b9a1c81 |
 | func_80192a98 | pausewin.c | 736 | 88.98%, wip/func_80192a98 59b3766 |
 | minuswinMain | pausewin.c | 836 | 98.96%, wip/minuswinMain a70f39a |
+| pluswinKeyItemWinOpen | pausewin.c | 856 | 97.47%, wip/pluswinKeyItemWinOpen a3e8274 |
 <!-- retry-end -->

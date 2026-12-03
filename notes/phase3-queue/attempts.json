@@ -5498,6 +5498,19 @@
   },
   "size": 72
  },
+ "pausewin:pluswinKeyItemWinOpen": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 7/8: large; only register/float-pool order diffs left",
+   "pct": 97.47196,
+   "ref": "wip/pluswinKeyItemWinOpen a3e8274"
+  },
+  "size": 856
+ },
  "pausewin:pluswinStubButtonCheck": {
   "builds": 1,
   "cap": 1,
