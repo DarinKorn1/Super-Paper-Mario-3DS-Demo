@@ -714,3 +714,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1560 | pausewin.c | pluswinBgDisp | large | 1488 | incomplete | 58.62 | 8 | wip/pluswinBgDisp 17c63dd | register allocation too many saved regs, constants/pool, ran out of builds |
 | 1561 | pausewin.c | pluswinMapsWinOpen | large | 1520 | incomplete | 80.82 | 7 | wip/pluswinMapsWinOpen d4d1bcb | gave up at 7/8: fmadds operand order and extra lines unresolved |
 | 1562 | pausewin.c | pluswinOpen | large | 1560 | incomplete | 93.21 | 8 | wip/pluswinOpen 32a39bc | table-driven button setup; bool cast of boxOnly adds neg/or, pluswinWp symbol naming |
+| 1563 | pausewin.c | pausewinUpdate | large | 1684 | yes | 100 | 6 | 7199bf0 | casts for pouchGetCurPixl s32 return and pluswinOpen r3 passthrough; remaining diffs are wp symbol name and string base |
