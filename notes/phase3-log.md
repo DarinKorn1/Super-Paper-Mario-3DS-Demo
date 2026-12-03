@@ -703,3 +703,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1549 | pausewin.c | pausewinMain | large | 660 | yes | 100 | 3 | 263d819 | switch needed case 0 for table from 0; decl order i before entry |
 | 1550 | pausewin.c | pluswinCloseChapters | large | 660 | functionally complete | 99.99 | 5 | wip/pluswinCloseChapters 9e333b0 | float consts 22/24 guessed (pool only); buf 0x40 fixed frame; sprintf after cursor stores |
 | 1551 | pausewin.c | pluswinBgDispSub | large | 676 | functionally complete | 98.88 | 3 | wip/pluswinBgDispSub 1f71a76 | register numbering only, 4.0 scale pool |
+| 1552 | pausewin.c | pluswinChapterTitleDisp | large | 680 | incomplete | 77.11 | 8 | wip/pluswinChapterTitleDisp 10041bf | table base register sharing and color struct copy order not matched |
