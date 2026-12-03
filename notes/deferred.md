@@ -247,4 +247,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | minuswinMain | pausewin.c | 836 | 98.96%, wip/minuswinMain a70f39a |
 | pluswinKeyItemWinOpen | pausewin.c | 856 | 97.47%, wip/pluswinKeyItemWinOpen a3e8274 |
 | pluswinKeyItemDisp | pausewin.c | 1276 | 95.92%, wip/pluswinKeyItemDisp 57b606f |
+| pluswinCardsWinOpen | pausewin.c | 1340 | 97.38%, wip/pluswinCardsWinOpen 0c38ba7 |
 <!-- retry-end -->

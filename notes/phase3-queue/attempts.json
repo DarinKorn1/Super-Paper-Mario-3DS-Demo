@@ -5277,6 +5277,19 @@
   },
   "size": 588
  },
+ "pausewin:pluswinCardsWinOpen": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "sort loop reg numbering and 8 other lines unresolved; entry pointer locals fixed size",
+   "pct": 97.38209,
+   "ref": "wip/pluswinCardsWinOpen 0c38ba7"
+  },
+  "size": 1340
+ },
  "pausewin:pluswinChapterButtonDisp": {
   "builds": 6,
   "cap": 6,

@@ -709,3 +709,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1555 | pausewin.c | minuswinMain | large | 836 | incomplete | 98.96 | 7 | wip/minuswinMain a70f39a | gave up at 7/8: large; 98.96, 2 extra instrs unresolved, header sig changed to s32(void) |
 | 1556 | pausewin.c | pluswinKeyItemWinOpen | large | 856 | incomplete | 97.47 | 7 | wip/pluswinKeyItemWinOpen a3e8274 | gave up at 7/8: large; only register/float-pool order diffs left |
 | 1557 | pausewin.c | pluswinKeyItemDisp | large | 1276 | incomplete | 95.92 | 8 | wip/pluswinKeyItemDisp 57b606f | register numbering of scissor temps (r21 vs r24), pool symbols; header protos fixed for GXGetScissor/pluswinKeyItemDisp |
+| 1558 | pausewin.c | pluswinCardsWinOpen | large | 1340 | incomplete | 97.38 | 8 | wip/pluswinCardsWinOpen 0c38ba7 | sort loop reg numbering and 8 other lines unresolved; entry pointer locals fixed size |
