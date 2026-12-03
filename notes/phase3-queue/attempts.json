@@ -5576,6 +5576,19 @@
   },
   "size": 1520
  },
+ "pausewin:pluswinOpen": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "table-driven button setup; bool cast of boxOnly adds neg/or, pluswinWp symbol naming",
+   "pct": 93.20513,
+   "ref": "wip/pluswinOpen 32a39bc"
+  },
+  "size": 1560
+ },
  "pausewin:pluswinStubButtonCheck": {
   "builds": 1,
   "cap": 1,
