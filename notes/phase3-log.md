@@ -700,3 +700,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1546 | pausewin.c | func_8018cf18 | large | 660 | functionally complete | 99.99 | 3 | wip/func_8018cf18 cc633dd | 99.99%, only string pool offset differs |
 | 1547 | pausewin.c | func_801901b0 | large | 660 | functionally complete | 99.99 | 3 | wip/func_801901b0 cca54ad | only labels/string pool offset differ |
 | 1548 | pausewin.c | func_80191ac0 | large | 660 | functionally complete | 99.99 | 3 | wip/func_80191ac0 0df1707 | unrolled loop with i!=7 skip; symbol/pool diffs only |
+| 1549 | pausewin.c | pausewinMain | large | 660 | yes | 100 | 3 | 263d819 | switch needed case 0 for table from 0; decl order i before entry |

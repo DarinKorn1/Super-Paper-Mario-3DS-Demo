@@ -5069,6 +5069,19 @@
   },
   "size": 228
  },
+ "pausewin:pausewinMain": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "switch needed case 0 for table from 0; decl order i before entry",
+   "pct": 100.0,
+   "ref": "263d819"
+  },
+  "size": 660
+ },
  "pausewin:pausewinMoveTo": {
   "builds": 2,
   "cap": 2,
