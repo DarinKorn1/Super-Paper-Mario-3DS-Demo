@@ -4471,6 +4471,19 @@
   },
   "size": 1304
  },
+ "pausewin:evt_pluswin_get_return_pipe_msg": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "string pool only; GSWF(431)",
+   "pct": 99.90476,
+   "ref": "wip/evt_pluswin_get_return_pipe_msg 56fb121"
+  },
+  "size": 252
+ },
  "pausewin:evt_pluswin_select_return_pipe": {
   "builds": 3,
   "cap": 3,

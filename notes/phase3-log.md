@@ -680,3 +680,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1526 | pausewin.c | pluswinCloseFromSubmenu | medium | 196 | functionally complete | 99.98 | 4 | wip/pluswinCloseFromSubmenu 8216698 | only label/pool diffs; loop bound needed (u32)i<11 cast |
 | 1527 | pausewin.c | pausewinInit | medium | 228 | yes | 100 | 2 | 3b150e4 | label-only diffs, matched first try |
 | 1528 | pausewin.c | pausewinSetMessageCard | medium | 228 | yes | 100 | 6 | 4318583 | u16 tribe local via cast, store order; only bss/sdata2 symbol names differ |
+| 1529 | pausewin.c | evt_pluswin_get_return_pipe_msg | medium | 252 | functionally complete | 99.90 | 3 | wip/evt_pluswin_get_return_pipe_msg 56fb121 | string pool only; GSWF(431) |
