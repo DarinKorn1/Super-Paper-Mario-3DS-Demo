@@ -5147,6 +5147,19 @@
   },
   "size": 172
  },
+ "pausewin:pluswinCardCtrlDisp": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "operand order of fmadd only; header signature changed",
+   "pct": 99.71429,
+   "ref": "wip/pluswinCardCtrlDisp 0479419"
+  },
+  "size": 588
+ },
  "pausewin:pluswinChapterButtonDisp": {
   "builds": 6,
   "cap": 6,

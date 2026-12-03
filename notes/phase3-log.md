@@ -695,3 +695,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1541 | pausewin.c | func_80193498 | medium | 544 | incomplete | 64.61 | 6 | wip/func_80193498 4d6f161 | color bytes const copy from sdata2 not matched; hard |
 | 1542 | pausewin.c | func_80193a04 | medium | 544 | functionally complete | 99.51 | 3 | wip/func_80193a04 008bdd7 | register r0/r6 for mulli, string/pool offsets only |
 | 1543 | pausewin.c | func_80191128 | medium | 552 | incomplete | - | 6 | wip/func_80191128 04f7a30 | cap reached; alpha u8 kept in saved reg, extra GPR saves, colour byte loads |
+| 1544 | pausewin.c | pluswinCardCtrlDisp | medium | 588 | functionally complete | 99.71 | 3 | wip/pluswinCardCtrlDisp 0479419 | operand order of fmadd only; header signature changed |
