@@ -4640,6 +4640,19 @@
   },
   "size": 12
  },
+ "pausewin:minuswinOpen": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only register numbering/pool label diffs; reordered locals and init order",
+   "pct": 98.552635,
+   "ref": "wip/minuswinOpen 878a383"
+  },
+  "size": 304
+ },
  "pausewin:pausewinAppear": {
   "builds": 2,
   "cap": 2,
