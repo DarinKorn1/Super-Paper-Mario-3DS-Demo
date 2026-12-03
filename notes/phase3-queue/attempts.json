@@ -5108,6 +5108,19 @@
   },
   "size": 4
  },
+ "pausewin:pausewinMsgBoxDisp": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "float compare operand order/regs vs orig; header protos added for GXGetScissor",
+   "pct": null,
+   "ref": "wip/pausewinMsgBoxDisp b9a1c81"
+  },
+  "size": 696
+ },
  "pausewin:pausewinMsgBoxInit": {
   "builds": 3,
   "cap": 3,
