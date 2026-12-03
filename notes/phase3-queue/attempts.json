@@ -5030,6 +5030,19 @@
   },
   "size": 4
  },
+ "pausewin:pluswinChapterLevelDisp": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "fmadds operand order (f3,f4 vs f4,f3) never matched; guessed format string",
+   "pct": 99.72,
+   "ref": "wip/pluswinChapterLevelDisp c2bab42"
+  },
+  "size": 300
+ },
  "pausewin:pluswinChapterLevelPreviewDisp": {
   "builds": 6,
   "cap": 6,

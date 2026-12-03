@@ -235,4 +235,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_8018c8dc | pausewin.c | 128 | 86.25%, wip/func_8018c8dc 53806b6 |
 | func_8018c95c | pausewin.c | 128 | 86.25%, wip/func_8018c95c 586daa7 |
 | pluswinChapterLevelPreviewDisp | pausewin.c | 184 | 70.59%, wip/pluswinChapterLevelPreviewDisp 7942bc6 |
+| pluswinChapterLevelDisp | pausewin.c | 300 | 99.72%, wip/pluswinChapterLevelDisp c2bab42 |
 <!-- retry-end -->
