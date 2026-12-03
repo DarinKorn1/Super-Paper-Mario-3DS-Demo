@@ -4627,6 +4627,19 @@
   },
   "size": 60
  },
+ "pausewin:func_801936b8": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "fmadds/fnmsubs operand order of 0.5f product not matched; buf[0x100], header decl removed",
+   "pct": 99.537735,
+   "ref": "wip/func_801936b8 f44358d"
+  },
+  "size": 424
+ },
  "pausewin:func_80193860": {
   "builds": 3,
   "cap": 3,
