@@ -717,3 +717,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1563 | pausewin.c | pausewinUpdate | large | 1684 | yes | 100 | 6 | 7199bf0 | casts for pouchGetCurPixl s32 return and pluswinOpen r3 passthrough; remaining diffs are wp symbol name and string base |
 | 1564 | pausewin.c | pausewinDisp | large | 1744 | incomplete | 86.85 | 6 | wip/pausewinDisp c552766 | gave up at 6/8: large; compiles, stack layout fixed, ~115 differing lines left (fmadds operand order, colour copy scheduling, extra instrs) |
 | 1565 | pausewin.c | func_80192d78 | large | 1764 | incomplete | 96.23 | 7 | wip/func_80192d78 22d50c8 | gave up at 7/8: scheduling of tex-width conversion and fog colour byte loads differ; rest matches |
+| 1566 | pausewin.c | pluswinRecipesWinOpen | large | 1840 | incomplete | 95.30 | 7 | wip/pluswinRecipesWinOpen 58c6bd8 | gave up at 7/8: register numbering of bg/i and sort-loop regs differ; bool arg 3 needed fn-pointer cast |

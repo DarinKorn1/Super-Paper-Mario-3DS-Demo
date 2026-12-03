@@ -5628,6 +5628,19 @@
   },
   "size": 1560
  },
+ "pausewin:pluswinRecipesWinOpen": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 7/8: register numbering of bg/i and sort-loop regs differ; bool arg 3 needed fn-pointer cast",
+   "pct": 95.29783,
+   "ref": "wip/pluswinRecipesWinOpen 58c6bd8"
+  },
+  "size": 1840
+ },
  "pausewin:pluswinStubButtonCheck": {
   "builds": 1,
   "cap": 1,
