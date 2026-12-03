@@ -46,8 +46,37 @@ def find_def(text, name):
     return None
 
 
+def add_decls(text, name, br, f):
+    """Insert the top-level `extern ...;` lines the wip branch added to src/<f>, before name's definition."""
+    base = git('merge-base', 'HEAD', br).stdout.strip()
+    diff = git('diff', base, br, '--', f'src/{f}').stdout
+    new = [ln[1:] for ln in diff.splitlines()
+           if ln.startswith('+extern ') and ln.rstrip().endswith(';')]
+    new = [d for d in dict.fromkeys(new) if d not in text]
+    inc = [ln[1:] for ln in diff.splitlines() if ln.startswith('+#include ')]
+    inc = [d for d in dict.fromkeys(inc) if d not in text]
+    if inc:
+        last = list(re.finditer(r'^#include .*\n', text, re.M))
+        at = last[-1].end() if last else 0
+        text = text[:at] + '\n'.join(inc) + '\n' + text[at:]
+    span = find_def(text, name)
+    if not new or not span:
+        return text, len(inc)
+    return text[:span[0]] + '\n'.join(new) + '\n\n' + text[span[0]:], len(new) + len(inc)
+
+
 if len(sys.argv) < 3:
     sys.exit(__doc__)
+if '--decls-only' in sys.argv:  # for functions imported before add_decls existed
+    sys.argv.remove('--decls-only')
+    f = sys.argv[1]
+    src = t / 'src' / f
+    for name in sys.argv[2:]:
+        text = src.read_text(encoding='utf-8', errors='replace')
+        text, n = add_decls(text, name, f'origin/wip/{name}', f)
+        src.write_text(text, encoding='utf-8', newline='\n')
+        print(f'{name}: {n} extern line(s) added')
+    sys.exit(0)
 if git('branch', '--show-current').stdout.strip() != 'test/dolphin':
     sys.exit('REFUSED: spm-decomp-test is not on test/dolphin')
 f = sys.argv[1]
@@ -69,7 +98,14 @@ for name in sys.argv[2:]:
     if text.count(stub) != 1:
         print(f'{name}: SKIPPED (stub line not found exactly once in test branch)')
         continue
-    src.write_text(text.replace(stub, body + '\n'), encoding='utf-8', newline='\n')
+    text, _ = add_decls(text.replace(stub, body + '\n'), name, br, f)
+    src.write_text(text, encoding='utf-8', newline='\n')
+    # a header that still has UNKNOWN_FUNCTION(name) gets the real signature, or the compiler sees two declarations
+    sig = re.match(r'[^{]*\)', body).group(0).strip() + ';'
+    for h in (t / 'spm-headers').rglob('*.h'):
+        ht = h.read_text(encoding='utf-8', errors='replace')
+        if f'UNKNOWN_FUNCTION({name})' in ht:
+            h.write_text(ht.replace(f'UNKNOWN_FUNCTION({name})', sig), encoding='utf-8', newline='\n')
     base = git('merge-base', 'HEAD', br).stdout.strip()
     hdr = git('diff', base, br, '--', 'spm-headers', 'include').stdout
     note = 'no header changes'
@@ -78,6 +114,6 @@ for name in sys.argv[2:]:
         note = 'header changes applied' if ok.returncode == 0 else 'header changes did NOT apply (check compile)'
         if ok.returncode != 0:
             git('checkout', '--', 'spm-headers', check=False)
-    git('add', '-A', 'src', 'spm-headers', 'include')
+    git('add', '-A', *[p for p in ('src', 'spm-headers', 'include') if (t / p).exists()])
     git('commit', '-q', '-m', f'test/dolphin: import {name} from {br}')
     print(f'{name}: imported ({note})')

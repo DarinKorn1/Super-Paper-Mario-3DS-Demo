@@ -25,7 +25,8 @@ def run(cmd, timeout=3600):
     r = subprocess.run(cmd, cwd=t, capture_output=True, text=True, errors='replace', timeout=timeout)
     if r.returncode != 0:
         out = (r.stdout + r.stderr).splitlines()
-        print('\n'.join(out[-30:]))
+        first = next((i for i, x in enumerate(out) if x.startswith('FAILED:')), max(0, len(out) - 30))
+        print('\n'.join(out[first:first + 30]))
         sys.exit(f'FAILED: {" ".join(map(str, cmd))} (exit {r.returncode})')
     return r
 
