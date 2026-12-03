@@ -693,3 +693,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1539 | pausewin.c | pausewinNumberToString | medium | 460 | functionally complete | 99.95 | 3 | wip/pausewinNumberToString 290cdf8 | only string pool/label differences |
 | 1540 | pausewin.c | pluswinChapterButtonDisp | medium | 488 | incomplete | 77.26 | 6 | wip/pluswinChapterButtonDisp bf6d364 | colour const pool bytes and alpha store order differ |
 | 1541 | pausewin.c | func_80193498 | medium | 544 | incomplete | 64.61 | 6 | wip/func_80193498 4d6f161 | color bytes const copy from sdata2 not matched; hard |
+| 1542 | pausewin.c | func_80193a04 | medium | 544 | functionally complete | 99.51 | 3 | wip/func_80193a04 008bdd7 | register r0/r6 for mulli, string/pool offsets only |

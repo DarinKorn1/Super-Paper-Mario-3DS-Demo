@@ -4692,6 +4692,19 @@
   },
   "size": 380
  },
+ "pausewin:func_80193a04": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register r0/r6 for mulli, string/pool offsets only",
+   "pct": 99.51471,
+   "ref": "wip/func_80193a04 008bdd7"
+  },
+  "size": 544
+ },
  "pausewin:func_801950f8": {
   "builds": 1,
   "cap": 1,
