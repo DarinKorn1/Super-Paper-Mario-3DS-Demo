@@ -4965,6 +4965,19 @@
   },
   "size": 116
  },
+ "pausewin:pausewinSetMessageCard": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "u16 tribe local via cast, store order; only bss/sdata2 symbol names differ",
+   "pct": 100.0,
+   "ref": "4318583"
+  },
+  "size": 228
+ },
  "pausewin:pausewinUnpauseGame": {
   "builds": 1,
   "cap": 1,
