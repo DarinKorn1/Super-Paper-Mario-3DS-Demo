@@ -5017,6 +5017,19 @@
   },
   "size": 56
  },
+ "pausewin:pausewinDisp": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 6/8: large; compiles, stack layout fixed, ~115 differing lines left (fmadds operand order, colour copy scheduling, extra instrs)",
+   "pct": 86.850914,
+   "ref": "wip/pausewinDisp c552766"
+  },
+  "size": 1744
+ },
  "pausewin:pausewinEntryDisp": {
   "builds": 1,
   "cap": 1,
