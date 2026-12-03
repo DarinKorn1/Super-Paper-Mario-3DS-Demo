@@ -5121,6 +5121,19 @@
   },
   "size": 184
  },
+ "pausewin:pluswinClose": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only symbol names/string pool differ",
+   "pct": 99.9901,
+   "ref": "wip/pluswinClose f5eecfa"
+  },
+  "size": 404
+ },
  "pausewin:pluswinCloseFromSubmenu": {
   "builds": 4,
   "cap": 4,
