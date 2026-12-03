@@ -712,3 +712,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1558 | pausewin.c | pluswinCardsWinOpen | large | 1340 | incomplete | 97.38 | 8 | wip/pluswinCardsWinOpen 0c38ba7 | sort loop reg numbering and 8 other lines unresolved; entry pointer locals fixed size |
 | 1559 | pausewin.c | func_8018ea4c | large | 1380 | incomplete | 94.10 | 8 | wip/func_8018ea4c 4aefa5e | large GX render-to-texture fn; local layout fixed, remaining diffs pool labels, fmuls operand order, eye.z store order |
 | 1560 | pausewin.c | pluswinBgDisp | large | 1488 | incomplete | 58.62 | 8 | wip/pluswinBgDisp 17c63dd | register allocation too many saved regs, constants/pool, ran out of builds |
+| 1561 | pausewin.c | pluswinMapsWinOpen | large | 1520 | incomplete | 80.82 | 7 | wip/pluswinMapsWinOpen d4d1bcb | gave up at 7/8: fmadds operand order and extra lines unresolved |

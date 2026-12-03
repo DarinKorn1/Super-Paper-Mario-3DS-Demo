@@ -5563,6 +5563,19 @@
   },
   "size": 856
  },
+ "pausewin:pluswinMapsWinOpen": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 7/8: fmadds operand order and extra lines unresolved",
+   "pct": 80.823685,
+   "ref": "wip/pluswinMapsWinOpen d4d1bcb"
+  },
+  "size": 1520
+ },
  "pausewin:pluswinStubButtonCheck": {
   "builds": 1,
   "cap": 1,
