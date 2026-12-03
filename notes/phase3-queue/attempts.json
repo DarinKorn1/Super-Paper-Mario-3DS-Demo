@@ -4601,6 +4601,19 @@
   },
   "size": 128
  },
+ "pausewin:func_8018ea4c": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "large GX render-to-texture fn; local layout fixed, remaining diffs pool labels, fmuls operand order, eye.z store order",
+   "pct": 94.09565,
+   "ref": "wip/func_8018ea4c 4aefa5e"
+  },
+  "size": 1380
+ },
  "pausewin:func_8018efb0": {
   "builds": 2,
   "cap": 2,
