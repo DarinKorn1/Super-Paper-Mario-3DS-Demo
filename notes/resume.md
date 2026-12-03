@@ -23,7 +23,14 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
   (`msgWindow_Entry` 99.97, `msgSearchNoFallback` 98.92, `msgGetCommand` 98.75, `msgWindow_Clear_Main` 97.49, `msgLoad`
   97.19, `msgSearch` 97.13, `msgSetStayPose`/`msgSetTalkPose` 95.10, `msgWindow_Continue` 95.92): retry them together
   once more of msgdrv exists. Lowest: `selectWindow_Disp` 56.26.
-- Next: `pausewin.c`, then #51 onwards.
+- `pausewin.c` **in progress** (51 batches; 1-43 landed 2026-12-02/03): 30 exactly 100% on master, the rest on `wip/`.
+  Ten at 99.90-99.99% (likely string-pool shifts; retry together): `pausewinMsgBoxMain`, `pluswinCloseFromSubmenu`,
+  `evt_pluswin_get_return_pipe_msg`, `pausewinSetMessage`, `pluswinClose`, `pausewinNumberToString`, `func_8018cf18`,
+  `func_801901b0`, `func_80191ac0`, `pluswinCloseChapters`. The four `func_8018c7dc/c85c/c8dc/c95c` all 86.25% (same
+  difference). Broken (do not build) wip: `func_80191128`, `pausewinMsgBoxDisp`. Batch 38 subagent stalled; its edits
+  are on `wip/leftover-20261203-func_80192a98` (the retry is on `wip/func_80192a98`, 88.98%).
+- Next: finish `pausewin.c` (batches 44-51), then #51 onwards.
+- Dolphin test: plan in `notes/dolphin-test-plan.md`. Phase 3 pauses after pausewin until the user reports Dolphin results.
 - `mario_status.c` (#24) finished 2026-11-26: 156 of 212 exactly 100%; not linkable.
 
 ## Script enforcement (since 2026-11-27, user-approved)
@@ -77,18 +84,4 @@ Older near-misses: rows below 100% in `archive/phase3-results.md` and `phase2-re
 - `CLAUDE.md` and `.claude/agents/decomp-matcher.md` (restructured 2026-11-25) are uncommitted until the user has seen them.
 
 ## Blockers
-- **2026-12-02 16:03 (new run): still blocked, nothing done.** `git ls-remote origin` still fails with the same "could not
-  read Username" error (no credential helper), so no push can work and land.py would refuse again. Antigravity idle check
-  failed again: last commit `f01ac29` "Log func_800d5acc" at 15:05 today, `ag-results.md` written 15:04, and uncommitted
-  edits to `src/evt_sub.c` / `evt_sub.h` in `spm-decomp-ag`. Not touched. Fix GitHub sign-in first, then re-run.
-- **2026-12-02 ~14:05 (run start 13:49): pushing to GitHub fails.** `land.py pausewin.c` (batch 1) built OK (main.dol OK,
-  relF.rel OK) but `safe_push.py` got `fatal: could not read Username for 'https://github.com': terminal prompts disabled`,
-  so land.py REFUSED. No git credential helper is configured (`git config --get credential.helper` is empty), so every push
-  (spm-decomp master and notes) will fail. Needs the user: sign in to GitHub again (e.g. Git Credential Manager / `gh auth
-  login`), then re-run `python -I notes/tools/land.py pausewin.c` to push and log batch 1.
-- State: spm-decomp `master` is 6 commits ahead of origin (pausewin batch 1: all 6 tiny functions measured 100%:
-  pausewinAppear, pausewinDisappear, pausewinHide, func_8019345c, pausewinCheckHavePixls, pausewinCheckHaveRecipes).
-  Not logged yet (land.py logs only after a push). pausewin queue: 51 batches, batch 1 still shows as next until landed.
-- **Antigravity merge #5 skipped:** idle check failed at 13:49. `spm-decomp-ag` last commit `eba5a73` "Decompile
-  func_800d8700" at 13:48 today, and `notes/ag-queue.md` / `ag-results.md` are modified (uncommitted, 13:49). Antigravity
-  is still working, so its log is not unchanged since 11-28. Not touched; no ANTIGRAVITY READY.
+None. (The 2026-12-02 GitHub push blocker is fixed: Git Credential Manager is configured; pausewin batch 1 landed.)
