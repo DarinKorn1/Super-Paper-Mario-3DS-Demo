@@ -5290,6 +5290,19 @@
   },
   "size": 404
  },
+ "pausewin:pluswinCloseChapters": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "float consts 22/24 guessed (pool only); buf 0x40 fixed frame; sprintf after cursor stores",
+   "pct": 99.99394,
+   "ref": "wip/pluswinCloseChapters 9e333b0"
+  },
+  "size": 660
+ },
  "pausewin:pluswinCloseFromSubmenu": {
   "builds": 4,
   "cap": 4,
