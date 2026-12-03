@@ -4796,6 +4796,19 @@
   },
   "size": 12
  },
+ "pausewin:minuswinMain": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 7/8: large; 98.96, 2 extra instrs unresolved, header sig changed to s32(void)",
+   "pct": 98.95694,
+   "ref": "wip/minuswinMain a70f39a"
+  },
+  "size": 836
+ },
  "pausewin:minuswinOpen": {
   "builds": 3,
   "cap": 3,
