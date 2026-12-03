@@ -4705,6 +4705,19 @@
   },
   "size": 736
  },
+ "pausewin:func_80192d78": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 7/8: scheduling of tex-width conversion and fog colour byte loads differ; rest matches",
+   "pct": 96.23129,
+   "ref": "wip/func_80192d78 22d50c8"
+  },
+  "size": 1764
+ },
  "pausewin:func_8019345c": {
   "builds": 2,
   "cap": 2,
