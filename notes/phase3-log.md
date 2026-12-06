@@ -730,3 +730,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1576 | treasuremap.c | func_8019c01c | medium | 536 | incomplete | 95.85 | 6 | wip/func_8019c01c c467864 | register numbering differs (entry r28 vs r27, word/bit); locals order did not help |
 | 1577 | levelupwindow.c | func_80180cd0 | tiny | 32 | yes | 100 | 2 | affbe13 | needed prototype |
 | 1578 | levelupwindow.c | func_801818e8 | tiny | 60 | yes | 100 | 1 | 7c7d31a | pool labels only |
+| 1579 | levelupwindow.c | func_801817b8 | medium | 304 | incomplete | 97.37 | 6 | wip/func_801817b8 f2fd2e1 | only r3/r4 numbering of motionId differs |

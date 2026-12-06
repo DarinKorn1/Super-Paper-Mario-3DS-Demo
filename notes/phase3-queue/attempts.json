@@ -1130,6 +1130,19 @@
   },
   "size": 32
  },
+ "levelupwindow:func_801817b8": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "only r3/r4 numbering of motionId differs",
+   "pct": 97.36842,
+   "ref": "wip/func_801817b8 f2fd2e1"
+  },
+  "size": 304
+ },
  "levelupwindow:func_801818e8": {
   "builds": 1,
   "cap": 1,
