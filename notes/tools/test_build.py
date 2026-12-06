@@ -2,6 +2,7 @@
 
 usage: python -I notes/tools/test_build.py sanity       matching build; must pass the checksum (identical to the original)
        python -I notes/tools/test_build.py nonmatching  configure --non-matching and link (hybrid files included)
+       ... [--out NAME]   copy to build/dolphin/NAME/main.dol instead of build/dolphin/<mode>/main.dol
 
 Copies the resulting main.dol to spm-decomp-test/build/dolphin/<mode>/main.dol (build/ is git-ignored: game code,
 never commit or upload it). Prints at most the last 30 lines of any failing step.
@@ -17,7 +18,7 @@ mode = sys.argv[1] if len(sys.argv) > 1 else ''
 if mode not in ('sanity', 'nonmatching'):
     sys.exit(__doc__)
 br = subprocess.run(['git', 'branch', '--show-current'], cwd=t, capture_output=True, text=True).stdout.strip()
-if br != 'test/dolphin':
+if not br.startswith('test/dolphin'):
     sys.exit(f'REFUSED: spm-decomp-test is on {br!r}, not test/dolphin')
 
 
@@ -40,7 +41,22 @@ if mode == 'sanity':
     print(r.stdout.strip()[-300:])
     if r.returncode != 0:
         sys.exit('FAILED: checksum')
-out = t / 'build/dolphin' / mode
+out = t / 'build/dolphin' / (sys.argv[sys.argv.index('--out') + 1] if '--out' in sys.argv else mode)
 out.mkdir(parents=True, exist_ok=True)
 shutil.copy2(dol, out / 'main.dol')
 print(f'OK: {out / "main.dol"} ({dol.stat().st_size} bytes)')
+# relF.rel refers to main.dol's code and data by fixed address, so it is rebuilt against every new main.dol and must
+# go on the test disc with it (files/rel/relF.bin, LZ10-compressed), or relF reads moved data once a save is loaded.
+rel = t / 'build/EU0/relF/relF.rel'
+r = subprocess.run([sys.executable, '-I', str(root / 'notes/tools/nlzss_compress.py'), str(rel), str(out / 'relF.bin')],
+                   capture_output=True, text=True, timeout=600)
+if r.returncode != 0:
+    sys.exit('FAILED: compressing relF.rel: ' + (r.stdout + r.stderr).strip()[-300:])
+chk = out / 'relF.check'
+r = subprocess.run([str(t / 'build/tools/dtk.exe'), 'nlzss', 'decompress', str(out / 'relF.bin'), '-o', str(chk)],
+                   capture_output=True, text=True, timeout=600)
+same = r.returncode == 0 and chk.exists() and chk.read_bytes() == rel.read_bytes()
+chk.unlink(missing_ok=True)
+if not same:
+    sys.exit('FAILED: relF.bin does not decompress back to relF.rel')
+print(f'OK: {out / "relF.bin"} (round trip checked)')

@@ -1,7 +1,12 @@
 """Link a partly decompiled main.dol file as a hybrid: our C for the functions we have, original assembly for the rest.
 Only for the Dolphin test worktree (spm-decomp-test, branch test/dolphin). Never touches spm-decomp or master.
 
-usage: python -I notes/tools/hybrid.py <file.c> [--rounds N]
+usage: python -I notes/tools/hybrid.py <file.c> [--rounds N] [--asm f1,f2,...] [--share-data]
+
+  --asm f1,f2     keep these C functions as original assembly (exact-only builds, halving a bug down)
+  --share-data    run hybrid_check.py first; every variable C defines a second copy of (its DUP lines) becomes an
+                  `extern` of the original, so the C half and the assembly half use ONE variable. Without this, data
+                  the two halves share is split in two (e.g. C allocates `wp`, the assembly still reads the NULL original).
 
 How it works:
   1. Lists the file's functions from dtk's disassembly build/EU0/asm/<file>.s (written by every build's split step).
@@ -143,13 +148,50 @@ def c_functions(src_text, names):
     return out
 
 
+def share_data(src_text, stem):
+    """Point C's own copies of variables at the originals the assembly half uses (hybrid/<stem>.dups.txt, written by
+    hybrid_check.py). Returns (text, shared names, names that could not be shared)."""
+    p = t / 'hybrid' / f'{Path(stem).name}.dups.txt'
+    shared, failed = [], []
+    for ln in (p.read_text(encoding='utf-8').splitlines() if p.exists() else []):
+        cname, oname, scope = ln.split()
+        if scope != 'global':
+            failed.append(f'{cname} (original {oname} is file-local)')
+            continue
+        m = re.search(r'^(?!extern\b)(static\s+)?([A-Za-z_][^;=(){}\n#]*?)\b' + re.escape(cname) + r'\b(\s*(?:\[[^\]]*\])*)\s*;[^\n]*\n',
+                      src_text, re.M)
+        if not m:
+            failed.append(f'{cname} (no plain top-level definition: initialised or function-local)')
+            continue
+        if cname != oname and re.search(r'\b' + re.escape(oname) + r'\b', src_text[:m.start()]):
+            failed.append(f'{cname} ({oname} is already used earlier in the file under another name/type)')
+            continue
+        new = f'// HYBRID_DATA {cname}: use the original variable the assembly half uses\n'
+        new += f'extern {m.group(2)}{oname}{m.group(3)};\n'
+        if cname != oname and m.group(3).strip():
+            new += f'#define {cname} {oname}\n'
+        elif cname != oname:  # keeps C's own type even where a later #define below views oname as another type
+            new += f'#define {cname} (*({m.group(2).strip()} *) &{oname})\n'
+        # the file may already declare the original under another type (two names for one variable): from that
+        # declaration on, view the variable through a cast (a macro does not re-expand its own name)
+        later = re.search(r'^\s*extern\s+([^;]*?)\b' + re.escape(oname) + r'\s*;[^\n]*\n', src_text[m.end():], re.M)
+        if cname != oname and later:
+            a, b = m.end() + later.start(), m.end() + later.end()
+            src_text = src_text[:a] + f'#define {oname} (*({later.group(1).strip()} *) &{oname}) // HYBRID_DATA\n' + \
+                src_text[b:]
+        src_text = src_text[:m.start()] + new + src_text[m.end():]
+        shared.append(f'{cname} -> {oname}' if cname != oname else cname)
+    return src_text, shared, failed
+
+
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     f = sys.argv[1]
     rounds = int(sys.argv[sys.argv.index('--rounds') + 1]) if '--rounds' in sys.argv else 25
+    force_asm = sys.argv[sys.argv.index('--asm') + 1].split(',') if '--asm' in sys.argv else []
     stem = f[:-2]
-    if sh(['git', 'branch', '--show-current']).stdout.strip() != 'test/dolphin':
+    if not sh(['git', 'branch', '--show-current']).stdout.strip().startswith('test/dolphin'):
         sys.exit('REFUSED: spm-decomp-test is not on test/dolphin')
     asm_path = t / 'build/EU0/asm' / f'{stem}.s'
     srcp = t / 'src' / f
@@ -174,6 +216,17 @@ def main():
     hy = t / 'hybrid'
     hy.mkdir(exist_ok=True)
     keep, glob = {}, set()  # keep: name -> reason
+    src_text = srcp.read_text(encoding='utf-8', errors='replace')
+    for n in force_asm:
+        src_text, done = wrap(src_text, n)
+        if done:
+            keep[n] = 'asked for (--asm)'
+        else:
+            print(f'--asm {n}: not wrapped (static, already wrapped, or no definition)')
+    shared, unshared = [], []
+    if '--share-data' in sys.argv:
+        src_text, shared, unshared = share_data(src_text, stem)
+    srcp.write_text(src_text, encoding='utf-8', newline='\n')
     for rnd in range(1, rounds + 1):
         src_text = srcp.read_text(encoding='utf-8', errors='replace')
         cf = c_functions(src_text, fns)
@@ -242,6 +295,9 @@ def main():
           [f'  {n}: {why}' for n, why in sorted(keep.items())] + \
           [f'original assembly because not decompiled ({len(stubs)}): ' + ', '.join(stubs),
            f'local symbols made global in hybrid/{stem}.s: {len(glob)}']
+    if '--share-data' in sys.argv:
+        rep += [f'variables shared with the assembly half ({len(shared)}): ' + ', '.join(shared),
+                f'variables that could NOT be shared ({len(unshared)}): ' + ', '.join(unshared)]
     (hy / f'{stem}.report.txt').write_text('\n'.join(rep) + '\n', encoding='utf-8', newline='\n')
     print('\n'.join(rep))
     sh(['git', 'add', 'configure.py', 'src', f'hybrid/{stem}.report.txt'], check=True)

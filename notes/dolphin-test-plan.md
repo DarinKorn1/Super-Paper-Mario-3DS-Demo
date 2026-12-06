@@ -134,3 +134,129 @@ Never commit or upload anything in that folder, and never upload the built `main
 
 Roughly **3-4 sessions** to see our pausewin.c C running in the game. Phase 3 can carry on in parallel, because all of
 this lives on `test/dolphin` in a separate worktree.
+
+## 5. First Dolphin result (2026-12-03) and diagnosis
+
+**Reported by the user, hybrid pausewin build (all 63 C functions):** (a) launch warning "Invalid read from 0x00000000,
+PC = 0x8018754c", game keeps running; (b) pause menu: cursor, arrows and sounds work, background and item list invisible;
+(c) selecting an (invisible) item freezes the game. The sanity build had none of these.
+
+**Where the crash is.** The hybrid layout differs from the original: our C functions are linked first, then the
+original-assembly ones, so 0x8018754c is not `pluswinStatsDisp` here. `main.elf`'s symbols (`powerpc-eabi-nm`; the
+build writes no .MAP) put it in **`pausewinDisp` + 0x674** (original assembly, not decompiled). The instructions are
+`lwz r4, lbl_805ae930@sda21(r13)` then `lwz r0, 0(r4)`: the loop end `i < wp->num`, with `wp` read from the
+**original** variable `lbl_805ae930`, which is NULL.
+
+**Why it is NULL: the hybrid had two copies of pausewin's variables.** pausewin's data is not in its own split (it lives in
+dtk's auto units). Our C defines its own `static PausewinWork * wp;` etc., so the C half and the assembly half each had a
+variable. Boot order: the original `spmario` code calls `pausewinInit` (C) -> allocates **C's** `wp`; every frame
+`pausewinMain` (C) registers `pausewinDisp` (assembly) with `dispEntry` -> it reads the **original** `wp` = NULL ->
+warning on the first frame. `notes/tools/hybrid_check.py` found five such pairs:
+
+| C variable | original (used by the assembly half) | effect |
+|---|---|---|
+| `wp` | `lbl_805ae930` (.sbss) | assembly Disp/Main functions see NULL: launch warning, nothing drawn by `pausewinDisp` |
+| `pluswinWp` | `lbl_805ae0f0` (.sdata, **starts as `&lbl_805137b8`**) | C's copy is never assigned and stays NULL; the file also uses the original directly as `extern CardWork * lbl_805ae0f0` |
+| `lbl_805ae934`, `lbl_805ae938` | same names (.sbss) | counters split between the halves |
+| `cardMsgBuf` | `lbl_80513970` (.bss, 0x200) | card text written to one buffer, read from the other |
+
+**This explains (b) as well:** the background and item list are pausewin entries drawn by the loop in `pausewinDisp`
+(assembly). With `wp` NULL, Dolphin returns 0 for `wp->num`, so the loop draws nothing. The cursor, arrows and sounds come
+from C functions (`pluswinCursorDisp`, `pausewinEntryDisp`, `pausewinUpdate`) that use C's `wp`, so they work.
+
+**Two candidates for (c), the freeze on selecting an item:**
+1. The same split: C functions such as `pluswinClose` work through C's NULL `pluswinWp`, the assembly menu
+   functions through the real one.
+2. A wrong constant in our C. In `pausewinUpdate`'s item-use path (case 0x28/0x29: save `gp->gameSpeed`, start the
+   item's script, wait for it to end), C has `0.0f` where the original has **`1.0f`** (both loads of that constant). If
+   the item script never ends at game speed 0, the menu waits forever. Builds 3 and 4 below tell the two apart.
+
+**Wrong constants found (VALUE lines; the official % compares pool labels, not values, so it missed them):**
+- `pausewinUpdate` (**exact 100% on master**): `0.0f` where the original has `1.0f`.
+- `pluswinCursorDisp` (**exact 100% on master**): `static const Vec3 zero = {0, 0, 0}` is `{0, 0, 1.0f}` in the original.
+- `pluswinCloseChapters` (near-miss): `22.0f, 24.0f` where the original has `25.0f, 30.0f`.
+
+Master was not changed. Fix these when phase 3 resumes: two of them are on master as "exact".
+
+**Data line-up (item 3).** The C object brings its own `.rodata` 0x127, `.data` 0x7c (switch table), `.bss` 0x200,
+`.sbss` 0x10 and `.sdata2` 0x48 bytes. The original copies all stay in the auto units, so nothing is missing. Every
+access goes through a relocation, so moving later data (e.g. `.sbss` +0x380) is harmless, and the link checks that small
+data stays within reach. No ALIGN findings. The only harmful duplicates are the five writable variables above; duplicated
+constants (strings, floats, pointer tables) match the original's values except the three VALUE lines.
+
+**Fix in the tools.** `hybrid.py --share-data` turns each duplicated C variable into a reference to the original
+(`extern` plus a `#define`, with a cast where the file already knows the original under another type). In these builds
+`hybrid_check.py` then reports no DUP lines. Side effect: `pausewinEntry` is generated slightly differently
+(extern vs static access: LAYOUT line), but has the same references.
+
+**Builds to test** (all in `C:\Users\ender\SPM_N3DS_XL\spm-decomp-test\build\dolphin\<name>\main.dol`; each from its own
+local branch `test/dolphin-...`):
+
+| Build | C functions | Shared variables | Expected | What to check |
+|---|---|---|---|---|
+| `1-exact-only` | 53 exact (near-misses as asm) | no | same (a)(b)(c) as before | proves the near-misses are not the cause |
+| `2-shared-data` | all 63 | yes | (a)(b) gone | launch warning, background, item list, item use; contains the 3 wrong constants |
+| `3-shared-data-exact-only` | 53 exact | yes | (a)(b) gone | as 2; if using an item still freezes here, the `pausewinUpdate` 0.0/1.0 constant is the likely cause |
+| `4-shared-data-exact-no-bad-consts` | 51 (also `pausewinUpdate`, `pluswinCursorDisp` as asm) | yes | like the sanity build | everything; `hybrid_check.py` finds no differences at all |
+
+Halving builds (item 4) were not needed: the variable split explains (a) and (b) directly, and builds 3 and 4 separate the
+two causes of (c). If 4 still misbehaves, halve its 51 C functions next with `hybrid.py --asm`.
+
+Tools: `notes/tools/hybrid_check.py <file.c>` (DUP/VALUE/CALL/EXTERN/ALIGN/LAYOUT per C function; writes
+`hybrid/<stem>.check.txt` and `.dups.txt`), `hybrid.py <file.c> [--asm f1,f2] [--share-data]`,
+`test_build.py nonmatching --out <name>`. Lesson for every future hybrid file: **run hybrid_check, and build with
+--share-data**.
+
+## 6. Second Dolphin result (2026-12-03): every hybrid broke once the game proper started
+
+**Reported:** 1 launch warning, then black screen when loading a save. 2 no warning, but when the start menu opened, a large
+white box with purple bars at left and right, a humming sound, frozen. 3 and 4 no warning, but after choosing the save:
+"GFX FIFO: Unknown Opcode (0x0a ...)", black screen. Build 4's C functions show no differences at all in the check,
+so the cause had to be outside pausewin's C.
+
+**Cause: the disc still had the original `relF.bin`.** `relF.rel` (most of the game, loaded from `files/rel/relF.bin`)
+refers to main.dol's functions and data by **fixed address**. The hybrid main.dol keeps code addresses (pausewin's .text
+is the same total size), but its **data moves**. Our C object brings its own constants, strings and tables, so every
+later item in .rodata/.data/.sdata2/.sbss shifts (e.g. .sbss +0x380). The `relF.rel` built with each hybrid differs from
+the original (sha1 `8a39...` vs `9b9b...`): the build re-links it against the new addresses, but only the main.dol had
+been copied to the disc. The original relF then read the wrong variables, and drew from garbage (GX FIFO errors, white
+box) as soon as it ran.
+
+**Fix:** `test_build.py` now also writes `relF.bin` beside each `main.dol`. It is the rebuilt `relF.rel`, compressed by
+`notes/tools/nlzss_compress.py` (new: LZ10, header 0x10 like the disc's file; dtk can only decompress). Each one is
+checked by decompressing it with dtk and comparing it to `relF.rel` byte for byte. It is 952,800 bytes, against the disc's
+927,026. Rule for every hybrid test: **always copy main.dol and relF.bin together.**
+
+The sanity folder has a `relF.bin` too: same content as the original, just compressed by our tool. Booting sanity with it
+first tests the compressor alone.
+
+## 7. Third Dolphin result (2026-12-03): build 4 plays
+
+Build 4 (main.dol + rebuilt relF.bin): one "GFX FIFO: Unknown Opcode" warning (0x17d04e56241) after loading the save.
+After ignoring it the game runs, and the pause menus look correct and respond. Open question: does the same warning
+appear with the unmodified extracted files (`main.dol.orig` + `relF.bin.orig`) and with `sanity` + its relF.bin? If so,
+it is Dolphin/the game itself, not our build.
+
+## 8. Baseline runs (2026-12-06)
+
+**Reported:**
+- Run 1, "original" files: startup warning, invisible menus, item use froze.
+- Run 2, sanity + our relF.bin: GFX FIFO warning, menus visible, item use froze.
+- Build 4: same as run 2.
+
+**Reading:**
+- **Run 1 was not the original game.** Its symptoms are exactly those of the first hybrid build. Most likely
+  `main.dol.orig` was overwritten when the rename step was repeated on a later test, while the first hybrid was in place.
+- **Sanity and build 4 behave identically.** Sanity's main.dol is byte-identical to the disc's (sha1 check), so build 4's C
+  adds no new fault. The only thing the two share that the real game lacks is our compressed relF.bin, then 952,800 bytes
+  against the disc's 927,026. A larger file means more of the game's tight memory used while relF loads: a likely cause
+  of both the FIFO warning and the item freeze.
+
+**Done:**
+- `nlzss_compress.py` now uses optimal parsing: 922,210 bytes for the original relF, smaller than the disc's; round trip
+  checked.
+- Sanity and build 4 rebuilt with it.
+- New folder `build/dolphin/original/`: the disc's exact `relF.bin` (copied from the user's ISO with `dtk vfs cp`) and
+  `main.dol` = sanity (sha1 equal to the disc's). This is the true baseline.
+
+Next test: original, then sanity, then 4.

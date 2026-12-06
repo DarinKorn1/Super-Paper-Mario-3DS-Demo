@@ -31,11 +31,20 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
   `func_801901b0`, `func_80191ac0`, `pluswinCloseChapters`. The four `func_8018c7dc/c85c/c8dc/c95c` all 86.25% (same
   difference). Broken (do not build) wip: `func_80191128`, `pausewinMsgBoxDisp`. Batch 38 subagent stalled; its edits
   are on `wip/leftover-20261203-func_80192a98` (the retry is on `wip/func_80192a98`, 88.98%).
-- Next: #51 onwards, **but phase 3 is paused until the user reports Dolphin results.**
-- Dolphin test: plan in `notes/dolphin-test-plan.md`. Worktree `spm-decomp-test` (local branch `test/dolphin`, never push,
+- Phase 3 **resumed 2026-12-06** (user's request) at #51 `sptexture.c`, with the Dolphin test still open: the user is
+  to boot `original`, `sanity` and build 4 (new smaller relF.bin), see `dolphin-test-plan.md` section 8. Two "exact"
+  master functions hold a wrong float constant (objdiff misses pool values): `pausewinUpdate` 0.0f vs 1.0f,
+  `pluswinCursorDisp` zero vector {0,0,0} vs {0,0,1}; listed under cleanup retries in `deferred.md`.
+- Dolphin test: plan in `notes/dolphin-test-plan.md`. Lesson for every hybrid: run `hybrid_check.py`, build with
+  `hybrid.py --share-data`, and copy main.dol AND relF.bin (`test_build.py` writes both). Worktree `spm-decomp-test` (local branch `test/dolphin`, never push,
   never merge into master). Scripts: `notes/tools/test_build.py`, `wip_import.py`, `hybrid.py`. Sanity build OK
-  (checksums OK): `spm-decomp-test/build/dolphin/sanity/main.dol`. Hybrid build needs binutils (asked the user).
-  `hybrid/*.s` is original game assembly: locally ignored, never commit.
+  (checksums OK): `spm-decomp-test/build/dolphin/sanity/main.dol`. Hybrid pausewin build linked 2026-12-03:
+  `spm-decomp-test/build/dolphin/nonmatching/main.dol` (63 functions from C incl. the ten 99.9x near-misses, 41 stubs
+  as original asm, 0 fallbacks). binutils 2.42-1 in `spm-decomp-test/build/binutils` (user-approved; zip sha256
+  1b99ed35ac97eb3664fdf532b7b54678abb62720b7150a938034d59a588cb865, no upstream hash published). Test branch also sets
+  `--defsym VERSION_EU0=1` (GNU as 2.42 rejects it without a value). The worktree was made with devkitPro git
+  (`/home/...` links); repaired with Windows git `worktree repair`. pausewin batches 44-51 were all landed before the
+  test setup (queue: "all batches logged"). `hybrid/*.s` is original game assembly: locally ignored, never commit.
 - `mario_status.c` (#24) finished 2026-11-26: 156 of 212 exactly 100%; not linkable.
 
 ## Script enforcement (since 2026-11-27, user-approved)

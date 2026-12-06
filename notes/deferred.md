@@ -72,6 +72,9 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 
 | Function | File | Bytes | State |
 |---|---|---|---|
+| pausewinUpdate | pausewin.c | - | measured 100% but WRONG: a float is 0.0f, original 1.0f (item-use path; found by `hybrid_check.py`) |
+| pluswinCursorDisp | pausewin.c | - | measured 100% but WRONG: `static const Vec3 zero` is {0,0,0}, original {0,0,1.0f} |
+| pluswinCloseChapters | pausewin.c | - | 99.9x on wip: floats 22/24 where the original has 25/30 |
 | evt_read_setup_file | evt_npc.c | 916 | 99.90% (string/label offsets only); stub on master, code on wip/ag-labelonly-20261125 |
 | evt_npc_teleport_effect | evt_npc.c | 460 | 99.98% (string/label offsets only); stub on master, code on wip/ag-labelonly-20261125 |
 | func_8010a5ec | evt_npc.c | 412 | 99.98% (string/label offsets only); stub on master, code on wip/ag-labelonly-20261125 |
