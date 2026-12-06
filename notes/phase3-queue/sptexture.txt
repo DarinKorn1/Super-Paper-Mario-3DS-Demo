@@ -1,0 +1,3 @@
+1 tiny sptextureIsLoaded:12 sptextureSetUnusedBool:16 sptextureInit:64
+2 small sptextureGet:72
+3 medium sptextureMain:172

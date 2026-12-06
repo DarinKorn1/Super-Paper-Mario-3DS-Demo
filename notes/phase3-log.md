@@ -719,3 +719,6 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1565 | pausewin.c | func_80192d78 | large | 1764 | incomplete | 96.23 | 7 | wip/func_80192d78 22d50c8 | gave up at 7/8: scheduling of tex-width conversion and fog colour byte loads differ; rest matches |
 | 1566 | pausewin.c | pluswinRecipesWinOpen | large | 1840 | incomplete | 95.30 | 7 | wip/pluswinRecipesWinOpen 58c6bd8 | gave up at 7/8: register numbering of bg/i and sort-loop regs differ; bool arg 3 needed fn-pointer cast |
 | 1567 | pausewin.c | pluswinMain | large | 2016 | incomplete | 98.11 | 8 | wip/pluswinMain 02dc9f3 | large switch; matched structure via inlined pausewinCheck* helpers and ternary for close check; cap reached with symbol-name diffs only visible |
+| 1568 | sptexture.c | sptextureInit | tiny | 64 | yes | 100 | 1 | 4070ad8 | trivial |
+| 1569 | sptexture.c | sptextureIsLoaded | tiny | 12 | yes | 100 | 2 | 191a53e | bool field avoids neg/or/srwi |
+| 1570 | sptexture.c | sptextureSetUnusedBool | tiny | 16 | yes | 100 | 1 | e8350a1 | trivial |
