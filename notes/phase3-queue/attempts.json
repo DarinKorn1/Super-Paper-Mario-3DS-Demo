@@ -584,6 +584,19 @@
   },
   "size": 128
  },
+ "evt_msg:evt_msg_togelr": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "switch with separate oris cases; header decl fixed",
+   "pct": 100.0,
+   "ref": "f27a873"
+  },
+  "size": 140
+ },
  "evt_msg:func_800fdc6c": {
   "builds": 1,
   "cap": 1,
