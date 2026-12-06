@@ -532,6 +532,19 @@
   },
   "size": 168
  },
+ "evt_msg:evt_msg_fmt_str": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "copy of fmt_int pattern",
+   "pct": 100.0,
+   "ref": "cf5e133"
+  },
+  "size": 168
+ },
  "evt_msg:evt_msg_init": {
   "builds": 1,
   "cap": 1,

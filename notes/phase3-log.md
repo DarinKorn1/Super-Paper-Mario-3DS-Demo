@@ -763,3 +763,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1609 | evt_msg.c | evt_msg_togelr | medium | 140 | yes | 100 | 2 | f27a873 | switch with separate oris cases; header decl fixed |
 | 1610 | evt_msg.c | evt_msg_print_add | medium | 156 | yes | 100 | 2 | 4f5915a | dup Add call per branch; ternary return idiom |
 | 1611 | evt_msg.c | evt_msg_fmt_int | medium | 168 | yes | 100 | 2 | e2bdcf2 | uninit src switch, buffer extern |
+| 1612 | evt_msg.c | evt_msg_fmt_str | medium | 168 | yes | 100 | 1 | cf5e133 | copy of fmt_int pattern |
