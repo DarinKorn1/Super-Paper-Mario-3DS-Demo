@@ -759,3 +759,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1605 | evt_msg.c | evt_msg_repeat | small | 84 | yes | 100 | 1 | d57b59b | easy |
 | 1606 | evt_msg.c | evt_msg_toge | small | 128 | yes | 100 | 3 | c748ee6 | cast to u32 for mask |
 | 1607 | evt_msg.c | func_800fdc6c | small | 84 | yes | 100 | 1 | 915ae00 | easy |
+| 1608 | evt_msg.c | evt_msg_print | medium | 132 | yes | 100 | 2 | 7103de9 | easy, cast flags to u32 |
