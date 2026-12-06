@@ -558,6 +558,19 @@
   },
   "size": 132
  },
+ "evt_msg:evt_msg_print_add": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "dup Add call per branch; ternary return idiom",
+   "pct": 100.0,
+   "ref": "4f5915a"
+  },
+  "size": 156
+ },
  "evt_msg:evt_msg_repeat": {
   "builds": 1,
   "cap": 1,
