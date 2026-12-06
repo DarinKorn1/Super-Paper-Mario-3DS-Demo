@@ -262,4 +262,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_8019c234 | treasuremap.c | 264 | 94.23%, wip/func_8019c234 ff44a0b |
 | func_8019c01c | treasuremap.c | 536 | 95.85%, wip/func_8019c01c c467864 |
 | func_801817b8 | levelupwindow.c | 304 | 97.37%, wip/func_801817b8 f2fd2e1 |
+| func_80180e2c | levelupwindow.c | 320 | 98.62%, wip/func_80180e2c 4984105 |
 <!-- retry-end -->

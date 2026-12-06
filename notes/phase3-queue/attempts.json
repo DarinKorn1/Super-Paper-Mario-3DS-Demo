@@ -1143,6 +1143,19 @@
   },
   "size": 316
  },
+ "levelupwindow:func_80180e2c": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "only fmadds operand order differs",
+   "pct": 98.625,
+   "ref": "wip/func_80180e2c 4984105"
+  },
+  "size": 320
+ },
  "levelupwindow:func_801817b8": {
   "builds": 6,
   "cap": 6,
