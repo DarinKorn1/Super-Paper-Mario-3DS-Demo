@@ -12,6 +12,19 @@
   },
   "size": 16
  },
+ "charmwindow:func_80181934": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "frame/stack layout and reg numbering off; color struct copies optimised away",
+   "pct": 92.1229,
+   "ref": "wip/func_80181934 f37b522"
+  },
+  "size": 716
+ },
  "charmwindow:func_80181c00": {
   "builds": 3,
   "cap": 3,
