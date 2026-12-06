@@ -750,3 +750,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1596 | nameent.c | func_80182cbc | tiny | 12 | yes | 100 | 1 | 5885a93 | static wp |
 | 1597 | nameent.c | func_80182be8 | medium | 212 | yes | 100 | 3 | d3ac255 | first build matched apart from symbol names |
 | 1598 | nameent.c | func_8018385c | large | 1876 | incomplete | 97.48 | 8 | wip/func_8018385c 4e69e33 | register allocation/IV differences in loops; (k+4)*14+10 helped |
+| 1599 | evt_msg.c | evtMsgFmtStr | huge | 3920 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1600 | evt_msg.c | evtMsgFmtInt | huge | 2648 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1601 | evt_msg.c | evt_msg_close | tiny | 48 | yes | 100 | 2 | e4658b9 | needs (void)isFirstCall |
+| 1602 | evt_msg.c | evt_msg_init | tiny | 4 | yes | 100 | 1 | dee6c71 | empty |
+| 1603 | evt_msg.c | evt_msg_pri | tiny | 60 | yes | 100 | 1 | 3f80864 | simple |

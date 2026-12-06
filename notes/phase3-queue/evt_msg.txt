@@ -1,0 +1,11 @@
+1 tiny evt_msg_init:4 evt_msg_close:48 evt_msg_pri:60
+2 small evt_msg_continue:84 evt_msg_repeat:84 func_800fdc6c:84 evt_msg_toge:128
+3 medium evt_msg_print:132
+4 medium evt_msg_togelr:140
+5 medium evt_msg_print_add:156
+6 medium evt_msg_fmt_int:168
+7 medium evt_msg_fmt_str:168
+8 medium evt_msg_select:224
+9 medium evt_msg_print_add_insert:372
+10 medium evt_msg_print_insert:396
+11 large _evt_msg_print:2004
