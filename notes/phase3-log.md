@@ -731,3 +731,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1577 | levelupwindow.c | func_80180cd0 | tiny | 32 | yes | 100 | 2 | affbe13 | needed prototype |
 | 1578 | levelupwindow.c | func_801818e8 | tiny | 60 | yes | 100 | 1 | 7c7d31a | pool labels only |
 | 1579 | levelupwindow.c | func_801817b8 | medium | 304 | incomplete | 97.37 | 6 | wip/func_801817b8 f2fd2e1 | only r3/r4 numbering of motionId differs |
+| 1580 | levelupwindow.c | func_80180cf0 | medium | 316 | functionally complete | 99.87 | 3 | wip/func_80180cf0 a4ea65c | guessed struct/consts; only pool labels and fmadds operand order differ |
