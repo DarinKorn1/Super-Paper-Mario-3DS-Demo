@@ -734,3 +734,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1580 | levelupwindow.c | func_80180cf0 | medium | 316 | functionally complete | 99.87 | 3 | wip/func_80180cf0 a4ea65c | guessed struct/consts; only pool labels and fmadds operand order differ |
 | 1581 | levelupwindow.c | func_80180e2c | medium | 320 | incomplete | 98.62 | 6 | wip/func_80180e2c 4984105 | only fmadds operand order differs |
 | 1582 | levelupwindow.c | func_80180f6c | large | 732 | incomplete | 96.11 | 8 | wip/func_80180f6c 3f26488 | large; color struct stack order and loop register alloc unresolved |
+| 1583 | levelupwindow.c | func_80181248 | large | 1392 | yes | 100 | 2 | 9dc233f | pool label only diffs; func_801528d4 takes no args |

@@ -1169,6 +1169,19 @@
   },
   "size": 732
  },
+ "levelupwindow:func_80181248": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "pool label only diffs; func_801528d4 takes no args",
+   "pct": 100.0,
+   "ref": "9dc233f"
+  },
+  "size": 1392
+ },
  "levelupwindow:func_801817b8": {
   "builds": 6,
   "cap": 6,
