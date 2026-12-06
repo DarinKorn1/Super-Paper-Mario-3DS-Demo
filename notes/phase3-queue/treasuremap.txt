@@ -1,0 +1,4 @@
+1 small func_8019c33c:116
+2 medium func_8019c234:264
+3 medium func_8019beb4:360
+4 medium func_8019c01c:536

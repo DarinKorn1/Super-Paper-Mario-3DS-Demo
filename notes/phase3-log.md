@@ -724,3 +724,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1570 | sptexture.c | sptextureSetUnusedBool | tiny | 16 | yes | 100 | 1 | e8350a1 | trivial |
 | 1571 | sptexture.c | sptextureGet | small | 72 | yes | 100 | 4 | 5681b05 | sbss 8-byte dummy needs pragma sdata_threshold 8 |
 | 1572 | sptexture.c | sptextureMain | medium | 172 | yes | 100 | 2 | a557463 | tpl field as s32 so -1 compare uses cmpwi |
+| 1573 | treasuremap.c | func_8019c33c | small | 116 | yes | 100 | 4 | f135eae | needed 0x30 struct stride |

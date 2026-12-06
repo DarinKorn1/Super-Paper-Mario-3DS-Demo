@@ -5732,6 +5732,19 @@
   },
   "size": 16
  },
+ "treasuremap:func_8019c33c": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "needed 0x30 struct stride",
+   "pct": 100.0,
+   "ref": "f135eae"
+  },
+  "size": 116
+ },
  "winmgr:func_8003c8a8": {
   "builds": 3,
   "cap": 3,
