@@ -767,3 +767,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1613 | evt_msg.c | evt_msg_select | medium | 224 | yes | 100 | 4 | ea68449 | msg stored differs from msg passed to Entry (raw msg in lbl path) |
 | 1614 | evt_msg.c | evt_msg_print_add_insert | medium | 372 | incomplete | 85.62 | 6 | wip/evt_msg_print_add_insert d9079ed | branch layout of flags test/switch differs |
 | 1615 | evt_msg.c | evt_msg_print_insert | medium | 396 | incomplete | 95.68 | 6 | wip/evt_msg_print_insert 2fc869e | arg pointer/reg numbering and switch layout differ |
+| 1616 | evt_msg.c | _evt_msg_print | large | 2004 | incomplete | 97.41 | 7 | wip/_evt_msg_print efbc0d9 | gave up at 7/8: large; frame/regs matched, residual fadds operand order and dead itemPos stores |

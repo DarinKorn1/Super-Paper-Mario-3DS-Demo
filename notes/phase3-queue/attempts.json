@@ -493,6 +493,19 @@
   },
   "size": 600
  },
+ "evt_msg:_evt_msg_print": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 7/8: large; frame/regs matched, residual fadds operand order and dead itemPos stores",
+   "pct": 97.40719,
+   "ref": "wip/_evt_msg_print efbc0d9"
+  },
+  "size": 2004
+ },
  "evt_msg:evt_msg_close": {
   "builds": 2,
   "cap": 2,
