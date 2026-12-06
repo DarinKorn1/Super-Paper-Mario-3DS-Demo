@@ -66,6 +66,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_80190444 | pausewin.c | 2676 | huge (over 2,044 B): stub left |
 | func_80191d54 | pausewin.c | 3396 | huge (over 2,044 B): stub left |
 | minuswinDisp | pausewin.c | 4192 | huge (over 2,044 B): stub left |
+| func_80182cc8 | nameent.c | 2964 | huge (over 2,044 B): stub left |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)
