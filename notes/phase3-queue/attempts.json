@@ -38,6 +38,19 @@
   },
   "size": 296
  },
+ "charmwindow:func_80181d28": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "loop reg alloc and color pool load differ",
+   "pct": 95.225,
+   "ref": "wip/func_80181d28 f33fbd7"
+  },
+  "size": 1440
+ },
  "charmwindow:func_801822c8": {
   "builds": 7,
   "cap": 7,
