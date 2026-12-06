@@ -519,6 +519,19 @@
   },
   "size": 84
  },
+ "evt_msg:evt_msg_fmt_int": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "uninit src switch, buffer extern",
+   "pct": 100.0,
+   "ref": "e2bdcf2"
+  },
+  "size": 168
+ },
  "evt_msg:evt_msg_init": {
   "builds": 1,
   "cap": 1,
