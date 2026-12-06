@@ -743,3 +743,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1589 | charmwindow.c | func_80182a74 | medium | 300 | yes | 100 | 2 | dd9a48f | addis form needed u32 local + (u16)(st+0xFFB9) |
 | 1590 | charmwindow.c | func_80181934 | large | 716 | incomplete | 92.12 | 8 | wip/func_80181934 f37b522 | frame/stack layout and reg numbering off; color struct copies optimised away |
 | 1591 | charmwindow.c | func_801822c8 | large | 852 | incomplete | 98.76 | 7 | wip/func_801822c8 8feb6c9 | gave up at 7/8: only lis/addi table pointer scheduling differs |
+| 1592 | charmwindow.c | func_80182704 | large | 880 | yes | 100 | 3 | c450363 | only wp symbol name differs; wrote directly from asm |

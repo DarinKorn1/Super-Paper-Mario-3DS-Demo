@@ -77,6 +77,19 @@
   },
   "size": 192
  },
+ "charmwindow:func_80182704": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only wp symbol name differs; wrote directly from asm",
+   "pct": 100.0,
+   "ref": "c450363"
+  },
+  "size": 880
+ },
  "charmwindow:func_80182a74": {
   "builds": 2,
   "cap": 2,
