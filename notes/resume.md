@@ -37,6 +37,9 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
   `lbl_805ae960`) are added twice. Needs a data split (`.sdata`/`.sbss` ranges for sptexture.c in splits.txt) before it
   can link; not done (rule: no work just to make a file linkable). `hybrid_check.py --root spm-decomp` found this.
   Also fixed `sptexture.h` (missing `#include <wii/gx.h>`).
+- `treasuremap.c` (#52) **finished 2026-12-06** (4 batches): 1 of 4 exactly 100% (`func_8019c33c`). On `wip/`:
+  `func_8019c01c` 95.85, `func_8019c234` 94.23, `func_8019beb4` (landed at 100%, re-check 99.41% after the later
+  functions; moved off master with to_wip). Not linkable.
 - Phase 3 **resumed 2026-12-06** (user's request) at #51 `sptexture.c`, with the Dolphin test still open: the user is
   to boot `original`, `sanity` and build 4 (new smaller relF.bin), see `dolphin-test-plan.md` section 8. Two "exact"
   master functions hold a wrong float constant (objdiff misses pool values): `pausewinUpdate` 0.0f vs 1.0f,
