@@ -745,3 +745,6 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1591 | charmwindow.c | func_801822c8 | large | 852 | incomplete | 98.76 | 7 | wip/func_801822c8 8feb6c9 | gave up at 7/8: only lis/addi table pointer scheduling differs |
 | 1592 | charmwindow.c | func_80182704 | large | 880 | yes | 100 | 3 | c450363 | only wp symbol name differs; wrote directly from asm |
 | 1593 | charmwindow.c | func_80181d28 | large | 1440 | incomplete | 95.22 | 8 | wip/func_80181d28 f33fbd7 | loop reg alloc and color pool load differ |
+| 1594 | nameent.c | func_80182cc8 | huge | 2964 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1595 | nameent.c | func_80182bdc | tiny | 12 | yes | 100 | 2 | 5eddfb8 | trivial |
+| 1596 | nameent.c | func_80182cbc | tiny | 12 | yes | 100 | 1 | 5885a93 | static wp |

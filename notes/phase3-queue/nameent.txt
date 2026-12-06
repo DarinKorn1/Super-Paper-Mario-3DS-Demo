@@ -1,0 +1,3 @@
+1 tiny func_80182bdc:12 func_80182cbc:12
+2 medium func_80182be8:212
+3 large func_8018385c:1876
