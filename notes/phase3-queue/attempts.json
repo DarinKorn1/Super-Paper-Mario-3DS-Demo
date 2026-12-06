@@ -610,6 +610,19 @@
   },
   "size": 372
  },
+ "evt_msg:evt_msg_print_insert": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "arg pointer/reg numbering and switch layout differ",
+   "pct": 95.676765,
+   "ref": "wip/evt_msg_print_insert 2fc869e"
+  },
+  "size": 396
+ },
  "evt_msg:evt_msg_repeat": {
   "builds": 1,
   "cap": 1,
