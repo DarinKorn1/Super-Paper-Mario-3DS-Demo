@@ -506,6 +506,19 @@
   },
   "size": 48
  },
+ "evt_msg:evt_msg_continue": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "2022d25"
+  },
+  "size": 84
+ },
  "evt_msg:evt_msg_init": {
   "builds": 1,
   "cap": 1,
@@ -531,6 +544,45 @@
    "ref": "3f80864"
   },
   "size": 60
+ },
+ "evt_msg:evt_msg_repeat": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "d57b59b"
+  },
+  "size": 84
+ },
+ "evt_msg:evt_msg_toge": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "cast to u32 for mask",
+   "pct": 100.0,
+   "ref": "c748ee6"
+  },
+  "size": 128
+ },
+ "evt_msg:func_800fdc6c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "915ae00"
+  },
+  "size": 84
  },
  "hud:func_80199b0c": {
   "builds": 1,

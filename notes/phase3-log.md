@@ -755,3 +755,7 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1601 | evt_msg.c | evt_msg_close | tiny | 48 | yes | 100 | 2 | e4658b9 | needs (void)isFirstCall |
 | 1602 | evt_msg.c | evt_msg_init | tiny | 4 | yes | 100 | 1 | dee6c71 | empty |
 | 1603 | evt_msg.c | evt_msg_pri | tiny | 60 | yes | 100 | 1 | 3f80864 | simple |
+| 1604 | evt_msg.c | evt_msg_continue | small | 84 | yes | 100 | 3 | 2022d25 | easy |
+| 1605 | evt_msg.c | evt_msg_repeat | small | 84 | yes | 100 | 1 | d57b59b | easy |
+| 1606 | evt_msg.c | evt_msg_toge | small | 128 | yes | 100 | 3 | c748ee6 | cast to u32 for mask |
+| 1607 | evt_msg.c | func_800fdc6c | small | 84 | yes | 100 | 1 | 915ae00 | easy |
