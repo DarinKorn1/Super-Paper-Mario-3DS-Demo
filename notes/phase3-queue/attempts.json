@@ -5745,6 +5745,19 @@
   },
   "size": 360
  },
+ "treasuremap:func_8019c01c": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register numbering differs (entry r28 vs r27, word/bit); locals order did not help",
+   "pct": 95.850746,
+   "ref": "wip/func_8019c01c c467864"
+  },
+  "size": 536
+ },
  "treasuremap:func_8019c234": {
   "builds": 6,
   "cap": 6,

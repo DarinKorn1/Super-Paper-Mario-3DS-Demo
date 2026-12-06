@@ -727,3 +727,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1573 | treasuremap.c | func_8019c33c | small | 116 | yes | 100 | 4 | f135eae | needed 0x30 struct stride |
 | 1574 | treasuremap.c | func_8019c234 | medium | 264 | incomplete | 94.23 | 6 | wip/func_8019c234 ff44a0b | loop index/strength reduction and reg order not matched |
 | 1575 | treasuremap.c | func_8019beb4 | medium | 360 | yes | 100 | 1 | 121ccd8 | matched first build; only string pool label differs |
+| 1576 | treasuremap.c | func_8019c01c | medium | 536 | incomplete | 95.85 | 6 | wip/func_8019c01c c467864 | register numbering differs (entry r28 vs r27, word/bit); locals order did not help |
