@@ -38,6 +38,19 @@
   },
   "size": 296
  },
+ "charmwindow:func_801822c8": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 7/8: only lis/addi table pointer scheduling differs",
+   "pct": 98.75587,
+   "ref": "wip/func_801822c8 8feb6c9"
+  },
+  "size": 852
+ },
  "charmwindow:func_8018261c": {
   "builds": 3,
   "cap": 3,
