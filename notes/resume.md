@@ -40,6 +40,9 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 - `treasuremap.c` (#52) **finished 2026-12-06** (4 batches): 1 of 4 exactly 100% (`func_8019c33c`). On `wip/`:
   `func_8019c01c` 95.85, `func_8019c234` 94.23, `func_8019beb4` (landed at 100%, re-check 99.41% after the later
   functions; moved off master with to_wip). Not linkable.
+- `levelupwindow.c` (#53) **finished 2026-12-06** (6 batches): 3 of 7 exactly 100% (`func_80180cd0`, `func_801818e8`,
+  `func_80181248` 1,392 B). On `wip/`: `func_80180cf0` 99.87 (good-enough stop), `func_80180e2c` 98.62,
+  `func_801817b8` 97.37, `func_80180f6c` 96.11. Not linkable.
 - Phase 3 **resumed 2026-12-06** (user's request) at #51 `sptexture.c`, with the Dolphin test still open: the user is
   to boot `original`, `sanity` and build 4 (new smaller relF.bin), see `dolphin-test-plan.md` section 8. Two "exact"
   master functions hold a wrong float constant (objdiff misses pool values): `pausewinUpdate` 0.0f vs 1.0f,
