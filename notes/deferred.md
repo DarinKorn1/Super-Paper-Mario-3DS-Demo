@@ -259,4 +259,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_80192d78 | pausewin.c | 1764 | 96.23%, wip/func_80192d78 22d50c8 |
 | pluswinRecipesWinOpen | pausewin.c | 1840 | 95.30%, wip/pluswinRecipesWinOpen 58c6bd8 |
 | pluswinMain | pausewin.c | 2016 | 98.11%, wip/pluswinMain 02dc9f3 |
+| func_8019c234 | treasuremap.c | 264 | 94.23%, wip/func_8019c234 ff44a0b |
 <!-- retry-end -->

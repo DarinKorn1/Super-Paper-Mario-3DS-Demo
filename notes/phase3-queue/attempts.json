@@ -5732,6 +5732,19 @@
   },
   "size": 16
  },
+ "treasuremap:func_8019c234": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "loop index/strength reduction and reg order not matched",
+   "pct": 94.22727,
+   "ref": "wip/func_8019c234 ff44a0b"
+  },
+  "size": 264
+ },
  "treasuremap:func_8019c33c": {
   "builds": 4,
   "cap": 4,
