@@ -264,4 +264,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_801817b8 | levelupwindow.c | 304 | 97.37%, wip/func_801817b8 f2fd2e1 |
 | func_80180e2c | levelupwindow.c | 320 | 98.62%, wip/func_80180e2c 4984105 |
 | func_80180f6c | levelupwindow.c | 732 | 96.11%, wip/func_80180f6c 3f26488 |
+| func_8018261c | charmwindow.c | 40 | 97.00%, wip/func_8018261c e667872 |
 <!-- retry-end -->
