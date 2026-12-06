@@ -722,3 +722,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1568 | sptexture.c | sptextureInit | tiny | 64 | yes | 100 | 1 | 4070ad8 | trivial |
 | 1569 | sptexture.c | sptextureIsLoaded | tiny | 12 | yes | 100 | 2 | 191a53e | bool field avoids neg/or/srwi |
 | 1570 | sptexture.c | sptextureSetUnusedBool | tiny | 16 | yes | 100 | 1 | e8350a1 | trivial |
+| 1571 | sptexture.c | sptextureGet | small | 72 | yes | 100 | 4 | 5681b05 | sbss 8-byte dummy needs pragma sdata_threshold 8 |
