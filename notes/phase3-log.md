@@ -739,3 +739,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1585 | charmwindow.c | func_8018261c | tiny | 40 | incomplete | 97.00 | 3 | wip/func_8018261c e667872 | register numbering only |
 | 1586 | charmwindow.c | func_80182ba0 | tiny | 60 | yes | 100 | 1 | cd44d57 | labels only; 60.0f guessed |
 | 1587 | charmwindow.c | func_80182644 | medium | 192 | yes | 100 | 3 | 09b9cea | pool label only differs |
+| 1588 | charmwindow.c | func_80181c00 | medium | 296 | functionally complete | 99.73 | 3 | wip/func_80181c00 b8f60b0 | only operand order of fmadds/fnmsubs and pool labels differ |

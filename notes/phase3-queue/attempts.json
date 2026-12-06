@@ -12,6 +12,19 @@
   },
   "size": 16
  },
+ "charmwindow:func_80181c00": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only operand order of fmadds/fnmsubs and pool labels differ",
+   "pct": 99.72973,
+   "ref": "wip/func_80181c00 b8f60b0"
+  },
+  "size": 296
+ },
  "charmwindow:func_8018261c": {
   "builds": 3,
   "cap": 3,
