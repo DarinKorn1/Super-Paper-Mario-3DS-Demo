@@ -47,6 +47,8 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
   `wip/`: `func_80181c00` 99.73 (good-enough stop), `func_801822c8` 98.76, `func_8018261c` 97.00, `func_80181d28`
   95.22, `func_80181934` 92.12. Not linkable. (A check right after a give-up can read the wip build's stale
   report.json; rebuild master before trusting `check_matches`.)
+- `nameent.c` (#55) **finished 2026-12-06** (3 batches): 3 of 5 exactly 100%. `func_8018385c` 97.48 on `wip/`;
+  `func_80182cc8` (2,964 B) huge, deferred. Not linkable.
 - Phase 3 **resumed 2026-12-06** (user's request) at #51 `sptexture.c`, with the Dolphin test still open: the user is
   to boot `original`, `sanity` and build 4 (new smaller relF.bin), see `dolphin-test-plan.md` section 8. Two "exact"
   master functions hold a wrong float constant (objdiff misses pool values): `pausewinUpdate` 0.0f vs 1.0f,
