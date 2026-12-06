@@ -749,3 +749,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1595 | nameent.c | func_80182bdc | tiny | 12 | yes | 100 | 2 | 5eddfb8 | trivial |
 | 1596 | nameent.c | func_80182cbc | tiny | 12 | yes | 100 | 1 | 5885a93 | static wp |
 | 1597 | nameent.c | func_80182be8 | medium | 212 | yes | 100 | 3 | d3ac255 | first build matched apart from symbol names |
+| 1598 | nameent.c | func_8018385c | large | 1876 | incomplete | 97.48 | 8 | wip/func_8018385c 4e69e33 | register allocation/IV differences in loops; (k+4)*14+10 helped |

@@ -269,4 +269,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_80181934 | charmwindow.c | 716 | 92.12%, wip/func_80181934 f37b522 |
 | func_801822c8 | charmwindow.c | 852 | 98.76%, wip/func_801822c8 8feb6c9 |
 | func_80181d28 | charmwindow.c | 1440 | 95.22%, wip/func_80181d28 f33fbd7 |
+| func_8018385c | nameent.c | 1876 | 97.48%, wip/func_8018385c 4e69e33 |
 <!-- retry-end -->
