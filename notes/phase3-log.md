@@ -748,3 +748,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1594 | nameent.c | func_80182cc8 | huge | 2964 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
 | 1595 | nameent.c | func_80182bdc | tiny | 12 | yes | 100 | 2 | 5eddfb8 | trivial |
 | 1596 | nameent.c | func_80182cbc | tiny | 12 | yes | 100 | 1 | 5885a93 | static wp |
+| 1597 | nameent.c | func_80182be8 | medium | 212 | yes | 100 | 3 | d3ac255 | first build matched apart from symbol names |

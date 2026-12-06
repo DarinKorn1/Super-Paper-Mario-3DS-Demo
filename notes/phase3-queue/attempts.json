@@ -1715,6 +1715,19 @@
   },
   "size": 12
  },
+ "nameent:func_80182be8": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "first build matched apart from symbol names",
+   "pct": 100.0,
+   "ref": "d3ac255"
+  },
+  "size": 212
+ },
  "nameent:func_80182cbc": {
   "builds": 1,
   "cap": 1,
