@@ -25,6 +25,19 @@
   },
   "size": 40
  },
+ "charmwindow:func_80182644": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "pool label only differs",
+   "pct": 100.0,
+   "ref": "09b9cea"
+  },
+  "size": 192
+ },
  "charmwindow:func_80182ba0": {
   "builds": 1,
   "cap": 1,
