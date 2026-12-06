@@ -31,6 +31,12 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
   `func_801901b0`, `func_80191ac0`, `pluswinCloseChapters`. The four `func_8018c7dc/c85c/c8dc/c95c` all 86.25% (same
   difference). Broken (do not build) wip: `func_80191128`, `pausewinMsgBoxDisp`. Batch 38 subagent stalled; its edits
   are on `wip/leftover-20261203-func_80192a98` (the retry is on `wip/func_80192a98`, 88.98%).
+- `sptexture.c` (#51) **finished 2026-12-06** (3 batches): 5 of 5 exactly 100%. Linking it failed both checksums
+  (flip reverted, e48df6b): its split has only extab/extabindex/.text, its data stays in dtk auto units, so C's own
+  `wp` (C: uninitialised .sbss; original `lbl_805ae110` is initialised .sdata) and `dummyTexImage` (original
+  `lbl_805ae960`) are added twice. Needs a data split (`.sdata`/`.sbss` ranges for sptexture.c in splits.txt) before it
+  can link; not done (rule: no work just to make a file linkable). `hybrid_check.py --root spm-decomp` found this.
+  Also fixed `sptexture.h` (missing `#include <wii/gx.h>`).
 - Phase 3 **resumed 2026-12-06** (user's request) at #51 `sptexture.c`, with the Dolphin test still open: the user is
   to boot `original`, `sanity` and build 4 (new smaller relF.bin), see `dolphin-test-plan.md` section 8. Two "exact"
   master functions hold a wrong float constant (objdiff misses pool values): `pausewinUpdate` 0.0f vs 1.0f,
