@@ -49,6 +49,9 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
   report.json; rebuild master before trusting `check_matches`.)
 - `nameent.c` (#55) **finished 2026-12-06** (3 batches): 3 of 5 exactly 100%. `func_8018385c` 97.48 on `wip/`;
   `func_80182cc8` (2,964 B) huge, deferred. Not linkable.
+- `evt_msg.c` (#56) **finished 2026-12-06** (11 batches): 13 of 18 exactly 100%. On `wip/`: `_evt_msg_print` 97.41
+  (2,004 B), `evt_msg_print_insert` 95.68, `evt_msg_print_add_insert` 85.62 (retry these two together). Huge,
+  deferred: `evtMsgFmtStr`, `evtMsgFmtInt`. Not linkable.
 - Phase 3 **resumed 2026-12-06** (user's request) at #51 `sptexture.c`, with the Dolphin test still open: the user is
   to boot `original`, `sanity` and build 4 (new smaller relF.bin), see `dolphin-test-plan.md` section 8. Two "exact"
   master functions hold a wrong float constant (objdiff misses pool values): `pausewinUpdate` 0.0f vs 1.0f,

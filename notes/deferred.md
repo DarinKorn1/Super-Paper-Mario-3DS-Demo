@@ -69,6 +69,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_80182cc8 | nameent.c | 2964 | huge (over 2,044 B): stub left |
 | evtMsgFmtStr | evt_msg.c | 3920 | huge (over 2,044 B): stub left |
 | evtMsgFmtInt | evt_msg.c | 2648 | huge (over 2,044 B): stub left |
+| FontDrawMessage | fontmgr.c | 2100 | huge (over 2,044 B): stub left |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)
