@@ -2235,6 +2235,19 @@
   },
   "size": 192
  },
+ "mobjdrv:func_8002cfcc": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "local order, per-branch hit locals, dt reuse",
+   "pct": 84.14286,
+   "ref": "wip/func_8002cfcc 0b75e04"
+  },
+  "size": 756
+ },
  "mobjdrv:func_8002d2c0": {
   "builds": 8,
   "cap": 8,
