@@ -854,3 +854,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1700 | mobjdrv.c | func_80029c34 | medium | 540 | yes | 100 | 4 | d2b1036 | color init directly from getter; z/x locals for fcmp; mtx declared first |
 | 1701 | mobjdrv.c | func_8002eb60 | medium | 544 | incomplete | 98.59 | 6 | wip/func_8002eb60 ffe6c52 | register numbering in sort loop, string pool |
 | 1702 | mobjdrv.c | func_8002e278 | medium | 592 | incomplete | 80.94 | 6 | wip/func_8002e278 8af3eb2 | Vec3 temps/saved regs and loop counters not matched |
+| 1703 | mobjdrv.c | func_8002d2c0 | large | 672 | incomplete | 96.85 | 8 | wip/func_8002d2c0 889f1a6 | gave up at 8/8: scheduling/fp reg numbering off |

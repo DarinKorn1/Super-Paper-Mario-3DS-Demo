@@ -2235,6 +2235,19 @@
   },
   "size": 192
  },
+ "mobjdrv:func_8002d2c0": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 8/8: scheduling/fp reg numbering off",
+   "pct": 96.84524,
+   "ref": "wip/func_8002d2c0 889f1a6"
+  },
+  "size": 672
+ },
  "mobjdrv:func_8002d720": {
   "builds": 3,
   "cap": 3,
