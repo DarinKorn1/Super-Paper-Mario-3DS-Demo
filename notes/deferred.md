@@ -280,4 +280,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | kanjiGetWidth | fontmgr.c | 120 | 75.83%, wip/kanjiGetWidth d2fb001 |
 | FontDrawColor_ | fontmgr.c | 136 | 79.29%, wip/FontDrawColor_ a070ed6 |
 | FontDrawColor | fontmgr.c | 156 | 38.15%, wip/FontDrawColor e119d0f |
+| FontDrawStart_alpha | fontmgr.c | 216 | 57.83%, wip/FontDrawStart_alpha 3008e64 |
 <!-- retry-end -->

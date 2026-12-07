@@ -818,6 +818,19 @@
   },
   "size": 24
  },
+ "fontmgr:FontDrawStart_alpha": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "color/scale locals and register pressure never matched; orig keeps red in r31",
+   "pct": 57.833332,
+   "ref": "wip/FontDrawStart_alpha 3008e64"
+  },
+  "size": 216
+ },
  "fontmgr:FontDrawString": {
   "builds": 4,
   "cap": 4,
