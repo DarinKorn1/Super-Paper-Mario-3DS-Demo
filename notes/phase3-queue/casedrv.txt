@@ -1,0 +1,7 @@
+1 tiny func_8005adec:28 func_8005ae08:28 caseIdToPtr:32 func_8005ae24:64 func_8005ae64:64
+2 small caseInit:80
+3 medium caseCheckHitObj2:212
+4 medium caseCheckHitObj:276
+5 medium caseDelete:352
+6 large caseEntry:800
+7 large func_80059268:884

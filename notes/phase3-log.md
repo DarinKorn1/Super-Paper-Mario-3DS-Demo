@@ -802,3 +802,9 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1648 | fontmgr.c | JUTFontSetup | large | 1048 | yes | 100 | 3 | e7a0648 | inline width lookup via static inline with single-case switch; u32 language cast |
 | 1649 | fontmgr.c | _JUTFont_DrawPos | large | 1192 | incomplete | 51.50 | 6 | wip/_JUTFont_DrawPos 86501a7 | gave up at 6/8: reg alloc differs (16 vs 17 saved GPRs), logic reconstructed |
 | 1650 | fontmgr.c | FontDrawMessageMtx | large | 1928 | incomplete | 79.92 | 7 | wip/FontDrawMessageMtx c2523bc | gave up at 7/8: large; structure and frame match, register allocation differs (inlined color/start helpers, hoisted consts) |
+| 1651 | casedrv.c | caseMain | huge | 5640 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1652 | casedrv.c | caseIdToPtr | tiny | 32 | yes | 100 | 1 | 08490b6 | simple |
+| 1653 | casedrv.c | func_8005adec | tiny | 28 | yes | 100 | 1 | a80760a | simple |
+| 1654 | casedrv.c | func_8005ae08 | tiny | 28 | yes | 100 | 1 | b43bc4c | simple |
+| 1655 | casedrv.c | func_8005ae24 | tiny | 64 | yes | 100 | 1 | 5b6fe9e | simple |
+| 1656 | casedrv.c | func_8005ae64 | tiny | 64 | yes | 100 | 1 | 7cb9962 | simple |
