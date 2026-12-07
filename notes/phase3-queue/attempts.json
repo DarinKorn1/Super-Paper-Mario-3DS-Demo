@@ -935,6 +935,19 @@
   },
   "size": 8
  },
+ "fontmgr:FontGetMessageWidthLine": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "needed inline glyph-width helper with switch (hoists magic), decl order for regs; clrlwi compare differences remain",
+   "pct": 93.287735,
+   "ref": "wip/FontGetMessageWidthLine 1adebeb"
+  },
+  "size": 848
+ },
  "fontmgr:HSV2RGB": {
   "builds": 6,
   "cap": 6,
