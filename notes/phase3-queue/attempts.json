@@ -1234,6 +1234,19 @@
   },
   "size": 200
  },
+ "evt_door:func_800e1d34": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "wp/count regs swapped only",
+   "pct": 99.53846,
+   "ref": "wip/func_800e1d34 801a83e"
+  },
+  "size": 260
+ },
  "evt_door:func_800e1e38": {
   "builds": 6,
   "cap": 6,

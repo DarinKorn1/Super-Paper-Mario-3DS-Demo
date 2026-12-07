@@ -954,3 +954,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1800 | evt_door.c | func_800e1f34 | medium | 216 | yes | 100 | 2 | e864f36 | mirror of func_800e1c6c; needed header decl |
 | 1801 | evt_door.c | func_800e56b4 | medium | 216 | yes | 100 | 2 | 00178f9 | straightforward; needed header decl change |
 | 1802 | evt_door.c | func_800e1e38 | medium | 252 | incomplete | 82.52 | 6 | wip/func_800e1e38 23ffbe7 | gave up at 6/6: unroll tail differs (ours rem loop), not solved |
+| 1803 | evt_door.c | func_800e1d34 | medium | 260 | functionally complete | 99.54 | 3 | wip/func_800e1d34 801a83e | wp/count regs swapped only |
