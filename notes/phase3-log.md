@@ -864,3 +864,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1710 | mobjdrv.c | func_8002d9bc | large | 1240 | incomplete | 92.97 | 8 | wip/func_8002d9bc bec709d | TEV setup; stack layout of GXColor temps, savegpr count, cmplw order unresolved |
 | 1711 | setup_data.c | setupReadItemInfo | medium | 144 | yes | 100 | 4 | 1aa3f5c | switch breaks for 0-4, __assert2 with SJIS message |
 | 1712 | setup_data.c | setupSpawnItems | medium | 176 | functionally complete | 99.55 | 6 | wip/setupSpawnItems f7413a6 | inline template lookup; only li order of two template regs differs |
+| 1713 | map_data.c | mapDataPtr | medium | 200 | functionally complete | 99.00 | 3 | wip/mapDataPtr 2b57a5e | assert2 SJIS msg; ptr/counter register swap only |

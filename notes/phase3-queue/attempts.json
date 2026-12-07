@@ -2118,6 +2118,19 @@
   },
   "size": 60
  },
+ "map_data:mapDataPtr": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "assert2 SJIS msg; ptr/counter register swap only",
+   "pct": 99.0,
+   "ref": "wip/mapDataPtr 2b57a5e"
+  },
+  "size": 200
+ },
  "mobjdrv:func_800297c0": {
   "builds": 4,
   "cap": 4,
