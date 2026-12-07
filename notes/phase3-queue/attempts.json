@@ -2118,6 +2118,19 @@
   },
   "size": 60
  },
+ "mobjdrv:func_80029e50": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "color init copied via temp (lwz/stw) instead of bytewise from pool; otherwise matched",
+   "pct": 90.15447,
+   "ref": "wip/func_80029e50 de523d7"
+  },
+  "size": 492
+ },
  "mobjdrv:func_8002a03c": {
   "builds": 4,
   "cap": 4,

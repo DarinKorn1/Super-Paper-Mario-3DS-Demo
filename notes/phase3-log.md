@@ -850,3 +850,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1696 | mobjdrv.c | mobjSetPosition | medium | 256 | incomplete | 97.86 | 3 | wip/mobjSetPosition b115921 | gave up at 3/6: only string/float pool symbol diffs remain |
 | 1697 | mobjdrv.c | mobjCalcMtx2 | medium | 280 | yes | 100 | 2 | 29b9bc1 | stack order: declare Mtx locals in reverse |
 | 1698 | mobjdrv.c | func_8002de94 | medium | 304 | yes | 100 | 1 | 2f9b3a4 | matched first build; raw offset casts |
+| 1699 | mobjdrv.c | func_80029e50 | medium | 492 | incomplete | 90.15 | 6 | wip/func_80029e50 de523d7 | color init copied via temp (lwz/stw) instead of bytewise from pool; otherwise matched |
