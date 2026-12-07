@@ -797,3 +797,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1643 | fontmgr.c | JUTFont_DrawStart | large | 680 | yes | 100 | 5 | ceaa233 | GXColor by value param (passed by address); only pool labels differ |
 | 1644 | fontmgr.c | FontDrawStringCenterMtx | large | 828 | incomplete | 81.91 | 8 | wip/FontDrawStringCenterMtx 2aaa708 | register pressure: 12 saved regs vs 9, edge color copy and width walk |
 | 1645 | fontmgr.c | FontGetMessageWidthLine | large | 848 | incomplete | 93.29 | 8 | wip/FontGetMessageWidthLine 1adebeb | needed inline glyph-width helper with switch (hoists magic), decl order for regs; clrlwi compare differences remain |
+| 1646 | fontmgr.c | FontDrawStringVecPitch | large | 968 | incomplete | 84.12 | 8 | wip/FontDrawStringVecPitch d6fd154 | large; register allocation (saved regs start r16 vs r18) and color copies differ |
