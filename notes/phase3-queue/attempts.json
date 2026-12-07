@@ -1351,6 +1351,19 @@
   },
   "size": 268
  },
+ "evt_door:func_800e3050": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "Vec3 decl order; header sig",
+   "pct": 100.0,
+   "ref": "ac16f64"
+  },
+  "size": 592
+ },
  "evt_door:func_800e32a0": {
   "builds": 6,
   "cap": 6,
