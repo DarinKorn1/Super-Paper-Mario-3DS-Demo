@@ -79,6 +79,9 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 - `evt_cam.c` (#65) **finished 2026-12-06** (stub created, 14 batches): 18 of 21 exactly 100% (incl.
   `evt_cam_look_at_door` 548 B, `func_800e02bc` 372 B). On `wip/`: `evt_cam3d_evt_zoom_in` 99.84 (good-enough stop),
   `func_800e0a84` 97.42, `func_800e07bc` 82.55. Not linkable (three short).
+- `evt_hit.c` (#66) **finished 2026-12-06** (stub created, 14 batches): 14 of 16 exactly 100% (incl. `func_800ebd74`
+  1,364 B, `func_800eb8bc` 1,208 B, `func_800eaed0` 652 B). On `wip/`: `func_800eadec` 98.74 (good-enough stop),
+  `func_800eb15c` 91.75 (764 B). Not linkable (two short).
 - Phase 3 **resumed 2026-12-06** (user's request) at #51 `sptexture.c`, with the Dolphin test still open: the user is
   to boot `original`, `sanity` and build 4 (new smaller relF.bin), see `dolphin-test-plan.md` section 8. Two "exact"
   master functions hold a wrong float constant (objdiff misses pool values): `pausewinUpdate` 0.0f vs 1.0f,
@@ -119,7 +122,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Next files, in plan order
 `npcdrv.c` (#26, reuse `origin/wip/npcDelete`), `itemdrv.c` (#43, reuse `origin/wip/itemEntry`), `hud.c` (#46,
-reuse `origin/wip/hudMain`), `winmgr.c`, `charpixlitemwin.c`, `msgdrv.c`, `pausewin.c`, #51-#65 all done; next is #66 `evt_hit.c` (NonStarted; `phase3_queue.py make --stub` creates the stub and flips configure.py).
+reuse `origin/wip/hudMain`), `winmgr.c`, `charpixlitemwin.c`, `msgdrv.c`, `pausewin.c`, #51-#66 all done; next is #67 `evt_door.c` (NonStarted; `phase3_queue.py make --stub` creates the stub and flips configure.py).
 Skip rows marked ANTIGRAVITY. **Reserved for Antigravity** (do not work): `evt_sub, evt_paper, evt_ext, evt_ac,
 evt_offscreen, evt_seq, evt_bg, evt_fade, evt_case, evt_img, evt_env, evt_eff, evt_frame, evt_item, item_event_data,
 evt_shop` (plan #27-42, 260 functions).
