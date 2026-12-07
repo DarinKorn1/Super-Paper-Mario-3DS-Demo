@@ -910,3 +910,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1756 | evt_hit.c | func_800eb7f4 | medium | 200 | yes | 100 | 2 | 63f5a2c | copy of attr_onoff with allowSubName true; header needed EVT_DECLARE_USER_FUNC |
 | 1757 | evt_hit.c | evt_hitobj_onoff | medium | 204 | yes | 100 | 2 | 4bf2a88 | flipped if order (off != 0 first) |
 | 1758 | evt_hit.c | func_800ead20 | medium | 204 | yes | 100 | 2 | aefa4fe | like evt_hitobj_onoff with true flag arg |
+| 1759 | evt_hit.c | func_800eb654 | medium | 216 | yes | 100 | 3 | 636e9ae | mask u32 with u16 cast at call |
