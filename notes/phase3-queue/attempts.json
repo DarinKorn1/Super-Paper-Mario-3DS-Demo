@@ -1065,6 +1065,19 @@
   },
   "size": 12
  },
+ "evt_door:evt_door_get_map_door_desc": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "loop bound must be re-read from wp in for header so assert reloads",
+   "pct": 99.95918,
+   "ref": "wip/evt_door_get_map_door_desc d117ac2"
+  },
+  "size": 196
+ },
  "evt_door:evt_door_get_map_door_desc_num": {
   "builds": 1,
   "cap": 1,
