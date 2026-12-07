@@ -835,3 +835,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1681 | mobjdrv.c | func_8002a1d4 | medium | 132 | yes | 100 | 2 | a509d00 | same as func_8002a150; header signature fixed |
 | 1682 | mobjdrv.c | mobjRunEvent | medium | 132 | yes | 100 | 1 | 8d518f3 | simple |
 | 1683 | mobjdrv.c | func_8002a0bc | medium | 148 | incomplete | 95.54 | 6 | wip/func_8002a0bc 7d8cc46 | register numbering and branch shape only |
+| 1684 | mobjdrv.c | mobjNameToPtrNoAssert | medium | 152 | yes | 100 | 1 | 69ec2c1 | matched first build |
