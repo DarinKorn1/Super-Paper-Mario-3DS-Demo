@@ -896,6 +896,19 @@
   },
   "size": 68
  },
+ "fontmgr:FontDrawStringCenterMtx": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register pressure: 12 saved regs vs 9, edge color copy and width walk",
+   "pct": 81.90821,
+   "ref": "wip/FontDrawStringCenterMtx 2aaa708"
+  },
+  "size": 828
+ },
  "fontmgr:FontGetDrawColor": {
   "builds": 1,
   "cap": 1,
