@@ -1208,6 +1208,19 @@
   },
   "size": 8
  },
+ "evt_door:func_800e32a0": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "branch layout of early return not matched",
+   "pct": 97.17949,
+   "ref": "wip/func_800e32a0 43b6118"
+  },
+  "size": 156
+ },
  "evt_door:func_800e34f0": {
   "builds": 2,
   "cap": 2,

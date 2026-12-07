@@ -321,4 +321,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_800e0a84 | evt_cam.c | 212 | 97.42%, wip/func_800e0a84 61bc79d |
 | func_800eb15c | evt_hit.c | 764 | 91.75%, wip/func_800eb15c f51729a |
 | evt_door_flag_onoff | evt_door.c | 128 | 97.03%, wip/evt_door_flag_onoff 646fb8e |
+| func_800e32a0 | evt_door.c | 156 | 97.18%, wip/func_800e32a0 43b6118 |
 <!-- retry-end -->
