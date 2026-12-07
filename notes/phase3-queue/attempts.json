@@ -857,6 +857,19 @@
   },
   "size": 8
  },
+ "fontmgr:fontmgrInit": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only label diffs; load lang before DVD root call",
+   "pct": 100.0,
+   "ref": "2497e7d"
+  },
+  "size": 184
+ },
  "fontmgr:func_801a2ebc": {
   "builds": 1,
   "cap": 1,

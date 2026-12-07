@@ -786,3 +786,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1632 | fontmgr.c | FontDrawColorIDX | medium | 152 | functionally complete | 99.21 | 3 | wip/FontDrawColorIDX 67814b3 | register numbering only; table symbol extern |
 | 1633 | fontmgr.c | FontDrawColor | medium | 156 | incomplete | 38.15 | 6 | wip/FontDrawColor e119d0f | needs extra saved reg r31; could not reproduce load order |
 | 1634 | fontmgr.c | FontDrawRainbowColor | medium | 160 | yes | 100 | 1 | b6d29dd | raw int GX args matched first try |
+| 1635 | fontmgr.c | fontmgrInit | medium | 184 | yes | 100 | 6 | 2497e7d | only label diffs; load lang before DVD root call |
