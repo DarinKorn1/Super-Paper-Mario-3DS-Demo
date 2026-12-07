@@ -2118,6 +2118,19 @@
   },
   "size": 60
  },
+ "map_data:mapDataEvtPtr": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "inlined mapDataPtr helper; only r30/r31 swap",
+   "pct": 99.166664,
+   "ref": "wip/mapDataEvtPtr 78d3cb8"
+  },
+  "size": 216
+ },
  "map_data:mapDataPtr": {
   "builds": 3,
   "cap": 3,
