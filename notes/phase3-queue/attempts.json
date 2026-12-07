@@ -1156,6 +1156,19 @@
   },
   "size": 1208
  },
+ "evt_hit:func_800ebd74": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "recursive func_800eb8bc inlined; only r27/r28 numbering differs",
+   "pct": 100.0,
+   "ref": "a0296dc"
+  },
+  "size": 1364
+ },
  "evt_msg:_evt_msg_print": {
   "builds": 7,
   "cap": 7,
