@@ -1325,6 +1325,19 @@
   },
   "size": 56
  },
+ "evt_door:func_800e45c8": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register numbering only (wp/n/off regs)",
+   "pct": 93.734695,
+   "ref": "wip/func_800e45c8 84524c3"
+  },
+  "size": 196
+ },
  "evt_door:func_800e468c": {
   "builds": 1,
   "cap": 1,
