@@ -740,6 +740,19 @@
   },
   "size": 128
  },
+ "evt_cam:evt_cam_look_at_door": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "frsp needed (f32)(f64) cast; branch order via if/else returns",
+   "pct": 100.0,
+   "ref": "8ca9ccb"
+  },
+  "size": 548
+ },
  "evt_cam:evt_cam_shake": {
   "builds": 1,
   "cap": 1,

@@ -898,3 +898,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1744 | evt_cam.c | func_800e0a84 | medium | 212 | incomplete | 97.42 | 3 | wip/func_800e0a84 61bc79d | gave up at 3/6: only string pool base differs (other stubs share pool) |
 | 1745 | evt_cam.c | evt_cam_shake | medium | 280 | yes | 100 | 1 | b191034 | matched first try |
 | 1746 | evt_cam.c | func_800e02bc | medium | 372 | yes | 100 | 1 | f198c67 | matched first build; Vec3 locals b,a,in |
+| 1747 | evt_cam.c | evt_cam_look_at_door | medium | 548 | yes | 100 | 6 | 8ca9ccb | frsp needed (f32)(f64) cast; branch order via if/else returns |
