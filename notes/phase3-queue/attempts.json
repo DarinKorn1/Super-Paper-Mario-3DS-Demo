@@ -818,6 +818,19 @@
   },
   "size": 24
  },
+ "fontmgr:FontDrawStart": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register/schedule diffs, stack frame 0x20 vs 0x30",
+   "pct": 72.55357,
+   "ref": "wip/FontDrawStart 4c29cd1"
+  },
+  "size": 224
+ },
  "fontmgr:FontDrawStart_alpha": {
   "builds": 6,
   "cap": 6,

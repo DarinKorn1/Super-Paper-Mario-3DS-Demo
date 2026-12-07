@@ -788,3 +788,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1634 | fontmgr.c | FontDrawRainbowColor | medium | 160 | yes | 100 | 1 | b6d29dd | raw int GX args matched first try |
 | 1635 | fontmgr.c | fontmgrInit | medium | 184 | yes | 100 | 6 | 2497e7d | only label diffs; load lang before DVD root call |
 | 1636 | fontmgr.c | FontDrawStart_alpha | medium | 216 | incomplete | 57.83 | 6 | wip/FontDrawStart_alpha 3008e64 | color/scale locals and register pressure never matched; orig keeps red in r31 |
+| 1637 | fontmgr.c | FontDrawStart | medium | 224 | incomplete | 72.55 | 6 | wip/FontDrawStart 4c29cd1 | register/schedule diffs, stack frame 0x20 vs 0x30 |
