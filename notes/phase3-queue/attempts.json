@@ -987,6 +987,19 @@
   },
   "size": 496
  },
+ "fontmgr:JUTFontSetup": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "inline width lookup via static inline with single-case switch; u32 language cast",
+   "pct": 100.0,
+   "ref": "e7a0648"
+  },
+  "size": 1048
+ },
  "fontmgr:JUTFont_CodeToGlyph": {
   "builds": 6,
   "cap": 6,
