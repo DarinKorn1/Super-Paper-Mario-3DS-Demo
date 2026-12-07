@@ -2508,6 +2508,19 @@
   },
   "size": 16
  },
+ "mobjdrv:mobjCalcMtx": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 5/8: 99.97%, only pool/reloc diffs visible; fabsf(max.y) without min.y was key",
+   "pct": 99.968254,
+   "ref": "wip/mobjCalcMtx 27f5d3e"
+  },
+  "size": 1008
+ },
  "mobjdrv:mobjCalcMtx2": {
   "builds": 2,
   "cap": 2,

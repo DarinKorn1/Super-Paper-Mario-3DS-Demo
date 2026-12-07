@@ -858,3 +858,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1704 | mobjdrv.c | func_8002dfc4 | large | 692 | incomplete | 94.90 | 8 | wip/func_8002dfc4 b02af28 | structure matches, saved reg count 11 vs 9 (frame 0x40 vs 0x30) |
 | 1705 | mobjdrv.c | mobjEntry | large | 724 | incomplete | 84.39 | 8 | wip/mobjEntry 835135e | only Vec3 init scheduling and pool offsets differ; static const scale vec, split loop vars |
 | 1706 | mobjdrv.c | func_8002cfcc | large | 756 | incomplete | 84.14 | 8 | wip/func_8002cfcc 0b75e04 | local order, per-branch hit locals, dt reuse |
+| 1707 | mobjdrv.c | mobjCalcMtx | large | 1008 | incomplete | 99.97 | 5 | wip/mobjCalcMtx 27f5d3e | gave up at 5/8: 99.97%, only pool/reloc diffs visible; fabsf(max.y) without min.y was key |
