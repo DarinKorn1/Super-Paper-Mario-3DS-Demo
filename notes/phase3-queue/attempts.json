@@ -1026,6 +1026,19 @@
   },
   "size": 212
  },
+ "evt_door:evt_door_enable_disable_door_desc": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering only; sibling-style raw offsets",
+   "pct": 97.85256,
+   "ref": "wip/evt_door_enable_disable_door_desc 70fe94e"
+  },
+  "size": 624
+ },
  "evt_door:evt_door_enable_disable_map_door_desc": {
   "builds": 6,
   "cap": 6,
