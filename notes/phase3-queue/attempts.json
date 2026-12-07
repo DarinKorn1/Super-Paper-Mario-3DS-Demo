@@ -2170,6 +2170,19 @@
   },
   "size": 132
  },
+ "mobjdrv:func_8002a258": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "GXColor struct copy codegen differs (bytewise vs word copy)",
+   "pct": 76.061226,
+   "ref": "wip/func_8002a258 45696a5"
+  },
+  "size": 196
+ },
  "mobjdrv:func_8002cf0c": {
   "builds": 3,
   "cap": 3,
