@@ -892,3 +892,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1738 | evt_cam.c | func_800e0bbc | medium | 132 | yes | 100 | 1 | 2d77233 | matched first build |
 | 1739 | evt_cam.c | evt_cam_flag_onoff | medium | 136 | yes | 100 | 2 | f004773 | args[2] raw flag, cast u32 |
 | 1740 | evt_cam.c | func_800e0720 | medium | 156 | yes | 100 | 1 | 0731171 | matched first try |
+| 1741 | evt_cam.c | func_800e01f8 | medium | 196 | yes | 100 | 1 | 23bd6a1 | straight struct copies, matched first build |

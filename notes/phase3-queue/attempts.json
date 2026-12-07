@@ -740,6 +740,19 @@
   },
   "size": 128
  },
+ "evt_cam:func_800e01f8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straight struct copies, matched first build",
+   "pct": 100.0,
+   "ref": "23bd6a1"
+  },
+  "size": 196
+ },
  "evt_cam:func_800e0720": {
   "builds": 1,
   "cap": 1,
