@@ -688,6 +688,19 @@
   },
   "size": 600
  },
+ "evt_cam:evt_cam3d_evt_zoom_in": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering a5/a6 swap only",
+   "pct": 99.83517,
+   "ref": "wip/evt_cam3d_evt_zoom_in 732ee39"
+  },
+  "size": 728
+ },
  "evt_cam:evt_cam_check_dimension": {
   "builds": 1,
   "cap": 1,
