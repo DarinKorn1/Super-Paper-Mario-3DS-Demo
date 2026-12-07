@@ -934,3 +934,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1780 | evt_door.c | func_800e1058 | tiny | 24 | yes | 100 | 1 | 74668e3 | trivial |
 | 1781 | evt_door.c | func_800e3ad4 | tiny | 52 | yes | 100 | 1 | 3b80642 | trivial |
 | 1782 | evt_door.c | func_800e40e0 | tiny | 56 | yes | 100 | 1 | 61291d1 | trivial |
+| 1783 | evt_door.c | evt_door_flag_onoff | small | 128 | incomplete | 97.03 | 3 | wip/evt_door_flag_onoff 646fb8e | register numbering only |
+| 1784 | evt_door.c | func_800e186c | small | 100 | yes | 100 | 1 | 42fe3fc | label only |
+| 1785 | evt_door.c | func_800e18d0 | small | 100 | yes | 100 | 1 | ba37b80 | label only |
+| 1786 | evt_door.c | func_800e3b08 | small | 88 | yes | 100 | 1 | be6757d | label only |
+| 1787 | evt_door.c | func_800e468c | small | 88 | yes | 100 | 1 | 1457b5b | label only |
