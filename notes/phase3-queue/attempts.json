@@ -25,6 +25,19 @@
   },
   "size": 212
  },
+ "casedrv:caseDelete": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering only; inlined loops",
+   "pct": 98.920456,
+   "ref": "wip/caseDelete e098b78"
+  },
+  "size": 352
+ },
  "casedrv:caseIdToPtr": {
   "builds": 1,
   "cap": 1,
