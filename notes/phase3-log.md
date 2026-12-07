@@ -869,3 +869,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1715 | parse.c | parseInit | tiny | 32 | yes | 100 | 2 | 76e1e41 | tiny, only static symbol name differs |
 | 1716 | parse.c | parsePop | tiny | 24 | yes | 100 | 1 | cc2c159 | tiny |
 | 1717 | parse.c | parsePopNext | tiny | 52 | yes | 100 | 2 | e9585f1 | needed separate d and d+1 locals |
+| 1718 | parse.c | parseTagGet1 | small | 104 | yes | 100 | 1 | 80ea3f9 | simple; only work symbol name differs |
