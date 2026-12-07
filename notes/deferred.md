@@ -325,4 +325,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_800e3f74 | evt_door.c | 160 | 79.75%, wip/func_800e3f74 5dffc1a |
 | func_800e45c8 | evt_door.c | 196 | 93.73%, wip/func_800e45c8 84524c3 |
 | func_800e4014 | evt_door.c | 204 | 34.67%, wip/func_800e4014 4767534 |
+| evt_door_add_map_door_desc_to_unk_mask | evt_door.c | 212 | 97.92%, wip/evt_door_add_map_door_desc_to_unk_mask d507c0b |
 <!-- retry-end -->

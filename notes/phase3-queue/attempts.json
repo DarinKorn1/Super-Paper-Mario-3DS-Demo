@@ -1013,6 +1013,19 @@
   },
   "size": 16
  },
+ "evt_door:evt_door_add_map_door_desc_to_unk_mask": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering only",
+   "pct": 97.92453,
+   "ref": "wip/evt_door_add_map_door_desc_to_unk_mask d507c0b"
+  },
+  "size": 212
+ },
  "evt_door:evt_door_flag_onoff": {
   "builds": 3,
   "cap": 3,
