@@ -987,6 +987,19 @@
   },
   "size": 156
  },
+ "evt_hit:func_800eabb8": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "twin of func_800eab1c, calls func_8006f884; header decl changed to EVT_DECLARE_USER_FUNC",
+   "pct": 100.0,
+   "ref": "43dec71"
+  },
+  "size": 156
+ },
  "evt_hit:func_800eb564": {
   "builds": 1,
   "cap": 1,

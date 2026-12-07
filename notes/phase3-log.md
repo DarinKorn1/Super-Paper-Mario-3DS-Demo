@@ -904,3 +904,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1750 | evt_hit.c | func_800eb564 | small | 120 | yes | 100 | 1 | 9805928 | straightforward |
 | 1751 | evt_hit.c | func_800eb5dc | small | 120 | yes | 100 | 1 | cccd7ab | straightforward |
 | 1752 | evt_hit.c | func_800eab1c | medium | 156 | yes | 100 | 2 | 82ffda0 | needed EVT_DECLARE_USER_FUNC in header |
+| 1753 | evt_hit.c | func_800eabb8 | medium | 156 | yes | 100 | 2 | 43dec71 | twin of func_800eab1c, calls func_8006f884; header decl changed to EVT_DECLARE_USER_FUNC |
