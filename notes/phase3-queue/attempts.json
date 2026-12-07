@@ -766,6 +766,19 @@
   },
   "size": 12
  },
+ "fontmgr:FontDrawNoise": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "matched first build; fixed GXSetTevKAlphaSel header signature",
+   "pct": 100.0,
+   "ref": "15c12fb"
+  },
+  "size": 268
+ },
  "fontmgr:FontDrawNoiseOff": {
   "builds": 1,
   "cap": 1,
