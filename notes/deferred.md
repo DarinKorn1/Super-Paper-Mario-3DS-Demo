@@ -296,4 +296,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | _JUTFont_DrawPos | fontmgr.c | 1192 | 51.50%, wip/_JUTFont_DrawPos 86501a7 |
 | FontDrawMessageMtx | fontmgr.c | 1928 | 79.92%, wip/FontDrawMessageMtx c2523bc |
 | func_8002a03c | mobjdrv.c | 128 | 63.28%, wip/func_8002a03c 93344c2 |
+| func_8002a0bc | mobjdrv.c | 148 | 95.54%, wip/func_8002a0bc 7d8cc46 |
 <!-- retry-end -->

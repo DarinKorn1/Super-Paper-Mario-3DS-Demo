@@ -2131,6 +2131,19 @@
   },
   "size": 128
  },
+ "mobjdrv:func_8002a0bc": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register numbering and branch shape only",
+   "pct": 95.54054,
+   "ref": "wip/func_8002a0bc 7d8cc46"
+  },
+  "size": 148
+ },
  "mobjdrv:func_8002a150": {
   "builds": 2,
   "cap": 2,
