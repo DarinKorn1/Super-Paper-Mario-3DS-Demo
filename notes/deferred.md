@@ -283,4 +283,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | FontDrawStart_alpha | fontmgr.c | 216 | 57.83%, wip/FontDrawStart_alpha 3008e64 |
 | FontDrawStart | fontmgr.c | 224 | 72.55%, wip/FontDrawStart 4c29cd1 |
 | JUTFont_CodeToGlyph | fontmgr.c | 368 | 96.01%, wip/JUTFont_CodeToGlyph 29f1d6b |
+| FontDrawCodeMtx | fontmgr.c | 448 | 79.55%, wip/FontDrawCodeMtx 72a1156 |
 <!-- retry-end -->
