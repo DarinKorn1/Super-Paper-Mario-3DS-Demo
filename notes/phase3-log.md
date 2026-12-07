@@ -963,3 +963,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1809 | evt_door.c | func_800e3050 | medium | 592 | yes | 100 | 3 | ac16f64 | Vec3 decl order; header sig |
 | 1810 | evt_door.c | evt_door_enable_disable_door_desc | medium | 624 | incomplete | 97.85 | 3 | wip/evt_door_enable_disable_door_desc 70fe94e | register numbering only; sibling-style raw offsets |
 | 1811 | evt_door.c | func_800e21e0 | medium | 624 | yes | 100 | 3 | 5e8765c | matrix decl order reversed; only pool labels differ |
+| 1812 | evt_door.c | evt_door_set_dokan_descs | medium | 636 | incomplete | 99.96 | 6 | wip/evt_door_set_dokan_descs 8c43b5b | gave up at 6/6: only frame size 0x70 vs 0x40 differs |
