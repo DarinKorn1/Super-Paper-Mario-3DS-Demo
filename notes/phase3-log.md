@@ -844,3 +844,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1690 | mobjdrv.c | func_8002cf0c | medium | 192 | yes | 100 | 3 | 51846e1 | fabsf, flag 0x80000000, include camdrv.h |
 | 1691 | mobjdrv.c | func_8002a258 | medium | 196 | incomplete | 76.06 | 6 | wip/func_8002a258 45696a5 | GXColor struct copy codegen differs (bytewise vs word copy) |
 | 1692 | mobjdrv.c | mobjDelete | medium | 200 | functionally complete | 99.60 | 6 | wip/mobjDelete bae1896 | reuse of entry pointer as joint stride pointer; only instruction order differs |
+| 1693 | mobjdrv.c | func_8002a31c | medium | 216 | incomplete | 84.83 | 6 | wip/func_8002a31c 8ef6db6 | color copy via word load not reproduced; unions/u32 casts tried |

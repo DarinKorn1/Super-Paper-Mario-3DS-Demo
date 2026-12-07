@@ -301,4 +301,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | mobjNameToPtr | mobjdrv.c | 180 | 96.96%, wip/mobjNameToPtr c766d11 |
 | func_8002ea54 | mobjdrv.c | 184 | 93.04%, wip/func_8002ea54 d25654e |
 | func_8002a258 | mobjdrv.c | 196 | 76.06%, wip/func_8002a258 45696a5 |
+| func_8002a31c | mobjdrv.c | 216 | 84.83%, wip/func_8002a31c 8ef6db6 |
 <!-- retry-end -->

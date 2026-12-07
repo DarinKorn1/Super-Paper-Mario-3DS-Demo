@@ -2183,6 +2183,19 @@
   },
   "size": 196
  },
+ "mobjdrv:func_8002a31c": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "color copy via word load not reproduced; unions/u32 casts tried",
+   "pct": 84.833336,
+   "ref": "wip/func_8002a31c 8ef6db6"
+  },
+  "size": 216
+ },
  "mobjdrv:func_8002cf0c": {
   "builds": 3,
   "cap": 3,
