@@ -1208,6 +1208,19 @@
   },
   "size": 100
  },
+ "evt_door:func_800e1c6c": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "hoist 0x44 load before branch",
+   "pct": 100.0,
+   "ref": "2e47867"
+  },
+  "size": 200
+ },
  "evt_door:func_800e21d0": {
   "builds": 1,
   "cap": 1,

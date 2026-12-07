@@ -948,3 +948,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1794 | evt_door.c | evt_door_get_desc | medium | 176 | functionally complete | 99.32 | 3 | wip/evt_door_get_desc 5ec40a4 | only wp/num register swap remains |
 | 1795 | evt_door.c | evt_door_get_map_door_desc | medium | 196 | functionally complete | 99.96 | 4 | wip/evt_door_get_map_door_desc d117ac2 | loop bound must be re-read from wp in for header so assert reloads |
 | 1796 | evt_door.c | func_800e45c8 | medium | 196 | incomplete | 93.73 | 6 | wip/func_800e45c8 84524c3 | register numbering only (wp/n/off regs) |
+| 1797 | evt_door.c | func_800e1c6c | medium | 200 | yes | 100 | 3 | 2e47867 | hoist 0x44 load before branch |
