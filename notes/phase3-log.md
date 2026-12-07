@@ -877,3 +877,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1723 | cam_shift.c | func_8005401c | small | 100 | yes | 100 | 2 | a25086f | simple struct stores |
 | 1724 | cam_shift.c | func_800547a0 | small | 100 | yes | 100 | 1 | 9b2b206 | same as first |
 | 1725 | cam_shift.c | func_80054080 | large | 1796 | incomplete | 84.23 | 6 | wip/func_80054080 c4d0217 | gave up at 6/8: u64 time diff idiom (compare + a-b-1 branch before __cvt_ull_flt) not reproduced |
+| 1726 | himo.c | func_801a5418 | large | 1052 | incomplete | 85.49 | 7 | wip/func_801a5418 a6c8c54 | gave up at 7/8: frame size/unused stack locals and reg order unresolved; spline table sizes guessed |

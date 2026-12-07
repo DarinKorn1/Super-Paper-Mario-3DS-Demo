@@ -314,4 +314,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_8002d9bc | mobjdrv.c | 1240 | 92.97%, wip/func_8002d9bc bec709d |
 | func_80054784 | cam_shift.c | 28 | 92.86%, wip/func_80054784 f108925 |
 | func_80054080 | cam_shift.c | 1796 | 84.23%, wip/func_80054080 c4d0217 |
+| func_801a5418 | himo.c | 1052 | 85.49%, wip/func_801a5418 a6c8c54 |
 <!-- retry-end -->
