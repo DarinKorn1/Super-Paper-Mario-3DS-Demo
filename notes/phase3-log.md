@@ -916,3 +916,14 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1762 | evt_hit.c | func_800eb15c | large | 764 | incomplete | 91.75 | 8 | wip/func_800eb15c f51729a | inlined func_800eaed0 chain; register numbering of val/name differs |
 | 1763 | evt_hit.c | func_800eb8bc | large | 1208 | yes | 100 | 2 | d28a003 | recursive hit tree search, self-inlined by MWCC |
 | 1764 | evt_hit.c | func_800ebd74 | large | 1364 | yes | 100 | 3 | a0296dc | recursive func_800eb8bc inlined; only r27/r28 numbering differs |
+| 1765 | evt_door.c | func_800e47a8 | huge | 3852 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1766 | evt_door.c | evtDoorInit | tiny | 16 | yes | 100 | 2 | 480273a | static wp |
+| 1767 | evt_door.c | evt_door_get_dokan_desc_num | tiny | 12 | yes | 100 | 1 | e42bf24 | getter |
+| 1768 | evt_door.c | evt_door_get_dokan_descs | tiny | 12 | yes | 100 | 1 | de94640 | getter |
+| 1769 | evt_door.c | evt_door_get_map_door_desc_num | tiny | 12 | yes | 100 | 1 | 02ebdfe | getter |
+| 1770 | evt_door.c | evt_door_get_map_door_descs | tiny | 12 | yes | 100 | 1 | 8c7e867 | getter |
+| 1771 | evt_door.c | func_800e1070 | tiny | 16 | yes | 100 | 2 | a9cad27 | u32 cast |
+| 1772 | evt_door.c | func_800e11d0 | tiny | 16 | yes | 100 | 1 | f3a07e9 | same |
+| 1773 | evt_door.c | func_800e21d0 | tiny | 8 | yes | 100 | 1 | d65c788 | trivial |
+| 1774 | evt_door.c | func_800e21d8 | tiny | 8 | yes | 100 | 1 | b98ecbb | trivial |
+| 1775 | evt_door.c | roomBottomlesssCb | tiny | 4 | yes | 100 | 1 | cfeb370 | trivial |

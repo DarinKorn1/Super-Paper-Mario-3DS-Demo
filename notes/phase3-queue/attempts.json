@@ -961,6 +961,136 @@
   },
   "size": 100
  },
+ "evt_door:evtDoorInit": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "static wp",
+   "pct": 100.0,
+   "ref": "480273a"
+  },
+  "size": 16
+ },
+ "evt_door:evt_door_get_dokan_desc_num": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "getter",
+   "pct": 100.0,
+   "ref": "e42bf24"
+  },
+  "size": 12
+ },
+ "evt_door:evt_door_get_dokan_descs": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "getter",
+   "pct": 100.0,
+   "ref": "de94640"
+  },
+  "size": 12
+ },
+ "evt_door:evt_door_get_map_door_desc_num": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "getter",
+   "pct": 100.0,
+   "ref": "02ebdfe"
+  },
+  "size": 12
+ },
+ "evt_door:evt_door_get_map_door_descs": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "getter",
+   "pct": 100.0,
+   "ref": "8c7e867"
+  },
+  "size": 12
+ },
+ "evt_door:func_800e1070": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "u32 cast",
+   "pct": 100.0,
+   "ref": "a9cad27"
+  },
+  "size": 16
+ },
+ "evt_door:func_800e11d0": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "same",
+   "pct": 100.0,
+   "ref": "f3a07e9"
+  },
+  "size": 16
+ },
+ "evt_door:func_800e21d0": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "d65c788"
+  },
+  "size": 8
+ },
+ "evt_door:func_800e21d8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "b98ecbb"
+  },
+  "size": 8
+ },
+ "evt_door:roomBottomlesssCb": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "cfeb370"
+  },
+  "size": 4
+ },
  "evt_hit:evt_hit_bind_mapobj": {
   "builds": 2,
   "cap": 2,
