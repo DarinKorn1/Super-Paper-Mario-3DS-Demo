@@ -2313,6 +2313,19 @@
   },
   "size": 72
  },
+ "mobjdrv:func_8002ea54": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 4/6: register numbering differs due to string pool bases",
+   "pct": 93.04348,
+   "ref": "wip/func_8002ea54 d25654e"
+  },
+  "size": 184
+ },
  "mobjdrv:func_8002eb0c": {
   "builds": 1,
   "cap": 1,
