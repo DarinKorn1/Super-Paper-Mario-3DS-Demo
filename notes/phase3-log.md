@@ -826,3 +826,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1672 | mobjdrv.c | func_8002ed90 | tiny | 16 | yes | 100 | 1 | a4801ae | trivial |
 | 1673 | mobjdrv.c | mobjDropFromCatch | tiny | 20 | yes | 100 | 1 | 2217a29 | trivial |
 | 1674 | mobjdrv.c | mobjGetModelName | tiny | 40 | yes | 100 | 1 | bbaedfb | trivial |
+| 1675 | mobjdrv.c | func_8002a03c | small | 128 | incomplete | 63.28 | 4 | wip/func_8002a03c 93344c2 | struct copy via stack not reproduced |
+| 1676 | mobjdrv.c | func_8002d8a8 | small | 108 | yes | 100 | 1 | f933bb2 | easy |
+| 1677 | mobjdrv.c | func_8002e9bc | small | 80 | yes | 100 | 1 | 0a5224e | easy |
+| 1678 | mobjdrv.c | func_8002ea0c | small | 72 | yes | 100 | 3 | ab0de23 | fabsf |
+| 1679 | mobjdrv.c | mobjInit | small | 120 | yes | 100 | 1 | fc35c23 | easy |

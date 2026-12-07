@@ -2118,6 +2118,19 @@
   },
   "size": 60
  },
+ "mobjdrv:func_8002a03c": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "build failed",
+  "result": {
+   "logged": true,
+   "note": "struct copy via stack not reproduced",
+   "pct": 63.28125,
+   "ref": "wip/func_8002a03c 93344c2"
+  },
+  "size": 128
+ },
  "mobjdrv:func_8002d890": {
   "builds": 1,
   "cap": 1,
@@ -2143,6 +2156,19 @@
    "ref": "906d6cf"
   },
   "size": 12
+ },
+ "mobjdrv:func_8002d8a8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "f933bb2"
+  },
+  "size": 108
  },
  "mobjdrv:func_8002e940": {
   "builds": 1,
@@ -2182,6 +2208,32 @@
    "ref": "0fada9b"
   },
   "size": 60
+ },
+ "mobjdrv:func_8002e9bc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "0a5224e"
+  },
+  "size": 80
+ },
+ "mobjdrv:func_8002ea0c": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "fabsf",
+   "pct": 100.0,
+   "ref": "ab0de23"
+  },
+  "size": 72
  },
  "mobjdrv:func_8002eb0c": {
   "builds": 1,
@@ -2247,6 +2299,19 @@
    "ref": "bbaedfb"
   },
   "size": 40
+ },
+ "mobjdrv:mobjInit": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "fc35c23"
+  },
+  "size": 120
  },
  "msgdrv:dvdCb": {
   "builds": 2,
