@@ -962,3 +962,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1808 | evt_door.c | evt_door_set_map_door_descs | medium | 496 | incomplete | 96.77 | 5 | wip/evt_door_set_map_door_descs 347743d | gave up at 5/6: reg alloc and frame size not matched |
 | 1809 | evt_door.c | func_800e3050 | medium | 592 | yes | 100 | 3 | ac16f64 | Vec3 decl order; header sig |
 | 1810 | evt_door.c | evt_door_enable_disable_door_desc | medium | 624 | incomplete | 97.85 | 3 | wip/evt_door_enable_disable_door_desc 70fe94e | register numbering only; sibling-style raw offsets |
+| 1811 | evt_door.c | func_800e21e0 | medium | 624 | yes | 100 | 3 | 5e8765c | matrix decl order reversed; only pool labels differ |
