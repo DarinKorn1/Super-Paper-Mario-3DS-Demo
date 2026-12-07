@@ -2391,6 +2391,19 @@
   },
   "size": 592
  },
+ "mobjdrv:func_8002e4c8": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "bbox line-box draw like mapdrv; only reg numbering differs",
+   "pct": 99.8951,
+   "ref": "wip/func_8002e4c8 9d0a78c"
+  },
+  "size": 1144
+ },
  "mobjdrv:func_8002e940": {
   "builds": 1,
   "cap": 1,
