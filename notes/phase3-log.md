@@ -831,3 +831,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1677 | mobjdrv.c | func_8002e9bc | small | 80 | yes | 100 | 1 | 0a5224e | easy |
 | 1678 | mobjdrv.c | func_8002ea0c | small | 72 | yes | 100 | 3 | ab0de23 | fabsf |
 | 1679 | mobjdrv.c | mobjInit | small | 120 | yes | 100 | 1 | fc35c23 | easy |
+| 1680 | mobjdrv.c | func_8002a150 | medium | 132 | yes | 100 | 2 | 779bdf3 | stack u16 order matched first try; header cast for 0x20c |

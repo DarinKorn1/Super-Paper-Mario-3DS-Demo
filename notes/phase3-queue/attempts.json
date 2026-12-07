@@ -2131,6 +2131,19 @@
   },
   "size": 128
  },
+ "mobjdrv:func_8002a150": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "stack u16 order matched first try; header cast for 0x20c",
+   "pct": 100.0,
+   "ref": "779bdf3"
+  },
+  "size": 132
+ },
  "mobjdrv:func_8002d890": {
   "builds": 1,
   "cap": 1,
