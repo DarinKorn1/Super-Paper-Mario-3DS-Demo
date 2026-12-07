@@ -1065,6 +1065,19 @@
   },
   "size": 228
  },
+ "evt_hit:func_800eaed0": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "recursive tree walk, auto-inlined; HitObj 0xe2 field",
+   "pct": 100.0,
+   "ref": "7ea416b"
+  },
+  "size": 652
+ },
  "evt_hit:func_800eb564": {
   "builds": 1,
   "cap": 1,
