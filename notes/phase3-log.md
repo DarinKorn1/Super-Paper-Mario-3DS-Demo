@@ -855,3 +855,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1701 | mobjdrv.c | func_8002eb60 | medium | 544 | incomplete | 98.59 | 6 | wip/func_8002eb60 ffe6c52 | register numbering in sort loop, string pool |
 | 1702 | mobjdrv.c | func_8002e278 | medium | 592 | incomplete | 80.94 | 6 | wip/func_8002e278 8af3eb2 | Vec3 temps/saved regs and loop counters not matched |
 | 1703 | mobjdrv.c | func_8002d2c0 | large | 672 | incomplete | 96.85 | 8 | wip/func_8002d2c0 889f1a6 | gave up at 8/8: scheduling/fp reg numbering off |
+| 1704 | mobjdrv.c | func_8002dfc4 | large | 692 | incomplete | 94.90 | 8 | wip/func_8002dfc4 b02af28 | structure matches, saved reg count 11 vs 9 (frame 0x40 vs 0x30) |
