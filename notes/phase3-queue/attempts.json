@@ -2209,6 +2209,19 @@
   },
   "size": 108
  },
+ "mobjdrv:func_8002d914": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 3/6: code matches; only string pool base/offsets differ (other functions' strings missing)",
+   "pct": 84.97619,
+   "ref": "wip/func_8002d914 0b6edd7"
+  },
+  "size": 168
+ },
  "mobjdrv:func_8002e940": {
   "builds": 1,
   "cap": 1,
