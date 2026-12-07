@@ -808,3 +808,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1654 | casedrv.c | func_8005ae08 | tiny | 28 | yes | 100 | 1 | b43bc4c | simple |
 | 1655 | casedrv.c | func_8005ae24 | tiny | 64 | yes | 100 | 1 | 5b6fe9e | simple |
 | 1656 | casedrv.c | func_8005ae64 | tiny | 64 | yes | 100 | 1 | 7cb9962 | simple |
+| 1657 | casedrv.c | caseInit | small | 80 | yes | 100 | 2 | 6b03bc7 | label-only diffs (wp symbol name) |
