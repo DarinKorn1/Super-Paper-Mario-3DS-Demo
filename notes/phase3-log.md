@@ -837,3 +837,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1683 | mobjdrv.c | func_8002a0bc | medium | 148 | incomplete | 95.54 | 6 | wip/func_8002a0bc 7d8cc46 | register numbering and branch shape only |
 | 1684 | mobjdrv.c | mobjNameToPtrNoAssert | medium | 152 | yes | 100 | 1 | 69ec2c1 | matched first build |
 | 1685 | mobjdrv.c | func_8002d914 | medium | 168 | incomplete | 84.98 | 3 | wip/func_8002d914 0b6edd7 | gave up at 3/6: code matches; only string pool base/offsets differ (other functions' strings missing) |
+| 1686 | mobjdrv.c | mobjNameToPtr | medium | 180 | incomplete | 96.96 | 4 | wip/mobjNameToPtr c766d11 | gave up at 4/6: only string pool base reg differs |

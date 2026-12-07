@@ -2365,6 +2365,19 @@
   },
   "size": 120
  },
+ "mobjdrv:mobjNameToPtr": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 4/6: only string pool base reg differs",
+   "pct": 96.95556,
+   "ref": "wip/mobjNameToPtr c766d11"
+  },
+  "size": 180
+ },
  "mobjdrv:mobjNameToPtrNoAssert": {
   "builds": 1,
   "cap": 1,
