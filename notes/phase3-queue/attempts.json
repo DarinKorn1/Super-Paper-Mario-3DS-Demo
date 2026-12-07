@@ -2118,6 +2118,19 @@
   },
   "size": 60
  },
+ "mobjdrv:func_80029c34": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "color init directly from getter; z/x locals for fcmp; mtx declared first",
+   "pct": 100.0,
+   "ref": "d2b1036"
+  },
+  "size": 540
+ },
  "mobjdrv:func_80029e50": {
   "builds": 6,
   "cap": 6,

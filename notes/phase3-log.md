@@ -851,3 +851,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1697 | mobjdrv.c | mobjCalcMtx2 | medium | 280 | yes | 100 | 2 | 29b9bc1 | stack order: declare Mtx locals in reverse |
 | 1698 | mobjdrv.c | func_8002de94 | medium | 304 | yes | 100 | 1 | 2f9b3a4 | matched first build; raw offset casts |
 | 1699 | mobjdrv.c | func_80029e50 | medium | 492 | incomplete | 90.15 | 6 | wip/func_80029e50 de523d7 | color init copied via temp (lwz/stw) instead of bytewise from pool; otherwise matched |
+| 1700 | mobjdrv.c | func_80029c34 | medium | 540 | yes | 100 | 4 | d2b1036 | color init directly from getter; z/x locals for fcmp; mtx declared first |
