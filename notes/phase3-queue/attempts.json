@@ -1403,6 +1403,19 @@
   },
   "size": 88
  },
+ "evt_door:func_800e56b4": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward; needed header decl change",
+   "pct": 100.0,
+   "ref": "00178f9"
+  },
+  "size": 216
+ },
  "evt_door:roomBottomlesssCb": {
   "builds": 1,
   "cap": 1,
