@@ -740,6 +740,19 @@
   },
   "size": 128
  },
+ "evt_cam:func_800e0720": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "matched first try",
+   "pct": 100.0,
+   "ref": "0731171"
+  },
+  "size": 156
+ },
  "evt_cam:func_800e0890": {
   "builds": 1,
   "cap": 1,
