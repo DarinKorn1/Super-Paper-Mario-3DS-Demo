@@ -2118,6 +2118,19 @@
   },
   "size": 60
  },
+ "mobjdrv:func_800297c0": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "bbox box draw; only fp register/scheduling diffs in vertex stores",
+   "pct": 98.70175,
+   "ref": "wip/func_800297c0 8f42eb8"
+  },
+  "size": 1140
+ },
  "mobjdrv:func_80029c34": {
   "builds": 4,
   "cap": 4,
