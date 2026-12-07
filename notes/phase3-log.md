@@ -914,3 +914,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1760 | evt_hit.c | func_800eadec | medium | 228 | functionally complete | 98.74 | 4 | wip/func_800eadec 1845704 | register numbering only; header sig fixed to EVT_DECLARE_USER_FUNC |
 | 1761 | evt_hit.c | func_800eaed0 | large | 652 | yes | 100 | 2 | 7ea416b | recursive tree walk, auto-inlined; HitObj 0xe2 field |
 | 1762 | evt_hit.c | func_800eb15c | large | 764 | incomplete | 91.75 | 8 | wip/func_800eb15c f51729a | inlined func_800eaed0 chain; register numbering of val/name differs |
+| 1763 | evt_hit.c | func_800eb8bc | large | 1208 | yes | 100 | 2 | d28a003 | recursive hit tree search, self-inlined by MWCC |
