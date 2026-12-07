@@ -740,6 +740,19 @@
   },
   "size": 128
  },
+ "evt_cam:evt_cam_shake": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "matched first try",
+   "pct": 100.0,
+   "ref": "b191034"
+  },
+  "size": 280
+ },
  "evt_cam:evt_cam_zoom_to_coords": {
   "builds": 1,
   "cap": 1,
