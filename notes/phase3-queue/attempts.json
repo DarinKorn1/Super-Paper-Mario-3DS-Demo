@@ -2521,6 +2521,19 @@
   },
   "size": 132
  },
+ "mobjdrv:mobjSetPosition": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 3/6: only string/float pool symbol diffs remain",
+   "pct": 97.859375,
+   "ref": "wip/mobjSetPosition b115921"
+  },
+  "size": 256
+ },
  "msgdrv:dvdCb": {
   "builds": 2,
   "cap": 2,
