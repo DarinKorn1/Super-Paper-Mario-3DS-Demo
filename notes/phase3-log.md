@@ -794,3 +794,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1640 | fontmgr.c | FontDrawCodeMtx | medium | 448 | incomplete | 79.55 | 6 | wip/FontDrawCodeMtx 72a1156 | GXColor copy scheduling/register numbering not matched |
 | 1641 | fontmgr.c | HSV2RGB | medium | 496 | incomplete | 65.36 | 6 | wip/HSV2RGB 468ab99 | float reg numbering (f29/f31 swap) and load order unresolved |
 | 1642 | fontmgr.c | FontDrawCode | medium | 536 | incomplete | 84.70 | 6 | wip/FontDrawCode c37fee6 | register pressure: 5 saved regs vs 4, edge color/fontColor copy order |
+| 1643 | fontmgr.c | JUTFont_DrawStart | large | 680 | yes | 100 | 5 | ceaa233 | GXColor by value param (passed by address); only pool labels differ |

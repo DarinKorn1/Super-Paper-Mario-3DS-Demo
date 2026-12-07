@@ -948,6 +948,19 @@
   },
   "size": 368
  },
+ "fontmgr:JUTFont_DrawStart": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "GXColor by value param (passed by address); only pool labels differ",
+   "pct": 100.0,
+   "ref": "ceaa233"
+  },
+  "size": 680
+ },
  "fontmgr:fontmgrInit": {
   "builds": 6,
   "cap": 6,
