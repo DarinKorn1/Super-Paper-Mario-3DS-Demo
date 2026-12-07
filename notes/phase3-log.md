@@ -782,3 +782,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1628 | fontmgr.c | func_801a2ec4 | tiny | 48 | incomplete | - | 4 | wip/func_801a2ec4 ea58669 | compile errors (DVDEntry namespace, unused arg) ate the cap |
 | 1629 | fontmgr.c | FontDrawString | small | 68 | yes | 100 | 4 | b4cee24 | Vec3 by value copy; header changed to Vec3 * |
 | 1630 | fontmgr.c | kanjiGetWidth | small | 120 | incomplete | 75.83 | 4 | wip/kanjiGetWidth d2fb001 | magic const folded vs hoisted; unmatched |
+| 1631 | fontmgr.c | FontDrawColor_ | medium | 136 | incomplete | 79.29 | 6 | wip/FontDrawColor_ a070ed6 | register allocation only differs |
