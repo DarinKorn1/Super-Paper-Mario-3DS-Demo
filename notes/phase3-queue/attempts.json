@@ -961,6 +961,19 @@
   },
   "size": 100
  },
+ "evt_door:evtDoorCheckMapDoorDescExists": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering wp/n swapped only",
+   "pct": 99.07895,
+   "ref": "wip/evtDoorCheckMapDoorDescExists f53d9f3"
+  },
+  "size": 152
+ },
  "evt_door:evtDoorGetActiveDoorDesc": {
   "builds": 1,
   "cap": 1,
