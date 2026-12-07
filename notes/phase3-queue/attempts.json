@@ -1325,6 +1325,19 @@
   },
   "size": 160
  },
+ "evt_door:func_800e4014": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "loop strength reduction differs, not matched",
+   "pct": 34.666668,
+   "ref": "wip/func_800e4014 4767534"
+  },
+  "size": 204
+ },
  "evt_door:func_800e40e0": {
   "builds": 1,
   "cap": 1,
