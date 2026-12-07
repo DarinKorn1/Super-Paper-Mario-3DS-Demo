@@ -1,0 +1,14 @@
+1 small evt_hit_bind_update:100 func_800eb564:120 func_800eb5dc:120
+2 medium func_800eab1c:156
+3 medium func_800eabb8:156
+4 medium evt_hit_bind_mapobj:168
+5 medium evt_hitobj_attr_onoff:200
+6 medium func_800eb7f4:200
+7 medium evt_hitobj_onoff:204
+8 medium func_800ead20:204
+9 medium func_800eb654:216
+10 medium func_800eadec:228
+11 large func_800eaed0:652
+12 large func_800eb15c:764
+13 large func_800eb8bc:1208
+14 large func_800ebd74:1364

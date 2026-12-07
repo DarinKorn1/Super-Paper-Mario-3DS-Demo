@@ -900,3 +900,6 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1746 | evt_cam.c | func_800e02bc | medium | 372 | yes | 100 | 1 | f198c67 | matched first build; Vec3 locals b,a,in |
 | 1747 | evt_cam.c | evt_cam_look_at_door | medium | 548 | yes | 100 | 6 | 8ca9ccb | frsp needed (f32)(f64) cast; branch order via if/else returns |
 | 1748 | evt_cam.c | evt_cam3d_evt_zoom_in | large | 728 | functionally complete | 99.84 | 3 | wip/evt_cam3d_evt_zoom_in 732ee39 | register numbering a5/a6 swap only |
+| 1749 | evt_hit.c | evt_hit_bind_update | small | 100 | yes | 100 | 2 | 39dd1f5 | assert string |
+| 1750 | evt_hit.c | func_800eb564 | small | 120 | yes | 100 | 1 | 9805928 | straightforward |
+| 1751 | evt_hit.c | func_800eb5dc | small | 120 | yes | 100 | 1 | cccd7ab | straightforward |
