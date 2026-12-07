@@ -1299,6 +1299,19 @@
   },
   "size": 8
  },
+ "evt_door:func_800e2500": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 4/6: only string-pool offset differences (earlier stub strings missing)",
+   "pct": 93.537315,
+   "ref": "wip/func_800e2500 ea865f5"
+  },
+  "size": 268
+ },
  "evt_door:func_800e32a0": {
   "builds": 6,
   "cap": 6,
