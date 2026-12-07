@@ -1052,6 +1052,19 @@
   },
   "size": 204
  },
+ "evt_hit:func_800eadec": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering only; header sig fixed to EVT_DECLARE_USER_FUNC",
+   "pct": 98.73684,
+   "ref": "wip/func_800eadec 1845704"
+  },
+  "size": 228
+ },
  "evt_hit:func_800eb564": {
   "builds": 1,
   "cap": 1,
