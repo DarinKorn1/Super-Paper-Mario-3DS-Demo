@@ -944,3 +944,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1790 | evt_door.c | evtDoorCheckMapDoorDescInUnkMask | medium | 152 | functionally complete | 99.08 | 3 | wip/evtDoorCheckMapDoorDescInUnkMask 251f9b6 | sibling of DescExists; only wp/n register swap remains |
 | 1791 | evt_door.c | func_800e34f0 | medium | 152 | yes | 100 | 2 | f29b0f7 | user func w/ header decl fix |
 | 1792 | evt_door.c | func_800e32a0 | medium | 156 | incomplete | 97.18 | 6 | wip/func_800e32a0 43b6118 | branch layout of early return not matched |
+| 1793 | evt_door.c | func_800e3f74 | medium | 160 | incomplete | 79.75 | 6 | wip/func_800e3f74 5dffc1a | table as s32 array; register allocation differs, original keeps table base+byte offset regs |
