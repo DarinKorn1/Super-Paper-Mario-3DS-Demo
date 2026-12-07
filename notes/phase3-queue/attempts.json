@@ -2443,6 +2443,19 @@
   },
   "size": 40
  },
+ "mobjdrv:mobjHitOff": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "inlined name lookup; decl order entry,count,i; count loaded before entries",
+   "pct": 100.0,
+   "ref": "4ff01f5"
+  },
+  "size": 224
+ },
  "mobjdrv:mobjInit": {
   "builds": 1,
   "cap": 1,
