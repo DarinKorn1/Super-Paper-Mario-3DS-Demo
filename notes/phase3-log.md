@@ -839,3 +839,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1685 | mobjdrv.c | func_8002d914 | medium | 168 | incomplete | 84.98 | 3 | wip/func_8002d914 0b6edd7 | gave up at 3/6: code matches; only string pool base/offsets differ (other functions' strings missing) |
 | 1686 | mobjdrv.c | mobjNameToPtr | medium | 180 | incomplete | 96.96 | 4 | wip/mobjNameToPtr c766d11 | gave up at 4/6: only string pool base reg differs |
 | 1687 | mobjdrv.c | func_8002d720 | medium | 184 | functionally complete | 99.57 | 3 | wip/func_8002d720 e583955 | inner loop counter r31 vs r30; entry cast by 0x88 |
+| 1688 | mobjdrv.c | func_8002d7d8 | medium | 184 | functionally complete | 99.57 | 4 | wip/func_8002d7d8 f290d6c | second loop counter lands in r31 instead of r30; only numbering differs |

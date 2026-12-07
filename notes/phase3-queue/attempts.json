@@ -2183,6 +2183,19 @@
   },
   "size": 184
  },
+ "mobjdrv:func_8002d7d8": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "second loop counter lands in r31 instead of r30; only numbering differs",
+   "pct": 99.565216,
+   "ref": "wip/func_8002d7d8 f290d6c"
+  },
+  "size": 184
+ },
  "mobjdrv:func_8002d890": {
   "builds": 1,
   "cap": 1,
