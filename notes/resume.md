@@ -67,6 +67,8 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
   Huge, deferred: `mobjMain`, `mobjHitEntry`. Not linkable.
 - `setup_data.c` (#60) **finished 2026-12-06** (stub created, 2 batches): `setupReadItemInfo` exactly 100%;
   `setupSpawnItems` 99.55 on `wip/` (good-enough stop). Not linkable (one function short).
+- `map_data.c` (#61) **finished 2026-12-06** (stub created, 2 batches): 0 of 2 exact; both good-enough stops on `wip/`:
+  `mapDataPtr` 99.00 (r29/r30 swap in search loop), `mapDataEvtPtr` 99.17 (retry the pair together). Not linkable.
 - Phase 3 **resumed 2026-12-06** (user's request) at #51 `sptexture.c`, with the Dolphin test still open: the user is
   to boot `original`, `sanity` and build 4 (new smaller relF.bin), see `dolphin-test-plan.md` section 8. Two "exact"
   master functions hold a wrong float constant (objdiff misses pool values): `pausewinUpdate` 0.0f vs 1.0f,
@@ -107,7 +109,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Next files, in plan order
 `npcdrv.c` (#26, reuse `origin/wip/npcDelete`), `itemdrv.c` (#43, reuse `origin/wip/itemEntry`), `hud.c` (#46,
-reuse `origin/wip/hudMain`), `winmgr.c`, `charpixlitemwin.c`, `msgdrv.c`, `pausewin.c`, #51-#60 all done; next is #61 `map_data.c` (NonStarted; `phase3_queue.py make --stub` creates the stub and flips configure.py).
+reuse `origin/wip/hudMain`), `winmgr.c`, `charpixlitemwin.c`, `msgdrv.c`, `pausewin.c`, #51-#61 all done; next is #62 `parse.c` (reuse `origin/wip/parseGet1Next`) (NonStarted; `phase3_queue.py make --stub` creates the stub and flips configure.py).
 Skip rows marked ANTIGRAVITY. **Reserved for Antigravity** (do not work): `evt_sub, evt_paper, evt_ext, evt_ac,
 evt_offscreen, evt_seq, evt_bg, evt_fade, evt_case, evt_img, evt_env, evt_eff, evt_frame, evt_item, item_event_data,
 evt_shop` (plan #27-42, 260 functions).
