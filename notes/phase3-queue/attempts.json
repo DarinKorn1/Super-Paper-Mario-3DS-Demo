@@ -2170,6 +2170,19 @@
   },
   "size": 132
  },
+ "mobjdrv:func_8002d720": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "inner loop counter r31 vs r30; entry cast by 0x88",
+   "pct": 99.565216,
+   "ref": "wip/func_8002d720 e583955"
+  },
+  "size": 184
+ },
  "mobjdrv:func_8002d890": {
   "builds": 1,
   "cap": 1,
