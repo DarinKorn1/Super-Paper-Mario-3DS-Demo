@@ -291,4 +291,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | FontDrawStringVecPitch | fontmgr.c | 968 | 84.12%, wip/FontDrawStringVecPitch d6fd154 |
 | FontDrawStringMtx | fontmgr.c | 1024 | 92.30%, wip/FontDrawStringMtx 9caa5c0 |
 | _JUTFont_DrawPos | fontmgr.c | 1192 | 51.50%, wip/_JUTFont_DrawPos 86501a7 |
+| FontDrawMessageMtx | fontmgr.c | 1928 | 79.92%, wip/FontDrawMessageMtx c2523bc |
 <!-- retry-end -->

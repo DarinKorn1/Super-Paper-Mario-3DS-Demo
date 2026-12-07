@@ -792,6 +792,19 @@
   },
   "size": 12
  },
+ "fontmgr:FontDrawMessageMtx": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 7/8: large; structure and frame match, register allocation differs (inlined color/start helpers, hoisted consts)",
+   "pct": 79.91909,
+   "ref": "wip/FontDrawMessageMtx c2523bc"
+  },
+  "size": 1928
+ },
  "fontmgr:FontDrawNoise": {
   "builds": 1,
   "cap": 1,
