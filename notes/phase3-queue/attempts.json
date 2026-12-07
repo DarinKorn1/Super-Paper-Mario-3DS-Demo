@@ -2391,6 +2391,19 @@
   },
   "size": 16
  },
+ "mobjdrv:mobjDelete": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "reuse of entry pointer as joint stride pointer; only instruction order differs",
+   "pct": 99.6,
+   "ref": "wip/mobjDelete bae1896"
+  },
+  "size": 200
+ },
  "mobjdrv:mobjDropFromCatch": {
   "builds": 1,
   "cap": 1,
