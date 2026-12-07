@@ -701,6 +701,19 @@
   },
   "size": 84
  },
+ "fontmgr:FontDrawColorIDX": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering only; table symbol extern",
+   "pct": 99.210526,
+   "ref": "wip/FontDrawColorIDX 67814b3"
+  },
+  "size": 152
+ },
  "fontmgr:FontDrawColor_": {
   "builds": 6,
   "cap": 6,
