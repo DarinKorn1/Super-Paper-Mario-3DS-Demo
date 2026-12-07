@@ -1,0 +1,23 @@
+1 tiny kanjiSearch:4 FontDrawRainbowColorOff:8 FontGetDrawColor:8 FontGetMessageWidth:8 func_801a2ebc:8 hankakuSearch:8 FontDrawEdge:12 FontDrawEdgeOff:12 FontDrawScale:24 FontDrawNoiseOff:44
+2 tiny func_801a2ec4:48
+3 small FontDrawString:68 kanjiGetWidth:120
+4 medium FontDrawColor_:136
+5 medium FontDrawColorIDX:152
+6 medium FontDrawColor:156
+7 medium FontDrawRainbowColor:160
+8 medium fontmgrInit:184
+9 medium FontDrawStart_alpha:216
+10 medium FontDrawStart:224
+11 medium FontDrawNoise:268
+12 medium JUTFont_CodeToGlyph:368
+13 medium FontDrawCodeMtx:448
+14 medium HSV2RGB:496
+15 medium FontDrawCode:536
+16 large JUTFont_DrawStart:680
+17 large FontDrawStringCenterMtx:828
+18 large FontGetMessageWidthLine:848
+19 large FontDrawStringVecPitch:968
+20 large FontDrawStringMtx:1024
+21 large JUTFontSetup:1048
+22 large _JUTFont_DrawPos:1192
+23 large FontDrawMessageMtx:1928

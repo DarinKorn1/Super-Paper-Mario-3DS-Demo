@@ -701,6 +701,136 @@
   },
   "size": 84
  },
+ "fontmgr:FontDrawEdge": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "static defs added",
+   "pct": 100.0,
+   "ref": "57c635b"
+  },
+  "size": 12
+ },
+ "fontmgr:FontDrawEdgeOff": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "simple",
+   "pct": 100.0,
+   "ref": "6bc6d0b"
+  },
+  "size": 12
+ },
+ "fontmgr:FontDrawNoiseOff": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple",
+   "pct": 100.0,
+   "ref": "84633c5"
+  },
+  "size": 44
+ },
+ "fontmgr:FontDrawRainbowColorOff": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple",
+   "pct": 100.0,
+   "ref": "8a2b306"
+  },
+  "size": 8
+ },
+ "fontmgr:FontDrawScale": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "simple",
+   "pct": 100.0,
+   "ref": "5f32c22"
+  },
+  "size": 24
+ },
+ "fontmgr:FontGetDrawColor": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "simple",
+   "pct": 100.0,
+   "ref": "d39aca3"
+  },
+  "size": 8
+ },
+ "fontmgr:FontGetMessageWidth": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple",
+   "pct": 100.0,
+   "ref": "1f45cf6"
+  },
+  "size": 8
+ },
+ "fontmgr:func_801a2ebc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple",
+   "pct": 100.0,
+   "ref": "7c24ab4"
+  },
+  "size": 8
+ },
+ "fontmgr:hankakuSearch": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple",
+   "pct": 100.0,
+   "ref": "d679929"
+  },
+  "size": 8
+ },
+ "fontmgr:kanjiSearch": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple",
+   "pct": 100.0,
+   "ref": "e4c3bcc"
+  },
+  "size": 4
+ },
  "hud:func_80199b0c": {
   "builds": 1,
   "cap": 1,
