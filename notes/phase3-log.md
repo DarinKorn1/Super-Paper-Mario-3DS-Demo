@@ -784,3 +784,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1630 | fontmgr.c | kanjiGetWidth | small | 120 | incomplete | 75.83 | 4 | wip/kanjiGetWidth d2fb001 | magic const folded vs hoisted; unmatched |
 | 1631 | fontmgr.c | FontDrawColor_ | medium | 136 | incomplete | 79.29 | 6 | wip/FontDrawColor_ a070ed6 | register allocation only differs |
 | 1632 | fontmgr.c | FontDrawColorIDX | medium | 152 | functionally complete | 99.21 | 3 | wip/FontDrawColorIDX 67814b3 | register numbering only; table symbol extern |
+| 1633 | fontmgr.c | FontDrawColor | medium | 156 | incomplete | 38.15 | 6 | wip/FontDrawColor e119d0f | needs extra saved reg r31; could not reproduce load order |
