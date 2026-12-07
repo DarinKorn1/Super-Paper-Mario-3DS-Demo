@@ -2326,6 +2326,19 @@
   },
   "size": 304
  },
+ "mobjdrv:func_8002e278": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "Vec3 temps/saved regs and loop counters not matched",
+   "pct": 80.939186,
+   "ref": "wip/func_8002e278 8af3eb2"
+  },
+  "size": 592
+ },
  "mobjdrv:func_8002e940": {
   "builds": 1,
   "cap": 1,
