@@ -77,6 +77,19 @@
   },
   "size": 80
  },
+ "casedrv:func_80059268": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "recursive, direct field refs instead of local",
+   "pct": 100.0,
+   "ref": "b31e826"
+  },
+  "size": 884
+ },
  "casedrv:func_8005adec": {
   "builds": 1,
   "cap": 1,
