@@ -58,6 +58,8 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
   missed together (`FontDrawColor` 38.15, `FontDrawColor_` 79.29, `FontDrawStart_alpha` 57.83, `FontDrawStart`
   72.55, `HSV2RGB` 65.36): retry as a group. Lowest `_JUTFont_DrawPos` 51.50 (gave up after 6 of 8). Huge, deferred:
   `FontDrawMessage`. Broken (does not build) wip: `func_801a2ec4`. Not linkable.
+- `casedrv.c` (#58) **finished 2026-12-06** (7 batches): 13 checked, 11 exactly 100% (incl. `func_80059268` 884 B,
+  `caseEntry` 800 B). `caseDelete` 98.92 on `wip/` (good-enough stop); `caseMain` huge, deferred. Not linkable.
 - Phase 3 **resumed 2026-12-06** (user's request) at #51 `sptexture.c`, with the Dolphin test still open: the user is
   to boot `original`, `sanity` and build 4 (new smaller relF.bin), see `dolphin-test-plan.md` section 8. Two "exact"
   master functions hold a wrong float constant (objdiff misses pool values): `pausewinUpdate` 0.0f vs 1.0f,
@@ -98,7 +100,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Next files, in plan order
 `npcdrv.c` (#26, reuse `origin/wip/npcDelete`), `itemdrv.c` (#43, reuse `origin/wip/itemEntry`), `hud.c` (#46,
-reuse `origin/wip/hudMain`), `winmgr.c`, `charpixlitemwin.c`, `msgdrv.c`, `pausewin.c`, then #51 onwards.
+reuse `origin/wip/hudMain`), `winmgr.c`, `charpixlitemwin.c`, `msgdrv.c`, `pausewin.c`, #51-#58 all done; next is #59 `mobjdrv.c`.
 Skip rows marked ANTIGRAVITY. **Reserved for Antigravity** (do not work): `evt_sub, evt_paper, evt_ext, evt_ac,
 evt_offscreen, evt_seq, evt_bg, evt_fade, evt_case, evt_img, evt_env, evt_eff, evt_frame, evt_item, item_event_data,
 evt_shop` (plan #27-42, 260 functions).
