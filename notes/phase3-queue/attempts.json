@@ -1273,6 +1273,19 @@
   },
   "size": 216
  },
+ "evt_door:func_800e200c": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register order fixed with separate inner names var",
+   "pct": 100.0,
+   "ref": "0f27494"
+  },
+  "size": 400
+ },
  "evt_door:func_800e21d0": {
   "builds": 1,
   "cap": 1,
