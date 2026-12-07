@@ -927,3 +927,10 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1773 | evt_door.c | func_800e21d0 | tiny | 8 | yes | 100 | 1 | d65c788 | trivial |
 | 1774 | evt_door.c | func_800e21d8 | tiny | 8 | yes | 100 | 1 | b98ecbb | trivial |
 | 1775 | evt_door.c | roomBottomlesssCb | tiny | 4 | yes | 100 | 1 | cfeb370 | trivial |
+| 1776 | evt_door.c | evtDoorGetActiveDoorDesc | tiny | 32 | yes | 100 | 1 | 7f741c5 | trivial |
+| 1777 | evt_door.c | evt_door_set_active_door_desc | tiny | 52 | yes | 100 | 1 | fe52801 | trivial |
+| 1778 | evt_door.c | evt_door_wait_flag | tiny | 44 | yes | 100 | 1 | 5eb2fb9 | trivial |
+| 1779 | evt_door.c | func_800e1040 | tiny | 24 | yes | 100 | 1 | 6bb4d00 | trivial |
+| 1780 | evt_door.c | func_800e1058 | tiny | 24 | yes | 100 | 1 | 74668e3 | trivial |
+| 1781 | evt_door.c | func_800e3ad4 | tiny | 52 | yes | 100 | 1 | 3b80642 | trivial |
+| 1782 | evt_door.c | func_800e40e0 | tiny | 56 | yes | 100 | 1 | 61291d1 | trivial |

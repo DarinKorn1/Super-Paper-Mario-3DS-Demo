@@ -961,6 +961,19 @@
   },
   "size": 100
  },
+ "evt_door:evtDoorGetActiveDoorDesc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "7f741c5"
+  },
+  "size": 32
+ },
  "evt_door:evtDoorInit": {
   "builds": 2,
   "cap": 2,
@@ -1026,6 +1039,58 @@
   },
   "size": 12
  },
+ "evt_door:evt_door_set_active_door_desc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "fe52801"
+  },
+  "size": 52
+ },
+ "evt_door:evt_door_wait_flag": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "5eb2fb9"
+  },
+  "size": 44
+ },
+ "evt_door:func_800e1040": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "6bb4d00"
+  },
+  "size": 24
+ },
+ "evt_door:func_800e1058": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "74668e3"
+  },
+  "size": 24
+ },
  "evt_door:func_800e1070": {
   "builds": 2,
   "cap": 2,
@@ -1077,6 +1142,32 @@
    "ref": "b98ecbb"
   },
   "size": 8
+ },
+ "evt_door:func_800e3ad4": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "3b80642"
+  },
+  "size": 52
+ },
+ "evt_door:func_800e40e0": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "61291d1"
+  },
+  "size": 56
  },
  "evt_door:roomBottomlesssCb": {
   "builds": 1,
