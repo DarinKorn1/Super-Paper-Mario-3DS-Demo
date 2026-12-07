@@ -12,6 +12,19 @@
   },
   "size": 100
  },
+ "cam_shift:func_80054080": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 6/8: u64 time diff idiom (compare + a-b-1 branch before __cvt_ull_flt) not reproduced",
+   "pct": 84.23163,
+   "ref": "wip/func_80054080 c4d0217"
+  },
+  "size": 1796
+ },
  "cam_shift:func_80054784": {
   "builds": 3,
   "cap": 3,
