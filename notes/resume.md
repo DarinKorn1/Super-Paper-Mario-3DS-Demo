@@ -52,6 +52,12 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 - `evt_msg.c` (#56) **finished 2026-12-06** (11 batches): 13 of 18 exactly 100%. On `wip/`: `_evt_msg_print` 97.41
   (2,004 B), `evt_msg_print_insert` 95.68, `evt_msg_print_add_insert` 85.62 (retry these two together). Huge,
   deferred: `evtMsgFmtStr`, `evtMsgFmtInt`. Not linkable.
+- `fontmgr.c` (#57) **finished 2026-12-06** (23 batches): 16 of 34 exactly 100% (incl. `JUTFontSetup` 1,048 B,
+  `JUTFont_DrawStart` 680 B, `fontmgrInit`). 17 on `wip/`, closest: `FontDrawColorIDX` 99.21 (good-enough stop),
+  `JUTFont_CodeToGlyph` 96.01, `FontGetMessageWidthLine` 93.29, `FontDrawStringMtx` 92.30. The colour/draw-start family
+  missed together (`FontDrawColor` 38.15, `FontDrawColor_` 79.29, `FontDrawStart_alpha` 57.83, `FontDrawStart`
+  72.55, `HSV2RGB` 65.36): retry as a group. Lowest `_JUTFont_DrawPos` 51.50 (gave up after 6 of 8). Huge, deferred:
+  `FontDrawMessage`. Broken (does not build) wip: `func_801a2ec4`. Not linkable.
 - Phase 3 **resumed 2026-12-06** (user's request) at #51 `sptexture.c`, with the Dolphin test still open: the user is
   to boot `original`, `sanity` and build 4 (new smaller relF.bin), see `dolphin-test-plan.md` section 8. Two "exact"
   master functions hold a wrong float constant (objdiff misses pool values): `pausewinUpdate` 0.0f vs 1.0f,
