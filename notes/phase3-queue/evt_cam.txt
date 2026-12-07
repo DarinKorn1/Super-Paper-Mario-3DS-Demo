@@ -1,0 +1,14 @@
+1 tiny func_800e0b8c:48 func_800e08f8:52 func_800e0b58:52
+2 small func_800e0c40:100 func_800e0890:104 func_800e092c:104 func_800e0a14:112 evt_cam_check_dimension:128
+3 small evt_cam_get_at:128 evt_cam_get_pos:128
+4 medium func_800e0bbc:132
+5 medium evt_cam_flag_onoff:136
+6 medium func_800e0720:156
+7 medium func_800e01f8:196
+8 medium evt_cam_zoom_to_coords:204
+9 medium func_800e07bc:212
+10 medium func_800e0a84:212
+11 medium evt_cam_shake:280
+12 medium func_800e02bc:372
+13 medium evt_cam_look_at_door:548
+14 large evt_cam3d_evt_zoom_in:728
