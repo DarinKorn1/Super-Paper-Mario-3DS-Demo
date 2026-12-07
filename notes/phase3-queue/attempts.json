@@ -909,6 +909,19 @@
   },
   "size": 8
  },
+ "fontmgr:HSV2RGB": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "float reg numbering (f29/f31 swap) and load order unresolved",
+   "pct": 65.3629,
+   "ref": "wip/HSV2RGB 468ab99"
+  },
+  "size": 496
+ },
  "fontmgr:JUTFont_CodeToGlyph": {
   "builds": 6,
   "cap": 6,

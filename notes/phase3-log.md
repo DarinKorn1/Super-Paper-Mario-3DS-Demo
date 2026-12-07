@@ -792,3 +792,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1638 | fontmgr.c | FontDrawNoise | medium | 268 | yes | 100 | 1 | 15c12fb | matched first build; fixed GXSetTevKAlphaSel header signature |
 | 1639 | fontmgr.c | JUTFont_CodeToGlyph | medium | 368 | incomplete | 96.01 | 6 | wip/JUTFont_CodeToGlyph 29f1d6b | register allocation of blk/glyph/hi never matched |
 | 1640 | fontmgr.c | FontDrawCodeMtx | medium | 448 | incomplete | 79.55 | 6 | wip/FontDrawCodeMtx 72a1156 | GXColor copy scheduling/register numbering not matched |
+| 1641 | fontmgr.c | HSV2RGB | medium | 496 | incomplete | 65.36 | 6 | wip/HSV2RGB 468ab99 | float reg numbering (f29/f31 swap) and load order unresolved |
