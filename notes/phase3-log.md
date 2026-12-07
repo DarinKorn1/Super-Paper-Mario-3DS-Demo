@@ -861,3 +861,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1707 | mobjdrv.c | mobjCalcMtx | large | 1008 | incomplete | 99.97 | 5 | wip/mobjCalcMtx 27f5d3e | gave up at 5/8: 99.97%, only pool/reloc diffs visible; fabsf(max.y) without min.y was key |
 | 1708 | mobjdrv.c | func_800297c0 | large | 1140 | functionally complete | 98.70 | 4 | wip/func_800297c0 8f42eb8 | bbox box draw; only fp register/scheduling diffs in vertex stores |
 | 1709 | mobjdrv.c | func_8002e4c8 | large | 1144 | functionally complete | 99.90 | 4 | wip/func_8002e4c8 9d0a78c | bbox line-box draw like mapdrv; only reg numbering differs |
+| 1710 | mobjdrv.c | func_8002d9bc | large | 1240 | incomplete | 92.97 | 8 | wip/func_8002d9bc bec709d | TEV setup; stack layout of GXColor temps, savegpr count, cmplw order unresolved |

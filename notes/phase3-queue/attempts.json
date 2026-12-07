@@ -2352,6 +2352,19 @@
   },
   "size": 168
  },
+ "mobjdrv:func_8002d9bc": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "TEV setup; stack layout of GXColor temps, savegpr count, cmplw order unresolved",
+   "pct": 92.97419,
+   "ref": "wip/func_8002d9bc bec709d"
+  },
+  "size": 1240
+ },
  "mobjdrv:func_8002de94": {
   "builds": 1,
   "cap": 1,
