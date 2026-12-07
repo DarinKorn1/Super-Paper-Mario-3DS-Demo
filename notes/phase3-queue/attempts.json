@@ -844,6 +844,19 @@
   },
   "size": 112
  },
+ "evt_cam:func_800e0a84": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 3/6: only string pool base differs (other stubs share pool)",
+   "pct": 97.41509,
+   "ref": "wip/func_800e0a84 61bc79d"
+  },
+  "size": 212
+ },
  "evt_cam:func_800e0b58": {
   "builds": 1,
   "cap": 1,
