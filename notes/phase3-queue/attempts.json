@@ -701,6 +701,19 @@
   },
   "size": 84
  },
+ "fontmgr:FontDrawCode": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register pressure: 5 saved regs vs 4, edge color/fontColor copy order",
+   "pct": 84.70149,
+   "ref": "wip/FontDrawCode c37fee6"
+  },
+  "size": 536
+ },
  "fontmgr:FontDrawCodeMtx": {
   "builds": 6,
   "cap": 6,

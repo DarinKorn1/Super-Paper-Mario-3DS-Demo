@@ -285,4 +285,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | JUTFont_CodeToGlyph | fontmgr.c | 368 | 96.01%, wip/JUTFont_CodeToGlyph 29f1d6b |
 | FontDrawCodeMtx | fontmgr.c | 448 | 79.55%, wip/FontDrawCodeMtx 72a1156 |
 | HSV2RGB | fontmgr.c | 496 | 65.36%, wip/HSV2RGB 468ab99 |
+| FontDrawCode | fontmgr.c | 536 | 84.70%, wip/FontDrawCode c37fee6 |
 <!-- retry-end -->
