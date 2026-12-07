@@ -779,6 +779,19 @@
   },
   "size": 44
  },
+ "fontmgr:FontDrawRainbowColor": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "raw int GX args matched first try",
+   "pct": 100.0,
+   "ref": "b6d29dd"
+  },
+  "size": 160
+ },
  "fontmgr:FontDrawRainbowColorOff": {
   "builds": 1,
   "cap": 1,
