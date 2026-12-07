@@ -1026,6 +1026,19 @@
   },
   "size": 680
  },
+ "fontmgr:_JUTFont_DrawPos": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 6/8: reg alloc differs (16 vs 17 saved GPRs), logic reconstructed",
+   "pct": 51.503357,
+   "ref": "wip/_JUTFont_DrawPos 86501a7"
+  },
+  "size": 1192
+ },
  "fontmgr:fontmgrInit": {
   "builds": 6,
   "cap": 6,

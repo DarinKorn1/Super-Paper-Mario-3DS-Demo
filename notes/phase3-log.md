@@ -800,3 +800,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1646 | fontmgr.c | FontDrawStringVecPitch | large | 968 | incomplete | 84.12 | 8 | wip/FontDrawStringVecPitch d6fd154 | large; register allocation (saved regs start r16 vs r18) and color copies differ |
 | 1647 | fontmgr.c | FontDrawStringMtx | large | 1024 | incomplete | 92.30 | 8 | wip/FontDrawStringMtx 9caa5c0 | inline setColor/glyphWidth helpers; register hoisting not matched |
 | 1648 | fontmgr.c | JUTFontSetup | large | 1048 | yes | 100 | 3 | e7a0648 | inline width lookup via static inline with single-case switch; u32 language cast |
+| 1649 | fontmgr.c | _JUTFont_DrawPos | large | 1192 | incomplete | 51.50 | 6 | wip/_JUTFont_DrawPos 86501a7 | gave up at 6/8: reg alloc differs (16 vs 17 saved GPRs), logic reconstructed |
