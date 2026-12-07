@@ -959,3 +959,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1805 | evt_door.c | func_800e200c | medium | 400 | yes | 100 | 3 | 0f27494 | register order fixed with separate inner names var |
 | 1806 | evt_door.c | func_800e333c | medium | 436 | yes | 100 | 4 | af7728c | case order, header proto, cmp via !(<) |
 | 1807 | evt_door.c | evt_door_enable_disable_map_door_desc | medium | 492 | incomplete | 94.42 | 6 | wip/evt_door_enable_disable_map_door_desc eb1bd80 | register numbering only; frame via padded struct local |
+| 1808 | evt_door.c | evt_door_set_map_door_descs | medium | 496 | incomplete | 96.77 | 5 | wip/evt_door_set_map_door_descs 347743d | gave up at 5/6: reg alloc and frame size not matched |

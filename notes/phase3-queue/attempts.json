@@ -1143,6 +1143,19 @@
   },
   "size": 52
  },
+ "evt_door:evt_door_set_map_door_descs": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 5/6: reg alloc and frame size not matched",
+   "pct": 96.76613,
+   "ref": "wip/evt_door_set_map_door_descs 347743d"
+  },
+  "size": 496
+ },
  "evt_door:evt_door_wait_flag": {
   "builds": 1,
   "cap": 1,
