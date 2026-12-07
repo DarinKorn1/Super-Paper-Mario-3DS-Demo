@@ -2287,6 +2287,19 @@
   },
   "size": 168
  },
+ "mobjdrv:func_8002de94": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "matched first build; raw offset casts",
+   "pct": 100.0,
+   "ref": "2f9b3a4"
+  },
+  "size": 304
+ },
  "mobjdrv:func_8002e940": {
   "builds": 1,
   "cap": 1,

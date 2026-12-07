@@ -849,3 +849,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1695 | mobjdrv.c | mobjHitOn | medium | 224 | yes | 100 | 2 | 8f24dd7 | mirror of mobjHitOff, &= ~1 |
 | 1696 | mobjdrv.c | mobjSetPosition | medium | 256 | incomplete | 97.86 | 3 | wip/mobjSetPosition b115921 | gave up at 3/6: only string/float pool symbol diffs remain |
 | 1697 | mobjdrv.c | mobjCalcMtx2 | medium | 280 | yes | 100 | 2 | 29b9bc1 | stack order: declare Mtx locals in reverse |
+| 1698 | mobjdrv.c | func_8002de94 | medium | 304 | yes | 100 | 1 | 2f9b3a4 | matched first build; raw offset casts |
