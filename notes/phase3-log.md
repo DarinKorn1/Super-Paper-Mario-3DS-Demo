@@ -814,3 +814,15 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1660 | casedrv.c | caseDelete | medium | 352 | functionally complete | 98.92 | 3 | wip/caseDelete e098b78 | register numbering only; inlined loops |
 | 1661 | casedrv.c | caseEntry | large | 800 | yes | 100 | 4 | da775ca | only symbol-name differences; mask needed signed constant -0xC701 |
 | 1662 | casedrv.c | func_80059268 | large | 884 | yes | 100 | 2 | b31e826 | recursive, direct field refs instead of local |
+| 1663 | mobjdrv.c | mobjHitEntry | huge | 3800 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1664 | mobjdrv.c | mobjMain | huge | 4104 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1665 | mobjdrv.c | func_8002d890 | tiny | 12 | yes | 100 | 1 | 818a184 | trivial |
+| 1666 | mobjdrv.c | func_8002d89c | tiny | 12 | yes | 100 | 1 | 906d6cf | trivial |
+| 1667 | mobjdrv.c | func_8002e940 | tiny | 20 | yes | 100 | 1 | fa1d5d9 | trivial |
+| 1668 | mobjdrv.c | func_8002e968 | tiny | 24 | yes | 100 | 1 | 15adbb4 | trivial |
+| 1669 | mobjdrv.c | func_8002e980 | tiny | 60 | yes | 100 | 1 | 0fada9b | trivial |
+| 1670 | mobjdrv.c | func_8002eb0c | tiny | 44 | yes | 100 | 1 | da061bc | trivial |
+| 1671 | mobjdrv.c | func_8002ed80 | tiny | 16 | yes | 100 | 1 | bcd0611 | trivial |
+| 1672 | mobjdrv.c | func_8002ed90 | tiny | 16 | yes | 100 | 1 | a4801ae | trivial |
+| 1673 | mobjdrv.c | mobjDropFromCatch | tiny | 20 | yes | 100 | 1 | 2217a29 | trivial |
+| 1674 | mobjdrv.c | mobjGetModelName | tiny | 40 | yes | 100 | 1 | bbaedfb | trivial |

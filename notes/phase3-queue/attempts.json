@@ -2118,6 +2118,136 @@
   },
   "size": 60
  },
+ "mobjdrv:func_8002d890": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "818a184"
+  },
+  "size": 12
+ },
+ "mobjdrv:func_8002d89c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "906d6cf"
+  },
+  "size": 12
+ },
+ "mobjdrv:func_8002e940": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "fa1d5d9"
+  },
+  "size": 20
+ },
+ "mobjdrv:func_8002e968": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "15adbb4"
+  },
+  "size": 24
+ },
+ "mobjdrv:func_8002e980": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "0fada9b"
+  },
+  "size": 60
+ },
+ "mobjdrv:func_8002eb0c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "da061bc"
+  },
+  "size": 44
+ },
+ "mobjdrv:func_8002ed80": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "bcd0611"
+  },
+  "size": 16
+ },
+ "mobjdrv:func_8002ed90": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "a4801ae"
+  },
+  "size": 16
+ },
+ "mobjdrv:mobjDropFromCatch": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "2217a29"
+  },
+  "size": 20
+ },
+ "mobjdrv:mobjGetModelName": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "bbaedfb"
+  },
+  "size": 40
+ },
  "msgdrv:dvdCb": {
   "builds": 2,
   "cap": 2,

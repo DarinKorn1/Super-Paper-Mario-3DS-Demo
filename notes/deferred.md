@@ -71,6 +71,8 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | evtMsgFmtInt | evt_msg.c | 2648 | huge (over 2,044 B): stub left |
 | FontDrawMessage | fontmgr.c | 2100 | huge (over 2,044 B): stub left |
 | caseMain | casedrv.c | 5640 | huge (over 2,044 B): stub left |
+| mobjHitEntry | mobjdrv.c | 3800 | huge (over 2,044 B): stub left |
+| mobjMain | mobjdrv.c | 4104 | huge (over 2,044 B): stub left |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)

@@ -1,0 +1,33 @@
+1 tiny func_8002d890:12 func_8002d89c:12 func_8002ed80:16 func_8002ed90:16 func_8002e940:20 mobjDropFromCatch:20 func_8002e968:24 mobjGetModelName:40 func_8002eb0c:44 func_8002e980:60
+2 small func_8002ea0c:72 func_8002e9bc:80 func_8002d8a8:108 mobjInit:120 func_8002a03c:128
+3 medium func_8002a150:132
+4 medium func_8002a1d4:132
+5 medium mobjRunEvent:132
+6 medium func_8002a0bc:148
+7 medium mobjNameToPtrNoAssert:152
+8 medium func_8002d914:168
+9 medium mobjNameToPtr:180
+10 medium func_8002d720:184
+11 medium func_8002d7d8:184
+12 medium func_8002ea54:184
+13 medium func_8002cf0c:192
+14 medium func_8002a258:196
+15 medium mobjDelete:200
+16 medium func_8002a31c:216
+17 medium mobjHitOff:224
+18 medium mobjHitOn:224
+19 medium mobjSetPosition:256
+20 medium mobjCalcMtx2:280
+21 medium func_8002de94:304
+22 medium func_80029e50:492
+23 medium func_80029c34:540
+24 medium func_8002eb60:544
+25 medium func_8002e278:592
+26 large func_8002d2c0:672
+27 large func_8002dfc4:692
+28 large mobjEntry:724
+29 large func_8002cfcc:756
+30 large mobjCalcMtx:1008
+31 large func_800297c0:1140
+32 large func_8002e4c8:1144
+33 large func_8002d9bc:1240
