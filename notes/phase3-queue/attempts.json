@@ -2339,6 +2339,19 @@
   },
   "size": 120
  },
+ "mobjdrv:mobjRunEvent": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple",
+   "pct": 100.0,
+   "ref": "8d518f3"
+  },
+  "size": 132
+ },
  "msgdrv:dvdCb": {
   "builds": 2,
   "cap": 2,
