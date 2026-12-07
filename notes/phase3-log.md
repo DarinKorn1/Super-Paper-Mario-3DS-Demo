@@ -812,3 +812,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1658 | casedrv.c | caseCheckHitObj2 | medium | 212 | yes | 100 | 1 | d89b2e0 | straightforward |
 | 1659 | casedrv.c | caseCheckHitObj | medium | 276 | yes | 100 | 1 | 7727281 | switch on marioGetGravity flag masks; matched first build |
 | 1660 | casedrv.c | caseDelete | medium | 352 | functionally complete | 98.92 | 3 | wip/caseDelete e098b78 | register numbering only; inlined loops |
+| 1661 | casedrv.c | caseEntry | large | 800 | yes | 100 | 4 | da775ca | only symbol-name differences; mask needed signed constant -0xC701 |
