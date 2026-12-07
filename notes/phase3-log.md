@@ -790,3 +790,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1636 | fontmgr.c | FontDrawStart_alpha | medium | 216 | incomplete | 57.83 | 6 | wip/FontDrawStart_alpha 3008e64 | color/scale locals and register pressure never matched; orig keeps red in r31 |
 | 1637 | fontmgr.c | FontDrawStart | medium | 224 | incomplete | 72.55 | 6 | wip/FontDrawStart 4c29cd1 | register/schedule diffs, stack frame 0x20 vs 0x30 |
 | 1638 | fontmgr.c | FontDrawNoise | medium | 268 | yes | 100 | 1 | 15c12fb | matched first build; fixed GXSetTevKAlphaSel header signature |
+| 1639 | fontmgr.c | JUTFont_CodeToGlyph | medium | 368 | incomplete | 96.01 | 6 | wip/JUTFont_CodeToGlyph 29f1d6b | register allocation of blk/glyph/hi never matched |

@@ -896,6 +896,19 @@
   },
   "size": 8
  },
+ "fontmgr:JUTFont_CodeToGlyph": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register allocation of blk/glyph/hi never matched",
+   "pct": 96.01087,
+   "ref": "wip/JUTFont_CodeToGlyph 29f1d6b"
+  },
+  "size": 368
+ },
  "fontmgr:fontmgrInit": {
   "builds": 6,
   "cap": 6,
