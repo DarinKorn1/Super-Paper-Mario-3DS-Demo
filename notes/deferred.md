@@ -316,4 +316,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_80054080 | cam_shift.c | 1796 | 84.23%, wip/func_80054080 c4d0217 |
 | func_801a5418 | himo.c | 1052 | 85.49%, wip/func_801a5418 a6c8c54 |
 | func_801a5834 | himo.c | 1432 | 94.06%, wip/func_801a5834 8eb4ff1 |
+| func_800e07bc | evt_cam.c | 212 | 82.55%, wip/func_800e07bc 0518e3d |
 <!-- retry-end -->

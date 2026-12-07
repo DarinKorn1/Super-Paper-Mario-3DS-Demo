@@ -779,6 +779,19 @@
   },
   "size": 156
  },
+ "evt_cam:func_800e07bc": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "dead Vec3 local stores and frsp placement not matched; frame too large",
+   "pct": 82.54717,
+   "ref": "wip/func_800e07bc 0518e3d"
+  },
+  "size": 212
+ },
  "evt_cam:func_800e0890": {
   "builds": 1,
   "cap": 1,

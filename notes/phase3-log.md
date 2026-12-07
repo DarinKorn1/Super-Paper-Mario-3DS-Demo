@@ -894,3 +894,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1740 | evt_cam.c | func_800e0720 | medium | 156 | yes | 100 | 1 | 0731171 | matched first try |
 | 1741 | evt_cam.c | func_800e01f8 | medium | 196 | yes | 100 | 1 | 23bd6a1 | straight struct copies, matched first build |
 | 1742 | evt_cam.c | evt_cam_zoom_to_coords | medium | 204 | yes | 100 | 1 | d4b339c | straightforward |
+| 1743 | evt_cam.c | func_800e07bc | medium | 212 | incomplete | 82.55 | 6 | wip/func_800e07bc 0518e3d | dead Vec3 local stores and frsp placement not matched; frame too large |
