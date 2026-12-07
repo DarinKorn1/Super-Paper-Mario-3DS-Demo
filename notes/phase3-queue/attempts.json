@@ -6200,6 +6200,19 @@
   },
   "size": 52
  },
+ "parse:parsePush": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering only at end; decl order i,n,text,state,start,level",
+   "pct": 99.6789,
+   "ref": "wip/parsePush 17ad4f3"
+  },
+  "size": 436
+ },
  "parse:parseTagGet1": {
   "builds": 1,
   "cap": 1,
