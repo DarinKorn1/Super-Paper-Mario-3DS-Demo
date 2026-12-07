@@ -841,3 +841,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1687 | mobjdrv.c | func_8002d720 | medium | 184 | functionally complete | 99.57 | 3 | wip/func_8002d720 e583955 | inner loop counter r31 vs r30; entry cast by 0x88 |
 | 1688 | mobjdrv.c | func_8002d7d8 | medium | 184 | functionally complete | 99.57 | 4 | wip/func_8002d7d8 f290d6c | second loop counter lands in r31 instead of r30; only numbering differs |
 | 1689 | mobjdrv.c | func_8002ea54 | medium | 184 | incomplete | 93.04 | 4 | wip/func_8002ea54 d25654e | gave up at 4/6: register numbering differs due to string pool bases |
+| 1690 | mobjdrv.c | func_8002cf0c | medium | 192 | yes | 100 | 3 | 51846e1 | fabsf, flag 0x80000000, include camdrv.h |

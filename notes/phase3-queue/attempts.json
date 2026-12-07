@@ -2170,6 +2170,19 @@
   },
   "size": 132
  },
+ "mobjdrv:func_8002cf0c": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "fabsf, flag 0x80000000, include camdrv.h",
+   "pct": 100.0,
+   "ref": "51846e1"
+  },
+  "size": 192
+ },
  "mobjdrv:func_8002d720": {
   "builds": 3,
   "cap": 3,
