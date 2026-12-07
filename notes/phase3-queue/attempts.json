@@ -1338,6 +1338,19 @@
   },
   "size": 156
  },
+ "evt_door:func_800e333c": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "case order, header proto, cmp via !(<)",
+   "pct": 100.0,
+   "ref": "af7728c"
+  },
+  "size": 436
+ },
  "evt_door:func_800e34f0": {
   "builds": 2,
   "cap": 2,
