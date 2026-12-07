@@ -882,3 +882,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1728 | evt_cam.c | func_800e08f8 | tiny | 52 | yes | 100 | 1 | 925c5b8 | trivial |
 | 1729 | evt_cam.c | func_800e0b58 | tiny | 52 | yes | 100 | 1 | b15a259 | trivial |
 | 1730 | evt_cam.c | func_800e0b8c | tiny | 48 | yes | 100 | 1 | ce85340 | trivial |
+| 1731 | evt_cam.c | evt_cam_check_dimension | small | 128 | yes | 100 | 1 | 47dd479 | easy |
+| 1732 | evt_cam.c | func_800e0890 | small | 104 | yes | 100 | 1 | e1082bf | easy |
+| 1733 | evt_cam.c | func_800e092c | small | 104 | yes | 100 | 2 | e096d7c | local for y |
+| 1734 | evt_cam.c | func_800e0a14 | small | 112 | yes | 100 | 1 | e360218 | easy |
+| 1735 | evt_cam.c | func_800e0c40 | small | 100 | yes | 100 | 1 | d02747f | easy |

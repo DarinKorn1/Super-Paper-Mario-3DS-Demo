@@ -688,6 +688,32 @@
   },
   "size": 600
  },
+ "evt_cam:evt_cam_check_dimension": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "47dd479"
+  },
+  "size": 128
+ },
+ "evt_cam:func_800e0890": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "e1082bf"
+  },
+  "size": 104
+ },
  "evt_cam:func_800e08f8": {
   "builds": 1,
   "cap": 1,
@@ -700,6 +726,32 @@
    "ref": "925c5b8"
   },
   "size": 52
+ },
+ "evt_cam:func_800e092c": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "local for y",
+   "pct": 100.0,
+   "ref": "e096d7c"
+  },
+  "size": 104
+ },
+ "evt_cam:func_800e0a14": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "e360218"
+  },
+  "size": 112
  },
  "evt_cam:func_800e0b58": {
   "builds": 1,
@@ -726,6 +778,19 @@
    "ref": "ce85340"
   },
   "size": 48
+ },
+ "evt_cam:func_800e0c40": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "d02747f"
+  },
+  "size": 100
  },
  "evt_msg:_evt_msg_print": {
   "builds": 7,
