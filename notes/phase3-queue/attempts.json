@@ -1052,6 +1052,19 @@
   },
   "size": 120
  },
+ "evt_hit:func_800eb7f4": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "copy of attr_onoff with allowSubName true; header needed EVT_DECLARE_USER_FUNC",
+   "pct": 100.0,
+   "ref": "63f5a2c"
+  },
+  "size": 200
+ },
  "evt_msg:_evt_msg_print": {
   "builds": 7,
   "cap": 7,
