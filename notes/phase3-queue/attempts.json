@@ -1234,6 +1234,19 @@
   },
   "size": 200
  },
+ "evt_door:func_800e1f34": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "mirror of func_800e1c6c; needed header decl",
+   "pct": 100.0,
+   "ref": "e864f36"
+  },
+  "size": 216
+ },
  "evt_door:func_800e21d0": {
   "builds": 1,
   "cap": 1,
