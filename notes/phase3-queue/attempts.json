@@ -6148,6 +6148,19 @@
   },
   "size": 1304
  },
+ "parse:getTag": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only c in r4 vs r0 differs",
+   "pct": 99.545456,
+   "ref": "wip/getTag de92a81"
+  },
+  "size": 132
+ },
  "parse:parseInit": {
   "builds": 2,
   "cap": 2,
