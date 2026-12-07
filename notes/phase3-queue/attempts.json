@@ -2534,6 +2534,19 @@
   },
   "size": 20
  },
+ "mobjdrv:mobjEntry": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "only Vec3 init scheduling and pool offsets differ; static const scale vec, split loop vars",
+   "pct": 84.38674,
+   "ref": "wip/mobjEntry 835135e"
+  },
+  "size": 724
+ },
  "mobjdrv:mobjGetModelName": {
   "builds": 1,
   "cap": 1,
