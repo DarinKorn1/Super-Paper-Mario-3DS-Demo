@@ -1208,6 +1208,19 @@
   },
   "size": 88
  },
+ "evt_door:func_800e3ef4": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "needed header decl fix; color const label only diff",
+   "pct": 100.0,
+   "ref": "3af0c46"
+  },
+  "size": 128
+ },
  "evt_door:func_800e40e0": {
   "builds": 1,
   "cap": 1,

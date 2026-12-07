@@ -939,3 +939,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1785 | evt_door.c | func_800e18d0 | small | 100 | yes | 100 | 1 | ba37b80 | label only |
 | 1786 | evt_door.c | func_800e3b08 | small | 88 | yes | 100 | 1 | be6757d | label only |
 | 1787 | evt_door.c | func_800e468c | small | 88 | yes | 100 | 1 | 1457b5b | label only |
+| 1788 | evt_door.c | func_800e3ef4 | small | 128 | yes | 100 | 3 | 3af0c46 | needed header decl fix; color const label only diff |
