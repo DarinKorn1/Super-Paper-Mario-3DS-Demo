@@ -1,4 +1,17 @@
 {
+ "casedrv:caseCheckHitObj": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "switch on marioGetGravity flag masks; matched first build",
+   "pct": 100.0,
+   "ref": "7727281"
+  },
+  "size": 276
+ },
  "casedrv:caseCheckHitObj2": {
   "builds": 1,
   "cap": 1,
