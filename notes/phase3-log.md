@@ -908,3 +908,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1754 | evt_hit.c | evt_hit_bind_mapobj | medium | 168 | yes | 100 | 2 | 26445f1 | string typo in assert message fixed pool offset |
 | 1755 | evt_hit.c | evt_hitobj_attr_onoff | medium | 200 | yes | 100 | 2 | edf1ebc | needed u32 cast of args[3] |
 | 1756 | evt_hit.c | func_800eb7f4 | medium | 200 | yes | 100 | 2 | 63f5a2c | copy of attr_onoff with allowSubName true; header needed EVT_DECLARE_USER_FUNC |
+| 1757 | evt_hit.c | evt_hitobj_onoff | medium | 204 | yes | 100 | 2 | 4bf2a88 | flipped if order (off != 0 first) |
