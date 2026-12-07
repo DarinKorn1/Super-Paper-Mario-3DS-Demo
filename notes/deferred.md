@@ -276,4 +276,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | evt_msg_print_add_insert | evt_msg.c | 372 | 85.62%, wip/evt_msg_print_add_insert d9079ed |
 | evt_msg_print_insert | evt_msg.c | 396 | 95.68%, wip/evt_msg_print_insert 2fc869e |
 | _evt_msg_print | evt_msg.c | 2004 | 97.41%, wip/_evt_msg_print efbc0d9 |
+| func_801a2ec4 | fontmgr.c | 48 | -%, wip/func_801a2ec4 ea58669 |
 <!-- retry-end -->

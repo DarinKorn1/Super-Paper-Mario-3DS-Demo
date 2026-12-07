@@ -805,6 +805,19 @@
   },
   "size": 8
  },
+ "fontmgr:func_801a2ec4": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "build failed",
+  "result": {
+   "logged": true,
+   "note": "compile errors (DVDEntry namespace, unused arg) ate the cap",
+   "pct": null,
+   "ref": "wip/func_801a2ec4 ea58669"
+  },
+  "size": 48
+ },
  "fontmgr:hankakuSearch": {
   "builds": 1,
   "cap": 1,

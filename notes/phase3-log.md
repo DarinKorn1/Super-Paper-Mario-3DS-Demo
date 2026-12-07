@@ -779,3 +779,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1625 | fontmgr.c | func_801a2ebc | tiny | 8 | yes | 100 | 1 | 7c24ab4 | simple |
 | 1626 | fontmgr.c | hankakuSearch | tiny | 8 | yes | 100 | 1 | d679929 | simple |
 | 1627 | fontmgr.c | kanjiSearch | tiny | 4 | yes | 100 | 1 | e4c3bcc | simple |
+| 1628 | fontmgr.c | func_801a2ec4 | tiny | 48 | incomplete | - | 4 | wip/func_801a2ec4 ea58669 | compile errors (DVDEntry namespace, unused arg) ate the cap |
