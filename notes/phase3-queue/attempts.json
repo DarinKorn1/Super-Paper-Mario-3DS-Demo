@@ -1,4 +1,17 @@
 {
+ "cam_shift:func_80054784": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering only",
+   "pct": 92.85714,
+   "ref": "wip/func_80054784 f108925"
+  },
+  "size": 28
+ },
  "casedrv:caseCheckHitObj": {
   "builds": 1,
   "cap": 1,
