@@ -289,4 +289,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | FontDrawStringCenterMtx | fontmgr.c | 828 | 81.91%, wip/FontDrawStringCenterMtx 2aaa708 |
 | FontGetMessageWidthLine | fontmgr.c | 848 | 93.29%, wip/FontGetMessageWidthLine 1adebeb |
 | FontDrawStringVecPitch | fontmgr.c | 968 | 84.12%, wip/FontDrawStringVecPitch d6fd154 |
+| FontDrawStringMtx | fontmgr.c | 1024 | 92.30%, wip/FontDrawStringMtx 9caa5c0 |
 <!-- retry-end -->
