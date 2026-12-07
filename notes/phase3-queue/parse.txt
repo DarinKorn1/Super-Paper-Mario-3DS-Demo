@@ -1,0 +1,5 @@
+1 tiny parsePop:24 parseInit:32 parsePopNext:52
+2 small parseTagGet1:104
+3 medium getTag:132
+4 medium parsePush:436
+5 large parseGet1Next:840
