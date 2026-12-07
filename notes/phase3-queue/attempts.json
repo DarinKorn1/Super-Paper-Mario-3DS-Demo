@@ -701,6 +701,32 @@
   },
   "size": 128
  },
+ "evt_cam:evt_cam_get_at": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple",
+   "pct": 100.0,
+   "ref": "7c63bde"
+  },
+  "size": 128
+ },
+ "evt_cam:evt_cam_get_pos": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple",
+   "pct": 100.0,
+   "ref": "ebecb86"
+  },
+  "size": 128
+ },
  "evt_cam:func_800e0890": {
   "builds": 1,
   "cap": 1,
