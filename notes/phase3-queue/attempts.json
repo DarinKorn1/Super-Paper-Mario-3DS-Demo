@@ -6161,6 +6161,19 @@
   },
   "size": 132
  },
+ "parse:parseGet1Next": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "restored from wip; header returns s32; only out/j register swap in string loops",
+   "pct": 99.71429,
+   "ref": "wip/parseGet1Next-2 4b5e5d1"
+  },
+  "size": 840
+ },
  "parse:parseInit": {
   "builds": 2,
   "cap": 2,

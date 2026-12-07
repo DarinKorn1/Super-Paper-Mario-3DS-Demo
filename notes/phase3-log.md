@@ -872,3 +872,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1718 | parse.c | parseTagGet1 | small | 104 | yes | 100 | 1 | 80ea3f9 | simple; only work symbol name differs |
 | 1719 | parse.c | getTag | medium | 132 | functionally complete | 99.55 | 5 | wip/getTag de92a81 | only c in r4 vs r0 differs |
 | 1720 | parse.c | parsePush | medium | 436 | functionally complete | 99.68 | 4 | wip/parsePush 17ad4f3 | register numbering only at end; decl order i,n,text,state,start,level |
+| 1721 | parse.c | parseGet1Next | large | 840 | functionally complete | 99.71 | 3 | wip/parseGet1Next-2 4b5e5d1 | restored from wip; header returns s32; only out/j register swap in string loops |
