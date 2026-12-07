@@ -987,6 +987,19 @@
   },
   "size": 100
  },
+ "evt_hit:evt_hitobj_attr_onoff": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "needed u32 cast of args[3]",
+   "pct": 100.0,
+   "ref": "edf1ebc"
+  },
+  "size": 200
+ },
  "evt_hit:func_800eab1c": {
   "builds": 2,
   "cap": 2,
