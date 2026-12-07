@@ -701,6 +701,19 @@
   },
   "size": 128
  },
+ "evt_cam:evt_cam_flag_onoff": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "args[2] raw flag, cast u32",
+   "pct": 100.0,
+   "ref": "f004773"
+  },
+  "size": 136
+ },
  "evt_cam:evt_cam_get_at": {
   "builds": 1,
   "cap": 1,
