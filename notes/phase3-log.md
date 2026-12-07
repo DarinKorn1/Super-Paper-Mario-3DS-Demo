@@ -945,3 +945,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1791 | evt_door.c | func_800e34f0 | medium | 152 | yes | 100 | 2 | f29b0f7 | user func w/ header decl fix |
 | 1792 | evt_door.c | func_800e32a0 | medium | 156 | incomplete | 97.18 | 6 | wip/func_800e32a0 43b6118 | branch layout of early return not matched |
 | 1793 | evt_door.c | func_800e3f74 | medium | 160 | incomplete | 79.75 | 6 | wip/func_800e3f74 5dffc1a | table as s32 array; register allocation differs, original keeps table base+byte offset regs |
+| 1794 | evt_door.c | evt_door_get_desc | medium | 176 | functionally complete | 99.32 | 3 | wip/evt_door_get_desc 5ec40a4 | only wp/num register swap remains |

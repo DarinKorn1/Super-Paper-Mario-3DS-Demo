@@ -1026,6 +1026,19 @@
   },
   "size": 128
  },
+ "evt_door:evt_door_get_desc": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only wp/num register swap remains",
+   "pct": 99.318184,
+   "ref": "wip/evt_door_get_desc 5ec40a4"
+  },
+  "size": 176
+ },
  "evt_door:evt_door_get_dokan_desc_num": {
   "builds": 1,
   "cap": 1,
