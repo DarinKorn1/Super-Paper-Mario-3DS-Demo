@@ -7331,6 +7331,19 @@
   },
   "size": 144
  },
+ "setup_data:setupSpawnItems": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "inline template lookup; only li order of two template regs differs",
+   "pct": 99.545456,
+   "ref": "wip/setupSpawnItems f7413a6"
+  },
+  "size": 176
+ },
  "sptexture:sptextureGet": {
   "builds": 4,
   "cap": 4,
