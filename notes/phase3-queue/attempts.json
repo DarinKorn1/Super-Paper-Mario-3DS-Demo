@@ -1078,6 +1078,19 @@
   },
   "size": 652
  },
+ "evt_hit:func_800eb15c": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "inlined func_800eaed0 chain; register numbering of val/name differs",
+   "pct": 91.75393,
+   "ref": "wip/func_800eb15c f51729a"
+  },
+  "size": 764
+ },
  "evt_hit:func_800eb564": {
   "builds": 1,
   "cap": 1,

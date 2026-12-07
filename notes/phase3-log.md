@@ -913,3 +913,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1759 | evt_hit.c | func_800eb654 | medium | 216 | yes | 100 | 3 | 636e9ae | mask u32 with u16 cast at call |
 | 1760 | evt_hit.c | func_800eadec | medium | 228 | functionally complete | 98.74 | 4 | wip/func_800eadec 1845704 | register numbering only; header sig fixed to EVT_DECLARE_USER_FUNC |
 | 1761 | evt_hit.c | func_800eaed0 | large | 652 | yes | 100 | 2 | 7ea416b | recursive tree walk, auto-inlined; HitObj 0xe2 field |
+| 1762 | evt_hit.c | func_800eb15c | large | 764 | incomplete | 91.75 | 8 | wip/func_800eb15c f51729a | inlined func_800eaed0 chain; register numbering of val/name differs |
