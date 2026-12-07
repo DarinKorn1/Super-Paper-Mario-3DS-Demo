@@ -2417,6 +2417,19 @@
   },
   "size": 44
  },
+ "mobjdrv:func_8002eb60": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register numbering in sort loop, string pool",
+   "pct": 98.588234,
+   "ref": "wip/func_8002eb60 ffe6c52"
+  },
+  "size": 544
+ },
  "mobjdrv:func_8002ed80": {
   "builds": 1,
   "cap": 1,
