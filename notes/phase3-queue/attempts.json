@@ -5936,6 +5936,20 @@
   },
   "size": 8
  },
+ "icondrv:iconDispGxCol": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "IconEntry pointer local gave the saved r31; helper iconGetBinEntryInt moved above",
+   "pct": 100.0,
+   "ref": "f9380a4",
+   "time": 1796768321
+  },
+  "size": 624
+ },
  "icondrv:iconFlagOff": {
   "builds": 1,
   "cap": 1,
