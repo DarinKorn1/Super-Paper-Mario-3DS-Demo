@@ -1257,3 +1257,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2103 | spmario_snd.c | func_8023db5c | medium | 300 | yes | 100 | 1 | f8297b6 | matched first build; separate fade fields at 0xc-0x12, constant -0x6400 else branch kept |
 | 2104 | spmario_snd.c | func_8023b38c | medium | 328 | yes | 100 | 1 | 3ce78f8 | first build matched; named 0x2c-0x33 as second fade fields, same shape as other fades |
 | 2105 | spmario_snd.c | _spsndSFXOn | medium | 352 | yes | 100 | 4 | e54ddaf | bubble strings referenced via lbl_80344238+offset to match addi pair; only float pool label differs |
+| 2106 | spmario_snd.c | spsndBGMOff_f_d | medium | 352 | yes | 100 | 2 | 251c609 | m2c draft plus overlay struct at 0x10; only pool labels differed on build 2 |
