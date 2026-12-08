@@ -1064,3 +1064,5 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1910 | seq_game.c | seqGameReadConnectedMapNames | medium | 516 | incomplete | 97.83 | 3 | wip/seqGameReadConnectedMapNames a017289 | functionally complete; static inline add-name helper; only register numbering differs |
 | 1911 | seq_game.c | seqGamePreloadScriptsSpawnedNpcs | medium | 520 | functionally complete | 99.46 | 3 | wip/seqGamePreloadScriptsSpawnedNpcs 3149007 | functionally complete: only register numbering and string-pool label differ; inline name-add helper; removed string pool pad |
 | 1912 | seq_game.c | seqGamePreloadConnectedMaps | large | 972 | incomplete | 97.74 | 8 | wip/seqGamePreloadConnectedMaps bb5ed87 | structure matches (271 vs 269 lines); remaining diffs mostly loop counter/work-pointer register numbering |
+| 1913 | wpadmgr.c | wpadMain | huge | 2848 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1914 | seq_mapchange.c | seq_mapChangeMain | huge | 2868 | deferred | - | 0 | - | huge (over 2,044 B): stub left |

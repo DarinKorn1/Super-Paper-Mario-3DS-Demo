@@ -81,6 +81,8 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_800533cc | cam_road.c | 2300 | huge (over 2,044 B): stub left |
 | mobj_blk | evt_mobj.c | 2384 | huge (over 2,044 B): stub left |
 | evt_mobj_blk | evt_mobj.c | 2072 | huge (over 2,044 B): stub left |
+| wpadMain | wpadmgr.c | 2848 | huge (over 2,044 B): stub left |
+| seq_mapChangeMain | seq_mapchange.c | 2868 | huge (over 2,044 B): stub left |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)
