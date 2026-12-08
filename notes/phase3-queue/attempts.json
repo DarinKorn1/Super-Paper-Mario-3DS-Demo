@@ -5852,6 +5852,34 @@
   },
   "size": 980
  },
+ "imgdrv:func_80075530": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tan wrapper; explicit f32 cast",
+   "pct": 100.0,
+   "ref": "2fbbfe2",
+   "time": 1796765957
+  },
+  "size": 36
+ },
+ "imgdrv:func_80077178": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "flag set",
+   "pct": 100.0,
+   "ref": "1050a65",
+   "time": 1796765923
+  },
+  "size": 16
+ },
  "itemdrv:func_80077724": {
   "builds": 2,
   "cap": 2,
