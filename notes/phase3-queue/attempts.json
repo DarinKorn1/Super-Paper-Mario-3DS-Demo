@@ -11752,6 +11752,20 @@
   },
   "size": 84
  },
+ "spmario_snd:func_8023cab4": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "same shape as spsndBGMOff_f_d; zero-fade branch needs literal -0x6400 store",
+   "pct": 100.0,
+   "ref": "b57bc7e",
+   "time": 1796748971
+  },
+  "size": 476
+ },
  "spmario_snd:func_8023cc90": {
   "builds": 1,
   "cap": 1,
