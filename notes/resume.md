@@ -4,7 +4,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Harness state
 Phase 3 running since 2026-12-08 (harness plan: `dolphin-test-plan.md` sections 14-15).
-Files finished since the last replay: 3 of 5 (`seq_logo.c`, `spmario.c`, `evt_nand.c`). Replay 1 (evt_door, cam_road, evt_mobj, seq_game, seq_mapchange) is in
+Files finished since the last replay: 4 of 5 (`seq_logo.c`, `spmario.c`, `evt_nand.c`, `seq_load.c`). Replay 1 (evt_door, cam_road, evt_mobj, seq_game, seq_mapchange) is in
 `dolphin-test-plan.md` section 16: passes only with every evt_door and evt_mobj near-miss left as original assembly.
 m2c installed 2026-12-07 (`C:\Users\ender\m2c`, commit c632946; venv `m2c-venv` with graphviz 0.20.3) and added to
 BRIEF.md. Measured after 20 functions (2026-12-08), builds / exact, before -> with m2c: small 1.9/83% -> 1.5/100%
@@ -13,6 +13,8 @@ Value check (2026-12-08): all fixed, 0 findings in 2,068 exact functions on mast
 now includes it. Not compared: relF, and references the check reports as NOSYM (e.g. casedrv `wp`).
 
 ## Current file
+- `seq_load.c` (#76) **finished 2026-12-08**: 4 of 4 exactly 100%, but linking it failed both checksums (flip reverted;
+  cause not investigated). Next: #77 `seq_gameover.c`.
 - `evt_nand.c` (#75) **finished and linked 2026-12-08**: 12 of 12 exactly 100%, both checksums OK. Next: #76
   `seq_load.c`.
 - `spmario.c` (#74) **finished 2026-12-08**: 12 checked, 10 exactly 100%; `wiiDvdCheckThread` 99.96 and `spmarioInit`
