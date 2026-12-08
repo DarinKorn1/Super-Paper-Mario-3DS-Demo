@@ -2395,6 +2395,20 @@
   },
   "size": 168
  },
+ "evt_mobj:mobj_kan": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "signed (s32) cast on evtCheckID result; header prototype fixed",
+   "pct": 100.0,
+   "ref": "313a1b2",
+   "time": 1796721553
+  },
+  "size": 176
+ },
  "evt_msg:_evt_msg_print": {
   "builds": 7,
   "cap": 7,
