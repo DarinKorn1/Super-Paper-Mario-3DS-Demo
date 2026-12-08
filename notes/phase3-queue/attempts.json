@@ -2115,6 +2115,48 @@
   },
   "size": 100
  },
+ "evt_mobj:evt_mobj_set_interact_script": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "standard two-arg setter; header decl typed",
+   "pct": 100.0,
+   "ref": "fc55007",
+   "time": 1796720241
+  },
+  "size": 112
+ },
+ "evt_mobj:evt_mobj_set_item": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "two-arg setter; header decl typed",
+   "pct": 100.0,
+   "ref": "0a0c341",
+   "time": 1796720312
+  },
+  "size": 112
+ },
+ "evt_mobj:func_800f379c": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "joint name getter; local prototype",
+   "pct": 100.0,
+   "ref": "363a944",
+   "time": 1796720381
+  },
+  "size": 112
+ },
  "evt_mobj:func_800f3980": {
   "builds": 2,
   "cap": 2,
@@ -2128,6 +2170,34 @@
    "time": 1796719884
   },
   "size": 100
+ },
+ "evt_mobj:func_800f3fa8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "two-arg setter at 0x21c",
+   "pct": 100.0,
+   "ref": "a24cc70",
+   "time": 1796720452
+  },
+  "size": 112
+ },
+ "evt_mobj:func_800f429c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "two-arg setter at 0x54",
+   "pct": 100.0,
+   "ref": "1dbb34b",
+   "time": 1796720534
+  },
+  "size": 112
  },
  "evt_mobj:func_800f8214": {
   "builds": 2,

@@ -1000,3 +1000,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1846 | evt_mobj.c | func_800f3980 | small | 100 | yes | 100 | 2 | 682c033 | header declared UNKNOWN_FUNCTION; changed to user func |
 | 1847 | evt_mobj.c | func_800fab28 | small | 96 | yes | 100 | 2 | 47b1216 | needed a prototype |
 | 1848 | evt_mobj.c | func_800fac0c | small | 104 | yes | 100 | 2 | 7cdb49b | u32 sentinel compare for addis/cmplwi |
+| 1849 | evt_mobj.c | evt_mobj_set_interact_script | small | 112 | yes | 100 | 2 | fc55007 | standard two-arg setter; header decl typed |
+| 1850 | evt_mobj.c | evt_mobj_set_item | small | 112 | yes | 100 | 1 | 0a0c341 | two-arg setter; header decl typed |
+| 1851 | evt_mobj.c | func_800f379c | small | 112 | yes | 100 | 2 | 363a944 | joint name getter; local prototype |
+| 1852 | evt_mobj.c | func_800f3fa8 | small | 112 | yes | 100 | 1 | a24cc70 | two-arg setter at 0x21c |
+| 1853 | evt_mobj.c | func_800f429c | small | 112 | yes | 100 | 1 | 1dbb34b | two-arg setter at 0x54 |
