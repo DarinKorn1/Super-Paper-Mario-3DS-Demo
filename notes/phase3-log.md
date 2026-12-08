@@ -1368,3 +1368,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2214 | icondrv.c | iconDelete | medium | 148 | yes | 100 | 1 | 70f7b3a | matched first build; same find loop as iconFlagOff, clearing flag 1 |
 | 2215 | icondrv.c | func_80074fe8 | medium | 164 | functionally complete | 99.95 | 2 | wip/func_80074fe8 b08b433 | gave up at 2/6: declare i before entry pointer fixed registers; functionally complete, only string-pool offsets differ (undecompiled earlier functions) |
 | 2216 | icondrv.c | iconSetScale | medium | 164 | yes | 100 | 1 | f692b45 | reused iconFindEntry inline, matched first build |
+| 2217 | icondrv.c | iconDisp | medium | 196 | yes | 100 | 3 | c6e2789 | header cameraId s8 changed to s32 to remove extsb |
