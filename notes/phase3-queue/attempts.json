@@ -5922,6 +5922,20 @@
   },
   "size": 304
  },
+ "imgdrv:func_80076750": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "dont_inline around func_80076620 keeps the call; GXTexObj copied via u32[8] struct",
+   "pct": 100.0,
+   "ref": "4ac25da",
+   "time": 1796766896
+  },
+  "size": 876
+ },
  "imgdrv:func_80076abc": {
   "builds": 2,
   "cap": 2,

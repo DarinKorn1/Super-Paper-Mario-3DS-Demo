@@ -1353,3 +1353,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2199 | imgdrv.c | func_80076c8c | medium | 532 | yes | 100 | 3 | ad3a159 | local declaration order (id, newEntry, count, i, entry) fixed registers; only label names differ |
 | 2200 | imgdrv.c | func_80075290 | large | 672 | yes | 100 | 3 | 9968dde | tan wrapper inline fixed shape; FPR numbering of z/w/bottom/left and pool labels remained; last edit (decl order) not diffed |
 | 2201 | imgdrv.c | func_8007634c | large | 724 | yes | 100 | 3 | 94cacc8 | switch with case 0 return; local GXColor/Vec3 initialisers; header signature set |
+| 2202 | imgdrv.c | func_80076750 | large | 876 | yes | 100 | 5 | 4ac25da | dont_inline around func_80076620 keeps the call; GXTexObj copied via u32[8] struct |
