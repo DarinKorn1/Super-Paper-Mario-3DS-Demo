@@ -10075,6 +10075,20 @@
   },
   "size": 252
  },
+ "offscreen:offscreenDisp": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "typed entry overlay, u16 width/height; header signature fixed to DispCallback, unknown GX calls via casts",
+   "pct": 100.0,
+   "ref": "9a1c10d",
+   "time": 1796759260
+  },
+  "size": 340
+ },
  "offscreen:offscreenMain": {
   "builds": 3,
   "cap": 3,
