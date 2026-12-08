@@ -1172,3 +1172,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2018 | gxsub.c | gxsubDrawQuadMtx | medium | 468 | yes | 100 | 3 | dfdcfd3 | same shape as gxsubDrawQuad plus PSMTXConcat; inline expressions width / 2.0f give var-first fmuls order; only pool labels differ |
 | 2019 | gxsub.c | gxsubDrawLineSquare | medium | 500 | yes | 100 | 2 | b0244c5 | closed line strip like DrawQuad; GXSetLineWidth called via u32 cast to avoid clrlwi |
 | 2020 | gxsub.c | gxsubDrawQuadGradient | medium | 536 | incomplete | 89.03 | 6 | wip/gxsubDrawQuadGradient 31cc864 | colour load / FIFO base scheduling: 48 variants (pipe type, geometry locals, colour locals) all stayed at 44 differing |
+| 2021 | gxsub.c | gxsubDrawLineSquareMtx | medium | 544 | yes | 100 | 1 | 2f67869 | matched first try, pattern from DrawQuadMtx plus camCheck3d zmode |
