@@ -1046,3 +1046,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1892 | evt_mobj.c | mobj_eria_block | large | 648 | yes | 100 | 6 | f8d2fb1 | empty case 4 plus default gave the switch tree |
 | 1893 | evt_mobj.c | func_800f7d7c | large | 692 | functionally complete | 99.74 | 8 | wip/func_800f7d7c a1f689f | static inline body fixed mobj/string registers, pointer step fixed loop regs; left: flag r28 vs r27, order of final flag clear |
 | 1894 | evt_mobj.c | evt_mobj_kaze | large | 720 | incomplete | 98.89 | 8 | wip/evt_mobj_kaze 2e3e033 | work must be read back from mobj->userWork to share r31; only one stack store (stw 0x28) scheduled differently; header decl changed to EVT_DECLARE_USER_FUNC |
+| 1895 | evt_mobj.c | evt_mobj_sui | large | 728 | yes | 100 | 2 | fd46e52 | switch statements for type dispatch; two separate flag0 /= for ori/oris order |
