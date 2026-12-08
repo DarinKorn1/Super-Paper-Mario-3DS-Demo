@@ -1229,3 +1229,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2075 | spmario_snd.c | func_8023e334 | small | 104 | yes | 100 | 1 | c813fd8 | two member destructors |
 | 2076 | spmario_snd.c | func_8023e3b8 | small | 124 | yes | 100 | 2 | a7f040b | needed class with virtuals for r12 dispatch |
 | 2077 | spmario_snd.c | spsndSFX_pit | small | 96 | yes | 100 | 3 | 01cb723 | clamp, s16 cast |
+| 2078 | spmario_snd.c | spsndSFX_chkName | small | 128 | yes | 100 | 1 | 63f66aa | matched first build: loop over SpsndSfx array, strcmp on entry name |
