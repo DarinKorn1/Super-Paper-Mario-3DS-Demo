@@ -1161,3 +1161,5 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2007 | evt_snd.c | evt_snd_get_bgm_wait_time | large | 732 | functionally complete | 98.44 | 3 | wip/evt_snd_get_bgm_wait_time 930aa1c | only r29/r30 swap between args pointer and BgmEntry; 13 strcmp chain over BGM FF names |
 | 2008 | gxsub.c | gxsubEnableTexAlpha | tiny | 16 | yes | 100 | 2 | f46fbc2 | tiny setter; work struct pointer lbl_805ae138 |
 | 2009 | gxsub.c | gxsubInit_Cam | tiny | 52 | yes | 100 | 1 | 07509b3 | tiny; calls gxsubInit then stores camera |
+| 2010 | gxsub.c | gxsubGetTexHeight | small | 88 | yes | 100 | 1 | 4eba922 | straight from m2c draft |
+| 2011 | gxsub.c | gxsubGetTexWidth | small | 88 | yes | 100 | 1 | e236443 | straight from m2c draft |
