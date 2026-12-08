@@ -13,6 +13,20 @@
   },
   "size": 208
  },
+ "cam_road:func_8004f724": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "string literals 1.02/1.01; static inline version helper fixed r29/r30 order",
+   "pct": 100.0,
+   "ref": "655e94d",
+   "time": 1796718340
+  },
+  "size": 360
+ },
  "cam_road:func_800512e8": {
   "builds": 1,
   "cap": 1,
