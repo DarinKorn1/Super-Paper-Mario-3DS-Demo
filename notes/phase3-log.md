@@ -1044,3 +1044,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1890 | evt_mobj.c | evt_mobj_hip_kui | medium | 592 | yes | 100 | 2 | af7d425 | straight from m2c draft; header already declares mobj_hip_kui; float literals 50/75/10 |
 | 1891 | evt_mobj.c | evt_mobj_jump_kumo | medium | 616 | yes | 100 | 3 | 2089e35 | split flag0 ORs for order; mobj declared first for r30 |
 | 1892 | evt_mobj.c | mobj_eria_block | large | 648 | yes | 100 | 6 | f8d2fb1 | empty case 4 plus default gave the switch tree |
+| 1893 | evt_mobj.c | func_800f7d7c | large | 692 | functionally complete | 99.74 | 8 | wip/func_800f7d7c a1f689f | static inline body fixed mobj/string registers, pointer step fixed loop regs; left: flag r28 vs r27, order of final flag clear |

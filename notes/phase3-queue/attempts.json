@@ -2549,6 +2549,20 @@
   },
   "size": 464
  },
+ "evt_mobj:func_800f7d7c": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "static inline body fixed mobj/string registers, pointer step fixed loop regs; left: flag r28 vs r27, order of final flag clear",
+   "pct": 99.73988,
+   "ref": "wip/func_800f7d7c a1f689f",
+   "time": 1796723919
+  },
+  "size": 692
+ },
  "evt_mobj:func_800f8030": {
   "builds": 3,
   "cap": 3,
