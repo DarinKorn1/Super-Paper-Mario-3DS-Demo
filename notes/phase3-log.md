@@ -1251,3 +1251,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2097 | spmario_snd.c | __sinit_spmario_snd_c | medium | 260 | yes | 100 | 5 | 11efe04 | hand-written sinit; separate static bss objects give the pooled base; only the bss anchor label differs |
 | 2098 | spmario_snd.c | func_8023dc94 | medium | 272 | yes | 100 | 3 | d58fdf4 | s32 target = volume<<8 with (s16) casts at each use |
 | 2099 | spmario_snd.c | func_8023de90 | medium | 272 | yes | 100 | 2 | 4c03bed | fade2 twin of func_8023dc94; header signature added |
+| 2100 | spmario_snd.c | func_8023e08c | medium | 272 | yes | 100 | 1 | d11d974 | same shape as func_8023de90 with third fade fields at 0x2c; header prototype added |
