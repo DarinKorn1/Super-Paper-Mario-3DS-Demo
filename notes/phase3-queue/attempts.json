@@ -2787,6 +2787,20 @@
   },
   "size": 564
  },
+ "evt_mobj:mobj_hip_kui": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "m2c draft worked; (s32) cast on evtCheckID; swapped final flag/state statement order",
+   "pct": 100.0,
+   "ref": "3a6cb48",
+   "time": 1796724668
+  },
+  "size": 896
+ },
  "evt_mobj:mobj_hunmer_blk": {
   "builds": 2,
   "cap": 2,

@@ -1050,3 +1050,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1896 | evt_mobj.c | func_800f9b14 | large | 732 | incomplete | 99.96 | 8 | wip/func_800f9b14 581b320 | only the stack slots of the per-iteration GXColor and its by-value copy are swapped (0xc/0x10); local f32 scale=1.0f and float/GPR declaration order fixed the rest |
 | 1897 | evt_mobj.c | mobj_sui_15 | large | 788 | incomplete | 99.57 | 8 | wip/mobj_sui_15 4c2bad9 | only string-pool base register r29/r30 differs; model declared at function top and (s32) cast on evtCheckID helped |
 | 1898 | evt_mobj.c | func_800f97f0 | large | 804 | yes | 100 | 4 | 3da07b5 | m2c draft; work struct, header prototype; flip via s32 temp != 0 |
+| 1899 | evt_mobj.c | mobj_hip_kui | large | 896 | yes | 100 | 3 | 3a6cb48 | m2c draft worked; (s32) cast on evtCheckID; swapped final flag/state statement order |
