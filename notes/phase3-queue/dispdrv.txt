@@ -1,0 +1,7 @@
+1 tiny dispGetCurWork:8 func_8005b52c:8 dispReInit:16 dispSort:24 func_8005bf5c:44 _sort:48 func_8005bed8:48
+2 small dispSetCurScissor:84 func_8005bf08:84 dispSetScissor:124
+3 medium dispCalcZ:184
+4 medium func_8005b534:216
+5 medium dispEntry:388
+6 medium func_8005bd04:468
+7 large func_8005b60c:1784

@@ -884,6 +884,104 @@
   },
   "size": 600
  },
+ "dispdrv:_sort": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "unused static is stripped, so non-static until dispSort references it",
+   "pct": 100.0,
+   "ref": "d6ea0b7",
+   "time": 1796759650
+  },
+  "size": 48
+ },
+ "dispdrv:dispGetCurWork": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial getter",
+   "pct": 100.0,
+   "ref": "5f00b10",
+   "time": 1796759524
+  },
+  "size": 8
+ },
+ "dispdrv:dispReInit": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "bfca12f",
+   "time": 1796759604
+  },
+  "size": 16
+ },
+ "dispdrv:dispSort": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "tail call to qqsort; _sort static again",
+   "pct": 100.0,
+   "ref": "5f7eef3",
+   "time": 1796759696
+  },
+  "size": 24
+ },
+ "dispdrv:func_8005b52c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "returns last callback; header return type",
+   "pct": 100.0,
+   "ref": "1d75456",
+   "time": 1796759556
+  },
+  "size": 8
+ },
+ "dispdrv:func_8005bed8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "call then clear byte at 0xe9",
+   "pct": 100.0,
+   "ref": "50493f7",
+   "time": 1796759783
+  },
+  "size": 48
+ },
+ "dispdrv:func_8005bf5c": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "overlay struct for lbl_805ae7e4",
+   "pct": 100.0,
+   "ref": "80a46dc",
+   "time": 1796759749
+  },
+  "size": 44
+ },
  "evt_cam:evt_cam3d_evt_zoom_in": {
   "builds": 3,
   "cap": 3,

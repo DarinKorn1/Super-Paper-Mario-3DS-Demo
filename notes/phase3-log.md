@@ -1292,3 +1292,10 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2138 | offscreen.c | offscreenDisp | medium | 340 | yes | 100 | 2 | 9a1c10d | typed entry overlay, u16 width/height; header signature fixed to DispCallback, unknown GX calls via casts |
 | 2139 | offscreen.c | offscreenEntry | medium | 396 | functionally complete | 98.89 | 4 | wip/offscreenEntry 6ced1f2 | second free-slot loop j/entry registers swapped (r29/r30); header signature set to s32(const char*) |
 | 2140 | offscreen.c | offscreenAddBoundingBox | medium | 408 | yes | 100 | 2 | 3f4c4e1 | bool-flag assert, u16 casts on parity rounding; only wp symbol name differs in diff |
+| 2141 | dispdrv.c | _sort | tiny | 48 | yes | 100 | 3 | d6ea0b7 | unused static is stripped, so non-static until dispSort references it |
+| 2142 | dispdrv.c | dispGetCurWork | tiny | 8 | yes | 100 | 1 | 5f00b10 | trivial getter |
+| 2143 | dispdrv.c | dispReInit | tiny | 16 | yes | 100 | 1 | bfca12f | trivial |
+| 2144 | dispdrv.c | dispSort | tiny | 24 | yes | 100 | 2 | 5f7eef3 | tail call to qqsort; _sort static again |
+| 2145 | dispdrv.c | func_8005b52c | tiny | 8 | yes | 100 | 1 | 1d75456 | returns last callback; header return type |
+| 2146 | dispdrv.c | func_8005bed8 | tiny | 48 | yes | 100 | 1 | 50493f7 | call then clear byte at 0xe9 |
+| 2147 | dispdrv.c | func_8005bf5c | tiny | 44 | yes | 100 | 2 | 80a46dc | overlay struct for lbl_805ae7e4 |
