@@ -1378,3 +1378,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2224 | icondrv.c | iconEntry2D | large | 668 | incomplete | 99.82 | 8 | wip/iconEntry2D 00ce4f8 | only first search loop register numbering differs (work/num swapped r31/r28); written in body, inline helper was worse |
 | 2225 | icondrv.c | iconDispGxAlpha | large | 776 | yes | 100 | 5 | 5a38d11 | like iconDispGxCol plus matrix setup; declaring s32 i before total fixed registers |
 | 2226 | icondrv.c | iconNumberDispGx | large | 1324 | incomplete | 92.48 | 8 | wip/iconNumberDispGx c0690d5 | full body, right length (354 lines); returns s32 x offset (header changed from void), leftover is saved-register allocation |
+| 2227 | eff_zunbaba.c | func_80093408 | medium | 280 | yes | 100 | 3 | 0bf9768 | only pool label names differ; needed own prototype and unqualified header names |
