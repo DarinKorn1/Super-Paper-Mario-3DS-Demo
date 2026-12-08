@@ -1313,3 +1313,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2159 | envdrv.c | func_800646b8 | tiny | 32 | yes | 100 | 1 | 9e449b5 | store and flag set |
 | 2160 | envdrv.c | func_80064a58 | tiny | 4 | yes | 100 | 2 | 0c97633 | added missing prototype |
 | 2161 | envdrv.c | func_80064a5c | tiny | 12 | yes | 100 | 1 | 45949e7 | byte store to work struct |
+| 2162 | envdrv.c | func_80064af8 | small | 96 | yes | 100 | 2 | cf6cb3a | added SmartAllocation fields at 0xe0/0xe4 to EnvWork; straightforward |
