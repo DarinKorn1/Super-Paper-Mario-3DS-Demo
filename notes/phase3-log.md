@@ -1359,3 +1359,6 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2205 | icondrv.c | iconGX | huge | 3344 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
 | 2206 | icondrv.c | iconDispGx | tiny | 8 | yes | 100 | 1 | 6efab85 | thin wrapper from m2c draft |
 | 2207 | icondrv.c | iconReInit | tiny | 24 | yes | 100 | 1 | e5670fd | memset of entries; only wp label name differs |
+| 2208 | icondrv.c | func_80074f80 | small | 104 | yes | 100 | 1 | f15ddb3 | header prototype takes name |
+| 2209 | icondrv.c | iconGetTexObj2 | small | 84 | yes | 100 | 1 | 79a1f8e | cast GXInitTexObjWrapMode call |
+| 2210 | icondrv.c | iconInit | small | 84 | yes | 100 | 2 | ab21879 | only static symbol name differs |
