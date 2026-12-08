@@ -11598,6 +11598,20 @@
   },
   "size": 60
  },
+ "spmario_snd:func_80237bd0": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "only diff left: findName inline loop is rotated (needs while(true) with break at top, as in main loop) and p/name registers r26/r27 swapped; switch needed an empty case 3",
+   "pct": 97.72293,
+   "ref": "wip/func_80237bd0 2938148",
+   "time": 1796749873
+  },
+  "size": 1256
+ },
  "spmario_snd:func_802380b8": {
   "builds": 6,
   "cap": 6,
