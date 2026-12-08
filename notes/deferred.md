@@ -344,4 +344,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_800e3b60 | evt_door.c | 916 | 96.72%, wip/func_800e3b60 1ef4f07 |
 | func_800524d0 | cam_road.c | 612 | 98.80%, wip/func_800524d0 324d390 |
 | mobj_blk_decideItem | evt_mobj.c | 308 | 84.34%, wip/mobj_blk_decideItem de9d148 |
+| evt_mobj_thako | evt_mobj.c | 484 | 96.24%, wip/evt_mobj_thako edaa2b3 |
 <!-- retry-end -->
