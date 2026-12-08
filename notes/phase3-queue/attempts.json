@@ -11710,6 +11710,20 @@
   },
   "size": 4
  },
+ "spmario_snd:func_8023ce20": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "functionally complete: only r8/r9 swap and pool labels; s32 target with (s16) casts at uses",
+   "pct": 98.60656,
+   "ref": "wip/func_8023ce20 d06a303",
+   "time": 1796747828
+  },
+  "size": 244
+ },
  "spmario_snd:func_8023cf14": {
   "builds": 1,
   "cap": 1,
