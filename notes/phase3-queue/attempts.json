@@ -3821,6 +3821,20 @@
   },
   "size": 48
  },
+ "evt_snd:func_800d3060": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "Vec3 filled directly by evtGetFloat; header changed to EVT_UNKNOWN_USER_FUNC",
+   "pct": 100.0,
+   "ref": "3dbedb5",
+   "time": 1796742769
+  },
+  "size": 136
+ },
  "evt_snd:func_800d30e8": {
   "builds": 2,
   "cap": 2,

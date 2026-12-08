@@ -1150,3 +1150,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1996 | evt_snd.c | func_800d31d0 | small | 120 | yes | 100 | 1 | cad46cc | plain evt wrapper from asm |
 | 1997 | evt_snd.c | func_800d35d8 | small | 108 | yes | 100 | 1 | 8b46b48 | plain evt wrapper from asm |
 | 1998 | evt_snd.c | func_800d3688 | small | 108 | yes | 100 | 2 | c86f1fc | plain evt wrapper from asm |
+| 1999 | evt_snd.c | func_800d3060 | medium | 136 | yes | 100 | 3 | 3dbedb5 | Vec3 filled directly by evtGetFloat; header changed to EVT_UNKNOWN_USER_FUNC |
