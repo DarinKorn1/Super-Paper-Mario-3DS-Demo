@@ -1020,3 +1020,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1866 | evt_mobj.c | mobj_jump_kumo | medium | 212 | functionally complete | 99.92 | 3 | wip/mobj_jump_kumo 1b006e1 | only string-pool offsets differ (earlier strings in the file not yet decompiled); switch with single case, extern C for func_80142c90 |
 | 1867 | evt_mobj.c | func_800f7ac0 | medium | 236 | functionally complete | 99.95 | 3 | wip/func_800f7ac0 e51279a | only string-pool offsets differ (pool lacks earlier stubbed strings); !(x<1.0f) and flags temp fixed the rest |
 | 1868 | evt_mobj.c | evt_mobj_set_position | medium | 264 | yes | 100 | 1 | 6ea18b5 | initialised Vec3 local with (f32)(f64) stores; matched first build |
+| 1869 | evt_mobj.c | evt_mobj_set_rotation | medium | 264 | yes | 100 | 1 | 87e5466 | same shape as set_position (initialised Vec3 with (f32)(f64) stores); first build |

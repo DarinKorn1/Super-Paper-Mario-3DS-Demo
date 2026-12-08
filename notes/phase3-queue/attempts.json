@@ -2227,6 +2227,20 @@
   },
   "size": 264
  },
+ "evt_mobj:evt_mobj_set_rotation": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "same shape as set_position (initialised Vec3 with (f32)(f64) stores); first build",
+   "pct": 100.0,
+   "ref": "87e5466",
+   "time": 1796721889
+  },
+  "size": 264
+ },
  "evt_mobj:evt_mobj_wait_animation_end": {
   "builds": 1,
   "cap": 1,
