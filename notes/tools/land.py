@@ -71,7 +71,8 @@ for i, n in enumerate(names):
     pct = 100.0 if n in on_master else r['pct']
     if pct == 100.0:
         matched = 'yes'
-    elif pct is not None and pct >= 98 and v.get('last') == 'only numbering/labels/pool':
+    elif pct is not None and pct >= 98 and v.get('last') == 'only numbering/labels/pool' \
+            and 'wrong value' not in r['note']:
         matched = 'functionally complete'
     else:
         matched = 'incomplete'

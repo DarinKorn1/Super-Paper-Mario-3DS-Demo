@@ -98,6 +98,10 @@ class Dol:
         return bytes(n)  # .bss/.sbss: zero at load
 
 
+# header names (e.g. npcTribes) that symbols.txt lists under a placeholder: "address:name" lines
+lst = t / 'spm-headers/linker/spm.eu0.lst'
+named = {n: int(a, 16) for a, _, n in (ln.strip().partition(':') for ln in lst.read_text().splitlines())
+         if len(a) == 8 and n and all(x in '0123456789abcdefABCDEF' for x in a)}
 c = Elf(t / f'build/EU0/src/{stem}.o')
 o = Elf(t / f'build/EU0/obj/{stem}.o')
 syms = load_symbols()
@@ -173,7 +177,7 @@ def compare(fn, cr, orr, text):
             note('CALL', fn, f'C calls {cname}, original calls {oname}')
         return
     if cs['shndx'] == 0:  # C extern: same object if same name, or an alias at the same address
-        if cname != oname and syms.get(cname, (0, -1))[1] != oaddr:
+        if cname != oname and syms.get(cname, (0, -1))[1] != oaddr and named.get(cname) != oaddr:
             note('EXTERN', fn, f'C uses {cname}+{ca:#x}, original uses {oname}+{oa:#x}')
         return
     csec = c.secname(cs['shndx'])

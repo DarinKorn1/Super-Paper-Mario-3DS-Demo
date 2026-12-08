@@ -86,8 +86,9 @@ The coordinator reads no build output, diffs or source, and keeps **one line** p
 
 ## Verification harness (since 2026-12-07)
 
-- **Values, not just labels.** `check_values.py` compares the constants, calls and variables of every function scored 100%
-  (the official % compares pool labels only). `finish.py` and `land.py` run it on each new function.
+- **"Exact" = 100% AND right values.** The official % compares pool labels only, so `check_values.py` compares the
+  constants, calls and variables. `finish.py`, `land.py` and `check_matches.py` (so also Antigravity merges) refuse a
+  function with a wrong value the same as one below 100%. relF is not covered.
 - **Every finished file:** besides `check_matches.py --unit`, run `python -I notes/tools/check_values.py --unit <file>.c`;
   a finding on a newly matched function means it is not matched.
 - **Every hybrid build:** `hybrid_check.py <file>.c`, build with `hybrid.py --share-data` and `test_build.py`, then

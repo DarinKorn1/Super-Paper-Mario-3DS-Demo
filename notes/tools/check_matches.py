@@ -6,7 +6,7 @@ usage: python -I notes/tools/check_matches.py [--root DIR] [sources of names]
   --commits RANGE      names from "Decompile <name>" commit subjects, e.g. master..ag/work
   --ag-results         names of rows marked matched (Yes) in <root>/notes/ag-results.md
   --unit UNIT          every function of one source file (to see if it can be linked)
-Exit code 0 = all exactly 100%. Run `ninja` in the same checkout first.
+Exit code 0 = all exactly 100% AND no wrong value (check_values.py; main.dol files). Run `ninja` in the same checkout first.
 """
 import argparse
 import json
@@ -63,5 +63,19 @@ for n in names:
     if low:
         bad += 1
         print(f'{n}: ' + ', '.join(f'{p:.2f}% ({u})' for u, p in low))
+# "exact" also means the right values: the % compares constant-pool labels only
+units = {}
+for n in names:
+    for u, p in pct.get(n, []):
+        if p == 100.0 and u.startswith('main/'):
+            units.setdefault(u[5:], []).append(n)
+for unit, fns in units.items():
+    r = subprocess.run([sys.executable, '-I', str(Path(__file__).with_name('check_values.py')), '--root',
+                        str(root.resolve()), '--unit', unit + '.c', '--funcs', ','.join(fns)],
+                       capture_output=True, text=True, errors='replace')
+    if r.returncode:
+        wrong = {ln.split()[2].rstrip(':') for ln in r.stdout.splitlines() if ln.startswith(unit + '.c ')}
+        bad += max(1, len(wrong))
+        print('\n'.join((r.stdout + r.stderr).strip().splitlines()[:12]))
 print(f'checked {len(names)}, not exactly 100%: {bad}')
 sys.exit(1 if bad else 0)

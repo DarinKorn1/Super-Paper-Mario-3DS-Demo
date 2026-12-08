@@ -78,8 +78,6 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 
 ## Cleanup retries (candidates for a strongest-model retry later)
 
-**Wrong values on master (2026-12-07):** 58 findings in 42 functions (pausewin since fixed) that score exactly 100% (wrong float constants, a few unknown names). Full list: `notes/phase3-queue/value-check.txt`; rerun with `check_values.py`. Master not changed yet. relF is not covered.
-
 
 | Function | File | Bytes | State |
 |---|---|---|---|

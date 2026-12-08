@@ -79,7 +79,7 @@ if changed:
                             '--funcs', fn], capture_output=True, text=True, errors='replace', timeout=600)
         if v.returncode:
             found = (v.stdout + v.stderr).strip()[:900]
-            if rec['builds'] < rec['cap'] and not give_up:
+            if rec['builds'] < rec['cap'] and not give_up and not rec.get('good_enough'):
                 sys.exit(f'REFUSED: {fn} scores 100% but a value differs (fix it, build with build.py):\n{found}')
             pct, note = 99.99, f'100% by objdiff but wrong value: {note}'
     if pct == 100.0:

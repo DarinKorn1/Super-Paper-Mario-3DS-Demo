@@ -46,6 +46,8 @@ with tempfile.TemporaryDirectory() as tmp:
         for ln in out.read_text(encoding='utf-8').splitlines()[1:]:
             if ln.split(' ')[0] in ('VALUE', 'CALL', 'EXTERN'):
                 found.append(f'{stem}.c  {ln}')
+if only and unit and checked < len(only):
+    sys.exit(f'CANNOT CHECK: only {checked} of {len(only)} functions of {unit} could be compared')
 head = f'{checked} exact functions in {files} files checked; {len(found)} findings'
 if not unit and not only:
     (here.parent / 'phase3-queue/value-check.txt').write_text(head + '\n' + '\n'.join(found) + '\n', encoding='utf-8')

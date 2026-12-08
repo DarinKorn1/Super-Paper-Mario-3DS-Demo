@@ -313,3 +313,12 @@ INVALID. Build 4 was rebuilt (identical files, now with `main.elf`) and boots.
 
 The three wrong pausewin values are fixed: `pausewinUpdate`, `pluswinCursorDisp` on master (still 100%);
 `pluswinCloseChapters` on `wip/pluswinCloseChapters-2` (99.99%, names only).
+
+## 12. Second recording (2026-12-08): replays work, noise check not clean yet
+Recorded from boot. First noise run: the harness timed samples by `gp->frameCounter`, which is restored from the save and
+jumps (about 900 to 58,718), so samples bunched up and the replay was cut short. Fixed: the clock is now the SDK's
+screen-refresh count (`lbl_805aed8c`). Second noise run: all memory values identical at all 27 samples; 6 screenshots
+differ (same scene, grabbed a few refreshes apart: window capture is not tied to an exact frame). Per the user's rule,
+sanity and build 4 were **not** run. In `original`, both item uses in the recording complete (no freeze).
+Next: make screenshots frame-exact, or count them as advisory only; then run sanity and build 4.
+
