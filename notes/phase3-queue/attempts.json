@@ -10074,6 +10074,20 @@
   },
   "size": 196
  },
+ "seq_gameover:seq_gameOverExit": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward; no namespaces in src",
+   "pct": 100.0,
+   "ref": "af61412",
+   "time": 1796739361
+  },
+  "size": 116
+ },
  "seq_load:initNewSaveFile": {
   "builds": 1,
   "cap": 1,
