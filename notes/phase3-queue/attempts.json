@@ -11514,6 +11514,20 @@
   },
   "size": 28
  },
+ "spmario_snd:__sinit_spmario_snd_c": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "hand-written sinit; separate static bss objects give the pooled base; only the bss anchor label differs",
+   "pct": 100.0,
+   "ref": "11efe04",
+   "time": 1796748098
+  },
+  "size": 260
+ },
  "spmario_snd:func_80237a10": {
   "builds": 4,
   "cap": 4,
