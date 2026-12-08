@@ -2563,6 +2563,20 @@
   },
   "size": 144
  },
+ "evt_mobj:func_800f7680": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "float setup: count computed before half = width / 2.0f; flag clear before state store",
+   "pct": 100.0,
+   "ref": "558be1f",
+   "time": 1796724982
+  },
+  "size": 1088
+ },
  "evt_mobj:func_800f7ac0": {
   "builds": 3,
   "cap": 3,
