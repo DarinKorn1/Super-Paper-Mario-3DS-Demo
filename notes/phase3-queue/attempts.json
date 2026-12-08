@@ -898,6 +898,20 @@
   },
   "size": 48
  },
+ "dispdrv:dispCalcZ": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "compound assignments (half *= 0.5f, z *= -1.0f) fixed fmuls operand order",
+   "pct": 100.0,
+   "ref": "0044990",
+   "time": 1796760067
+  },
+  "size": 184
+ },
  "dispdrv:dispGetCurWork": {
   "builds": 1,
   "cap": 1,

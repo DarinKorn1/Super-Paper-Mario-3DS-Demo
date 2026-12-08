@@ -1302,3 +1302,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2148 | dispdrv.c | dispSetCurScissor | small | 84 | yes | 100 | 1 | 5224d3f | assert strings referenced via extern rodata lbl_80327220 |
 | 2149 | dispdrv.c | dispSetScissor | small | 124 | yes | 100 | 1 | ae32bdf | straightforward; assert strings via extern lbl_80327220 |
 | 2150 | dispdrv.c | func_8005bf08 | small | 84 | incomplete | 89.29 | 4 | wip/func_8005bf08 c92715a | zero loaded before the field compare; register allocation differs |
+| 2151 | dispdrv.c | dispCalcZ | medium | 184 | yes | 100 | 3 | 0044990 | compound assignments (half *= 0.5f, z *= -1.0f) fixed fmuls operand order |
