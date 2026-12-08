@@ -1030,7 +1030,7 @@
   "good_enough": false,
   "last": "differs",
   "result": {
-   "logged": false,
+   "logged": true,
    "note": "colour init needs dead stack copies of two RGBA constants that MWCC elides; rest matches apart from registers",
    "pct": 89.871796,
    "ref": "wip/func_8005bd04 296b698",
