@@ -5950,6 +5950,20 @@
   },
   "size": 652
  },
+ "icondrv:iconDispGxAlpha": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "like iconDispGxCol plus matrix setup; declaring s32 i before total fixed registers",
+   "pct": 100.0,
+   "ref": "5a38d11",
+   "time": 1796768762
+  },
+  "size": 776
+ },
  "icondrv:iconDispGxCol": {
   "builds": 5,
   "cap": 5,

@@ -1376,3 +1376,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2222 | icondrv.c | iconDispGx2 | large | 652 | yes | 100 | 1 | 5506a5d | copy of iconDispGxCol body with local white GXColor; first build |
 | 2223 | icondrv.c | iconEntry | large | 668 | incomplete | 99.58 | 8 | wip/iconEntry f01db2e | first duplicate-name search is a static inline; saved-register order depends on its local declaration order |
 | 2224 | icondrv.c | iconEntry2D | large | 668 | incomplete | 99.82 | 8 | wip/iconEntry2D 00ce4f8 | only first search loop register numbering differs (work/num swapped r31/r28); written in body, inline helper was worse |
+| 2225 | icondrv.c | iconDispGxAlpha | large | 776 | yes | 100 | 5 | 5a38d11 | like iconDispGxCol plus matrix setup; declaring s32 i before total fixed registers |
