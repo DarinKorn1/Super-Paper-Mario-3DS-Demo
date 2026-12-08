@@ -3835,6 +3835,20 @@
   },
   "size": 128
  },
+ "evt_snd:func_800d2ed0": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "delay pattern like func_800d2c58; header UNKNOWN_FUNCTION changed to EVT_UNKNOWN_USER_FUNC",
+   "pct": 100.0,
+   "ref": "e7b2721",
+   "time": 1796743009
+  },
+  "size": 164
+ },
  "evt_snd:func_800d2fa4": {
   "builds": 3,
   "cap": 3,
