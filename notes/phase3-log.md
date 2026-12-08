@@ -1152,3 +1152,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1998 | evt_snd.c | func_800d3688 | small | 108 | yes | 100 | 2 | c86f1fc | plain evt wrapper from asm |
 | 1999 | evt_snd.c | func_800d3060 | medium | 136 | yes | 100 | 3 | 3dbedb5 | Vec3 filled directly by evtGetFloat; header changed to EVT_UNKNOWN_USER_FUNC |
 | 2000 | evt_snd.c | evt_snd_sfxon_3d | medium | 140 | yes | 100 | 2 | 63d3e42 | Straightforward: three evtGetFloat into a stack Vec3, then spsndSFXOn_3D |
+| 2001 | evt_snd.c | evt_snd_sfxon_npc_delay | medium | 156 | yes | 100 | 1 | 867048d | matched first build: three evtGetValue locals, then npc lookup; id passed to cast spsndSFX_delay |

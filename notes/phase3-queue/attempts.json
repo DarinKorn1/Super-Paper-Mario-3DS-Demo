@@ -3667,6 +3667,20 @@
   },
   "size": 112
  },
+ "evt_snd:evt_snd_sfxon_npc_delay": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "matched first build: three evtGetValue locals, then npc lookup; id passed to cast spsndSFX_delay",
+   "pct": 100.0,
+   "ref": "867048d",
+   "time": 1796742885
+  },
+  "size": 156
+ },
  "evt_snd:func_800d2268": {
   "builds": 1,
   "cap": 1,
