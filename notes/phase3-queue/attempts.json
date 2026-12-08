@@ -3205,6 +3205,62 @@
   },
   "size": 84
  },
+ "evt_nand:func_80241408": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward",
+   "pct": 100.0,
+   "ref": "5fb9410",
+   "time": 1796738674
+  },
+  "size": 108
+ },
+ "evt_nand:func_80241474": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward",
+   "pct": 100.0,
+   "ref": "795eb1f",
+   "time": 1796738707
+  },
+  "size": 108
+ },
+ "evt_nand:func_802414e0": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward",
+   "pct": 100.0,
+   "ref": "f9ef6d9",
+   "time": 1796738735
+  },
+  "size": 108
+ },
+ "evt_nand:func_802415e4": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward",
+   "pct": 100.0,
+   "ref": "e3acf21",
+   "time": 1796738761
+  },
+  "size": 108
+ },
  "evt_nand:func_802416e8": {
   "builds": 1,
   "cap": 1,
@@ -3260,6 +3316,20 @@
    "time": 1796738555
   },
   "size": 48
+ },
+ "evt_nand:func_802417a8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward",
+   "pct": 100.0,
+   "ref": "af49acb",
+   "time": 1796738644
+  },
+  "size": 92
  },
  "evt_nand:func_80241804": {
   "builds": 2,

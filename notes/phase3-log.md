@@ -1081,3 +1081,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1927 | evt_nand.c | func_8024174c | tiny | 44 | yes | 100 | 1 | 30b2460 | straightforward |
 | 1928 | evt_nand.c | func_80241778 | tiny | 48 | yes | 100 | 1 | 2a8622d | straightforward |
 | 1929 | evt_nand.c | func_80241804 | tiny | 4 | yes | 100 | 2 | 283d187 | self-branch: recursive call with prototype |
+| 1930 | evt_nand.c | func_80241408 | small | 108 | yes | 100 | 1 | 5fb9410 | straightforward |
+| 1931 | evt_nand.c | func_80241474 | small | 108 | yes | 100 | 1 | 795eb1f | straightforward |
+| 1932 | evt_nand.c | func_802414e0 | small | 108 | yes | 100 | 1 | f9ef6d9 | straightforward |
+| 1933 | evt_nand.c | func_802415e4 | small | 108 | yes | 100 | 1 | e3acf21 | straightforward |
+| 1934 | evt_nand.c | func_802417a8 | small | 92 | yes | 100 | 1 | af49acb | straightforward |
