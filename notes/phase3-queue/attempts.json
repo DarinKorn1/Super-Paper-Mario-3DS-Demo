@@ -10061,6 +10061,20 @@
   },
   "size": 96
  },
+ "offscreen:func_800354d8": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "same lookup as func_800352cc; declaring count before i fixed register swap",
+   "pct": 100.0,
+   "ref": "43caa40",
+   "time": 1796759177
+  },
+  "size": 252
+ },
  "offscreen:offscreenMain": {
   "builds": 3,
   "cap": 3,

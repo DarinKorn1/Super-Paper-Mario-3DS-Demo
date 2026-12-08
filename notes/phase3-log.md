@@ -1288,3 +1288,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2134 | offscreen.c | offscreenNameToId | medium | 176 | functionally complete | 99.95 | 3 | wip/offscreenNameToId f627e33 | only string-pool offsets differ (earlier assert strings belong to undecompiled offscreenEntry) |
 | 2135 | offscreen.c | func_800353c4 | medium | 180 | yes | 100 | 3 | 1e232a1 | assert strings referenced via lbl_803245c8 pool base so offsets match; needed spm/system.h |
 | 2136 | offscreen.c | func_800352cc | medium | 248 | yes | 100 | 2 | acc91b4 | linear name search then __assert2 with marioGetPtr fields; gave header a real signature |
+| 2137 | offscreen.c | func_800354d8 | medium | 252 | yes | 100 | 3 | 43caa40 | same lookup as func_800352cc; declaring count before i fixed register swap |
