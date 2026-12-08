@@ -1304,3 +1304,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2150 | dispdrv.c | func_8005bf08 | small | 84 | incomplete | 89.29 | 4 | wip/func_8005bf08 c92715a | zero loaded before the field compare; register allocation differs |
 | 2151 | dispdrv.c | dispCalcZ | medium | 184 | yes | 100 | 3 | 0044990 | compound assignments (half *= 0.5f, z *= -1.0f) fixed fmuls operand order |
 | 2152 | dispdrv.c | func_8005b534 | medium | 216 | yes | 100 | 2 | 6772ab0 | plain 0.0f == row checks with if/else; needed prototype |
+| 2153 | dispdrv.c | dispEntry | medium | 388 | yes | 100 | 4 | 80f8650 | no extsb: renderMode is s32 in definition (header name renamed via define); fp_contract off; (f32)__fabs for frsp |

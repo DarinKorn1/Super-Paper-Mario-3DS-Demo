@@ -912,6 +912,20 @@
   },
   "size": 184
  },
+ "dispdrv:dispEntry": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "no extsb: renderMode is s32 in definition (header name renamed via define); fp_contract off; (f32)__fabs for frsp",
+   "pct": 100.0,
+   "ref": "80f8650",
+   "time": 1796760262
+  },
+  "size": 388
+ },
  "dispdrv:dispGetCurWork": {
   "builds": 1,
   "cap": 1,
