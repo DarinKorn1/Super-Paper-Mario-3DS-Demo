@@ -5852,6 +5852,20 @@
   },
   "size": 980
  },
+ "icondrv:func_80072da0": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "iconDisp body plus offscreen bounding box; header void * param kept",
+   "pct": 100.0,
+   "ref": "51c9184",
+   "time": 1796768108
+  },
+  "size": 264
+ },
  "icondrv:func_80074f80": {
   "builds": 1,
   "cap": 1,
