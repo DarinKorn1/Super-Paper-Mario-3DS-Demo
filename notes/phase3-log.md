@@ -1224,3 +1224,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2070 | spmario_snd.c | spsndExit | small | 84 | yes | 100 | 3 | b317fb8 | needed OSInterrupt.h; != 0 into u32 |
 | 2071 | spmario_snd.c | spsndSFX_chk | small | 96 | yes | 100 | 1 | b9c1326 | typed header prototype |
 | 2072 | spmario_snd.c | spsndSetSfxPlayerPos | small | 92 | yes | 100 | 1 | 2992f2f | added position field to SpsndSfx |
+| 2073 | spmario_snd.c | func_8023824c | small | 100 | yes | 100 | 2 | f3f50f9 | nested call chain |
+| 2074 | spmario_snd.c | func_80238804 | small | 100 | yes | 100 | 1 | 7c960c8 | straightforward |
+| 2075 | spmario_snd.c | func_8023e334 | small | 104 | yes | 100 | 1 | c813fd8 | two member destructors |
+| 2076 | spmario_snd.c | func_8023e3b8 | small | 124 | yes | 100 | 2 | a7f040b | needed class with virtuals for r12 dispatch |
+| 2077 | spmario_snd.c | spsndSFX_pit | small | 96 | yes | 100 | 3 | 01cb723 | clamp, s16 cast |
