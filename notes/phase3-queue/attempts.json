@@ -1,4 +1,18 @@
 {
+ "cam_road:func_8004f654": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "straightforward field stores via global work pointer; first build",
+   "pct": 100.0,
+   "ref": "4cd0c03",
+   "time": 1796718204
+  },
+  "size": 208
+ },
  "cam_road:func_80053198": {
   "builds": 2,
   "cap": 2,
