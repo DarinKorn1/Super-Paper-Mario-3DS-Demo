@@ -1350,3 +1350,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2196 | imgdrv.c | func_80076620 | medium | 304 | yes | 100 | 3 | 82fd2ab | straightforward; real prototype in imgdrv.h, local sysWaitDrawSync decl (system.h clashes with file's __assert2) |
 | 2197 | imgdrv.c | imgMain | medium | 460 | yes | 100 | 1 | 057d9cb | for-loop with break over 3 sub-entries; label/pool-only diffs on first build |
 | 2198 | imgdrv.c | func_8007508c | medium | 516 | yes | 100 | 2 | 40d830b | matched on first compile after adding header prototype and overlay structs |
+| 2199 | imgdrv.c | func_80076c8c | medium | 532 | yes | 100 | 3 | ad3a159 | local declaration order (id, newEntry, count, i, entry) fixed registers; only label names differ |
