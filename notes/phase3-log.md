@@ -1017,3 +1017,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1863 | evt_mobj.c | mobj_hunmer_blk | medium | 168 | yes | 100 | 2 | 18b6b0a | switch with fallthrough 0 into 99; header UNKNOWN_FUNCTION replaced with real prototype |
 | 1864 | evt_mobj.c | mobj_kan | medium | 176 | yes | 100 | 2 | 313a1b2 | signed (s32) cast on evtCheckID result; header prototype fixed |
 | 1865 | evt_mobj.c | evt_mobj_flag_onoff | medium | 204 | yes | 100 | 2 | f13dc44 | m2c draft matched after u32 cast on mask |
+| 1866 | evt_mobj.c | mobj_jump_kumo | medium | 212 | functionally complete | 99.92 | 3 | wip/mobj_jump_kumo 1b006e1 | only string-pool offsets differ (earlier strings in the file not yet decompiled); switch with single case, extern C for func_80142c90 |

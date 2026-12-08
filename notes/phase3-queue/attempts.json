@@ -2409,6 +2409,20 @@
   },
   "size": 168
  },
+ "evt_mobj:mobj_jump_kumo": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only string-pool offsets differ (earlier strings in the file not yet decompiled); switch with single case, extern C for func_80142c90",
+   "pct": 99.92453,
+   "ref": "wip/mobj_jump_kumo 1b006e1",
+   "time": 1796721699
+  },
+  "size": 212
+ },
  "evt_mobj:mobj_kan": {
   "builds": 2,
   "cap": 2,
