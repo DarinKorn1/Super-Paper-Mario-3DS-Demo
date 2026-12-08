@@ -2661,6 +2661,20 @@
   },
   "size": 308
  },
+ "evt_mobj:mobj_fire_block": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "functionally complete: only fmuls operand order for 0.5*func_801318bc() left; header prototype changed to s32(MobjEntry*)",
+   "pct": 99.92908,
+   "ref": "wip/mobj_fire_block 04515c1",
+   "time": 1796723483
+  },
+  "size": 564
+ },
  "evt_mobj:mobj_hunmer_blk": {
   "builds": 2,
   "cap": 2,

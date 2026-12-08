@@ -1040,3 +1040,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1886 | evt_mobj.c | func_800f8030 | medium | 484 | yes | 100 | 3 | 868fa7e | used !(x < 1.0f) for blt; clear flag before setting state |
 | 1887 | evt_mobj.c | func_800f821c | medium | 492 | yes | 100 | 2 | 840fa7a | flag clear before state=0 fixed register order |
 | 1888 | evt_mobj.c | func_800f4018 | medium | 532 | yes | 100 | 1 | ec07a8e | same shape as the npc jump function; matched first build |
+| 1889 | evt_mobj.c | mobj_fire_block | medium | 564 | functionally complete | 99.93 | 4 | wip/mobj_fire_block 04515c1 | functionally complete: only fmuls operand order for 0.5*func_801318bc() left; header prototype changed to s32(MobjEntry*) |
