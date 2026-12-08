@@ -1026,3 +1026,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1872 | evt_mobj.c | mobj_blk_decideItem | medium | 308 | incomplete | 84.34 | 6 | wip/mobj_blk_decideItem de9d148 | logic complete; branchless 0x226 select, head branch shape and table-sum loop induction not reproduced |
 | 1873 | evt_mobj.c | evt_mobj_jumpstand | medium | 320 | yes | 100 | 2 | c74c2e5 | two separate flag /= statements gave the ori/oris order |
 | 1874 | evt_mobj.c | evt_mobj_arrow | medium | 324 | yes | 100 | 2 | e04e4bd | string pool offsets: used extern lbl_803303e0 + offset since earlier file strings are not emitted yet |
+| 1875 | evt_mobj.c | evt_mobj_save_blk | medium | 356 | yes | 100 | 1 | 29464e8 | matched first build; separate flag0 ORs, string pool offsets |

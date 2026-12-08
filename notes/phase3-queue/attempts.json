@@ -2199,6 +2199,20 @@
   },
   "size": 320
  },
+ "evt_mobj:evt_mobj_save_blk": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "matched first build; separate flag0 ORs, string pool offsets",
+   "pct": 100.0,
+   "ref": "29464e8",
+   "time": 1796722398
+  },
+  "size": 356
+ },
  "evt_mobj:evt_mobj_set_anim": {
   "builds": 1,
   "cap": 1,
