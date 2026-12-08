@@ -11682,6 +11682,20 @@
   },
   "size": 4
  },
+ "spmario_snd:func_8023cf14": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "first build matched; header prototype changed from unknown to (s32 player, s32 fadeMsec), overlay struct for fade fields",
+   "pct": 100.0,
+   "ref": "12aa75d",
+   "time": 1796747355
+  },
+  "size": 212
+ },
  "spmario_snd:func_8023d1f8": {
   "builds": 2,
   "cap": 2,

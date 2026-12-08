@@ -1238,3 +1238,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2084 | spmario_snd.c | spsndSFX_delay | medium | 168 | yes | 100 | 1 | 13afe71 | matched first build; header signature set to (u32 id, s32 delay) |
 | 2085 | spmario_snd.c | func_80237ae8 | medium | 172 | yes | 100 | 3 | f0863ae | declare value before sign, assign separately; one transient OSError writing attempts.json in build.py, rerun worked |
 | 2086 | spmario_snd.c | spsndPause | medium | 176 | yes | 100 | 2 | 43879f4 | count read via overlay struct; cast func_802f4d0c to return pointer (header declares it) |
+| 2087 | spmario_snd.c | func_8023cf14 | medium | 212 | yes | 100 | 1 | 12aa75d | first build matched; header prototype changed from unknown to (s32 player, s32 fadeMsec), overlay struct for fade fields |
