@@ -1125,3 +1125,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1971 | evt_snd.c | evt_snd_channel_fadeout | small | 68 | yes | 100 | 1 | 387325d | straight match |
 | 1972 | evt_snd.c | func_800d22d8 | small | 68 | yes | 100 | 1 | c22d395 | straight match |
 | 1973 | evt_snd.c | func_800d2388 | small | 68 | yes | 100 | 3 | 20ac471 | header declared it UNKNOWN_FUNCTION; changed to EVT_UNKNOWN_USER_FUNC |
+| 1974 | evt_snd.c | evt_snd_envon_f | small | 84 | yes | 100 | 1 | 9968cb1 | int args read to locals, cast callee |
+| 1975 | evt_snd.c | func_800d2438 | small | 68 | yes | 100 | 2 | ed004e9 | header decl changed to EVT_UNKNOWN_USER_FUNC |
+| 1976 | evt_snd.c | func_800d34e4 | small | 68 | yes | 100 | 1 | fd61b46 | int args read to locals, cast callee |
+| 1977 | evt_snd.c | func_800d3594 | small | 68 | yes | 100 | 1 | b4e0770 | int args read to locals, cast callee |
+| 1978 | evt_snd.c | func_800d3644 | small | 68 | yes | 100 | 1 | 7cbeedb | int args read to locals, cast callee |
