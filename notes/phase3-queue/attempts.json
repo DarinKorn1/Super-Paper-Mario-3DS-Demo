@@ -5964,6 +5964,20 @@
   },
   "size": 624
  },
+ "icondrv:iconEntry": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "first duplicate-name search is a static inline; saved-register order depends on its local declaration order",
+   "pct": 99.58084,
+   "ref": "wip/iconEntry f01db2e",
+   "time": 1796768544
+  },
+  "size": 668
+ },
  "icondrv:iconFlagOff": {
   "builds": 1,
   "cap": 1,

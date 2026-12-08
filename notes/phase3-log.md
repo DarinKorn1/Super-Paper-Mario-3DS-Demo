@@ -1374,3 +1374,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2220 | icondrv.c | iconGetTexObj | medium | 400 | incomplete | 88.23 | 6 | wip/iconGetTexObj 8f2567c | inline bin lookup reloads wp (forced with volatile cast); volatile stageCount stops loop unroll; register numbering still differs |
 | 2221 | icondrv.c | iconDispGxCol | medium | 624 | yes | 100 | 5 | f9380a4 | IconEntry pointer local gave the saved r31; helper iconGetBinEntryInt moved above |
 | 2222 | icondrv.c | iconDispGx2 | large | 652 | yes | 100 | 1 | 5506a5d | copy of iconDispGxCol body with local white GXColor; first build |
+| 2223 | icondrv.c | iconEntry | large | 668 | incomplete | 99.58 | 8 | wip/iconEntry f01db2e | first duplicate-name search is a static inline; saved-register order depends on its local declaration order |
