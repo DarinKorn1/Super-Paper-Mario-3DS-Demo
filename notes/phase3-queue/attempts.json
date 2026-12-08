@@ -1136,6 +1136,20 @@
   },
   "size": 16
  },
+ "eff_cheri_shell:func_80255508": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "stack layout: pos2 declared before initialised pos, member copy",
+   "pct": 100.0,
+   "ref": "aa2b0ca",
+   "time": 1796769988
+  },
+  "size": 488
+ },
  "eff_cheri_shell:func_802556f0": {
   "builds": 1,
   "cap": 1,
