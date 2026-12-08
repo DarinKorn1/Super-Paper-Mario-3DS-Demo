@@ -990,3 +990,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1836 | cam_road.c | func_800524d0 | medium | 612 | incomplete | 98.80 | 6 | wip/func_800524d0 324d390 | reusing the rate variable stops 0.0f constant folding; left: fmadds fusion of 1+scale*x, atan2 arg load order (f32 prototype applied, unbuilt at cap) |
 | 1837 | cam_road.c | func_80053d1c | large | 768 | functionally complete | 98.26 | 3 | wip/func_80053d1c 7667a9d | functionally complete: only register numbering differs; Vec3 by-value args, divide params in place, hit struct 0x30 |
 | 1838 | cam_road.c | func_80052158 | large | 888 | functionally complete | 99.05 | 6 | wip/func_80052158 00eac66 | register/label differences only; __fabsf removed extra frsp, inline helpers for near and distance, segment locals |
+| 1839 | evt_mobj.c | mobj_blk | huge | 2384 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1840 | evt_mobj.c | evt_mobj_blk | huge | 2072 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1841 | evt_mobj.c | evt_mobj_delete | tiny | 48 | yes | 100 | 1 | 60e9a78 | straightforward from m2c draft |
+| 1842 | evt_mobj.c | func_800f8214 | tiny | 8 | yes | 100 | 2 | 30f5515 | trivial return 0; needed prototype |
+| 1843 | evt_mobj.c | mobj_arrow | tiny | 8 | yes | 100 | 2 | f1d3de7 | trivial return 0; header prototype |

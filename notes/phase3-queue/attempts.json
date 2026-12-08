@@ -2073,6 +2073,48 @@
   },
   "size": 1364
  },
+ "evt_mobj:evt_mobj_delete": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward from m2c draft",
+   "pct": 100.0,
+   "ref": "60e9a78",
+   "time": 1796719538
+  },
+  "size": 48
+ },
+ "evt_mobj:func_800f8214": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial return 0; needed prototype",
+   "pct": 100.0,
+   "ref": "30f5515",
+   "time": 1796719361
+  },
+  "size": 8
+ },
+ "evt_mobj:mobj_arrow": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial return 0; header prototype",
+   "pct": 100.0,
+   "ref": "f1d3de7",
+   "time": 1796719452
+  },
+  "size": 8
+ },
  "evt_msg:_evt_msg_print": {
   "builds": 7,
   "cap": 7,

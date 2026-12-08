@@ -1,0 +1,55 @@
+1 tiny func_800f8214:8 mobj_arrow:8 evt_mobj_delete:48
+2 small func_800fab28:96 evt_mobj_hit_onoff:100 func_800f3980:100 func_800fac0c:104 evt_mobj_check:112
+3 small evt_mobj_set_interact_script:112 evt_mobj_set_item:112 func_800f379c:112 func_800f3fa8:112 func_800f429c:112
+4 small evt_mobj_exec_cancel:120 evt_mobj_entry:124
+5 medium func_800fab88:132
+6 medium func_800f3714:136
+7 medium func_800f5a48:144
+8 medium evt_mobj_set_anim:148
+9 medium evt_mobj_wait_animation_end:148
+10 medium evt_mobj_get_position:164
+11 medium func_800f38d8:168
+12 medium mobj_hunmer_blk:168
+13 medium mobj_kan:176
+14 medium evt_mobj_flag_onoff:204
+15 medium mobj_jump_kumo:212
+16 medium func_800f7ac0:236
+17 medium evt_mobj_set_position:264
+18 medium evt_mobj_set_rotation:264
+19 medium evt_mobj_set_scale:264
+20 medium mobj_big_jump_kumo:300
+21 medium mobj_blk_decideItem:308
+22 medium evt_mobj_jumpstand:320
+23 medium evt_mobj_arrow:324
+24 medium evt_mobj_save_blk:356
+25 medium evt_mobj_eria_block:360
+26 medium evt_mobj_hunmer_blk:380
+27 medium mobj_kaze:380
+28 medium evt_mobj_zyo:416
+29 medium mobj_jumpstand:424
+30 medium evt_mobj_kan:456
+31 medium func_800f7bac:464
+32 medium mobj_save_blk:468
+33 medium func_800f8a08:480
+34 medium evt_mobj_thako:484
+35 medium func_800f8030:484
+36 medium func_800f821c:492
+37 medium func_800f4018:532
+38 medium mobj_fire_block:564
+39 medium evt_mobj_hip_kui:592
+40 medium evt_mobj_jump_kumo:616
+41 large mobj_eria_block:648
+42 large func_800f7d7c:692
+43 large evt_mobj_kaze:720
+44 large evt_mobj_sui:728
+45 large func_800f9b14:732
+46 large mobj_sui_15:788
+47 large func_800f97f0:804
+48 large mobj_hip_kui:896
+49 large mobj_sui:924
+50 large evt_mobj_fire_block:952
+51 large func_800f7680:1088
+52 large mobj_zyo:1088
+53 large func_800f71d8:1192
+54 large mobj_thako:1332
+55 large func_800f8408:1536
