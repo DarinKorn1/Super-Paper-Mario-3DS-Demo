@@ -1318,3 +1318,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2164 | envdrv.c | func_80063f20 | medium | 228 | yes | 100 | 4 | 8a646c5 | capture work struct at 0x88 with OSTime; (u16)((u32)x >> 1) gives extrwi |
 | 2165 | envdrv.c | envCapture2 | medium | 316 | yes | 100 | 1 | 82f237e | GX copy calls via function-pointer casts; matched first build |
 | 2166 | envdrv.c | envCapture | medium | 496 | yes | 100 | 2 | b7caa8d | register order fixed by declaring fbHeight before fbWidth |
+| 2167 | envdrv.c | envMain | large | 760 | functionally complete | 98.61 | 5 | wip/envMain 44c74f3 | x/32.0f division, j/4 and j%4 as inner-loop locals; only saved register numbering differs |
