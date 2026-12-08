@@ -9991,6 +9991,20 @@
   },
   "size": 112
  },
+ "offscreen:func_8003521c": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "declaring i = 0 first fixed register numbering; header signature s32(const char *)",
+   "pct": 100.0,
+   "ref": "a419a73",
+   "time": 1796758861
+  },
+  "size": 152
+ },
  "offscreen:func_800352b4": {
   "builds": 1,
   "cap": 1,
