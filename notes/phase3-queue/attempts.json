@@ -10047,6 +10047,20 @@
   },
   "size": 136
  },
+ "offscreen:offscreenNameToId": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only string-pool offsets differ (earlier assert strings belong to undecompiled offscreenEntry)",
+   "pct": 99.954544,
+   "ref": "wip/offscreenNameToId f627e33",
+   "time": 1796758943
+  },
+  "size": 176
+ },
  "offscreen:offscreenReset": {
   "builds": 1,
   "cap": 1,

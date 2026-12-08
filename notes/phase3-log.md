@@ -1285,3 +1285,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2131 | offscreen.c | func_80035478 | small | 96 | yes | 100 | 1 | d498d2e | flag check then u16 range compare, four u16 outputs |
 | 2132 | offscreen.c | offscreenMain | medium | 136 | yes | 100 | 3 | fad84df | m2c draft; caching count in a local gave the ctr loop |
 | 2133 | offscreen.c | func_8003521c | medium | 152 | yes | 100 | 2 | a419a73 | declaring i = 0 first fixed register numbering; header signature s32(const char *) |
+| 2134 | offscreen.c | offscreenNameToId | medium | 176 | functionally complete | 99.95 | 3 | wip/offscreenNameToId f627e33 | only string-pool offsets differ (earlier assert strings belong to undecompiled offscreenEntry) |
