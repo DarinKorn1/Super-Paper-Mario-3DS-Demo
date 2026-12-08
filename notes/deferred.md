@@ -382,3 +382,4 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 - Replay 1 (2026-12-08, `dolphin-test-plan.md` section 16): check these wip versions for real bugs first: `func_800e1e38`, `mobj_blk_decideItem`, `func_800e4014` (possible wrong call).
 - `spmario_snd.c`: `_spsndSFXOn` is exact but names its two bubble sounds as `lbl_80344238+0x20c/0x21c`; replace with real string literals before linking the file.
 - `spmario_snd.c`: its hybrid crashes at boot even with the near-misses as assembly (replay 3, `dolphin-test-plan.md` section 18). Investigate before trusting or linking it.
+- `dispdrv.c`, before ever linking: `dispSetCurScissor`/`dispSetScissor` use `lbl_80327220` instead of string literals; `dispEntry` hides the header prototype with `#define dispEntry dispEntry_header` (s32 vs s8 renderMode).

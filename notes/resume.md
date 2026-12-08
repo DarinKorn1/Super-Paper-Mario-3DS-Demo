@@ -4,7 +4,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Harness state
 Phase 3 running since 2026-12-08 (harness plan: `dolphin-test-plan.md` sections 14-15).
-Files finished since the last replay: 2 of 5 (lightdrv, offscreen). Replay 1 passes only with every evt_door and evt_mobj near-miss left as
+Files finished since the last replay: 3 of 5 (lightdrv, offscreen, dispdrv). Replay 1 passes only with every evt_door and evt_mobj near-miss left as
 original assembly; replay 2 passes; replay 3 passes without `spmario_snd.c`, whose hybrid does not boot
 (`dolphin-test-plan.md` sections 16-18).
 m2c installed 2026-12-07 (`C:\Users\ender\m2c`, commit c632946; venv `m2c-venv` with graphviz 0.20.3) and added to
@@ -14,6 +14,8 @@ Value check (2026-12-08): all fixed, 0 findings in 2,068 exact functions on mast
 now includes it. Not compared: relF, and references the check reports as NOSYM (e.g. casedrv `wp`).
 
 ## Current file
+- `dispdrv.c` (#85) **finished 2026-12-08**: 17 checked, 14 exactly 100%; on `wip/`: `func_8005b60c` 99.22,
+  `func_8005bd04` 89.87, `func_8005bf08` 89.29. Not linkable. Next: #86 `envdrv.c`.
 - `offscreen.c` (#84) **finished 2026-12-08**: 15 checked, 13 exactly 100%; on `wip/`: `offscreenNameToId` 99.95,
   `offscreenEntry` 98.89. Not linkable. Next: #85 `dispdrv.c`.
 - `lightdrv.c` (#83) **finished 2026-12-08**: 11 checked, 8 exactly 100%; on `wip/`: `lightGetNearObj` 99.08,
@@ -196,10 +198,6 @@ Older near-misses: rows below 100% in `archive/phase3-results.md` and `phase2-re
 - `CLAUDE.md` and `.claude/agents/decomp-matcher.md` (restructured 2026-11-25) are uncommitted until the user has seen them.
 
 ## Blockers
-- **2026-12-08: `python` stopped working; phase 3 stopped.** It now opens Windows' Microsoft Store placeholder
-  (`...\Microsoft\WindowsApps\python.exe`, changed today 13:07) instead of the real Python, which still runs
-  (`%LOCALAPPDATA%\Python\bin\python.exe`, 3.14.0). Fix (user): Settings > Apps > Advanced app settings > App execution
-  aliases, turn `python.exe` and `python3.exe` off. Then run `land.py dispdrv.c` (`func_8005bd04` 89.87 is on `wip/`,
-  not yet logged); one batch of `dispdrv.c` (#85) is left. `spm-decomp` master is clean and pushed.
+None. (2026-12-08: `python` hit the Microsoft Store placeholder; the user turned the app execution aliases off.)
 
 (Earlier, resolved 2026-12-08: same-named functions fixed with `check_matches.py --in <file>`.) (The 2026-12-02 GitHub push blocker is fixed: Git Credential Manager is configured; pausewin batch 1 landed.)
