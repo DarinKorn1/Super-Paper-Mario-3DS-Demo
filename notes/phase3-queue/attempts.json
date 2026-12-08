@@ -5852,6 +5852,20 @@
   },
   "size": 980
  },
+ "imgdrv:func_8007508c": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "matched on first compile after adding header prototype and overlay structs",
+   "pct": 100.0,
+   "ref": "40d830b",
+   "time": 1796766510
+  },
+  "size": 516
+ },
  "imgdrv:func_80075530": {
   "builds": 2,
   "cap": 2,
