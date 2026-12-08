@@ -192,4 +192,9 @@ Older near-misses: rows below 100% in `archive/phase3-results.md` and `phase2-re
 - `CLAUDE.md` and `.claude/agents/decomp-matcher.md` (restructured 2026-11-25) are uncommitted until the user has seen them.
 
 ## Blockers
-None. (The 2026-12-02 GitHub push blocker is fixed: Git Credential Manager is configured; pausewin batch 1 landed.)
+- **2026-12-08, `land.py lightdrv.c` REFUSED, a false alarm; phase 3 stopped here.** Two files have a function called
+  `_sort`. `report.json`: `main/lightdrv` `_sort` 100.0 (ours), `main/dispdrv` `_sort` 0.0 (still a stub).
+  `check_matches.py` looks functions up by name only, so it reads the dispdrv one. Proposed fix (needs the user's OK):
+  look the function up in the file being checked. State: `spm-decomp` master is 3 commits ahead of origin
+  (`lightReInit`, `_sort`, `lightGetPaper`), not pushed and not logged; batch 1 of 6 of `lightdrv.c` done.
+  Earlier note: (The 2026-12-02 GitHub push blocker is fixed: Git Credential Manager is configured; pausewin batch 1 landed.)

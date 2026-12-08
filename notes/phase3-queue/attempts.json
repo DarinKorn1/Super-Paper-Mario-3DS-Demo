@@ -5793,6 +5793,48 @@
   },
   "size": 60
  },
+ "lightdrv:_sort": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": false,
+   "note": "one failed build for missing prototype",
+   "pct": 100.0,
+   "ref": "791fbc0",
+   "time": 1796751742
+  },
+  "size": 48
+ },
+ "lightdrv:lightGetPaper": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": false,
+   "note": "call before pointer init",
+   "pct": 100.0,
+   "ref": "f8656f1",
+   "time": 1796751778
+  },
+  "size": 56
+ },
+ "lightdrv:lightReInit": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": false,
+   "note": "work struct {num, entries}",
+   "pct": 100.0,
+   "ref": "0beaa82",
+   "time": 1796751709
+  },
+  "size": 24
+ },
  "map_data:mapDataEvtPtr": {
   "builds": 4,
   "cap": 4,

@@ -1,0 +1,6 @@
+1 tiny lightReInit:24 _sort:40 lightGetPaper:56
+2 small lightCheckCharaLight:68 lightGetAmbient:68 lightGetCharaAmbient:68
+3 medium lightNameToPtr:144
+4 medium lightInit:436
+5 large lightGetNearObj:676
+6 large lightEntry:816
