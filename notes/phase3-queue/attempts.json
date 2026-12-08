@@ -11668,6 +11668,20 @@
   },
   "size": 76
  },
+ "spmario_snd:func_802388f4": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only r27/r28 swap (counter vs entry); volatile read of sfx->entry stopped loop hoisting",
+   "pct": 99.73485,
+   "ref": "wip/func_802388f4 254017c",
+   "time": 1796749067
+  },
+  "size": 528
+ },
  "spmario_snd:func_8023b38c": {
   "builds": 1,
   "cap": 1,
