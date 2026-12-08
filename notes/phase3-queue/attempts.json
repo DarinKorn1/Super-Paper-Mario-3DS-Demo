@@ -4600,6 +4600,20 @@
   },
   "size": 460
  },
+ "gxsub:gxsubDrawQuadGradient": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "colour load / FIFO base scheduling: 48 variants (pipe type, geometry locals, colour locals) all stayed at 44 differing",
+   "pct": 89.029854,
+   "ref": "wip/gxsubDrawQuadGradient 31cc864",
+   "time": 1796744244
+  },
+  "size": 536
+ },
  "gxsub:gxsubDrawQuadMtx": {
   "builds": 3,
   "cap": 3,
