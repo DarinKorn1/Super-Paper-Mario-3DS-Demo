@@ -1246,3 +1246,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2092 | spmario_snd.c | func_8023dfa0 | medium | 236 | yes | 100 | 2 | 4e0f9ef | same shape as func_8023dda4 on second fade field set; gave header real signature |
 | 2093 | spmario_snd.c | spsndSFXOff | medium | 236 | yes | 100 | 2 | 7fc0826 | inline handle IsAttached/Stop gives double beq; declare entry before sfx pointer for r31/r30 |
 | 2094 | spmario_snd.c | func_8023ce20 | medium | 244 | functionally complete | 98.61 | 3 | wip/func_8023ce20 d06a303 | functionally complete: only r8/r9 swap and pool labels; s32 target with (s16) casts at uses |
+| 2095 | spmario_snd.c | func_8023cfe8 | medium | 244 | functionally complete | 98.61 | 4 | wip/func_8023cfe8 73966bd | only r8/r9 swapped (pointer vs shifted target); s32 target with (s16) casts fixed shape |

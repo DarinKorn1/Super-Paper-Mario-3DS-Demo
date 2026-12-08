@@ -11738,6 +11738,20 @@
   },
   "size": 212
  },
+ "spmario_snd:func_8023cfe8": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only r8/r9 swapped (pointer vs shifted target); s32 target with (s16) casts fixed shape",
+   "pct": 98.60656,
+   "ref": "wip/func_8023cfe8 73966bd",
+   "time": 1796747902
+  },
+  "size": 244
+ },
  "spmario_snd:func_8023d0dc": {
   "builds": 1,
   "cap": 1,
