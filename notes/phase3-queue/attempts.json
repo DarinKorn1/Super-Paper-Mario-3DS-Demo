@@ -4661,6 +4661,20 @@
   },
   "size": 20
  },
+ "fadedrv:func_80066e4c": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "no m2c draft (jumptable); fixed assert arg via u32 pointer, sdata section attr, /2.0f, repeated progress access",
+   "pct": 100.0,
+   "ref": "d0579d8",
+   "time": 1796763346
+  },
+  "size": 1852
+ },
  "fadedrv:func_80067588": {
   "builds": 1,
   "cap": 1,

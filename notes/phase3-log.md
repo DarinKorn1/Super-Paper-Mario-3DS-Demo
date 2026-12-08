@@ -1337,3 +1337,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2183 | fadedrv.c | func_80067928 | medium | 168 | yes | 100 | 2 | 8d94687 | callback returns s32; string referenced as pool label + 0x18a (an2) since earlier strings not yet decompiled |
 | 2184 | fadedrv.c | func_800679d8 | medium | 224 | yes | 100 | 1 | 10ea16d | loop calling inlined func_8006783c; matched first build |
 | 2185 | fadedrv.c | func_80067588 | medium | 624 | yes | 100 | 1 | aaff210 | m2c draft plus inline GXPosition3f32 and local GXColor initialisers matched first build |
+| 2186 | fadedrv.c | func_80066e4c | large | 1852 | yes | 100 | 8 | d0579d8 | no m2c draft (jumptable); fixed assert arg via u32 pointer, sdata section attr, /2.0f, repeated progress access |
