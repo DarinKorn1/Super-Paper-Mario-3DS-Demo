@@ -5,6 +5,7 @@ usage: python -I notes/tools/check_matches.py [--root DIR] [sources of names]
   --list FILE          names (first word of each line)
   --commits RANGE      names from "Decompile <name>" commit subjects, e.g. master..ag/work
   --ag-results         names of rows marked matched (Yes) in <root>/notes/ag-results.md
+  --in UNIT            look the names up only in this source file
   --unit UNIT          every function of one source file (to see if it can be linked)
 Exit code 0 = all exactly 100% AND no wrong value (check_values.py; main.dol files). Run `ninja` in the same checkout first.
 """
@@ -22,12 +23,17 @@ ap.add_argument('--list')
 ap.add_argument('--commits')
 ap.add_argument('--ag-results', action='store_true')
 ap.add_argument('--unit')
+ap.add_argument('--in', dest='within')
 a = ap.parse_args()
 root = Path(a.root)
 
 rep = json.load(open(root / 'build/EU0/report.json', encoding='utf-8'))
 pct = {}
+only = a.within or a.unit  # two files can have a function of the same name
+only = only and 'main/' + (only[:-2] if only.endswith('.c') else only)
 for u in rep['units']:
+    if only and u['name'] != only:
+        continue
     for f in u.get('functions', []):
         pct.setdefault(f['name'], []).append((u['name'], f.get('fuzzy_match_percent', 0.0)))
 

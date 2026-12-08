@@ -52,7 +52,7 @@ if on_master:
     rep = json.load(open(dec / 'build/EU0/report.json', encoding='utf-8'))
     decompiled = [f['name'] for u in rep['units'] if u['name'] == f'main/{unit}' for f in u.get('functions', [])
                   if f['name'] not in stubs]
-    c = run([sys.executable, '-I', str(tools / 'check_matches.py'), *dict.fromkeys(on_master + decompiled)])
+    c = run([sys.executable, '-I', str(tools / 'check_matches.py'), '--in', unit, *dict.fromkeys(on_master + decompiled)])
     if c.returncode:
         print('\n'.join(c.stdout.splitlines()[:20]))
         sys.exit('REFUSED: functions on master are not exactly 100%')
