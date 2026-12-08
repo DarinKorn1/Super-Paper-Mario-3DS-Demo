@@ -11528,6 +11528,20 @@
   },
   "size": 56
  },
+ "spmario_snd:func_80237a48": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "unsigned literals (0xdu) give cmplwi; copy branch first in if/else",
+   "pct": 100.0,
+   "ref": "ac9ce18",
+   "time": 1796747006
+  },
+  "size": 160
+ },
  "spmario_snd:func_80237b94": {
   "builds": 3,
   "cap": 3,

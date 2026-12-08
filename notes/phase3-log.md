@@ -1233,3 +1233,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2079 | spmario_snd.c | func_8023872c | medium | 136 | yes | 100 | 1 | 3812c0a | straight calls plus a for loop; matched first build |
 | 2080 | spmario_snd.c | spsndSFX_getIdPlayingName | medium | 136 | yes | 100 | 1 | 57db0c3 | matched first build; same loop shape as chkName, header signature given s32(const char*) |
 | 2081 | spmario_snd.c | spsndUnpause | medium | 144 | incomplete | 86.67 | 6 | wip/spsndUnpause f3e73db | logic complete; original keeps separate base pointers (r31=voices, r3=work) from TU-pooled bss that an extern overlay struct folds away |
+| 2082 | spmario_snd.c | func_80237a48 | medium | 160 | yes | 100 | 3 | ac9ce18 | unsigned literals (0xdu) give cmplwi; copy branch first in if/else |
