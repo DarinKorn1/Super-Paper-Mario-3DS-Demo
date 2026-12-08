@@ -1299,3 +1299,6 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2145 | dispdrv.c | func_8005b52c | tiny | 8 | yes | 100 | 1 | 1d75456 | returns last callback; header return type |
 | 2146 | dispdrv.c | func_8005bed8 | tiny | 48 | yes | 100 | 1 | 50493f7 | call then clear byte at 0xe9 |
 | 2147 | dispdrv.c | func_8005bf5c | tiny | 44 | yes | 100 | 2 | 80a46dc | overlay struct for lbl_805ae7e4 |
+| 2148 | dispdrv.c | dispSetCurScissor | small | 84 | yes | 100 | 1 | 5224d3f | assert strings referenced via extern rodata lbl_80327220 |
+| 2149 | dispdrv.c | dispSetScissor | small | 124 | yes | 100 | 1 | ae32bdf | straightforward; assert strings via extern lbl_80327220 |
+| 2150 | dispdrv.c | func_8005bf08 | small | 84 | incomplete | 89.29 | 4 | wip/func_8005bf08 c92715a | zero loaded before the field compare; register allocation differs |
