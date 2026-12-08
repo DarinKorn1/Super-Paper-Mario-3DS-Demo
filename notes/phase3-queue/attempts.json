@@ -1026,6 +1026,20 @@
   },
   "size": 212
  },
+ "evt_door:evt_door_cmd": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "jump table switch; diffs are labels only; header signatures for evt_door_cmd and func_800e120c",
+   "pct": 100.0,
+   "ref": "280540b",
+   "time": 1796717016
+  },
+  "size": 748
+ },
  "evt_door:evt_door_enable_disable_dokan_desc": {
   "builds": 7,
   "cap": 7,

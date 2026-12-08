@@ -1,35 +1,6 @@
-1 tiny roomBottomlesssCb:4 func_800e21d0:8 func_800e21d8:8 evt_door_get_dokan_desc_num:12 evt_door_get_dokan_descs:12 evt_door_get_map_door_desc_num:12 evt_door_get_map_door_descs:12 evtDoorInit:16 func_800e1070:16 func_800e11d0:16
-2 tiny func_800e1040:24 func_800e1058:24 evtDoorGetActiveDoorDesc:32 evt_door_wait_flag:44 evt_door_set_active_door_desc:52 func_800e3ad4:52 func_800e40e0:56
-3 small func_800e3b08:88 func_800e468c:88 func_800e186c:100 func_800e18d0:100 evt_door_flag_onoff:128
-4 small func_800e3ef4:128
-5 medium evtDoorCheckMapDoorDescExists:152
-6 medium evtDoorCheckMapDoorDescInUnkMask:152
-7 medium func_800e34f0:152
-8 medium func_800e32a0:156
-9 medium func_800e3f74:160
-10 medium evt_door_get_desc:176
-11 medium evt_door_get_map_door_desc:196
-12 medium func_800e45c8:196
-13 medium func_800e1c6c:200
-14 medium func_800e4014:204
-15 medium evt_door_add_map_door_desc_to_unk_mask:212
-16 medium func_800e1f34:216
-17 medium func_800e56b4:216
-18 medium func_800e1e38:252
-19 medium func_800e1d34:260
-20 medium func_800e2500:268
-21 medium func_800e200c:400
-22 medium func_800e333c:436
-23 medium evt_door_enable_disable_map_door_desc:492
-24 medium evt_door_set_map_door_descs:496
-25 medium func_800e3050:592
-26 medium evt_door_enable_disable_door_desc:624
-27 medium func_800e21e0:624
-28 medium evt_door_set_dokan_descs:636
-29 large evt_door_enable_disable_dokan_desc:720
-30 large evt_door_cmd:748
-31 large evt_door_set_door_descs:760
-32 large func_800e1934:824
-33 large func_800e120c:884
-34 large func_800e3b60:916
-35 large func_800e2b78:1240
+1 large evt_door_cmd:748
+2 large evt_door_set_door_descs:760
+3 large func_800e1934:824
+4 large func_800e120c:884
+5 large func_800e3b60:916
+6 large func_800e2b78:1240
