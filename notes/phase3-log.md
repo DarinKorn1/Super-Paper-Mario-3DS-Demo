@@ -1371,3 +1371,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2217 | icondrv.c | iconDisp | medium | 196 | yes | 100 | 3 | c6e2789 | header cameraId s8 changed to s32 to remove extsb |
 | 2218 | icondrv.c | iconGetWidthHight | medium | 232 | yes | 100 | 2 | 1245bbe | own s32-id copy of the bin-entry inline, (u16) cast only at the index |
 | 2219 | icondrv.c | func_80072da0 | medium | 264 | yes | 100 | 2 | 51c9184 | iconDisp body plus offscreen bounding box; header void * param kept |
+| 2220 | icondrv.c | iconGetTexObj | medium | 400 | incomplete | 88.23 | 6 | wip/iconGetTexObj 8f2567c | inline bin lookup reloads wp (forced with volatile cast); volatile stageCount stops loop unroll; register numbering still differs |
