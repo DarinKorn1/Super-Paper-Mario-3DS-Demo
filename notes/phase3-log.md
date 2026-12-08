@@ -1094,3 +1094,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1940 | seq_load.c | seq_loadMain | large | 1248 | yes | 100 | 1 | fa960f1 | m2c no draft (external jump table); nested switches, map-name cases written individually |
 | 1941 | seq_gameover.c | seq_gameOverExit | small | 116 | yes | 100 | 2 | af61412 | straightforward; no namespaces in src |
 | 1942 | seq_gameover.c | seq_gameOverInit | medium | 256 | yes | 100 | 1 | 2eaa94a | first build; only pool/string label names differ |
+| 1943 | seq_gameover.c | seq_gameOverMain | large | 1128 | yes | 100 | 5 | c3d5b56 | jump-table switch; height term written as func_801318f8() / 2.0f to get fmadds operand order |
