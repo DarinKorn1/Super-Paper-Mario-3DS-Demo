@@ -355,3 +355,4 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 <!-- retry-end -->
 
 - `seq_game.c`: `loadMapdataBin` is exact only with a made-up helper `seqGameStringPoolPad()` (holds the string "p_wii_" in place). Remove it once the earlier function using that string is decompiled, and before linking the file.
+- Replay 1 (2026-12-08, `dolphin-test-plan.md` section 16): check these wip versions for real bugs first: `func_800e1e38`, `mobj_blk_decideItem`, `func_800e4014` (possible wrong call).

@@ -24,7 +24,7 @@ def git(*args, check=True, inp=None):
 
 def find_def(text, name):
     """Return (start, end) of the top-level definition of name, or None."""
-    for m in re.finditer(r'^[A-Za-z_][^;{}()\n]*\b' + re.escape(name) + r'\s*\(', text, re.M):
+    for m in re.finditer(r'^[A-Za-z_][^;{}()\n]*\b' + re.escape(name) + r'\s*\(|^EVT_DEFINE_USER_FUNC\(\s*' + re.escape(name) + r'(?=\s*\))', text, re.M):
         i = m.end()
         depth = 1
         while i < len(text) and depth:
@@ -77,7 +77,7 @@ if '--decls-only' in sys.argv:  # for functions imported before add_decls existe
         src.write_text(text, encoding='utf-8', newline='\n')
         print(f'{name}: {n} extern line(s) added')
     sys.exit(0)
-if git('branch', '--show-current').stdout.strip() != 'test/dolphin':
+if not git('branch', '--show-current').stdout.strip().startswith('test/dolphin'):
     sys.exit('REFUSED: spm-decomp-test is not on test/dolphin')
 f = sys.argv[1]
 src = t / 'src' / f

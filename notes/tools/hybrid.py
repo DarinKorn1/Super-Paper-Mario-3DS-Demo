@@ -45,7 +45,7 @@ def sh(cmd, timeout=3600, check=False):
 
 def find_def(text, name):
     """(start, end, is_static) of the top-level C definition of name, or None."""
-    for m in re.finditer(r'^[A-Za-z_][^;{}()\n#]*\b' + re.escape(name) + r'\s*\(', text, re.M):
+    for m in re.finditer(r'^[A-Za-z_][^;{}()\n#]*\b' + re.escape(name) + r'\s*\(|^EVT_DEFINE_USER_FUNC\(\s*' + re.escape(name) + r'(?=\s*\))', text, re.M):
         i, depth = m.end(), 1
         while i < len(text) and depth:
             depth += {'(': 1, ')': -1}.get(text[i], 0)

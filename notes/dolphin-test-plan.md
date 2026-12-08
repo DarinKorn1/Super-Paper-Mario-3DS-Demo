@@ -355,3 +355,20 @@ their 32-byte alignment (needed by graphics data). Fix: `pad_object.py`, run by 
 section and its last symbol; the linker places data symbol by symbol). Replay `original` vs `4b-padded`: no differences
 in memory values, log or freeze detection. Use `4b-padded`; the other old hybrid folders are unpadded.
 
+## 16. Replay 1 (2026-12-08): evt_door, cam_road, evt_mobj, seq_game, seq_mapchange
+- All 38 near-misses in C: **freeze** (screen refresh about 1355, invalid accesses inside file decompression).
+  Control with no hybrid files: no differences, so the harness is not the cause.
+- **Pass** (only the known mario.x/y jitter): all five files together with every evt_door and evt_mobj near-miss as
+  original assembly. The cam_road (3), seq_game (4) and seq_mapchange (1) near-misses ran as C in that build.
+- Cause the freeze: `func_800e1e38` (evt_door) and `mobj_blk_decideItem` (evt_mobj), each on its own; and, only
+  together, `evt_door_get_map_door_desc`, `func_800e45c8`, `evt_door_add_map_door_desc_to_unk_mask`,
+  `evt_door_enable_disable_map_door_desc`.
+- Leaving only those six as assembly still freezes, so at least one more evt_door or evt_mobj near-miss is bad. Not
+  searched further: treat all evt_door and evt_mobj near-misses as **suspect**.
+- Labels: no near-miss is claimed "replayed", because whether the recording reaches each one was not checked.
+- `func_800e4014` (evt_door) stayed assembly throughout: `hybrid_check` reports that the C calls `lbl_80415db0` where
+  the original calls `evtSetValue`.
+- The test branch is `test/dolphin-r1` (local only). A hybrid failure can come from the test import (hand-merged types
+  and declarations) as well as from the wip code itself.
+- Script lesson: a renamed-aside `hybrid/*.s.off` file must not overwrite a newly generated `.s`.
+
