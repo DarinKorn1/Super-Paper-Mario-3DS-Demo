@@ -11542,6 +11542,20 @@
   },
   "size": 160
  },
+ "spmario_snd:func_80237ae8": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "declare value before sign, assign separately; one transient OSError writing attempts.json in build.py, rerun worked",
+   "pct": 100.0,
+   "ref": "f0863ae",
+   "time": 1796747219
+  },
+  "size": 172
+ },
  "spmario_snd:func_80237b94": {
   "builds": 3,
   "cap": 3,
