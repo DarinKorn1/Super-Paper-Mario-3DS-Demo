@@ -2381,6 +2381,20 @@
   },
   "size": 8
  },
+ "evt_mobj:mobj_hunmer_blk": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "switch with fallthrough 0 into 99; header UNKNOWN_FUNCTION replaced with real prototype",
+   "pct": 100.0,
+   "ref": "18b6b0a",
+   "time": 1796721490
+  },
+  "size": 168
+ },
  "evt_msg:_evt_msg_print": {
   "builds": 7,
   "cap": 7,
