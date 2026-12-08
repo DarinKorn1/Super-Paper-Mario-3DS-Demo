@@ -4,7 +4,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Harness state
 Phase 3 running since 2026-12-08 (harness plan: `dolphin-test-plan.md` sections 14-15).
-Files finished since the last replay: 0 of 5. Replay 1 (evt_door, cam_road, evt_mobj, seq_game, seq_mapchange) is in
+Files finished since the last replay: 1 of 5 (`seq_logo.c`). Replay 1 (evt_door, cam_road, evt_mobj, seq_game, seq_mapchange) is in
 `dolphin-test-plan.md` section 16: passes only with every evt_door and evt_mobj near-miss left as original assembly.
 m2c installed 2026-12-07 (`C:\Users\ender\m2c`, commit c632946; venv `m2c-venv` with graphviz 0.20.3) and added to
 BRIEF.md. Measured after 20 functions (2026-12-08), builds / exact, before -> with m2c: small 1.9/83% -> 1.5/100%
@@ -13,6 +13,7 @@ Value check (2026-12-08): all fixed, 0 findings in 2,068 exact functions on mast
 now includes it. Not compared: relF, and references the check reports as NOSYM (e.g. casedrv `wp`).
 
 ## Current file
+- `seq_logo.c` (#73) **finished 2026-12-08**: 3 of 4 exactly 100%; `seq_logoDisp` huge, deferred. Next: #74 `spmario.c`.
 - `seq_mapchange.c` (#72) **finished 2026-12-08**: `seq_mapChangeExit` exact; `_unload` 99.98 on `wip/` (string-pool
   offset, retry after `seq_mapChangeMain`, which is huge). Next: #73 `seq_logo.c`.
 - `seq_game.c` (#70) **finished 2026-12-08**: 7 checked, 3 exactly 100%, 4 on `wip/` (97.7-99.5). Not linkable.
