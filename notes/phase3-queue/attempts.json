@@ -11626,6 +11626,20 @@
   },
   "size": 76
  },
+ "spmario_snd:func_8023b680": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "s32 shifted target with (s16) casts at each use; header signature (s32 volume, s32 time)",
+   "pct": 100.0,
+   "ref": "379e1b7",
+   "time": 1796747987
+  },
+  "size": 252
+ },
  "spmario_snd:func_8023b77c": {
   "builds": 1,
   "cap": 1,
