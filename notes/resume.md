@@ -4,7 +4,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Paused (2026-12-07, user request)
 Harness plan agreed 2026-12-08 (`dolphin-test-plan.md` sections 14-15); phase 3 may resume when the user says so.
-Files finished since the last replay: 0 of 5. Replays work (2026-12-08):
+Files finished since the last replay: 1 of 5 (`evt_door.c`). Replays work (2026-12-08):
 sanity and `4b-padded` pass; no item freeze.
 m2c installed 2026-12-07 (`C:\Users\ender\m2c`, commit c632946; venv `m2c-venv` with graphviz 0.20.3) and added to
 BRIEF.md. After 20 functions run `python -I notes/tools/m2c_measure.py` and record the result here.
@@ -12,6 +12,8 @@ Value check (2026-12-08): all fixed, 0 findings in 2,068 exact functions on mast
 now includes it. Not compared: relF, and references the check reports as NOSYM (e.g. casedrv `wp`).
 
 ## Current file
+- `evt_door.c` (#67) **finished 2026-12-08**: 55 checked, 35 exactly 100% (5 of the last 6 large ones, first with
+  m2c drafts); `func_800e3b60` 96.72 and others on `wip/`; `func_800e47a8` huge. Not linkable. Next: #68 `cam_road.c`.
 - `npcdrv.c` (#26) **finished 2026-11-28** (all 145 batches). `check_matches.py --unit`: 254 checked, 134 exactly 100%, 120 not
   (24 huge deferred + 96 on `wip/<function>` branches). Master builds, both checksums OK, pushed. Not linkable.
   Two logged "yes" were later moved off master: `func_801adda4` (99.99%, string-pool shift from later code) and
