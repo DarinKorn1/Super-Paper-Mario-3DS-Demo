@@ -1195,3 +1195,13 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2041 | spmario_snd.c | spsndBGMOn | tiny | 8 | yes | 100 | 1 | 139cdb9 | tail-call thunk |
 | 2042 | spmario_snd.c | spsndBGMOn_f_d_alt | tiny | 4 | yes | 100 | 1 | 46d7c11 | tail-call thunk |
 | 2043 | spmario_snd.c | spsndENVOn | tiny | 4 | yes | 100 | 1 | 983c292 | tail-call thunk |
+| 2044 | spmario_snd.c | func_8023e2a0 | tiny | 12 | yes | 100 | 2 | e6f32f3 | straightforward tiny function |
+| 2045 | spmario_snd.c | func_8023e324 | tiny | 16 | yes | 100 | 1 | 9cef262 | straightforward tiny function |
+| 2046 | spmario_snd.c | spsndClearFlag | tiny | 24 | yes | 100 | 1 | d8047f6 | straightforward tiny function |
+| 2047 | spmario_snd.c | spsndGetFlag | tiny | 16 | yes | 100 | 1 | ea21021 | straightforward tiny function |
+| 2048 | spmario_snd.c | spsndSFXOn | tiny | 24 | yes | 100 | 1 | 3ef111d | straightforward tiny function |
+| 2049 | spmario_snd.c | spsndSFXOnVol | tiny | 24 | yes | 100 | 2 | 80cf09c | straightforward tiny function |
+| 2050 | spmario_snd.c | spsndSFXOn_3D | tiny | 8 | yes | 100 | 2 | 72a3ba1 | straightforward tiny function |
+| 2051 | spmario_snd.c | spsndSFXOn_UnkEffect | tiny | 24 | yes | 100 | 1 | c8a3da6 | straightforward tiny function |
+| 2052 | spmario_snd.c | spsndSetFlag | tiny | 24 | yes | 100 | 1 | 1f4f7c9 | straightforward tiny function |
+| 2053 | spmario_snd.c | spsndSetSFXReverbMode | tiny | 16 | yes | 100 | 1 | 16ef14c | straightforward tiny function |

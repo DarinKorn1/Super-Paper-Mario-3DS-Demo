@@ -11570,6 +11570,34 @@
   },
   "size": 4
  },
+ "spmario_snd:func_8023e2a0": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward tiny function",
+   "pct": 100.0,
+   "ref": "e6f32f3",
+   "time": 1796745407
+  },
+  "size": 12
+ },
+ "spmario_snd:func_8023e324": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward tiny function",
+   "pct": 100.0,
+   "ref": "9cef262",
+   "time": 1796745432
+  },
+  "size": 16
+ },
  "spmario_snd:spsndBGMOff": {
   "builds": 1,
   "cap": 1,
@@ -11626,6 +11654,20 @@
   },
   "size": 4
  },
+ "spmario_snd:spsndClearFlag": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward tiny function",
+   "pct": 100.0,
+   "ref": "d8047f6",
+   "time": 1796745507
+  },
+  "size": 24
+ },
  "spmario_snd:spsndENVOn": {
   "builds": 1,
   "cap": 1,
@@ -11639,6 +11681,104 @@
    "time": 1796745165
   },
   "size": 4
+ },
+ "spmario_snd:spsndGetFlag": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward tiny function",
+   "pct": 100.0,
+   "ref": "ea21021",
+   "time": 1796745456
+  },
+  "size": 16
+ },
+ "spmario_snd:spsndSFXOn": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward tiny function",
+   "pct": 100.0,
+   "ref": "3ef111d",
+   "time": 1796745537
+  },
+  "size": 24
+ },
+ "spmario_snd:spsndSFXOnVol": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward tiny function",
+   "pct": 100.0,
+   "ref": "80cf09c",
+   "time": 1796745568
+  },
+  "size": 24
+ },
+ "spmario_snd:spsndSFXOn_3D": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward tiny function",
+   "pct": 100.0,
+   "ref": "72a3ba1",
+   "time": 1796745377
+  },
+  "size": 8
+ },
+ "spmario_snd:spsndSFXOn_UnkEffect": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward tiny function",
+   "pct": 100.0,
+   "ref": "c8a3da6",
+   "time": 1796745596
+  },
+  "size": 24
+ },
+ "spmario_snd:spsndSetFlag": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward tiny function",
+   "pct": 100.0,
+   "ref": "1f4f7c9",
+   "time": 1796745624
+  },
+  "size": 24
+ },
+ "spmario_snd:spsndSetSFXReverbMode": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward tiny function",
+   "pct": 100.0,
+   "ref": "16ef14c",
+   "time": 1796745482
+  },
+  "size": 16
  },
  "sptexture:sptextureGet": {
   "builds": 4,
