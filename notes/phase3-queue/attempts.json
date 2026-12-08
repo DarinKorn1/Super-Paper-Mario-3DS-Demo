@@ -27,6 +27,20 @@
   },
   "size": 360
  },
+ "cam_road:func_8004f88c": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "locals for camera fields declared in register order with separate x/y/z matched all registers",
+   "pct": 100.0,
+   "ref": "6652c25",
+   "time": 1796718420
+  },
+  "size": 528
+ },
  "cam_road:func_800512e8": {
   "builds": 1,
   "cap": 1,

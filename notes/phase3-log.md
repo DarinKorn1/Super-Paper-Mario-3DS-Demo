@@ -986,3 +986,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1832 | cam_road.c | func_8004f654 | medium | 208 | yes | 100 | 1 | 4cd0c03 | straightforward field stores via global work pointer; first build |
 | 1833 | cam_road.c | func_800512e8 | medium | 232 | yes | 100 | 1 | 1401e7f | straight translation; matched first build apart from pool labels |
 | 1834 | cam_road.c | func_8004f724 | medium | 360 | yes | 100 | 3 | 655e94d | string literals 1.02/1.01; static inline version helper fixed r29/r30 order |
+| 1835 | cam_road.c | func_8004f88c | medium | 528 | yes | 100 | 2 | 6652c25 | locals for camera fields declared in register order with separate x/y/z matched all registers |
