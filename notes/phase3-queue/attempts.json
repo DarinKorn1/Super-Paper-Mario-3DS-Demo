@@ -27,6 +27,20 @@
   },
   "size": 116
  },
+ "cam_road:func_80053214": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "declare count before entry pointer to fix register order",
+   "pct": 100.0,
+   "ref": "3b4143a",
+   "time": 1796718083
+  },
+  "size": 148
+ },
  "cam_road:func_8005333c": {
   "builds": 1,
   "cap": 1,
