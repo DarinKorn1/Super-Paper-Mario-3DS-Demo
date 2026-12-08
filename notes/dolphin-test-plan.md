@@ -407,3 +407,14 @@ in memory values, log or freeze detection. Use `4b-padded`; the other old hybrid
 - Not imported (declarations conflict, or no build): `lightInit`, `lightEntry`, `offscreenNameToId`, `func_8005bf08`,
   `func_800646d8`, `func_80063aa4`, `func_80064014`.
 - Test branches `test/dolphin-r4*` (local only).
+
+## 20. Replay 5 (2026-12-08): imgdrv, icondrv, eff_zunbaba, eff_spm_use, eff_cheri_shell
+- All five: **freeze**, with invalid memory read/write warnings.
+- One at a time: `imgdrv` and `icondrv` **freeze**; `eff_zunbaba`, `eff_spm_use`, `eff_cheri_shell` **pass**, also
+  together (no differences).
+- Same pattern as replay 4: `hybrid_check.py` shows `DUP` lines (2 each) in exactly the two failing files. So `imgdrv`
+  and `icondrv` are **untested**.
+- The three passing files held only exact functions as C. Reach not checked, so nothing is claimed "replayed".
+- Near-misses left out (conflict or no build): `iconGetTexObj`, `iconEntry`, `iconEntry2D`, `func_800930d4`,
+  `func_80075554`.
+- Test branches `test/dolphin-r5*` (local only).

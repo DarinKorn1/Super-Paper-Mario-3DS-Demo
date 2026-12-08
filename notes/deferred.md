@@ -397,3 +397,4 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 - `spmario_snd.c`: its hybrid crashes at boot even with the near-misses as assembly (replay 3, `dolphin-test-plan.md` section 18). Investigate before trusting or linking it.
 - `dispdrv.c`, before ever linking: `dispSetCurScissor`/`dispSetScissor` use `lbl_80327220` instead of string literals; `dispEntry` hides the header prototype with `#define dispEntry dispEntry_header` (s32 vs s8 renderMode).
 - `offscreen.c`, `dispdrv.c`, `fadedrv.c`: variables declared in our C duplicate the original ones (`hybrid_check.py` `DUP` lines); fix the declarations before replaying or linking them.
+- `imgdrv.c`, `icondrv.c`: same `DUP` variable problem as replay 4 (section 20). Worth one fix pass over all five files: our C should use the original variables.
