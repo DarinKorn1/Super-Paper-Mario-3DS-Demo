@@ -1380,3 +1380,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2226 | icondrv.c | iconNumberDispGx | large | 1324 | incomplete | 92.48 | 8 | wip/iconNumberDispGx c0690d5 | full body, right length (354 lines); returns s32 x offset (header changed from void), leftover is saved-register allocation |
 | 2227 | eff_zunbaba.c | func_80093408 | medium | 280 | yes | 100 | 3 | 0bf9768 | only pool label names differ; needed own prototype and unqualified header names |
 | 2228 | eff_zunbaba.c | func_800930d4 | medium | 300 | incomplete | 94.40 | 6 | wip/func_800930d4 66d4832 | only diff: flags /= 2 scheduling/register (orig lhz into r6 amid call arg setup, ours r3 before it); statement-order, inline and prototype variants did not change it |
+| 2229 | eff_zunbaba.c | func_80093200 | medium | 520 | yes | 100 | 3 | 186cddd | only pool labels differ; Vec3 locals declared at function top fixed stack layout |

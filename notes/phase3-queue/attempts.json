@@ -1108,6 +1108,20 @@
   },
   "size": 300
  },
+ "eff_zunbaba:func_80093200": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only pool labels differ; Vec3 locals declared at function top fixed stack layout",
+   "pct": 100.0,
+   "ref": "186cddd",
+   "time": 1796769252
+  },
+  "size": 520
+ },
  "eff_zunbaba:func_80093408": {
   "builds": 3,
   "cap": 3,
