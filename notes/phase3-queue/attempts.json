@@ -12060,6 +12060,20 @@
   },
   "size": 80
  },
+ "spmario_snd:spsndSFX_getIdPlayingName": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "matched first build; same loop shape as chkName, header signature given s32(const char*)",
+   "pct": 100.0,
+   "ref": "57db0c3",
+   "time": 1796746837
+  },
+  "size": 136
+ },
  "spmario_snd:spsndSFX_pit": {
   "builds": 3,
   "cap": 3,
