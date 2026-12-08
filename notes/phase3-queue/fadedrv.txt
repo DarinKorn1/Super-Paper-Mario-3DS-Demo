@@ -1,0 +1,7 @@
+1 tiny func_800679d0:8 fadeSetMapChangeTransition:20 func_80066558:20 func_80067824:24 fadeIsFinish:44
+2 medium func_8006783c:148
+3 medium func_80067928:168
+4 medium func_800679d8:224
+5 medium func_80067588:624
+6 large func_80066e4c:1852
+7 large fadeEntry:2040

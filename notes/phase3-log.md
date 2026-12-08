@@ -1322,3 +1322,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2168 | envdrv.c | func_800646d8 | large | 896 | functionally complete | 99.87 | 4 | wip/func_800646d8 52a9ee9 | good-enough: only register numbering in final increments; GXColor via two u32 locals fixed stack order; header now takes a void * param |
 | 2169 | envdrv.c | func_80063aa4 | large | 1148 | incomplete | 99.98 | 8 | wip/func_80063aa4 b6a5c39 | all code matches except two stack slots swapped (if-branch GXColor 0xc vs its by-value copy 0x10); try makeColor() return into color in the if branch with setKColor0 helper kept in else |
 | 2170 | envdrv.c | func_80064014 | large | 1700 | incomplete | 98.24 | 7 | wip/func_80064014 b670850 | gave up at 7/8: all 432 lines align; remaining diffs are saved GPR/FPR numbering and constant hoist order in the 32x32 texture loop |
+| 2171 | fadedrv.c | fadeMain | huge | 2272 | deferred | - | 0 | - | huge (over 2,044 B): stub left |

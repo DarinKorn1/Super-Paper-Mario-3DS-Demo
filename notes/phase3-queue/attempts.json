@@ -4549,6 +4549,76 @@
   },
   "size": 108
  },
+ "fadedrv:fadeIsFinish": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": false,
+   "note": "early return for -1",
+   "pct": 100.0,
+   "ref": "46d0951",
+   "time": 1796762218
+  },
+  "size": 44
+ },
+ "fadedrv:fadeSetMapChangeTransition": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": false,
+   "note": "plain stores",
+   "pct": 100.0,
+   "ref": "3c52c6d",
+   "time": 1796762124
+  },
+  "size": 20
+ },
+ "fadedrv:func_80066558": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": false,
+   "note": "local FadeWork pointer avoids reloading wp",
+   "pct": 100.0,
+   "ref": "5cf7299",
+   "time": 1796762161
+  },
+  "size": 20
+ },
+ "fadedrv:func_80067824": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": false,
+   "note": "flag bit test",
+   "pct": 100.0,
+   "ref": "611679f",
+   "time": 1796762191
+  },
+  "size": 24
+ },
+ "fadedrv:func_800679d0": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": false,
+   "note": "sbss store",
+   "pct": 100.0,
+   "ref": "385cad2",
+   "time": 1796762094
+  },
+  "size": 8
+ },
  "fontmgr:FontDrawCode": {
   "builds": 6,
   "cap": 6,

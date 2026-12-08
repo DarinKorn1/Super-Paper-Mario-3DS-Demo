@@ -90,6 +90,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | spsndSFXMain | spmario_snd.c | 5960 | huge (over 2,044 B): stub left |
 | __spsndSFXOn | spmario_snd.c | 2264 | huge (over 2,044 B): stub left |
 | spsndBGMMain | spmario_snd.c | 2052 | huge (over 2,044 B): stub left |
+| fadeMain | fadedrv.c | 2272 | huge (over 2,044 B): stub left |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)
