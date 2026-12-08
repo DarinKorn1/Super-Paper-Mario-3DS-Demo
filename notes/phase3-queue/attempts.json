@@ -10019,6 +10019,20 @@
   },
   "size": 24
  },
+ "offscreen:func_800352cc": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "linear name search then __assert2 with marioGetPtr fields; gave header a real signature",
+   "pct": 100.0,
+   "ref": "acc91b4",
+   "time": 1796759108
+  },
+  "size": 248
+ },
  "offscreen:func_800353c4": {
   "builds": 3,
   "cap": 3,
