@@ -1319,3 +1319,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2165 | envdrv.c | envCapture2 | medium | 316 | yes | 100 | 1 | 82f237e | GX copy calls via function-pointer casts; matched first build |
 | 2166 | envdrv.c | envCapture | medium | 496 | yes | 100 | 2 | b7caa8d | register order fixed by declaring fbHeight before fbWidth |
 | 2167 | envdrv.c | envMain | large | 760 | functionally complete | 98.61 | 5 | wip/envMain 44c74f3 | x/32.0f division, j/4 and j%4 as inner-loop locals; only saved register numbering differs |
+| 2168 | envdrv.c | func_800646d8 | large | 896 | functionally complete | 99.87 | 4 | wip/func_800646d8 52a9ee9 | good-enough: only register numbering in final increments; GXColor via two u32 locals fixed stack order; header now takes a void * param |
