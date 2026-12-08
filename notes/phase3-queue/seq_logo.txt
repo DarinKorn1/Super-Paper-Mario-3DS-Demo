@@ -1,0 +1,2 @@
+1 small seq_logoExit:72
+2 medium seq_logoInit:296
