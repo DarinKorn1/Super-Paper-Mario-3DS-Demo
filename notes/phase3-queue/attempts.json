@@ -2955,6 +2955,20 @@
   },
   "size": 788
  },
+ "evt_mobj:mobj_thako": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "data base via local scripts pointer; hitObj clear is a for loop; reload userWork via evt local",
+   "pct": 100.0,
+   "ref": "98d8c39",
+   "time": 1796725290
+  },
+  "size": 1332
+ },
  "evt_mobj:mobj_zyo": {
   "builds": 4,
   "cap": 4,
