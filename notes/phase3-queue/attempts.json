@@ -1122,6 +1122,20 @@
   },
   "size": 172
  },
+ "eff_spm_use:func_80093708": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "grey from static const GXColor, colour pair as static const array; colours passed by value",
+   "pct": 100.0,
+   "ref": "6c27c3c",
+   "time": 1796769570
+  },
+  "size": 728
+ },
  "eff_zunbaba:func_800930d4": {
   "builds": 6,
   "cap": 6,
