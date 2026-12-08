@@ -10089,6 +10089,20 @@
   },
   "size": 340
  },
+ "offscreen:offscreenEntry": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "second free-slot loop j/entry registers swapped (r29/r30); header signature set to s32(const char*)",
+   "pct": 98.888885,
+   "ref": "wip/offscreenEntry 6ced1f2",
+   "time": 1796759365
+  },
+  "size": 396
+ },
  "offscreen:offscreenMain": {
   "builds": 3,
   "cap": 3,
