@@ -2885,6 +2885,20 @@
   },
   "size": 468
  },
+ "evt_mobj:mobj_sui": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "m2c draft; (s32) cast on evtCheckID and flag clear before state=0",
+   "pct": 100.0,
+   "ref": "212ff86",
+   "time": 1796724751
+  },
+  "size": 924
+ },
  "evt_mobj:mobj_sui_15": {
   "builds": 8,
   "cap": 8,

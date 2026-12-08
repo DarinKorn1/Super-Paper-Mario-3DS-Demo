@@ -1051,3 +1051,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1897 | evt_mobj.c | mobj_sui_15 | large | 788 | incomplete | 99.57 | 8 | wip/mobj_sui_15 4c2bad9 | only string-pool base register r29/r30 differs; model declared at function top and (s32) cast on evtCheckID helped |
 | 1898 | evt_mobj.c | func_800f97f0 | large | 804 | yes | 100 | 4 | 3da07b5 | m2c draft; work struct, header prototype; flip via s32 temp != 0 |
 | 1899 | evt_mobj.c | mobj_hip_kui | large | 896 | yes | 100 | 3 | 3a6cb48 | m2c draft worked; (s32) cast on evtCheckID; swapped final flag/state statement order |
+| 1900 | evt_mobj.c | mobj_sui | large | 924 | yes | 100 | 2 | 212ff86 | m2c draft; (s32) cast on evtCheckID and flag clear before state=0 |
