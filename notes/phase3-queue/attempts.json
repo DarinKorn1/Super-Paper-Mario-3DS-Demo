@@ -4558,6 +4558,20 @@
   },
   "size": 4
  },
+ "gxsub:gxsubDrawDottedLine": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "dotted line via u16 texcoords, ends with inlined gxsubInit_Cam; width / 8.0f gives the fmuls operand order",
+   "pct": 100.0,
+   "ref": "8a0289e",
+   "time": 1796744509
+  },
+  "size": 1168
+ },
  "gxsub:gxsubDrawLine": {
   "builds": 4,
   "cap": 4,

@@ -1175,3 +1175,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2021 | gxsub.c | gxsubDrawLineSquareMtx | medium | 544 | yes | 100 | 1 | 2f67869 | matched first try, pattern from DrawQuadMtx plus camCheck3d zmode |
 | 2022 | gxsub.c | gxsubDrawTextureMtx | large | 820 | yes | 100 | 1 | 364f523 | matched first build; only pool labels differ in fdiff |
 | 2023 | gxsub.c | gxsubDrawTexture | large | 880 | yes | 100 | 1 | 4502226 | Followed gxsubDrawTextureMtx shape; __fabsf scale; first build only pool labels |
+| 2024 | gxsub.c | gxsubDrawDottedLine | large | 1168 | yes | 100 | 3 | 8a0289e | dotted line via u16 texcoords, ends with inlined gxsubInit_Cam; width / 8.0f gives the fmuls operand order |
