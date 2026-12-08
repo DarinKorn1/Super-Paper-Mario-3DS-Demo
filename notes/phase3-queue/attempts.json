@@ -3828,6 +3828,20 @@
   },
   "size": 1432
  },
+ "homebuttondrv:func_802418c8": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "callback s32(s32); one-case switch gives beq/b",
+   "pct": 100.0,
+   "ref": "e296bd9",
+   "time": 1796740669
+  },
+  "size": 76
+ },
  "homebuttondrv:func_80242198": {
   "builds": 1,
   "cap": 1,
@@ -3883,6 +3897,20 @@
    "time": 1796740553
   },
   "size": 20
+ },
+ "homebuttondrv:homebuttonDumpEfb": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "functionally complete; r30/r31 swapped, try declaring width first",
+   "pct": 99.0,
+   "ref": "wip/homebuttonDumpEfb ef69bad",
+   "time": 1796740716
+  },
+  "size": 120
  },
  "homebuttondrv:homebuttonForbidOpen": {
   "builds": 1,

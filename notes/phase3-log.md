@@ -1101,3 +1101,5 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1947 | homebuttondrv.c | func_802421f0 | tiny | 20 | yes | 100 | 2 | d8a7e46 | simple flag access on work struct |
 | 1948 | homebuttondrv.c | homebuttonAllowOpen | tiny | 20 | yes | 100 | 1 | 61bb17e | simple flag access on work struct |
 | 1949 | homebuttondrv.c | homebuttonForbidOpen | tiny | 20 | yes | 100 | 1 | 5c63e94 | simple flag access on work struct |
+| 1950 | homebuttondrv.c | func_802418c8 | small | 76 | yes | 100 | 2 | e296bd9 | callback s32(s32); one-case switch gives beq/b |
+| 1951 | homebuttondrv.c | homebuttonDumpEfb | small | 120 | functionally complete | 99.00 | 3 | wip/homebuttonDumpEfb ef69bad | functionally complete; r30/r31 swapped, try declaring width first |
