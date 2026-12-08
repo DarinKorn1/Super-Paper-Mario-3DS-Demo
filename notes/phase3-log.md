@@ -1283,3 +1283,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2129 | offscreen.c | func_800350a0 | small | 92 | yes | 100 | 1 | 22fce54 | flags word at entry start, four u16 outputs |
 | 2130 | offscreen.c | func_800350fc | small | 112 | yes | 100 | 3 | 3a2fa89 | re-read flags through pointer instead of local to get add+lwzx |
 | 2131 | offscreen.c | func_80035478 | small | 96 | yes | 100 | 1 | d498d2e | flag check then u16 range compare, four u16 outputs |
+| 2132 | offscreen.c | offscreenMain | medium | 136 | yes | 100 | 3 | fad84df | m2c draft; caching count in a local gave the ctr loop |

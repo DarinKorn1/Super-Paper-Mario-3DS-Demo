@@ -10019,6 +10019,20 @@
   },
   "size": 96
  },
+ "offscreen:offscreenMain": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "m2c draft; caching count in a local gave the ctr loop",
+   "pct": 100.0,
+   "ref": "fad84df",
+   "time": 1796758800
+  },
+  "size": 136
+ },
  "offscreen:offscreenReset": {
   "builds": 1,
   "cap": 1,
