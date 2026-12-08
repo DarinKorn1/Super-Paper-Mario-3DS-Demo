@@ -11696,6 +11696,20 @@
   },
   "size": 212
  },
+ "spmario_snd:func_8023d0dc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "same shape as func_8023cf14 on second fade fields at 0x20; header signature declared",
+   "pct": 100.0,
+   "ref": "894c14e",
+   "time": 1796747423
+  },
+  "size": 212
+ },
  "spmario_snd:func_8023d1f8": {
   "builds": 2,
   "cap": 2,
