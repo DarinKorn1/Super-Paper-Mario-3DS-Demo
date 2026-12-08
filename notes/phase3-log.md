@@ -1010,3 +1010,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1856 | evt_mobj.c | func_800fab88 | medium | 132 | yes | 100 | 1 | 25a27ee | f32 params with initialised local Vec3, stored via (f32)(f64) casts |
 | 1857 | evt_mobj.c | func_800f3714 | medium | 136 | yes | 100 | 2 | f431afc | header declared UNKNOWN_FUNCTION; changed to EVT_DECLARE_USER_FUNC with 3 args |
 | 1858 | evt_mobj.c | func_800f5a48 | medium | 144 | functionally complete | 99.97 | 2 | wip/func_800f5a48 75f9cce | gave up at 2/6: only string-pool offset differs (earlier functions still stubs); header signature changed to evt user func |
+| 1859 | evt_mobj.c | evt_mobj_set_anim | medium | 148 | yes | 100 | 1 | 6fe164a | same shape as exec_cancel with me string compare; matched first try apart from string label |
