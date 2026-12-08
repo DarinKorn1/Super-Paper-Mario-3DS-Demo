@@ -1386,3 +1386,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2232 | eff_spm_use.c | func_80093708 | large | 728 | yes | 100 | 6 | 6c27c3c | grey from static const GXColor, colour pair as static const array; colours passed by value |
 | 2233 | eff_cheri_shell.c | func_802554ec | tiny | 12 | yes | 100 | 2 | cfd70db | tail call, userWork+0x58 |
 | 2234 | eff_cheri_shell.c | func_802554f8 | tiny | 16 | yes | 100 | 1 | d182f27 | userWork+0x24 store |
+| 2235 | eff_cheri_shell.c | func_802556f0 | medium | 328 | yes | 100 | 1 | a9affb1 | m2c draft with work struct matched first build; only pool labels differ |
