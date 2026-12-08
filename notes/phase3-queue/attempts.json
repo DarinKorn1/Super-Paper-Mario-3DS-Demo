@@ -2675,6 +2675,20 @@
   },
   "size": 492
  },
+ "evt_mobj:func_800f8408": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "jumptable switch; /2.0f gives the fmuls operand order; remaining diffs look like jumptable label numbering only",
+   "pct": 100.0,
+   "ref": "5880006",
+   "time": 1796725416
+  },
+  "size": 1536
+ },
  "evt_mobj:func_800f8a08": {
   "builds": 2,
   "cap": 2,

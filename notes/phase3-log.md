@@ -1057,3 +1057,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1903 | evt_mobj.c | mobj_zyo | large | 1088 | yes | 100 | 4 | f9bd019 | jumptable switch written from asm; u16 range check as motion + 0xffe5 |
 | 1904 | evt_mobj.c | func_800f71d8 | large | 1192 | yes | 100 | 2 | 1eba84d | m2c draft nearly exact; case 91 needed flag0 clear before state store |
 | 1905 | evt_mobj.c | mobj_thako | large | 1332 | yes | 100 | 5 | 98d8c39 | data base via local scripts pointer; hitObj clear is a for loop; reload userWork via evt local |
+| 1906 | evt_mobj.c | func_800f8408 | large | 1536 | yes | 100 | 4 | 5880006 | jumptable switch; /2.0f gives the fmuls operand order; remaining diffs look like jumptable label numbering only |
