@@ -1028,3 +1028,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1874 | evt_mobj.c | evt_mobj_arrow | medium | 324 | yes | 100 | 2 | e04e4bd | string pool offsets: used extern lbl_803303e0 + offset since earlier file strings are not emitted yet |
 | 1875 | evt_mobj.c | evt_mobj_save_blk | medium | 356 | yes | 100 | 1 | 29464e8 | matched first build; separate flag0 ORs, string pool offsets |
 | 1876 | evt_mobj.c | evt_mobj_eria_block | medium | 360 | yes | 100 | 3 | 5edc18e | separate flag0 /= statements interleaved with field stores |
+| 1877 | evt_mobj.c | evt_mobj_hunmer_blk | medium | 380 | yes | 100 | 1 | 7c98855 | matched first build: Vec3 initialised local with (f32)(f64) stores, like jumpstand family |
