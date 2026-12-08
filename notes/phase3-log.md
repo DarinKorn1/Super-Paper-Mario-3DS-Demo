@@ -1070,3 +1070,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1916 | seq_mapchange.c | _unload | medium | 408 | functionally complete | 99.98 | 1 | wip/_unload 4fa68bf | gave up at 1/6: only string-pool offset differs (bos sits after seq_mapChangeMain's not-yet-decompiled strings); should resolve once Main is written |
 | 1917 | seq_logo.c | seq_logoDisp | huge | 3136 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
 | 1918 | seq_logo.c | seq_logoExit | small | 72 | yes | 100 | 1 | 48e88b6 | label-only difference is wp symbol name |
+| 1919 | seq_logo.c | seq_logoInit | medium | 296 | yes | 100 | 3 | 6edd963 | only symbol-name diffs (wp vs lbl_805ae0a0); reusing one file pointer for holdSidewaysTpl fixed register hold |

@@ -9920,6 +9920,20 @@
   },
   "size": 72
  },
+ "seq_logo:seq_logoInit": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only symbol-name diffs (wp vs lbl_805ae0a0); reusing one file pointer for holdSidewaysTpl fixed register hold",
+   "pct": 100.0,
+   "ref": "6edd963",
+   "time": 1796737768
+  },
+  "size": 296
+ },
  "seq_mapchange:_unload": {
   "builds": 1,
   "cap": 1,
