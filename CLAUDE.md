@@ -95,6 +95,10 @@ The coordinator reads no build output, diffs or source, and keeps **one line** p
   `dolphin_test.py run original <build>` (see `notes/dolphin-test-plan.md` section 10) before asking the user to play it.
 - Emulators: only the harness's own folders (`C:\Users\ender\SPM_harness`), never the user's Dolphin/Azahar folders or an
   `.iso`. The harness scripts close only the emulator they started themselves; never stop any other.
+- **Every 5 finished files** (agreed 2026-12-08): one hybrid build with their near-misses, then
+  `dolphin_test.py run original <build>`. Pass = same memory values (rerun once on a difference), no freeze, no new log
+  lines; screenshots are for viewing only. On failure remove files by halves. Label results "matched" (byte proof),
+  "replayed" (ran and was reached by the recording) or "untested". Keep the file count in `resume.md`.
 - 3DS builds: `azahar_test.py` (see `notes/reference.md`).
 
 ## Build and diff facts

@@ -7,6 +7,7 @@ usage: python -I notes/tools/test_build.py sanity       matching build; must pas
 Copies the resulting main.dol to spm-decomp-test/build/dolphin/<mode>/main.dol (build/ is git-ignored: game code,
 never commit or upload it). Prints at most the last 30 lines of any failing step.
 """
+import os
 import shutil
 import subprocess
 import sys
@@ -34,6 +35,12 @@ def run(cmd, timeout=3600):
 
 run([sys.executable, 'configure.py'] + (['--non-matching'] if mode == 'nonmatching' else []), timeout=600)
 run(['ninja'])
+if mode == 'nonmatching':  # keep later data 32-byte aligned (graphics data), then link again
+    for h in sorted((t / 'hybrid').rglob('*.s')):
+        obj = t / 'build/EU0/src' / h.relative_to(t / 'hybrid').with_suffix('.o')
+        print(run([sys.executable, '-I', str(root / 'notes/tools/pad_object.py'), str(obj)]).stdout.strip())
+    os.utime(t / 'build/EU0/main.elf', (1, 1))  # older than its inputs: link again
+    run(['ninja'])
 dol = t / 'build/EU0/main.dol'
 if mode == 'sanity':
     r = subprocess.run([str(t / 'build/tools/dtk.exe'), 'shasum', '-c', 'config/EU0/build.sha1'], cwd=t,

@@ -3,8 +3,9 @@
 Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator loop: `CLAUDE.md`.
 
 ## Paused (2026-12-07, user request)
-Do not resume phase 3 until the harness has run once cleanly. Replays work (2026-12-08); the noise check still
-shows screenshot-only differences, so sanity/build 4 are waiting for the user (`dolphin-test-plan.md` section 12).
+Harness plan agreed 2026-12-08 (`dolphin-test-plan.md` sections 14-15); phase 3 may resume when the user says so.
+Files finished since the last replay: 0 of 5. Replays work (2026-12-08):
+sanity and `4b-padded` pass; no item freeze.
 m2c installed 2026-12-07 (`C:\Users\ender\m2c`, commit c632946; venv `m2c-venv` with graphviz 0.20.3) and added to
 BRIEF.md. After 20 functions run `python -I notes/tools/m2c_measure.py` and record the result here.
 Value check (2026-12-08): all fixed, 0 findings in 2,068 exact functions on master (pushed). `check_matches.py`

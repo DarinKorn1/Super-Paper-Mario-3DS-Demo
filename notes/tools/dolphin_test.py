@@ -15,6 +15,7 @@ import ctypes as C
 import ctypes.wintypes as W
 import hashlib
 import json
+import re
 import shutil
 import struct
 import subprocess
@@ -252,7 +253,8 @@ def log_lines(user):
             low = ln.lower()
             if ' e[' in low or ' w[' in low or 'invalid read' in low or 'invalid write' in low or 'unknown opcode' in low:
                 text = ln.split(' ', 1)[1] if ' ' in ln else ln
-                seen[text[:240]] = seen.get(text[:240], 0) + 1
+                text = re.sub(r'0x[0-9a-fA-F]{6,}', '0x..', text)[:240]  # same warning, different address
+                seen[text] = seen.get(text, 0) + 1
     return seen
 
 
@@ -332,20 +334,23 @@ def compare(a, sa, b, sb):
     if not a['samples'] or not b['samples']:
         print('INVALID: a run took no samples, so nothing was compared')
         return True
-    diffs = []
+    diffs, looks = [], []
     for i, (x, y) in enumerate(zip(a['samples'], b['samples'])):
         d = [f'{k} {x["values"][k]!r} -> {y["values"][k]!r}' for k in x['values'] if x['values'][k] != y['values'][k]]
         if sa[i] and sb[i] and sa[i][:2] == sb[i][:2]:
             changed = sum(p != q for p, q in zip(sa[i][2][::97], sb[i][2][::97])) / len(sa[i][2][::97])
             if changed > 0.05:
-                d.append(f'screenshot differs ({changed:.0%})')
+                looks.append(f'{x["at"]} ({changed:.0%})')  # view only: capture is not frame-exact
         if d:
             diffs.append(f'  at frame {x["at"]}: ' + '; '.join(d))
     if len(a['samples']) != len(b['samples']):
         diffs.append(f'  sample count {len(a["samples"])} -> {len(b["samples"])}')
+    diffs += [f'  run {k + 1}: {n}' for k, r in enumerate((a, b)) for n in r['notes']]
     new = [t for t in b['log'] if t not in a['log']]
     diffs += [f'  new log line: {t[:170]}' for t in new[:8]]
-    print('DIFFERENCES:' if diffs else 'NO DIFFERENCES')
+    if looks:
+        print('screenshots to look at (not judged): ' + ', '.join(looks[:20]))
+    print('DIFFERENCES:' if diffs else 'NO DIFFERENCES in memory values, log or freeze detection')
     print('\n'.join(diffs[:25]))
     return bool(diffs)
 

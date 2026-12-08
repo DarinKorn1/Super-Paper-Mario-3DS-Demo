@@ -322,3 +322,36 @@ differ (same scene, grabbed a few refreshes apart: window capture is not tied to
 sanity and build 4 were **not** run. In `original`, both item uses in the recording complete (no freeze).
 Next: make screenshots frame-exact, or count them as advisory only; then run sanity and build 4.
 
+## 13. Replays of sanity and build 4 (2026-12-08)
+Judged by memory values, log and freeze detection; screenshots for viewing only.
+
+| Run | Memory values | Freeze | Log |
+|---|---|---|---|
+| sanity | one difference: Mario x at refresh 2400, 1068.218 (original) vs 1065.966. Four other original runs also read 1065.966, so it is read timing | none, both item uses finish | same as original |
+| build 4 | no differences at 27 samples | none, both item uses finish | **GFX FIFO Unknown Opcode errors** (about 724,000 lines, from 24 s to the end); original and sanity have none. Pause menu screenshot looks right |
+
+- The old freeze may have come from the old 952,800-byte `relF.bin` (now 922,210, disc 927,026): sanity differs from the
+  original only in that file and no longer freezes. Not proven: the old tests were also played by hand in another Dolphin
+  setup. Proof would be a replay of sanity with a `relF.bin` made by the old compressor.
+- Open: cause of build 4's graphics errors. Guess (untested): data that moved in the hybrid and is referred to by a fixed
+  address somewhere.
+- Later: frame dumping for frame-exact screenshots.
+
+## 14. Harness in phase 3 (agreed 2026-12-08)
+Exact functions compile to the original bytes, so a replay proves nothing extra about them. Replays test only the
+non-matching C in hybrid builds, and only code the recording reaches.
+- Every finished file (as now): `check_matches.py` (includes values). No replay.
+- Every 5 finished files: add their near-misses to one hybrid build, replay it against `original`. Pass = same memory
+  values (rerun once on a difference), no freeze, no new log errors. On failure, remove files by halves.
+- Labels: "matched" (byte proof), "replayed" (ran and was reached by the recording), otherwise "untested".
+- First fix build 4's errors: until then no hybrid build passes.
+- Cost (replay time measured, the rest guessed): a replay pair is about 5 minutes and uses no allowance while running.
+  A clean batch: 15-30 minutes, a few small steps. A batch whose hybrid fails to build or fails the replay: an hour or
+  more and as much allowance as several matching batches (pausewin alone took several sessions).
+
+## 15. Build 4's graphics errors fixed (2026-12-08)
+Cause: the C object's data was not a multiple of 32 bytes, so later data moved by 0x78/0xF8 and about 2,200 items lost
+their 32-byte alignment (needed by graphics data). Fix: `pad_object.py`, run by `test_build.py nonmatching` (pads each
+section and its last symbol; the linker places data symbol by symbol). Replay `original` vs `4b-padded`: no differences
+in memory values, log or freeze detection. Use `4b-padded`; the other old hybrid folders are unpadded.
+
