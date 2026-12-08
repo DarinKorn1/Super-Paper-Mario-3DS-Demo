@@ -1,0 +1,5 @@
+1 medium viPostCallback:408
+2 medium spmarioMain:624
+3 large wiiRumbleCheck:692
+4 large wiiDvdCheckThread:1064
+5 large spmarioInit:1788

@@ -1071,3 +1071,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1917 | seq_logo.c | seq_logoDisp | huge | 3136 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
 | 1918 | seq_logo.c | seq_logoExit | small | 72 | yes | 100 | 1 | 48e88b6 | label-only difference is wp symbol name |
 | 1919 | seq_logo.c | seq_logoInit | medium | 296 | yes | 100 | 3 | 6edd963 | only symbol-name diffs (wp vs lbl_805ae0a0); reusing one file pointer for holdSidewaysTpl fixed register hold |
+| 1920 | spmario.c | viPostCallback | medium | 408 | yes | 100 | 3 | b468bcb | static dropped (unused statics get stripped); added deltaTime field; time cap is 359999999 s in ticks |
