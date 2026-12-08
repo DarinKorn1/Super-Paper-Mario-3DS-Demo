@@ -11990,6 +11990,20 @@
   },
   "size": 80
  },
+ "spmario_snd:spsndPause": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "count read via overlay struct; cast func_802f4d0c to return pointer (header declares it)",
+   "pct": 100.0,
+   "ref": "43879f4",
+   "time": 1796747291
+  },
+  "size": 176
+ },
  "spmario_snd:spsndSFXOn": {
   "builds": 1,
   "cap": 1,
