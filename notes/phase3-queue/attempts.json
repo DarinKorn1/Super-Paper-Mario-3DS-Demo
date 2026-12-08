@@ -12158,6 +12158,20 @@
   },
   "size": 92
  },
+ "spmario_snd:spsndUnpause": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "logic complete; original keeps separate base pointers (r31=voices, r3=work) from TU-pooled bss that an extern overlay struct folds away",
+   "pct": 86.666664,
+   "ref": "wip/spsndUnpause f3e73db",
+   "time": 1796746942
+  },
+  "size": 144
+ },
  "sptexture:sptextureGet": {
   "builds": 4,
   "cap": 4,
