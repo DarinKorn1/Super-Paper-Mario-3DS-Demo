@@ -1268,3 +1268,6 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2114 | spmario_snd.c | spsndBGMOn_f_d | large | 1124 | incomplete | 95.96 | 8 | wip/spsndBGMOn_f_d 16eb2e2 | static bss pooling (statics moved above function, work split out) gave the base register; left: register order of type/fade/p; last goto/slot edits made after cap, unbuilt before finish |
 | 2115 | spmario_snd.c | func_80237bd0 | large | 1256 | incomplete | 97.72 | 8 | wip/func_80237bd0 2938148 | only diff left: findName inline loop is rotated (needs while(true) with break at top, as in main loop) and p/name registers r26/r27 swapped; switch needed an empty case 3 |
 | 2116 | spmario_snd.c | func_80238b04 | large | 1484 | incomplete | 95.83 | 8 | wip/func_80238b04 9d8bb8e | logic complete, same line count; remaining: FPR scheduling in listener midpoint/width block and cascading registers |
+| 2117 | lightdrv.c | _sort | tiny | 48 | yes | 100 | 2 | 791fbc0 | one failed build for missing prototype |
+| 2118 | lightdrv.c | lightGetPaper | tiny | 56 | yes | 100 | 2 | f8656f1 | call before pointer init |
+| 2119 | lightdrv.c | lightReInit | tiny | 24 | yes | 100 | 1 | 0beaa82 | work struct {num, entries} |
