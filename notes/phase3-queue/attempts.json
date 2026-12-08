@@ -11292,6 +11292,20 @@
   },
   "size": 1248
  },
+ "seq_load_sub:func_8017e320": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "w/h assigned then *=4.0f separately fixed conversion order; remaining: pool labels and fmuls operand order on the half-size products (try constant order e.g. 0.5f*w vs w*0.5f)",
+   "pct": 99.78022,
+   "ref": "wip/func_8017e320 0498a08",
+   "time": 1796744856
+  },
+  "size": 728
+ },
  "seq_load_sub:func_8017e5f8": {
   "builds": 4,
   "cap": 4,
