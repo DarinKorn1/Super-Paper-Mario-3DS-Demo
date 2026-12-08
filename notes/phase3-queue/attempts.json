@@ -1164,6 +1164,20 @@
   },
   "size": 16
  },
+ "envdrv:func_80063aa4": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "all code matches except two stack slots swapped (if-branch GXColor 0xc vs its by-value copy 0x10); try makeColor() return into color in the if branch with setKColor0 helper kept in else",
+   "pct": 99.97561,
+   "ref": "wip/func_80063aa4 b6a5c39",
+   "time": 1796761864
+  },
+  "size": 1148
+ },
  "envdrv:func_80063f20": {
   "builds": 4,
   "cap": 4,
