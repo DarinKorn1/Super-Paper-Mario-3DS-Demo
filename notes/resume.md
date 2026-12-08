@@ -4,14 +4,17 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Paused (2026-12-07, user request)
 Harness plan agreed 2026-12-08 (`dolphin-test-plan.md` sections 14-15); phase 3 may resume when the user says so.
-Files finished since the last replay: 1 of 5 (`evt_door.c`). Replays work (2026-12-08):
+Files finished since the last replay: 2 of 5 (`evt_door.c`, `cam_road.c`). Replays work (2026-12-08):
 sanity and `4b-padded` pass; no item freeze.
 m2c installed 2026-12-07 (`C:\Users\ender\m2c`, commit c632946; venv `m2c-venv` with graphviz 0.20.3) and added to
-BRIEF.md. After 20 functions run `python -I notes/tools/m2c_measure.py` and record the result here.
+BRIEF.md. Measured after 20 functions (2026-12-08), builds / exact, before -> with m2c: small 1.9/83% -> 1.5/100%
+(4 fns), medium 3.7/46% -> 2.3/86% (7), large 6.7/14% -> 5.1/62% (8). Small samples from two files; keep m2c.
 Value check (2026-12-08): all fixed, 0 findings in 2,068 exact functions on master (pushed). `check_matches.py`
 now includes it. Not compared: relF, and references the check reports as NOSYM (e.g. casedrv `wp`).
 
 ## Current file
+- `cam_road.c` (#68) **finished 2026-12-08**: 19 checked, 11 exactly 100%; `func_80052158` 99.05, `func_800524d0`
+  98.80, `func_80053d1c` 98.26 on `wip/`; 5 huge. Not linkable. Next: #69 `evt_mobj.c`.
 - `evt_door.c` (#67) **finished 2026-12-08**: 55 checked, 35 exactly 100% (5 of the last 6 large ones, first with
   m2c drafts); `func_800e3b60` 96.72 and others on `wip/`; `func_800e47a8` huge. Not linkable. Next: #68 `cam_road.c`.
 - `npcdrv.c` (#26) **finished 2026-11-28** (all 145 batches). `check_matches.py --unit`: 254 checked, 134 exactly 100%, 120 not
