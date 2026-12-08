@@ -10116,6 +10116,20 @@
   },
   "size": 44
  },
+ "seq_load:seq_loadMain": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "m2c no draft (external jump table); nested switches, map-name cases written individually",
+   "pct": 100.0,
+   "ref": "fa960f1",
+   "time": 1796739193
+  },
+  "size": 1248
+ },
  "seq_logo:seq_logoExit": {
   "builds": 1,
   "cap": 1,

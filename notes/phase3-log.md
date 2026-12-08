@@ -1091,3 +1091,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1937 | seq_load.c | seq_loadExit | tiny | 4 | yes | 100 | 1 | acd62fb | tail call to loadExit |
 | 1938 | seq_load.c | seq_loadInit | tiny | 44 | yes | 100 | 1 | 0a380e7 | three calls; casts for unknown prototypes |
 | 1939 | seq_load.c | initNewSaveFile | small | 108 | yes | 100 | 1 | cad956d | straightforward from m2c draft; matched first build |
+| 1940 | seq_load.c | seq_loadMain | large | 1248 | yes | 100 | 1 | fa960f1 | m2c no draft (external jump table); nested switches, map-name cases written individually |
