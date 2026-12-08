@@ -5866,6 +5866,20 @@
   },
   "size": 36
  },
+ "imgdrv:func_80076620": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "straightforward; real prototype in imgdrv.h, local sysWaitDrawSync decl (system.h clashes with file's __assert2)",
+   "pct": 100.0,
+   "ref": "82fd2ab",
+   "time": 1796766368
+  },
+  "size": 304
+ },
  "imgdrv:func_80076abc": {
   "builds": 2,
   "cap": 2,

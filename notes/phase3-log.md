@@ -1347,3 +1347,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2193 | imgdrv.c | func_80076abc | medium | 180 | yes | 100 | 2 | 0cfd565 | declaration order count before entry pointer |
 | 2194 | imgdrv.c | func_80077188 | medium | 184 | yes | 100 | 1 | e2b1105 | loop calls func_8007711c which auto-inlines; matched first build |
 | 2195 | imgdrv.c | func_80076bb4 | medium | 216 | yes | 100 | 2 | f1050a2 | inlined sub-entry free loop; declaration order j,e,i,count,entry fixed registers |
+| 2196 | imgdrv.c | func_80076620 | medium | 304 | yes | 100 | 3 | 82fd2ab | straightforward; real prototype in imgdrv.h, local sysWaitDrawSync decl (system.h clashes with file's __assert2) |
