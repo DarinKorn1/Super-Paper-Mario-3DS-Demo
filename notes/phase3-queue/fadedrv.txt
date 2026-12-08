@@ -1,4 +1,4 @@
-1 tiny func_800679d0:8 fadeSetMapChangeTransition:20 func_80066558:20 func_80067824:24 fadeIsFinish:44
+1 tiny fadeGetFadeInLength:12 fadeGetFadeOutLength:12 fadeGetMapChangeInTransition:12 fadeGetMapChangeOutTransition:12 fadeSetTransitionLengths:20
 2 medium func_8006783c:148
 3 medium func_80067928:168
 4 medium func_800679d8:224

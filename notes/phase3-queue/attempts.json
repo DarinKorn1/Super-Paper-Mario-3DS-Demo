@@ -4549,6 +4549,62 @@
   },
   "size": 108
  },
+ "fadedrv:fadeGetFadeInLength": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial getter",
+   "pct": 100.0,
+   "ref": "4d328b4",
+   "time": 1796762769
+  },
+  "size": 12
+ },
+ "fadedrv:fadeGetFadeOutLength": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial getter",
+   "pct": 100.0,
+   "ref": "b3125cf",
+   "time": 1796762804
+  },
+  "size": 12
+ },
+ "fadedrv:fadeGetMapChangeInTransition": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial getter",
+   "pct": 100.0,
+   "ref": "0485c57",
+   "time": 1796762832
+  },
+  "size": 12
+ },
+ "fadedrv:fadeGetMapChangeOutTransition": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial getter",
+   "pct": 100.0,
+   "ref": "3dd609d",
+   "time": 1796762861
+  },
+  "size": 12
+ },
  "fadedrv:fadeIsFinish": {
   "builds": 1,
   "cap": 1,
@@ -4574,6 +4630,20 @@
    "pct": 100.0,
    "ref": "3c52c6d",
    "time": 1796762124
+  },
+  "size": 20
+ },
+ "fadedrv:fadeSetTransitionLengths": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial setter",
+   "pct": 100.0,
+   "ref": "1189c45",
+   "time": 1796762890
   },
   "size": 20
  },

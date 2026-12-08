@@ -1328,3 +1328,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2174 | fadedrv.c | func_80066558 | tiny | 20 | yes | 100 | 2 | 5cf7299 | local FadeWork pointer avoids reloading wp |
 | 2175 | fadedrv.c | func_80067824 | tiny | 24 | yes | 100 | 1 | 611679f | flag bit test |
 | 2176 | fadedrv.c | func_800679d0 | tiny | 8 | yes | 100 | 1 | 385cad2 | sbss store |
+| 2177 | fadedrv.c | fadeGetFadeInLength | tiny | 12 | yes | 100 | 1 | 4d328b4 | trivial getter |
+| 2178 | fadedrv.c | fadeGetFadeOutLength | tiny | 12 | yes | 100 | 1 | b3125cf | trivial getter |
+| 2179 | fadedrv.c | fadeGetMapChangeInTransition | tiny | 12 | yes | 100 | 1 | 0485c57 | trivial getter |
+| 2180 | fadedrv.c | fadeGetMapChangeOutTransition | tiny | 12 | yes | 100 | 1 | 3dd609d | trivial getter |
+| 2181 | fadedrv.c | fadeSetTransitionLengths | tiny | 20 | yes | 100 | 1 | 1189c45 | trivial setter |

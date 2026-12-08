@@ -201,13 +201,6 @@ Older near-misses: rows below 100% in `archive/phase3-results.md` and `phase2-re
 - `CLAUDE.md` and `.claude/agents/decomp-matcher.md` (restructured 2026-11-25) are uncommitted until the user has seen them.
 
 ## Blockers
-- **2026-12-08: `land.py fadedrv.c` REFUSED, a false alarm; phase 3 stopped.** Five stub comments in `src/fadedrv.c` use
-  old address names (`func_800678d0`, `...dc`, `...fc`, `...908`, `...914`) while `symbols.txt` now calls them
-  `fadeGetMapChangeInTransition`, `fadeGetMapChangeOutTransition`, `fadeGetFadeOutLength`, `fadeGetFadeInLength`,
-  `fadeSetTransitionLengths`. So `land.py` thinks they are decompiled (0%), and the queue left them out. Proposed (needs
-  the user's OK): rename those five comments, commit, `safe_push.py`, `land.py`, then queue the five. Batch 1 (5 exact
-  functions) is committed on `spm-decomp` master, not pushed.
-
-None. (2026-12-08: `python` hit the Microsoft Store placeholder; the user turned the app execution aliases off.)
+None. (2026-12-08: five `fadedrv.c` stubs used old names, which `land.py` took for 0% functions; renamed.) (2026-12-08: `python` hit the Microsoft Store placeholder; the user turned the app execution aliases off.)
 
 (Earlier, resolved 2026-12-08: same-named functions fixed with `check_matches.py --in <file>`.) (The 2026-12-02 GitHub push blocker is fixed: Git Credential Manager is configured; pausewin batch 1 landed.)
