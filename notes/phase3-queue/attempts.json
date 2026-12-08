@@ -11682,6 +11682,20 @@
   },
   "size": 32
  },
+ "spmario_snd:func_8023d218": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "virtual SetPitch via local class; f32 pitch local before inline null check fixed order",
+   "pct": 100.0,
+   "ref": "d718052",
+   "time": 1796747088
+  },
+  "size": 160
+ },
  "spmario_snd:func_8023dc88": {
   "builds": 1,
   "cap": 1,
