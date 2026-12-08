@@ -1067,3 +1067,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1913 | wpadmgr.c | wpadMain | huge | 2848 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
 | 1914 | seq_mapchange.c | seq_mapChangeMain | huge | 2868 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
 | 1915 | seq_mapchange.c | seq_mapChangeExit | tiny | 4 | yes | 100 | 1 | 7e70b55 | tail call to GXResetOverflowCount |
+| 1916 | seq_mapchange.c | _unload | medium | 408 | functionally complete | 99.98 | 1 | wip/_unload 4fa68bf | gave up at 1/6: only string-pool offset differs (bos sits after seq_mapChangeMain's not-yet-decompiled strings); should resolve once Main is written |

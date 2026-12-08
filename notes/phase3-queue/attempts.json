@@ -9906,6 +9906,20 @@
   },
   "size": 196
  },
+ "seq_mapchange:_unload": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "gave up at 1/6: only string-pool offset differs (bos sits after seq_mapChangeMain's not-yet-decompiled strings); should resolve once Main is written",
+   "pct": 99.98039,
+   "ref": "wip/_unload 4fa68bf",
+   "time": 1796726165
+  },
+  "size": 408
+ },
  "seq_mapchange:seq_mapChangeExit": {
   "builds": 1,
   "cap": 1,
