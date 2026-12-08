@@ -3275,6 +3275,20 @@
   },
   "size": 108
  },
+ "evt_nand:func_80241650": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "same shape as func_8024154c; matched first build",
+   "pct": 100.0,
+   "ref": "bb74386",
+   "time": 1796738863
+  },
+  "size": 152
+ },
  "evt_nand:func_802416e8": {
   "builds": 1,
   "cap": 1,

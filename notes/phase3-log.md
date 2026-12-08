@@ -1087,3 +1087,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1933 | evt_nand.c | func_802415e4 | small | 108 | yes | 100 | 1 | e3acf21 | straightforward |
 | 1934 | evt_nand.c | func_802417a8 | small | 92 | yes | 100 | 1 | af49acb | straightforward |
 | 1935 | evt_nand.c | func_8024154c | medium | 152 | yes | 100 | 1 | 8d1a76f | m2c draft matched on first build |
+| 1936 | evt_nand.c | func_80241650 | medium | 152 | yes | 100 | 1 | bb74386 | same shape as func_8024154c; matched first build |
