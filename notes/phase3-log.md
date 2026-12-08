@@ -1060,3 +1060,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1906 | evt_mobj.c | func_800f8408 | large | 1536 | yes | 100 | 4 | 5880006 | jumptable switch; /2.0f gives the fmuls operand order; remaining diffs look like jumptable label numbering only |
 | 1907 | seq_game.c | seq_gameExit | tiny | 4 | yes | 100 | 1 | 1ebaed1 | tail call to wpadCursorOff |
 | 1908 | seq_game.c | loadMapdataBin | small | 80 | yes | 100 | 4 | e16bb6d | only string-pool offset differs: needs p_wii_ before the format string (earlier undecompiled function); pad helper added, last prototype fix unbuilt before finish |
+| 1909 | seq_game.c | seq_gameInit | medium | 196 | functionally complete | 98.98 | 3 | wip/seq_gameInit d20baee | register numbering only (r28-r30 for globals/flag/mapName); functionally complete |

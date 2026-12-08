@@ -9850,6 +9850,20 @@
   },
   "size": 4
  },
+ "seq_game:seq_gameInit": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering only (r28-r30 for globals/flag/mapName); functionally complete",
+   "pct": 98.97959,
+   "ref": "wip/seq_gameInit d20baee",
+   "time": 1796725673
+  },
+  "size": 196
+ },
  "setup_data:setupReadItemInfo": {
   "builds": 4,
   "cap": 4,
