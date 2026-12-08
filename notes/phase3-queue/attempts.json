@@ -1094,6 +1094,20 @@
   },
   "size": 44
  },
+ "eff_zunbaba:func_800930d4": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "only diff: flags |= 2 scheduling/register (orig lhz into r6 amid call arg setup, ours r3 before it); statement-order, inline and prototype variants did not change it",
+   "pct": 94.4,
+   "ref": "wip/func_800930d4 66d4832",
+   "time": 1796769175
+  },
+  "size": 300
+ },
  "eff_zunbaba:func_80093408": {
   "builds": 3,
   "cap": 3,
