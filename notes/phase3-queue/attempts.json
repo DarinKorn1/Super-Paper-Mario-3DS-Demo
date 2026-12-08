@@ -2339,6 +2339,20 @@
   },
   "size": 148
  },
+ "evt_mobj:evt_mobj_zyo": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "m2c draft; separate |= statements for flag0 gave exact match",
+   "pct": 100.0,
+   "ref": "7b8db0d",
+   "time": 1796722682
+  },
+  "size": 416
+ },
  "evt_mobj:func_800f3714": {
   "builds": 2,
   "cap": 2,
