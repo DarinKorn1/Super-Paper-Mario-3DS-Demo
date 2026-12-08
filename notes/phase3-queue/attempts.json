@@ -12298,6 +12298,20 @@
   },
   "size": 32
  },
+ "spmario_snd:spsndInit": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "bss objects defined locally gives pooled base; param init register order (r0/r4) unresolved",
+   "pct": 99.849396,
+   "ref": "wip/spsndInit a577658",
+   "time": 1796749246
+  },
+  "size": 664
+ },
  "spmario_snd:spsndMain": {
   "builds": 1,
   "cap": 1,

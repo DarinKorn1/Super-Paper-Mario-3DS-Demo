@@ -1262,3 +1262,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2108 | spmario_snd.c | func_802380b8 | medium | 404 | incomplete | 97.57 | 6 | wip/func_802380b8 1344b58 | file-static bss objects (moved decls up) give right structure and no offset folding; left: register order of base/str/archive and memSize/strmSize |
 | 2109 | spmario_snd.c | func_8023cab4 | medium | 476 | yes | 100 | 2 | b57bc7e | same shape as spsndBGMOff_f_d; zero-fade branch needs literal -0x6400 store |
 | 2110 | spmario_snd.c | func_802388f4 | medium | 528 | functionally complete | 99.73 | 4 | wip/func_802388f4 254017c | only r27/r28 swap (counter vs entry); volatile read of sfx->entry stopped loop hoisting |
+| 2111 | spmario_snd.c | spsndInit | large | 664 | incomplete | 99.85 | 8 | wip/spsndInit a577658 | bss objects defined locally gives pooled base; param init register order (r0/r4) unresolved |
