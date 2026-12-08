@@ -2689,6 +2689,20 @@
   },
   "size": 308
  },
+ "evt_mobj:mobj_eria_block": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "empty case 4 plus default gave the switch tree",
+   "pct": 100.0,
+   "ref": "f8d2fb1",
+   "time": 1796723762
+  },
+  "size": 648
+ },
  "evt_mobj:mobj_fire_block": {
   "builds": 4,
   "cap": 4,
