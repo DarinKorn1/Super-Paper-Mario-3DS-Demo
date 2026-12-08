@@ -1166,3 +1166,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2012 | gxsub.c | gxsubInit | medium | 276 | yes | 100 | 1 | f2917e8 | m2c draft plus local GXColor initializer; matched first build |
 | 2013 | gxsub.c | gxsubDrawSphere | medium | 312 | yes | 100 | 1 | 6f63968 | m2c draft; GXColor initializer from fields, matched first build |
 | 2014 | gxsub.c | gxsubInit_Colour | medium | 312 | yes | 100 | 1 | 7193ff3 | same shape as gxsubInit with colour vtx attr; matched first build |
+| 2015 | gxsub.c | gxsubInit_Tpl | medium | 320 | yes | 100 | 1 | befb062 | same shape as gxsubInit with tpl and UV attributes; only pool labels differ |
