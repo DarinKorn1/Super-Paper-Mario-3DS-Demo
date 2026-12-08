@@ -1180,3 +1180,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2026 | seq_load_sub.c | func_8017e880 | huge | 9296 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
 | 2027 | seq_load_sub.c | loadExit | tiny | 12 | yes | 100 | 3 | b81d0b9 | fileFree of wp->fileselTpl via lbl_805ae0d0 |
 | 2028 | seq_load_sub.c | loadInit | medium | 408 | yes | 100 | 3 | fb9ebf7 | static inline byte-wise GXColor copy gave the per-colour address reuse |
+| 2029 | seq_load_sub.c | func_8017e5f8 | large | 648 | yes | 100 | 4 | 0274a7f | signed loop counter with unsigned bound (i < 8u) keeps add r4 instead of an induction variable |

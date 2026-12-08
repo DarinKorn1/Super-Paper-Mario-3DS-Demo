@@ -11292,6 +11292,20 @@
   },
   "size": 1248
  },
+ "seq_load_sub:func_8017e5f8": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "signed loop counter with unsigned bound (i < 8u) keeps add r4 instead of an induction variable",
+   "pct": 100.0,
+   "ref": "0274a7f",
+   "time": 1796744771
+  },
+  "size": 648
+ },
  "seq_load_sub:loadExit": {
   "builds": 3,
   "cap": 3,
