@@ -9836,6 +9836,20 @@
   },
   "size": 80
  },
+ "seq_game:seqGamePreloadScriptsSpawnedNpcs": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "functionally complete: only register numbering and string-pool label differ; inline name-add helper; removed string pool pad",
+   "pct": 99.46154,
+   "ref": "wip/seqGamePreloadScriptsSpawnedNpcs 3149007",
+   "time": 1796725848
+  },
+  "size": 520
+ },
  "seq_game:seqGameReadConnectedMapNames": {
   "builds": 3,
   "cap": 3,
