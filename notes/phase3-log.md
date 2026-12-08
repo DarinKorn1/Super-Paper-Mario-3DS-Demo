@@ -1163,3 +1163,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2009 | gxsub.c | gxsubInit_Cam | tiny | 52 | yes | 100 | 1 | 07509b3 | tiny; calls gxsubInit then stores camera |
 | 2010 | gxsub.c | gxsubGetTexHeight | small | 88 | yes | 100 | 1 | 4eba922 | straight from m2c draft |
 | 2011 | gxsub.c | gxsubGetTexWidth | small | 88 | yes | 100 | 1 | e236443 | straight from m2c draft |
+| 2012 | gxsub.c | gxsubInit | medium | 276 | yes | 100 | 1 | f2917e8 | m2c draft plus local GXColor initializer; matched first build |
