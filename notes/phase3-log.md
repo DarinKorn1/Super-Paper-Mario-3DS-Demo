@@ -1130,3 +1130,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1976 | evt_snd.c | func_800d34e4 | small | 68 | yes | 100 | 1 | fd61b46 | int args read to locals, cast callee |
 | 1977 | evt_snd.c | func_800d3594 | small | 68 | yes | 100 | 1 | b4e0770 | int args read to locals, cast callee |
 | 1978 | evt_snd.c | func_800d3644 | small | 68 | yes | 100 | 1 | 7cbeedb | int args read to locals, cast callee |
+| 1979 | evt_snd.c | evt_snd_sfx_flag_off | small | 92 | yes | 100 | 1 | 1923f87 | direct match |
+| 1980 | evt_snd.c | evt_snd_sfx_flag_on | small | 92 | yes | 100 | 1 | 7bb7158 | direct match |
+| 1981 | evt_snd.c | evt_snd_sfxon_3d_player | small | 88 | yes | 100 | 1 | ea88c66 | direct match |
+| 1982 | evt_snd.c | func_800d2fa4 | small | 92 | yes | 100 | 3 | 1a1ccc3 | needed local prototype and u32 casts |
+| 1983 | evt_snd.c | func_800d33dc | small | 84 | yes | 100 | 1 | 2edea74 | direct match |

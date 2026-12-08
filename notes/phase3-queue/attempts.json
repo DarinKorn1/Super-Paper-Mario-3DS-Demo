@@ -3513,6 +3513,34 @@
   },
   "size": 48
  },
+ "evt_snd:evt_snd_sfx_flag_off": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "direct match",
+   "pct": 100.0,
+   "ref": "1923f87",
+   "time": 1796742028
+  },
+  "size": 92
+ },
+ "evt_snd:evt_snd_sfx_flag_on": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "direct match",
+   "pct": 100.0,
+   "ref": "7bb7158",
+   "time": 1796742059
+  },
+  "size": 92
+ },
  "evt_snd:evt_snd_sfx_wait": {
   "builds": 1,
   "cap": 1,
@@ -3568,6 +3596,20 @@
    "time": 1796741402
   },
   "size": 52
+ },
+ "evt_snd:evt_snd_sfxon_3d_player": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "direct match",
+   "pct": 100.0,
+   "ref": "ea88c66",
+   "time": 1796741998
+  },
+  "size": 88
  },
  "evt_snd:func_800d2268": {
   "builds": 1,
@@ -3639,6 +3681,20 @@
   },
   "size": 60
  },
+ "evt_snd:func_800d2fa4": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "needed local prototype and u32 casts",
+   "pct": 100.0,
+   "ref": "1a1ccc3",
+   "time": 1796742095
+  },
+  "size": 92
+ },
  "evt_snd:func_800d3000": {
   "builds": 1,
   "cap": 1,
@@ -3666,6 +3722,20 @@
    "time": 1796741244
   },
   "size": 48
+ },
+ "evt_snd:func_800d33dc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "direct match",
+   "pct": 100.0,
+   "ref": "2edea74",
+   "time": 1796741967
+  },
+  "size": 84
  },
  "evt_snd:func_800d34b8": {
   "builds": 2,
