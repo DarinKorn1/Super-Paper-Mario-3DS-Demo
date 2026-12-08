@@ -1066,3 +1066,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1912 | seq_game.c | seqGamePreloadConnectedMaps | large | 972 | incomplete | 97.74 | 8 | wip/seqGamePreloadConnectedMaps bb5ed87 | structure matches (271 vs 269 lines); remaining diffs mostly loop counter/work-pointer register numbering |
 | 1913 | wpadmgr.c | wpadMain | huge | 2848 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
 | 1914 | seq_mapchange.c | seq_mapChangeMain | huge | 2868 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1915 | seq_mapchange.c | seq_mapChangeExit | tiny | 4 | yes | 100 | 1 | 7e70b55 | tail call to GXResetOverflowCount |
