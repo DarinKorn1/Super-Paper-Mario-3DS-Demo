@@ -3415,6 +3415,20 @@
   },
   "size": 68
  },
+ "evt_snd:evt_snd_bgmon_f_d": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward, cast unknown callee",
+   "pct": 100.0,
+   "ref": "e8baaf6",
+   "time": 1796742369
+  },
+  "size": 108
+ },
  "evt_snd:evt_snd_channel_fadeout": {
   "builds": 1,
   "cap": 1,
@@ -3484,6 +3498,20 @@
    "time": 1796741371
   },
   "size": 52
+ },
+ "evt_snd:evt_snd_get_bgm_name": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "header decl changed to user func",
+   "pct": 100.0,
+   "ref": "5dc9765",
+   "time": 1796742411
+  },
+  "size": 108
  },
  "evt_snd:evt_snd_get_last_sfx_id": {
   "builds": 1,
@@ -3639,6 +3667,20 @@
   },
   "size": 68
  },
+ "evt_snd:func_800d231c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward",
+   "pct": 100.0,
+   "ref": "4b57731",
+   "time": 1796742443
+  },
+  "size": 108
+ },
  "evt_snd:func_800d2388": {
   "builds": 3,
   "cap": 3,
@@ -3652,6 +3694,20 @@
    "time": 1796741714
   },
   "size": 68
+ },
+ "evt_snd:func_800d23cc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward",
+   "pct": 100.0,
+   "ref": "0534f38",
+   "time": 1796742475
+  },
+  "size": 108
  },
  "evt_snd:func_800d2438": {
   "builds": 2,
@@ -3834,6 +3890,20 @@
    "time": 1796741821
   },
   "size": 68
+ },
+ "evt_snd:func_800d3528": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward",
+   "pct": 100.0,
+   "ref": "8472113",
+   "time": 1796742507
+  },
+  "size": 108
  },
  "evt_snd:func_800d3594": {
   "builds": 1,

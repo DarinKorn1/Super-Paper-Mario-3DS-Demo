@@ -1140,3 +1140,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1986 | evt_snd.c | func_800d30e8 | small | 92 | yes | 100 | 2 | 9ecf604 | header decl changed to evt user func; s8 volume cast |
 | 1987 | evt_snd.c | func_800d3144 | small | 92 | yes | 100 | 1 | 82ccff7 | straightforward |
 | 1988 | evt_snd.c | func_800d3248 | small | 92 | yes | 100 | 1 | d7b348c | header decl changed to evt user func |
+| 1989 | evt_snd.c | evt_snd_bgmon_f_d | small | 108 | yes | 100 | 1 | e8baaf6 | straightforward, cast unknown callee |
+| 1990 | evt_snd.c | evt_snd_get_bgm_name | small | 108 | yes | 100 | 2 | 5dc9765 | header decl changed to user func |
+| 1991 | evt_snd.c | func_800d231c | small | 108 | yes | 100 | 1 | 4b57731 | straightforward |
+| 1992 | evt_snd.c | func_800d23cc | small | 108 | yes | 100 | 1 | 0534f38 | straightforward |
+| 1993 | evt_snd.c | func_800d3528 | small | 108 | yes | 100 | 1 | 8472113 | straightforward |
