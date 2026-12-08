@@ -1093,3 +1093,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1939 | seq_load.c | initNewSaveFile | small | 108 | yes | 100 | 1 | cad956d | straightforward from m2c draft; matched first build |
 | 1940 | seq_load.c | seq_loadMain | large | 1248 | yes | 100 | 1 | fa960f1 | m2c no draft (external jump table); nested switches, map-name cases written individually |
 | 1941 | seq_gameover.c | seq_gameOverExit | small | 116 | yes | 100 | 2 | af61412 | straightforward; no namespaces in src |
+| 1942 | seq_gameover.c | seq_gameOverInit | medium | 256 | yes | 100 | 1 | 2eaa94a | first build; only pool/string label names differ |
