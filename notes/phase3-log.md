@@ -1076,3 +1076,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1922 | spmario.c | wiiRumbleCheck | large | 692 | yes | 100 | 3 | 4f41f5f | overlay struct for rumble fields; (s32)gp + i cast fixes add operand order; flag store before time store |
 | 1923 | spmario.c | wiiDvdCheckThread | large | 1064 | incomplete | 99.96 | 8 | wip/wiiDvdCheckThread 2609847 | store discIsEjected before messageId fixed constant reuse; non-static because unreferenced static is dropped until spmarioInit exists |
 | 1924 | spmario.c | spmarioInit | large | 1788 | incomplete | 98.69 | 8 | wip/spmarioInit 1d023fe | only r30/r31 swap (mode table base vs wide flag) left; table is likely file-local .data (pooled base), declared extern here; unusedZero is a byte |
+| 1925 | evt_nand.c | func_802416e8 | tiny | 64 | yes | 100 | 1 | a7fdd43 | straightforward |
+| 1926 | evt_nand.c | func_80241728 | tiny | 36 | yes | 100 | 3 | 62d85c7 | prototype; no spm:: namespace |
+| 1927 | evt_nand.c | func_8024174c | tiny | 44 | yes | 100 | 1 | 30b2460 | straightforward |
+| 1928 | evt_nand.c | func_80241778 | tiny | 48 | yes | 100 | 1 | 2a8622d | straightforward |
+| 1929 | evt_nand.c | func_80241804 | tiny | 4 | yes | 100 | 2 | 283d187 | self-branch: recursive call with prototype |
