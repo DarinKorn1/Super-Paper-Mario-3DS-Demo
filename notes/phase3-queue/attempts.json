@@ -12228,6 +12228,20 @@
   },
   "size": 24
  },
+ "spmario_snd:spsndENVMain": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "logic complete; original addresses sfx/env/work from one anchor lbl_80532d10 (ours separate externs), register order and a clrlwi differ; dont_inline on func_8023d2b8",
+   "pct": 94.25837,
+   "ref": "wip/spsndENVMain da8794d",
+   "time": 1796749375
+  },
+  "size": 836
+ },
  "spmario_snd:spsndENVOn": {
   "builds": 1,
   "cap": 1,
