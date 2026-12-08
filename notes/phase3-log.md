@@ -1334,3 +1334,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2180 | fadedrv.c | fadeGetMapChangeOutTransition | tiny | 12 | yes | 100 | 1 | 3dd609d | trivial getter |
 | 2181 | fadedrv.c | fadeSetTransitionLengths | tiny | 20 | yes | 100 | 1 | 1189c45 | trivial setter |
 | 2182 | fadedrv.c | func_8006783c | medium | 148 | yes | 100 | 1 | f179da9 | matched first build; typed signature s32 id, cast func_80077188 |
+| 2183 | fadedrv.c | func_80067928 | medium | 168 | yes | 100 | 2 | 8d94687 | callback returns s32; string referenced as pool label + 0x18a (an2) since earlier strings not yet decompiled |
