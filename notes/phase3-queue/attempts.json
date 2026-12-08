@@ -2241,6 +2241,20 @@
   },
   "size": 264
  },
+ "evt_mobj:evt_mobj_set_scale": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "same shape as set_position: initialised Vec3 with (f32)(f64) stores",
+   "pct": 100.0,
+   "ref": "bde5213",
+   "time": 1796721943
+  },
+  "size": 264
+ },
  "evt_mobj:evt_mobj_wait_animation_end": {
   "builds": 1,
   "cap": 1,
