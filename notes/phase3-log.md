@@ -995,3 +995,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1841 | evt_mobj.c | evt_mobj_delete | tiny | 48 | yes | 100 | 1 | 60e9a78 | straightforward from m2c draft |
 | 1842 | evt_mobj.c | func_800f8214 | tiny | 8 | yes | 100 | 2 | 30f5515 | trivial return 0; needed prototype |
 | 1843 | evt_mobj.c | mobj_arrow | tiny | 8 | yes | 100 | 2 | f1d3de7 | trivial return 0; header prototype |
+| 1844 | evt_mobj.c | evt_mobj_check | small | 112 | yes | 100 | 1 | f121117 | header declared UNKNOWN_FUNCTION; changed to user func |
+| 1845 | evt_mobj.c | evt_mobj_hit_onoff | small | 100 | yes | 100 | 1 | 2e4e993 | straightforward |
+| 1846 | evt_mobj.c | func_800f3980 | small | 100 | yes | 100 | 2 | 682c033 | header declared UNKNOWN_FUNCTION; changed to user func |
+| 1847 | evt_mobj.c | func_800fab28 | small | 96 | yes | 100 | 2 | 47b1216 | needed a prototype |
+| 1848 | evt_mobj.c | func_800fac0c | small | 104 | yes | 100 | 2 | 7cdb49b | u32 sentinel compare for addis/cmplwi |
