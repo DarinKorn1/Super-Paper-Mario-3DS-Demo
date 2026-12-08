@@ -1214,3 +1214,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2060 | spmario_snd.c | spsndGetBgmName | tiny | 40 | yes | 100 | 1 | cdd9432 | straightforward |
 | 2061 | spmario_snd.c | spsndGetSFXEntry | tiny | 32 | yes | 100 | 1 | 6310111 | straightforward |
 | 2062 | spmario_snd.c | spsndSetPosDirListener | tiny | 64 | yes | 100 | 1 | eec110c | straightforward |
+| 2063 | spmario_snd.c | func_80238868 | small | 76 | yes | 100 | 2 | 326c409 | plain loop; u32 param |
+| 2064 | spmario_snd.c | spsndMain | small | 80 | yes | 100 | 1 | a84ae95 | flags cached in u16 local |
+| 2065 | spmario_snd.c | spsndSFX_flagOff | small | 80 | yes | 100 | 1 | f84a37a | same guard as vol |
+| 2066 | spmario_snd.c | spsndSFX_flagOn | small | 80 | yes | 100 | 1 | 96d59f0 | same guard as vol |
+| 2067 | spmario_snd.c | spsndSFX_vol | small | 72 | yes | 100 | 1 | cc4706a | SFX player struct, direct guard |

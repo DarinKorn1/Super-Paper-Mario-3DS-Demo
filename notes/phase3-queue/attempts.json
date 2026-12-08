@@ -11542,6 +11542,20 @@
   },
   "size": 60
  },
+ "spmario_snd:func_80238868": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "plain loop; u32 param",
+   "pct": 100.0,
+   "ref": "326c409",
+   "time": 1796746126
+  },
+  "size": 76
+ },
  "spmario_snd:func_8023cc90": {
   "builds": 1,
   "cap": 1,
@@ -11808,6 +11822,20 @@
   },
   "size": 32
  },
+ "spmario_snd:spsndMain": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "flags cached in u16 local",
+   "pct": 100.0,
+   "ref": "a84ae95",
+   "time": 1796746159
+  },
+  "size": 80
+ },
  "spmario_snd:spsndSFXOn": {
   "builds": 1,
   "cap": 1,
@@ -11863,6 +11891,48 @@
    "time": 1796745596
   },
   "size": 24
+ },
+ "spmario_snd:spsndSFX_flagOff": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "same guard as vol",
+   "pct": 100.0,
+   "ref": "f84a37a",
+   "time": 1796746194
+  },
+  "size": 80
+ },
+ "spmario_snd:spsndSFX_flagOn": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "same guard as vol",
+   "pct": 100.0,
+   "ref": "96d59f0",
+   "time": 1796746228
+  },
+  "size": 80
+ },
+ "spmario_snd:spsndSFX_vol": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "SFX player struct, direct guard",
+   "pct": 100.0,
+   "ref": "cc4706a",
+   "time": 1796746092
+  },
+  "size": 72
  },
  "spmario_snd:spsndSetFlag": {
   "builds": 1,
