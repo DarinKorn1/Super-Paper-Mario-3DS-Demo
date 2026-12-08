@@ -4,7 +4,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Harness state
 Phase 3 running since 2026-12-08 (harness plan: `dolphin-test-plan.md` sections 14-15).
-Files finished since the last replay: 3 of 5 (`homebuttondrv.c`, `evt_snd.c`, `gxsub.c`). Replay 1 passes only with every evt_door and evt_mobj near-miss left as
+Files finished since the last replay: 4 of 5 (`homebuttondrv.c`, `evt_snd.c`, `gxsub.c`, `seq_load_sub.c`). Replay 1 passes only with every evt_door and evt_mobj near-miss left as
 original assembly; replay 2 passes (`dolphin-test-plan.md` sections 16-17).
 m2c installed 2026-12-07 (`C:\Users\ender\m2c`, commit c632946; venv `m2c-venv` with graphviz 0.20.3) and added to
 BRIEF.md. Measured after 20 functions (2026-12-08), builds / exact, before -> with m2c: small 1.9/83% -> 1.5/100%
@@ -13,6 +13,9 @@ Value check (2026-12-08): all fixed, 0 findings in 2,068 exact functions on mast
 now includes it. Not compared: relF, and references the check reports as NOSYM (e.g. casedrv `wp`).
 
 ## Current file
+- `seq_load_sub.c` (#81) **finished 2026-12-08**: 6 checked, 3 exactly 100%; `func_8017e320` 99.78 on `wip/`;
+  `loadMain` and `func_8017e880` huge. Next: #82 `spmario_snd.c`. (`build.py` hit a transient OSError writing
+  `attempts.json` twice today; a rerun worked both times.)
 - `gxsub.c` (#80) **finished 2026-12-08**: 17 checked, 16 exactly 100%; `gxsubDrawQuadGradient` 89.03 on `wip/`. Not
   linkable (one short). Next: #81 `seq_load_sub.c`. A subagent once left uncommitted edits (it ran an old temp script);
   saved on `wip/leftover-20261208`, nothing to reuse there.
