@@ -11640,6 +11640,20 @@
   },
   "size": 220
  },
+ "spmario_snd:func_8023b974": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "same shape as func_8023d0dc; header prototype added",
+   "pct": 100.0,
+   "ref": "0b43d5f",
+   "time": 1796747555
+  },
+  "size": 228
+ },
  "spmario_snd:func_8023c484": {
   "builds": 2,
   "cap": 2,
