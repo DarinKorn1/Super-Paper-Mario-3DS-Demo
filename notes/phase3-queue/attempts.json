@@ -12186,6 +12186,20 @@
   },
   "size": 8
  },
+ "spmario_snd:spsndBGMOn_f_d": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "static bss pooling (statics moved above function, work split out) gave the base register; left: register order of type/fade/p; last goto/slot edits made after cap, unbuilt before finish",
+   "pct": 95.9573,
+   "ref": "wip/spsndBGMOn_f_d 16eb2e2",
+   "time": 1796749723
+  },
+  "size": 1124
+ },
  "spmario_snd:spsndBGMOn_f_d_alt": {
   "builds": 1,
   "cap": 1,
