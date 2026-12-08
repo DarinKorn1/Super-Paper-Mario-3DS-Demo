@@ -1,0 +1,15 @@
+1 tiny gxsubEnableTexAlpha:16 gxsubInit_Cam:52
+2 small gxsubGetTexHeight:88 gxsubGetTexWidth:88
+3 medium gxsubInit:276
+4 medium gxsubDrawSphere:312
+5 medium gxsubInit_Colour:312
+6 medium gxsubInit_Tpl:320
+7 medium gxsubDrawLine:428
+8 medium gxsubDrawQuad:460
+9 medium gxsubDrawQuadMtx:468
+10 medium gxsubDrawLineSquare:500
+11 medium gxsubDrawQuadGradient:536
+12 medium gxsubDrawLineSquareMtx:544
+13 large gxsubDrawTextureMtx:820
+14 large gxsubDrawTexture:880
+15 large gxsubDrawDottedLine:1168
