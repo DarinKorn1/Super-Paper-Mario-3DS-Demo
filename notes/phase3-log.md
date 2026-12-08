@@ -1169,3 +1169,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2015 | gxsub.c | gxsubInit_Tpl | medium | 320 | yes | 100 | 1 | befb062 | same shape as gxsubInit with tpl and UV attributes; only pool labels differ |
 | 2016 | gxsub.c | gxsubDrawLine | medium | 428 | yes | 100 | 4 | 71de06c | header signature was wrong (two Vec3 pointers, width, colour); non-const Vec3 pointers stopped load hoisting into prologue and fixed FIFO load order |
 | 2017 | gxsub.c | gxsubDrawQuad | medium | 460 | yes | 100 | 1 | fbce9f0 | first try; early return on zero width/height, GXColor by value copied to local |
+| 2018 | gxsub.c | gxsubDrawQuadMtx | medium | 468 | yes | 100 | 3 | dfdcfd3 | same shape as gxsubDrawQuad plus PSMTXConcat; inline expressions width / 2.0f give var-first fmuls order; only pool labels differ |

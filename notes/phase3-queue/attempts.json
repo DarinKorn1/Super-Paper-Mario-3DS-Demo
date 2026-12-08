@@ -4586,6 +4586,20 @@
   },
   "size": 460
  },
+ "gxsub:gxsubDrawQuadMtx": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "same shape as gxsubDrawQuad plus PSMTXConcat; inline expressions width / 2.0f give var-first fmuls order; only pool labels differ",
+   "pct": 100.0,
+   "ref": "dfdcfd3",
+   "time": 1796743980
+  },
+  "size": 468
+ },
  "gxsub:gxsubDrawSphere": {
   "builds": 1,
   "cap": 1,
