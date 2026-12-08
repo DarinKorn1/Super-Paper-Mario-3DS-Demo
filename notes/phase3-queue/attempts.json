@@ -3807,6 +3807,20 @@
   },
   "size": 104
  },
+ "evt_snd:func_800d2a58": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "modelled on evt_snd_sfxon_3d; header decl changed to EVT_UNKNOWN_USER_FUNC, s32/u32 casts",
+   "pct": 100.0,
+   "ref": "32119e6",
+   "time": 1796742946
+  },
+  "size": 156
+ },
  "evt_snd:func_800d2c58": {
   "builds": 1,
   "cap": 1,
