@@ -1,0 +1,6 @@
+1 tiny seq_gameExit:4
+2 small loadMapdataBin:80
+3 medium seq_gameInit:196
+4 medium seqGameReadConnectedMapNames:516
+5 medium seqGamePreloadScriptsSpawnedNpcs:520
+6 large seqGamePreloadConnectedMaps:972
