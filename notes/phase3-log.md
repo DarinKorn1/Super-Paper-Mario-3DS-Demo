@@ -1135,3 +1135,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1981 | evt_snd.c | evt_snd_sfxon_3d_player | small | 88 | yes | 100 | 1 | ea88c66 | direct match |
 | 1982 | evt_snd.c | func_800d2fa4 | small | 92 | yes | 100 | 3 | 1a1ccc3 | needed local prototype and u32 casts |
 | 1983 | evt_snd.c | func_800d33dc | small | 84 | yes | 100 | 1 | 2edea74 | direct match |
+| 1984 | evt_snd.c | func_800d2834 | small | 96 | yes | 100 | 1 | 7d2e5f5 | header decl changed to evt user func |
+| 1985 | evt_snd.c | func_800d2894 | small | 104 | yes | 100 | 1 | 455a179 | header decl changed to evt user func |
+| 1986 | evt_snd.c | func_800d30e8 | small | 92 | yes | 100 | 2 | 9ecf604 | header decl changed to evt user func; s8 volume cast |
+| 1987 | evt_snd.c | func_800d3144 | small | 92 | yes | 100 | 1 | 82ccff7 | straightforward |
+| 1988 | evt_snd.c | func_800d3248 | small | 92 | yes | 100 | 1 | d7b348c | header decl changed to evt user func |

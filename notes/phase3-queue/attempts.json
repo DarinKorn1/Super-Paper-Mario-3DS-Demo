@@ -3681,6 +3681,34 @@
   },
   "size": 60
  },
+ "evt_snd:func_800d2834": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "header decl changed to evt user func",
+   "pct": 100.0,
+   "ref": "7d2e5f5",
+   "time": 1796742271
+  },
+  "size": 96
+ },
+ "evt_snd:func_800d2894": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "header decl changed to evt user func",
+   "pct": 100.0,
+   "ref": "455a179",
+   "time": 1796742300
+  },
+  "size": 104
+ },
  "evt_snd:func_800d2fa4": {
   "builds": 3,
   "cap": 3,
@@ -3709,6 +3737,34 @@
   },
   "size": 48
  },
+ "evt_snd:func_800d30e8": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "header decl changed to evt user func; s8 volume cast",
+   "pct": 100.0,
+   "ref": "9ecf604",
+   "time": 1796742171
+  },
+  "size": 92
+ },
+ "evt_snd:func_800d3144": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward",
+   "pct": 100.0,
+   "ref": "82ccff7",
+   "time": 1796742212
+  },
+  "size": 92
+ },
  "evt_snd:func_800d31a0": {
   "builds": 1,
   "cap": 1,
@@ -3722,6 +3778,20 @@
    "time": 1796741244
   },
   "size": 48
+ },
+ "evt_snd:func_800d3248": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "header decl changed to evt user func",
+   "pct": 100.0,
+   "ref": "d7b348c",
+   "time": 1796742241
+  },
+  "size": 92
  },
  "evt_snd:func_800d33dc": {
   "builds": 1,
