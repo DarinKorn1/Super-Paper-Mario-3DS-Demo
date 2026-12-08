@@ -375,3 +375,4 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 
 - `seq_game.c`: `loadMapdataBin` is exact only with a made-up helper `seqGameStringPoolPad()` (holds the string "p_wii_" in place). Remove it once the earlier function using that string is decompiled, and before linking the file.
 - Replay 1 (2026-12-08, `dolphin-test-plan.md` section 16): check these wip versions for real bugs first: `func_800e1e38`, `mobj_blk_decideItem`, `func_800e4014` (possible wrong call).
+- `spmario_snd.c`: `_spsndSFXOn` is exact but names its two bubble sounds as `lbl_80344238+0x20c/0x21c`; replace with real string literals before linking the file.
