@@ -11850,6 +11850,20 @@
   },
   "size": 4
  },
+ "spmario_snd:func_8023dc94": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "s32 target = volume<<8 with (s16) casts at each use",
+   "pct": 100.0,
+   "ref": "d58fdf4",
+   "time": 1796748172
+  },
+  "size": 272
+ },
  "spmario_snd:func_8023dda4": {
   "builds": 2,
   "cap": 2,

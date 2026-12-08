@@ -1249,3 +1249,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2095 | spmario_snd.c | func_8023cfe8 | medium | 244 | functionally complete | 98.61 | 4 | wip/func_8023cfe8 73966bd | only r8/r9 swapped (pointer vs shifted target); s32 target with (s16) casts fixed shape |
 | 2096 | spmario_snd.c | func_8023b680 | medium | 252 | yes | 100 | 5 | 379e1b7 | s32 shifted target with (s16) casts at each use; header signature (s32 volume, s32 time) |
 | 2097 | spmario_snd.c | __sinit_spmario_snd_c | medium | 260 | yes | 100 | 5 | 11efe04 | hand-written sinit; separate static bss objects give the pooled base; only the bss anchor label differs |
+| 2098 | spmario_snd.c | func_8023dc94 | medium | 272 | yes | 100 | 3 | d58fdf4 | s32 target = volume<<8 with (s16) casts at each use |
