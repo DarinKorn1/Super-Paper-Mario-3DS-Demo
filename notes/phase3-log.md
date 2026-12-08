@@ -1291,3 +1291,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2137 | offscreen.c | func_800354d8 | medium | 252 | yes | 100 | 3 | 43caa40 | same lookup as func_800352cc; declaring count before i fixed register swap |
 | 2138 | offscreen.c | offscreenDisp | medium | 340 | yes | 100 | 2 | 9a1c10d | typed entry overlay, u16 width/height; header signature fixed to DispCallback, unknown GX calls via casts |
 | 2139 | offscreen.c | offscreenEntry | medium | 396 | functionally complete | 98.89 | 4 | wip/offscreenEntry 6ced1f2 | second free-slot loop j/entry registers swapped (r29/r30); header signature set to s32(const char*) |
+| 2140 | offscreen.c | offscreenAddBoundingBox | medium | 408 | yes | 100 | 2 | 3f4c4e1 | bool-flag assert, u16 casts on parity rounding; only wp symbol name differs in diff |

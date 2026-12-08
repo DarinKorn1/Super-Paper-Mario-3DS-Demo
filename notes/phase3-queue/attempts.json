@@ -10075,6 +10075,20 @@
   },
   "size": 252
  },
+ "offscreen:offscreenAddBoundingBox": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "bool-flag assert, u16 casts on parity rounding; only wp symbol name differs in diff",
+   "pct": 100.0,
+   "ref": "3f4c4e1",
+   "time": 1796759433
+  },
+  "size": 408
+ },
  "offscreen:offscreenDisp": {
   "builds": 2,
   "cap": 2,
