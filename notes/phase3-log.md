@@ -1390,3 +1390,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2236 | eff_cheri_shell.c | func_80255334 | medium | 440 | yes | 100 | 1 | 66c94f0 | first build; string literals and ternary names, anim struct array |
 | 2237 | eff_cheri_shell.c | func_80255508 | medium | 488 | yes | 100 | 4 | aa2b0ca | stack layout: pos2 declared before initialised pos, member copy |
 | 2238 | eff_map_bubble.c | func_80096714 | tiny | 12 | functionally complete | 98.33 | 3 | wip/func_80096714 ad55a7b | 2 builds lost to compile errors; remaining diff: original loads from r4, so pointer is the second argument (add an unused first parameter) |
+| 2239 | eff_map_bubble.c | func_80096b64 | medium | 524 | yes | 100 | 2 | d568479 | GXColor by value, two initialised white GXColor locals after the loop; only pool labels differed |

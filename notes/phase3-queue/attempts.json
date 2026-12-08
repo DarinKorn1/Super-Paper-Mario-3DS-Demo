@@ -1178,6 +1178,20 @@
   },
   "size": 12
  },
+ "eff_map_bubble:func_80096b64": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "GXColor by value, two initialised white GXColor locals after the loop; only pool labels differed",
+   "pct": 100.0,
+   "ref": "d568479",
+   "time": 1796772335
+  },
+  "size": 524
+ },
  "eff_spm_use:func_80093520": {
   "builds": 3,
   "cap": 3,
