@@ -5964,6 +5964,20 @@
   },
   "size": 84
  },
+ "icondrv:iconGetWidthHight": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "own s32-id copy of the bin-entry inline, (u16) cast only at the index",
+   "pct": 100.0,
+   "ref": "1245bbe",
+   "time": 1796768040
+  },
+  "size": 232
+ },
  "icondrv:iconInit": {
   "builds": 2,
   "cap": 2,
