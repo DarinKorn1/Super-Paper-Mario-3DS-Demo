@@ -1362,3 +1362,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2208 | icondrv.c | func_80074f80 | small | 104 | yes | 100 | 1 | f15ddb3 | header prototype takes name |
 | 2209 | icondrv.c | iconGetTexObj2 | small | 84 | yes | 100 | 1 | 79a1f8e | cast GXInitTexObjWrapMode call |
 | 2210 | icondrv.c | iconInit | small | 84 | yes | 100 | 2 | ab21879 | only static symbol name differs |
+| 2211 | icondrv.c | iconSetAlpha | medium | 132 | yes | 100 | 3 | 4477d57 | inline name lookup helper with cached num; declare num, entry, i for register order |

@@ -5922,6 +5922,20 @@
   },
   "size": 24
  },
+ "icondrv:iconSetAlpha": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "inline name lookup helper with cached num; declare num, entry, i for register order",
+   "pct": 100.0,
+   "ref": "4477d57",
+   "time": 1796767541
+  },
+  "size": 132
+ },
  "imgdrv:func_8007508c": {
   "builds": 2,
   "cap": 2,
