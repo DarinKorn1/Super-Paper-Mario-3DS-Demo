@@ -1094,6 +1094,20 @@
   },
   "size": 44
  },
+ "envdrv:envCapture": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register order fixed by declaring fbHeight before fbWidth",
+   "pct": 100.0,
+   "ref": "b7caa8d",
+   "time": 1796761472
+  },
+  "size": 496
+ },
  "envdrv:envCapture2": {
   "builds": 1,
   "cap": 1,

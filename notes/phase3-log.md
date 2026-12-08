@@ -1317,3 +1317,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2163 | envdrv.c | func_80064a68 | medium | 144 | functionally complete | 99.44 | 3 | wip/func_80064a68 678631f | u32 shift into u16 locals before the branch; remaining: store/li scheduling after first smartAlloc |
 | 2164 | envdrv.c | func_80063f20 | medium | 228 | yes | 100 | 4 | 8a646c5 | capture work struct at 0x88 with OSTime; (u16)((u32)x >> 1) gives extrwi |
 | 2165 | envdrv.c | envCapture2 | medium | 316 | yes | 100 | 1 | 82f237e | GX copy calls via function-pointer casts; matched first build |
+| 2166 | envdrv.c | envCapture | medium | 496 | yes | 100 | 2 | b7caa8d | register order fixed by declaring fbHeight before fbWidth |
