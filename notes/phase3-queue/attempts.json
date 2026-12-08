@@ -6034,6 +6034,20 @@
   },
   "size": 184
  },
+ "imgdrv:func_80077240": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "only diff: evaluation order of the two sub[].0x10 != -1 flag args to animSetPaperTexObj (original loads sub1 first)",
+   "pct": 99.954544,
+   "ref": "wip/func_80077240 7088803",
+   "time": 1796767076
+  },
+  "size": 1056
+ },
  "imgdrv:imgMain": {
   "builds": 1,
   "cap": 1,
