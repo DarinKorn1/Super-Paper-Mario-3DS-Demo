@@ -5978,6 +5978,20 @@
   },
   "size": 668
  },
+ "icondrv:iconEntry2D": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "only first search loop register numbering differs (work/num swapped r31/r28); written in body, inline helper was worse",
+   "pct": 99.82036,
+   "ref": "wip/iconEntry2D 00ce4f8",
+   "time": 1796768660
+  },
+  "size": 668
+ },
  "icondrv:iconFlagOff": {
   "builds": 1,
   "cap": 1,
