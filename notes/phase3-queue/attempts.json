@@ -2591,6 +2591,20 @@
   },
   "size": 176
  },
+ "evt_mobj:mobj_kaze": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "u32 sfx handle for addis/cmplwi -1 compare; (f32)(f64) on second scale store gives the frsp",
+   "pct": 100.0,
+   "ref": "d7e8e0c",
+   "time": 1796722618
+  },
+  "size": 380
+ },
  "evt_msg:_evt_msg_print": {
   "builds": 7,
   "cap": 7,
