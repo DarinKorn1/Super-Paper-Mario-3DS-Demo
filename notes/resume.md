@@ -4,7 +4,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Harness state
 Phase 3 running since 2026-12-08 (harness plan: `dolphin-test-plan.md` sections 14-15).
-Files finished since the last replay: 1 of 5 (`homebuttondrv.c`). Replay 1 passes only with every evt_door and evt_mobj near-miss left as
+Files finished since the last replay: 2 of 5 (`homebuttondrv.c`, `evt_snd.c`). Replay 1 passes only with every evt_door and evt_mobj near-miss left as
 original assembly; replay 2 passes (`dolphin-test-plan.md` sections 16-17).
 m2c installed 2026-12-07 (`C:\Users\ender\m2c`, commit c632946; venv `m2c-venv` with graphviz 0.20.3) and added to
 BRIEF.md. Measured after 20 functions (2026-12-08), builds / exact, before -> with m2c: small 1.9/83% -> 1.5/100%
@@ -13,6 +13,8 @@ Value check (2026-12-08): all fixed, 0 findings in 2,068 exact functions on mast
 now includes it. Not compared: relF, and references the check reports as NOSYM (e.g. casedrv `wp`).
 
 ## Current file
+- `evt_snd.c` (#79) **finished 2026-12-08**: 54 checked, 53 exactly 100%; `evt_snd_get_bgm_wait_time` 98.44 on `wip/`.
+  Not linkable (one short). Next: #80 `gxsub.c`.
 - `homebuttondrv.c` (#78) **finished 2026-12-08**: 10 checked, 8 exactly 100% (incl. `homebuttonDisp` 1,724 B);
   `homebuttonDumpEfb` 99.00 on `wip/`; `homebuttonMain` huge. Next: #79 `evt_snd.c`.
 - `seq_gameover.c` (#77) **finished 2026-12-08**: 3 of 3 exactly 100%, linking failed the checksums (reverted, not
