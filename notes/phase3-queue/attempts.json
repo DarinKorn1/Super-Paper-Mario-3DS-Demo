@@ -11500,6 +11500,48 @@
   },
   "size": 692
  },
+ "spmario_snd:__arraydtor_spsndSfxPlayers": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward",
+   "pct": 100.0,
+   "ref": "974cd9c",
+   "time": 1796745861
+  },
+  "size": 28
+ },
+ "spmario_snd:func_80237a10": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "3-way return fixed branches; prologue lwz/stw order remains",
+   "pct": 85.71429,
+   "ref": "wip/func_80237a10 6100d01",
+   "time": 1796745757
+  },
+  "size": 56
+ },
+ "spmario_snd:func_80237b94": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "static inline compare helper with const void* params fixed prologue order",
+   "pct": 100.0,
+   "ref": "1acbc92",
+   "time": 1796745811
+  },
+  "size": 60
+ },
  "spmario_snd:func_8023cc90": {
   "builds": 1,
   "cap": 1,
@@ -11542,6 +11584,20 @@
   },
   "size": 4
  },
+ "spmario_snd:func_8023d1f8": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "local element pointer gives lwzux",
+   "pct": 100.0,
+   "ref": "d065045",
+   "time": 1796745898
+  },
+  "size": 32
+ },
  "spmario_snd:func_8023dc88": {
   "builds": 1,
   "cap": 1,
@@ -11583,6 +11639,20 @@
    "time": 1796745407
   },
   "size": 12
+ },
+ "spmario_snd:func_8023e308": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward",
+   "pct": 100.0,
+   "ref": "a91f882",
+   "time": 1796745836
+  },
+  "size": 28
  },
  "spmario_snd:func_8023e324": {
   "builds": 1,
@@ -11654,6 +11724,20 @@
   },
   "size": 4
  },
+ "spmario_snd:spsndCheckBgmPlaying": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward",
+   "pct": 100.0,
+   "ref": "93b4128",
+   "time": 1796745925
+  },
+  "size": 32
+ },
  "spmario_snd:spsndClearFlag": {
   "builds": 1,
   "cap": 1,
@@ -11682,6 +11766,20 @@
   },
   "size": 4
  },
+ "spmario_snd:spsndGetBgmName": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward",
+   "pct": 100.0,
+   "ref": "cdd9432",
+   "time": 1796745984
+  },
+  "size": 40
+ },
  "spmario_snd:spsndGetFlag": {
   "builds": 1,
   "cap": 1,
@@ -11695,6 +11793,20 @@
    "time": 1796745456
   },
   "size": 16
+ },
+ "spmario_snd:spsndGetSFXEntry": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward",
+   "pct": 100.0,
+   "ref": "6310111",
+   "time": 1796745955
+  },
+  "size": 32
  },
  "spmario_snd:spsndSFXOn": {
   "builds": 1,
@@ -11765,6 +11877,20 @@
    "time": 1796745624
   },
   "size": 24
+ },
+ "spmario_snd:spsndSetPosDirListener": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward",
+   "pct": 100.0,
+   "ref": "eec110c",
+   "time": 1796746010
+  },
+  "size": 64
  },
  "spmario_snd:spsndSetSFXReverbMode": {
   "builds": 1,

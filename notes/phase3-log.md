@@ -1205,3 +1205,12 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2051 | spmario_snd.c | spsndSFXOn_UnkEffect | tiny | 24 | yes | 100 | 1 | c8a3da6 | straightforward tiny function |
 | 2052 | spmario_snd.c | spsndSetFlag | tiny | 24 | yes | 100 | 1 | 1f4f7c9 | straightforward tiny function |
 | 2053 | spmario_snd.c | spsndSetSFXReverbMode | tiny | 16 | yes | 100 | 1 | 16ef14c | straightforward tiny function |
+| 2054 | spmario_snd.c | __arraydtor_spsndSfxPlayers | tiny | 28 | yes | 100 | 1 | 974cd9c | straightforward |
+| 2055 | spmario_snd.c | func_80237a10 | tiny | 56 | incomplete | 85.71 | 4 | wip/func_80237a10 6100d01 | 3-way return fixed branches; prologue lwz/stw order remains |
+| 2056 | spmario_snd.c | func_80237b94 | tiny | 60 | yes | 100 | 3 | 1acbc92 | static inline compare helper with const void* params fixed prologue order |
+| 2057 | spmario_snd.c | func_8023d1f8 | tiny | 32 | yes | 100 | 2 | d065045 | local element pointer gives lwzux |
+| 2058 | spmario_snd.c | func_8023e308 | tiny | 28 | yes | 100 | 1 | a91f882 | straightforward |
+| 2059 | spmario_snd.c | spsndCheckBgmPlaying | tiny | 32 | yes | 100 | 1 | 93b4128 | straightforward |
+| 2060 | spmario_snd.c | spsndGetBgmName | tiny | 40 | yes | 100 | 1 | cdd9432 | straightforward |
+| 2061 | spmario_snd.c | spsndGetSFXEntry | tiny | 32 | yes | 100 | 1 | 6310111 | straightforward |
+| 2062 | spmario_snd.c | spsndSetPosDirListener | tiny | 64 | yes | 100 | 1 | eec110c | straightforward |
