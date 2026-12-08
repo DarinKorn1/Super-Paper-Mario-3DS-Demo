@@ -1013,3 +1013,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1859 | evt_mobj.c | evt_mobj_set_anim | medium | 148 | yes | 100 | 1 | 6fe164a | same shape as exec_cancel with me string compare; matched first try apart from string label |
 | 1860 | evt_mobj.c | evt_mobj_wait_animation_end | medium | 148 | yes | 100 | 1 | 4609e5b | m2c draft plus 'me' compare and 1.0f loop-times check; matched on first build |
 | 1861 | evt_mobj.c | evt_mobj_get_position | medium | 164 | yes | 100 | 1 | a7d0ca6 | matched first build; same me-or-name pattern as neighbours |
+| 1862 | evt_mobj.c | func_800f38d8 | medium | 168 | yes | 100 | 2 | 71e9d7d | plain evt user func; header changed from UNKNOWN_FUNCTION to EVT_DECLARE_USER_FUNC |
