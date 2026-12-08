@@ -1254,3 +1254,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2100 | spmario_snd.c | func_8023e08c | medium | 272 | yes | 100 | 1 | d11d974 | same shape as func_8023de90 with third fade fields at 0x2c; header prototype added |
 | 2101 | spmario_snd.c | func_8023b858 | medium | 284 | yes | 100 | 3 | 5e7cdf5 | declaring target before p fixed r8/r9 swap; header UNKNOWN_FUNCTION replaced with prototype |
 | 2102 | spmario_snd.c | func_8023d2b8 | medium | 300 | yes | 100 | 3 | 64c3102 | u8 volume chain; /127 then (u16)(v*fade/100)>>8; header prototype added |
+| 2103 | spmario_snd.c | func_8023db5c | medium | 300 | yes | 100 | 1 | f8297b6 | matched first build; separate fade fields at 0xc-0x12, constant -0x6400 else branch kept |
