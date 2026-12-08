@@ -1271,3 +1271,6 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2117 | lightdrv.c | _sort | tiny | 48 | yes | 100 | 2 | 791fbc0 | one failed build for missing prototype |
 | 2118 | lightdrv.c | lightGetPaper | tiny | 56 | yes | 100 | 2 | f8656f1 | call before pointer init |
 | 2119 | lightdrv.c | lightReInit | tiny | 24 | yes | 100 | 1 | 0beaa82 | work struct {num, entries} |
+| 2120 | lightdrv.c | lightCheckCharaLight | small | 68 | yes | 100 | 1 | fc820d3 | simple for loop over entries |
+| 2121 | lightdrv.c | lightGetAmbient | small | 68 | yes | 100 | 1 | 3b88a48 | simple loop; header return type fixed |
+| 2122 | lightdrv.c | lightGetCharaAmbient | small | 68 | yes | 100 | 1 | 26209b0 | simple loop |

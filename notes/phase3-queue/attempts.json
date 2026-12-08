@@ -5807,6 +5807,48 @@
   },
   "size": 48
  },
+ "lightdrv:lightCheckCharaLight": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple for loop over entries",
+   "pct": 100.0,
+   "ref": "fc820d3",
+   "time": 1796757883
+  },
+  "size": 68
+ },
+ "lightdrv:lightGetAmbient": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple loop; header return type fixed",
+   "pct": 100.0,
+   "ref": "3b88a48",
+   "time": 1796757933
+  },
+  "size": 68
+ },
+ "lightdrv:lightGetCharaAmbient": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple loop",
+   "pct": 100.0,
+   "ref": "26209b0",
+   "time": 1796757981
+  },
+  "size": 68
+ },
  "lightdrv:lightGetPaper": {
   "builds": 2,
   "cap": 2,
