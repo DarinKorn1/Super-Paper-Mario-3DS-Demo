@@ -1022,3 +1022,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1868 | evt_mobj.c | evt_mobj_set_position | medium | 264 | yes | 100 | 1 | 6ea18b5 | initialised Vec3 local with (f32)(f64) stores; matched first build |
 | 1869 | evt_mobj.c | evt_mobj_set_rotation | medium | 264 | yes | 100 | 1 | 87e5466 | same shape as set_position (initialised Vec3 with (f32)(f64) stores); first build |
 | 1870 | evt_mobj.c | evt_mobj_set_scale | medium | 264 | yes | 100 | 1 | bde5213 | same shape as set_position: initialised Vec3 with (f32)(f64) stores |
+| 1871 | evt_mobj.c | mobj_big_jump_kumo | medium | 300 | functionally complete | 99.96 | 3 | wip/mobj_big_jump_kumo cace080 | functionally complete; only string-pool offsets differ (A_1, S_1) |

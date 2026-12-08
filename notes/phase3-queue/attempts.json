@@ -2451,6 +2451,20 @@
   },
   "size": 8
  },
+ "evt_mobj:mobj_big_jump_kumo": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "functionally complete; only string-pool offsets differ (A_1, S_1)",
+   "pct": 99.96,
+   "ref": "wip/mobj_big_jump_kumo cace080",
+   "time": 1796722022
+  },
+  "size": 300
+ },
  "evt_mobj:mobj_hunmer_blk": {
   "builds": 2,
   "cap": 2,
