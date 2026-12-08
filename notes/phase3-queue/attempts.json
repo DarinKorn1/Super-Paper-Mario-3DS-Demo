@@ -41,6 +41,20 @@
   },
   "size": 148
  },
+ "cam_road:func_800532a8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "Twin of func_80053214 storing 1; matched first build",
+   "pct": 100.0,
+   "ref": "ddaa936",
+   "time": 1796718138
+  },
+  "size": 148
+ },
  "cam_road:func_8005333c": {
   "builds": 1,
   "cap": 1,

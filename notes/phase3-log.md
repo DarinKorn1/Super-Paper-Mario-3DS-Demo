@@ -982,3 +982,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1828 | cam_road.c | func_80053384 | small | 72 | yes | 100 | 1 | 8a9c6cf | same shape as func_8005333c |
 | 1829 | cam_road.c | func_80053cc8 | small | 84 | yes | 100 | 3 | 5f5c18c | extern C angleABf, Vec3 out params |
 | 1830 | cam_road.c | func_80053214 | medium | 148 | yes | 100 | 2 | 3b4143a | declare count before entry pointer to fix register order |
+| 1831 | cam_road.c | func_800532a8 | medium | 148 | yes | 100 | 1 | ddaa936 | Twin of func_80053214 storing 1; matched first build |
