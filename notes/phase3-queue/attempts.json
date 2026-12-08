@@ -5880,6 +5880,20 @@
   },
   "size": 180
  },
+ "imgdrv:func_80076bb4": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "inlined sub-entry free loop; declaration order j,e,i,count,entry fixed registers",
+   "pct": 100.0,
+   "ref": "f1050a2",
+   "time": 1796766283
+  },
+  "size": 216
+ },
  "imgdrv:func_8007706c": {
   "builds": 1,
   "cap": 1,
