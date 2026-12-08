@@ -4675,6 +4675,20 @@
   },
   "size": 24
  },
+ "fadedrv:func_8006783c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "matched first build; typed signature s32 id, cast func_80077188",
+   "pct": 100.0,
+   "ref": "f179da9",
+   "time": 1796762966
+  },
+  "size": 148
+ },
  "fadedrv:func_800679d0": {
   "builds": 1,
   "cap": 1,
