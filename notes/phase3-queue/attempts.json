@@ -5849,6 +5849,20 @@
   },
   "size": 68
  },
+ "lightdrv:lightGetNearObj": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register swaps only: sort-pointer vs index in both fill loops and in the output loop; wp local needed for r7 reuse",
+   "pct": 99.08284,
+   "ref": "wip/lightGetNearObj 40795f3",
+   "time": 1796758283
+  },
+  "size": 676
+ },
  "lightdrv:lightGetPaper": {
   "builds": 2,
   "cap": 2,
