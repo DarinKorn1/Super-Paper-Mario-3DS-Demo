@@ -2647,6 +2647,20 @@
   },
   "size": 480
  },
+ "evt_mobj:func_800f9b14": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "only the stack slots of the per-iteration GXColor and its by-value copy are swapped (0xc/0x10); local f32 scale=1.0f and float/GPR declaration order fixed the rest",
+   "pct": 99.96175,
+   "ref": "wip/func_800f9b14 581b320",
+   "time": 1796724271
+  },
+  "size": 732
+ },
  "evt_mobj:func_800fab28": {
   "builds": 2,
   "cap": 2,
