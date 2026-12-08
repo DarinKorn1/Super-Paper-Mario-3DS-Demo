@@ -107,6 +107,15 @@ def write_hybrid(lines, fns, removed, glob):
         if k in starts:
             k = fns[starts[k]][1] + 1
             continue
+        # jump table of a function that is now C: C builds its own, and this one points at labels that are gone
+        m = re.match(r'\.obj "?(jumptable_[0-9A-Fa-f]+)"?,', ln)
+        if m and k + 1 < len(lines):
+            f = re.match(r'\s*\.rel (\S+),', lines[k + 1])
+            if f and f.group(1) in removed:
+                while not lines[k].startswith('.endobj'):
+                    k += 1
+                k += 1
+                continue
         m = re.match(r'\.obj "(@et[bi]_[0-9A-F]+)"', ln)
         if m and m.group(1) in drop_obj:
             if out and out[-1].startswith('# extab'):

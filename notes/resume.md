@@ -4,8 +4,8 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Harness state
 Phase 3 running since 2026-12-08 (harness plan: `dolphin-test-plan.md` sections 14-15).
-Files finished since the last replay: 4 of 5 (`seq_logo.c`, `spmario.c`, `evt_nand.c`, `seq_load.c`). Replay 1 (evt_door, cam_road, evt_mobj, seq_game, seq_mapchange) is in
-`dolphin-test-plan.md` section 16: passes only with every evt_door and evt_mobj near-miss left as original assembly.
+Files finished since the last replay: 0 of 5. Replay 1 passes only with every evt_door and evt_mobj near-miss left as
+original assembly; replay 2 passes (`dolphin-test-plan.md` sections 16-17).
 m2c installed 2026-12-07 (`C:\Users\ender\m2c`, commit c632946; venv `m2c-venv` with graphviz 0.20.3) and added to
 BRIEF.md. Measured after 20 functions (2026-12-08), builds / exact, before -> with m2c: small 1.9/83% -> 1.5/100%
 (4 fns), medium 3.7/46% -> 2.3/86% (7), large 6.7/14% -> 5.1/62% (8). Small samples from two files; keep m2c.
@@ -13,6 +13,8 @@ Value check (2026-12-08): all fixed, 0 findings in 2,068 exact functions on mast
 now includes it. Not compared: relF, and references the check reports as NOSYM (e.g. casedrv `wp`).
 
 ## Current file
+- `seq_gameover.c` (#77) **finished 2026-12-08**: 3 of 3 exactly 100%, linking failed the checksums (reverted, not
+  investigated; same as `seq_load.c`). Next: #78 `homebuttondrv.c`.
 - `seq_load.c` (#76) **finished 2026-12-08**: 4 of 4 exactly 100%, but linking it failed both checksums (flip reverted;
   cause not investigated). Next: #77 `seq_gameover.c`.
 - `evt_nand.c` (#75) **finished and linked 2026-12-08**: 12 of 12 exactly 100%, both checksums OK. Next: #76

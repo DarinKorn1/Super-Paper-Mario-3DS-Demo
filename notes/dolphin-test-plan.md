@@ -372,3 +372,13 @@ in memory values, log or freeze detection. Use `4b-padded`; the other old hybrid
   and declarations) as well as from the wip code itself.
 - Script lesson: a renamed-aside `hybrid/*.s.off` file must not overwrite a newly generated `.s`.
 
+## 17. Replay 2 (2026-12-08): seq_logo, spmario, evt_nand, seq_load, seq_gameover
+- Only `spmario.c` has near-misses (`wiiDvdCheckThread` 99.96, `spmarioInit` 98.69); both ran as C. **Pass** (rerun once;
+  only the changing mario.x/y jitter, no freeze, no new log lines). Whether the recording reaches
+  `wiiDvdCheckThread` was not checked, so it is not claimed "replayed"; `spmarioInit` runs at every boot.
+- Test branch `test/dolphin-r2b` (local only), made by cherry-picking the two wip commits: simpler and more faithful
+  than `wip_import.py`, which drops declarations. Use cherry-pick first next time.
+- `hybrid.py` now drops the original jump tables of functions that are C.
+- By hand in the test copy: `spmario`, `gp`, `_spmarioSystemLevel` declared extern (all functions are C, so
+  `hybrid_check` could not map them and the link had them twice).
+
