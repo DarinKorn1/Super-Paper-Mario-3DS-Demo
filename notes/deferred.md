@@ -74,6 +74,11 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | mobjHitEntry | mobjdrv.c | 3800 | huge (over 2,044 B): stub left |
 | mobjMain | mobjdrv.c | 4104 | huge (over 2,044 B): stub left |
 | func_800e47a8 | evt_door.c | 3852 | huge (over 2,044 B): stub left |
+| func_8004fa9c | cam_road.c | 3048 | huge (over 2,044 B): stub left |
+| func_80050684 | cam_road.c | 3172 | huge (over 2,044 B): stub left |
+| func_800513d0 | cam_road.c | 3464 | huge (over 2,044 B): stub left |
+| func_80052734 | cam_road.c | 2660 | huge (over 2,044 B): stub left |
+| func_800533cc | cam_road.c | 2300 | huge (over 2,044 B): stub left |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)

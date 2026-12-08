@@ -1,4 +1,18 @@
 {
+ "cam_road:func_80053198": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple global getter; needed a prototype",
+   "pct": 100.0,
+   "ref": "23af2d7",
+   "time": 1796717843
+  },
+  "size": 8
+ },
  "cam_shift:func_8005401c": {
   "builds": 2,
   "cap": 2,

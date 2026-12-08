@@ -971,3 +971,9 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1817 | evt_door.c | func_800e120c | large | 884 | yes | 100 | 1 | 7287df0 | switch cases 0/1, 2, 3 from m2c draft; matched on first build |
 | 1818 | evt_door.c | func_800e3b60 | large | 916 | incomplete | 96.72 | 8 | wip/func_800e3b60 1ef4f07 | switch matches; wp/i/num register order and final table index differ; last edit (no wp local) unverified by diff |
 | 1819 | evt_door.c | func_800e2b78 | large | 1240 | yes | 100 | 8 | 3582d64 | if-chain on dokan type; local order hit,i,wp; volatile reload of dokanDescNum after search loop |
+| 1820 | cam_road.c | func_8004fa9c | huge | 3048 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1821 | cam_road.c | func_80050684 | huge | 3172 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1822 | cam_road.c | func_800513d0 | huge | 3464 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1823 | cam_road.c | func_80052734 | huge | 2660 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1824 | cam_road.c | func_800533cc | huge | 2300 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1825 | cam_road.c | func_80053198 | tiny | 8 | yes | 100 | 2 | 23af2d7 | simple global getter; needed a prototype |
