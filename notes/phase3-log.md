@@ -1323,3 +1323,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2169 | envdrv.c | func_80063aa4 | large | 1148 | incomplete | 99.98 | 8 | wip/func_80063aa4 b6a5c39 | all code matches except two stack slots swapped (if-branch GXColor 0xc vs its by-value copy 0x10); try makeColor() return into color in the if branch with setKColor0 helper kept in else |
 | 2170 | envdrv.c | func_80064014 | large | 1700 | incomplete | 98.24 | 7 | wip/func_80064014 b670850 | gave up at 7/8: all 432 lines align; remaining diffs are saved GPR/FPR numbering and constant hoist order in the 32x32 texture loop |
 | 2171 | fadedrv.c | fadeMain | huge | 2272 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2172 | fadedrv.c | fadeIsFinish | tiny | 44 | yes | 100 | 1 | 46d0951 | early return for -1 |
+| 2173 | fadedrv.c | fadeSetMapChangeTransition | tiny | 20 | yes | 100 | 1 | 3c52c6d | plain stores |
+| 2174 | fadedrv.c | func_80066558 | tiny | 20 | yes | 100 | 2 | 5cf7299 | local FadeWork pointer avoids reloading wp |
+| 2175 | fadedrv.c | func_80067824 | tiny | 24 | yes | 100 | 1 | 611679f | flag bit test |
+| 2176 | fadedrv.c | func_800679d0 | tiny | 8 | yes | 100 | 1 | 385cad2 | sbss store |

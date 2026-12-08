@@ -4555,7 +4555,7 @@
   "good_enough": false,
   "last": "only numbering/labels/pool",
   "result": {
-   "logged": false,
+   "logged": true,
    "note": "early return for -1",
    "pct": 100.0,
    "ref": "46d0951",
@@ -4569,7 +4569,7 @@
   "good_enough": false,
   "last": "only numbering/labels/pool",
   "result": {
-   "logged": false,
+   "logged": true,
    "note": "plain stores",
    "pct": 100.0,
    "ref": "3c52c6d",
@@ -4583,7 +4583,7 @@
   "good_enough": false,
   "last": "only numbering/labels/pool",
   "result": {
-   "logged": false,
+   "logged": true,
    "note": "local FadeWork pointer avoids reloading wp",
    "pct": 100.0,
    "ref": "5cf7299",
@@ -4597,7 +4597,7 @@
   "good_enough": false,
   "last": "only numbering/labels/pool",
   "result": {
-   "logged": false,
+   "logged": true,
    "note": "flag bit test",
    "pct": 100.0,
    "ref": "611679f",
@@ -4611,7 +4611,7 @@
   "good_enough": false,
   "last": "no differing lines",
   "result": {
-   "logged": false,
+   "logged": true,
    "note": "sbss store",
    "pct": 100.0,
    "ref": "385cad2",
