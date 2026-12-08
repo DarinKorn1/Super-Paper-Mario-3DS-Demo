@@ -5821,6 +5821,20 @@
   },
   "size": 68
  },
+ "lightdrv:lightEntry": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 7/8: saved-register allocation (savegpr_18 vs 19) not matched; attn table copy needs a 3-step loop; dummy static puts PAPER/PAPERI first in string pool",
+   "pct": 90.446075,
+   "ref": "wip/lightEntry d6afeeb",
+   "time": 1796758458
+  },
+  "size": 816
+ },
  "lightdrv:lightGetAmbient": {
   "builds": 1,
   "cap": 1,
