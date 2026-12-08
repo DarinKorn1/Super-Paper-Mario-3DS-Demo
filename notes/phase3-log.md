@@ -1035,3 +1035,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1881 | evt_mobj.c | evt_mobj_kan | medium | 456 | yes | 100 | 3 | 6c81117 | declaring mobj first fixed registers; only float pool label differs (270.0f) |
 | 1882 | evt_mobj.c | func_800f7bac | medium | 464 | yes | 100 | 3 | 2de358e | flag0 clear before state=99 fixed register order; !(x<1.0f) avoided cror |
 | 1883 | evt_mobj.c | mobj_save_blk | medium | 468 | yes | 100 | 1 | 5d3c63a | m2c draft plus header prototype; matched first build |
+| 1884 | evt_mobj.c | func_800f8a08 | medium | 480 | yes | 100 | 2 | bc438f1 | m2c draft; nested switches; flag0 clear before state=0 |
