@@ -394,3 +394,16 @@ in memory values, log or freeze detection. Use `4b-padded`; the other old hybrid
 - Six of its twelve near-misses were not imported (their wip commits declare the same things differently).
 - Test branch `test/dolphin-r3b` (local only).
 
+## 19. Replay 4 (2026-12-08): lightdrv, offscreen, dispdrv, envdrv, fadedrv
+- All five together: **fail** (game state blank from frame 1500).
+- One at a time: `offscreen` and `dispdrv` **freeze**, `fadedrv` goes blank from frame 1500; `lightdrv` and `envdrv`
+  **pass**, also together (only the mario.x/y jitter).
+- Likely cause (not proven by a further run): `hybrid_check.py` reports `DUP` variables in exactly the three failing
+  files (2, 8 and 3 lines) and in neither passing one: our C makes its own copy of a variable the original assembly
+  also uses (e.g. `offscreen` `wp`, `dispdrv` `pDispWork`/`dispScissors`, `fadedrv` `wp`). So these three are
+  **untested**, not shown to be wrong.
+- Near-misses that ran as C in the passing build: `lightGetNearObj`, `envMain`, `func_80064a68`. Reach not checked, so
+  none is claimed "replayed".
+- Not imported (declarations conflict, or no build): `lightInit`, `lightEntry`, `offscreenNameToId`, `func_8005bf08`,
+  `func_800646d8`, `func_80063aa4`, `func_80064014`.
+- Test branches `test/dolphin-r4*` (local only).
