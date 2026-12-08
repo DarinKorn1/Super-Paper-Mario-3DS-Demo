@@ -1178,6 +1178,20 @@
   },
   "size": 12
  },
+ "eff_map_bubble:func_80096948": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "near: only f0/f1 swap in the three scale <= 0 compares (local zero); Vec3 pair order and (f32)(f64) copy fixed frame; functionally complete",
+   "pct": 99.62963,
+   "ref": "wip/func_80096948 ef7e749",
+   "time": 1796772436
+  },
+  "size": 540
+ },
  "eff_map_bubble:func_80096b64": {
   "builds": 2,
   "cap": 2,
