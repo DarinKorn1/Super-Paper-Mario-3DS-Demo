@@ -966,3 +966,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1812 | evt_door.c | evt_door_set_dokan_descs | medium | 636 | incomplete | 99.96 | 6 | wip/evt_door_set_dokan_descs 8c43b5b | gave up at 6/6: only frame size 0x70 vs 0x40 differs |
 | 1813 | evt_door.c | evt_door_enable_disable_dokan_desc | large | 720 | incomplete | 96.67 | 7 | wip/evt_door_enable_disable_dokan_desc c01adfb | gave up at 7/8: register numbering of wp/i/off/jt differs; frame matched with 0x40 struct |
 | 1814 | evt_door.c | evt_door_cmd | large | 748 | yes | 100 | 5 | 280540b | jump table switch; diffs are labels only; header signatures for evt_door_cmd and func_800e120c |
+| 1815 | evt_door.c | evt_door_set_door_descs | large | 760 | yes | 100 | 2 | 686faba | func_800e0d78 takes a 16-word args array; declaring n before caseFlags fixed r24/r25 |
