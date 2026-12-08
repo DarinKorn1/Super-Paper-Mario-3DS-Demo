@@ -196,4 +196,10 @@ Older near-misses: rows below 100% in `archive/phase3-results.md` and `phase2-re
 - `CLAUDE.md` and `.claude/agents/decomp-matcher.md` (restructured 2026-11-25) are uncommitted until the user has seen them.
 
 ## Blockers
-None. (2026-12-08: same-named functions fixed with `check_matches.py --in <file>`.) (The 2026-12-02 GitHub push blocker is fixed: Git Credential Manager is configured; pausewin batch 1 landed.)
+- **2026-12-08: `python` stopped working; phase 3 stopped.** It now opens Windows' Microsoft Store placeholder
+  (`...\Microsoft\WindowsApps\python.exe`, changed today 13:07) instead of the real Python, which still runs
+  (`%LOCALAPPDATA%\Python\bin\python.exe`, 3.14.0). Fix (user): Settings > Apps > Advanced app settings > App execution
+  aliases, turn `python.exe` and `python3.exe` off. Then run `land.py dispdrv.c` (`func_8005bd04` 89.87 is on `wip/`,
+  not yet logged); one batch of `dispdrv.c` (#85) is left. `spm-decomp` master is clean and pushed.
+
+(Earlier, resolved 2026-12-08: same-named functions fixed with `check_matches.py --in <file>`.) (The 2026-12-02 GitHub push blocker is fixed: Git Credential Manager is configured; pausewin batch 1 landed.)

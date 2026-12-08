@@ -1024,6 +1024,20 @@
   },
   "size": 216
  },
+ "dispdrv:func_8005bd04": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": false,
+   "note": "colour init needs dead stack copies of two RGBA constants that MWCC elides; rest matches apart from registers",
+   "pct": 89.871796,
+   "ref": "wip/func_8005bd04 296b698",
+   "time": 1796760416
+  },
+  "size": 468
+ },
  "dispdrv:func_8005bed8": {
   "builds": 1,
   "cap": 1,
