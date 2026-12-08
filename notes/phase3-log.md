@@ -1219,3 +1219,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2065 | spmario_snd.c | spsndSFX_flagOff | small | 80 | yes | 100 | 1 | f84a37a | same guard as vol |
 | 2066 | spmario_snd.c | spsndSFX_flagOn | small | 80 | yes | 100 | 1 | 96d59f0 | same guard as vol |
 | 2067 | spmario_snd.c | spsndSFX_vol | small | 72 | yes | 100 | 1 | cc4706a | SFX player struct, direct guard |
+| 2068 | spmario_snd.c | func_8023c484 | small | 84 | yes | 100 | 2 | 4f497e5 | C++ destructor shape |
+| 2069 | spmario_snd.c | func_8023e2ac | small | 92 | yes | 100 | 1 | 322d092 | destructor with member null check |
+| 2070 | spmario_snd.c | spsndExit | small | 84 | yes | 100 | 3 | b317fb8 | needed OSInterrupt.h; != 0 into u32 |
+| 2071 | spmario_snd.c | spsndSFX_chk | small | 96 | yes | 100 | 1 | b9c1326 | typed header prototype |
+| 2072 | spmario_snd.c | spsndSetSfxPlayerPos | small | 92 | yes | 100 | 1 | 2992f2f | added position field to SpsndSfx |
