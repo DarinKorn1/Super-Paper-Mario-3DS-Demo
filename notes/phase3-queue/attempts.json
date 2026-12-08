@@ -55,6 +55,20 @@
   },
   "size": 232
  },
+ "cam_road:func_800524d0": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "reusing the rate variable stops 0.0f constant folding; left: fmadds fusion of 1+scale*x, atan2 arg load order (f32 prototype applied, unbuilt at cap)",
+   "pct": 98.797386,
+   "ref": "wip/func_800524d0 324d390",
+   "time": 1796718659
+  },
+  "size": 612
+ },
  "cam_road:func_80053198": {
   "builds": 2,
   "cap": 2,
