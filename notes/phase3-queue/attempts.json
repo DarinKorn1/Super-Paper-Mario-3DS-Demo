@@ -11556,6 +11556,20 @@
   },
   "size": 100
  },
+ "spmario_snd:func_8023872c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straight calls plus a for loop; matched first build",
+   "pct": 100.0,
+   "ref": "3812c0a",
+   "time": 1796746772
+  },
+  "size": 136
+ },
  "spmario_snd:func_80238804": {
   "builds": 1,
   "cap": 1,
