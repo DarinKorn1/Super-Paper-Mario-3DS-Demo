@@ -5866,6 +5866,20 @@
   },
   "size": 36
  },
+ "imgdrv:func_80076abc": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "declaration order count before entry pointer",
+   "pct": 100.0,
+   "ref": "0cfd565",
+   "time": 1796766158
+  },
+  "size": 180
+ },
  "imgdrv:func_8007706c": {
   "builds": 1,
   "cap": 1,
