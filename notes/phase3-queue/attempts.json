@@ -1094,6 +1094,34 @@
   },
   "size": 44
  },
+ "eff_cheri_shell:func_802554ec": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tail call, userWork+0x58",
+   "pct": 100.0,
+   "ref": "cfd70db",
+   "time": 1796769739
+  },
+  "size": 12
+ },
+ "eff_cheri_shell:func_802554f8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "userWork+0x24 store",
+   "pct": 100.0,
+   "ref": "d182f27",
+   "time": 1796769772
+  },
+  "size": 16
+ },
  "eff_spm_use:func_80093520": {
   "builds": 3,
   "cap": 3,
