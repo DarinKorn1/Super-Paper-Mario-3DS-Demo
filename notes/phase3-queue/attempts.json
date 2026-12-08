@@ -5922,6 +5922,20 @@
   },
   "size": 16
  },
+ "imgdrv:func_80077188": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "loop calls func_8007711c which auto-inlines; matched first build",
+   "pct": 100.0,
+   "ref": "e2b1105",
+   "time": 1796766216
+  },
+  "size": 184
+ },
  "itemdrv:func_80077724": {
   "builds": 2,
   "cap": 2,

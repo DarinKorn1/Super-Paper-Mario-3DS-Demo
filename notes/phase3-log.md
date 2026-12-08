@@ -1345,3 +1345,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2191 | imgdrv.c | func_8007711c | small | 92 | yes | 100 | 1 | 5a47e09 | matched first build; 0x44-stride sub-entry struct, smartFree tail call |
 | 2192 | imgdrv.c | func_8007706c | medium | 176 | yes | 100 | 1 | 995b24f | matched first build; local overlay for type/name, own __assert2 prototype (no NORETURN) |
 | 2193 | imgdrv.c | func_80076abc | medium | 180 | yes | 100 | 2 | 0cfd565 | declaration order count before entry pointer |
+| 2194 | imgdrv.c | func_80077188 | medium | 184 | yes | 100 | 1 | e2b1105 | loop calls func_8007711c which auto-inlines; matched first build |
