@@ -343,4 +343,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | evt_door_enable_disable_dokan_desc | evt_door.c | 720 | 96.67%, wip/evt_door_enable_disable_dokan_desc c01adfb |
 | func_800e3b60 | evt_door.c | 916 | 96.72%, wip/func_800e3b60 1ef4f07 |
 | func_800524d0 | cam_road.c | 612 | 98.80%, wip/func_800524d0 324d390 |
+| mobj_blk_decideItem | evt_mobj.c | 308 | 84.34%, wip/mobj_blk_decideItem de9d148 |
 <!-- retry-end -->

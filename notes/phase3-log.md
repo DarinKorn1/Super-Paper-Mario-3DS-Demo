@@ -1023,3 +1023,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1869 | evt_mobj.c | evt_mobj_set_rotation | medium | 264 | yes | 100 | 1 | 87e5466 | same shape as set_position (initialised Vec3 with (f32)(f64) stores); first build |
 | 1870 | evt_mobj.c | evt_mobj_set_scale | medium | 264 | yes | 100 | 1 | bde5213 | same shape as set_position: initialised Vec3 with (f32)(f64) stores |
 | 1871 | evt_mobj.c | mobj_big_jump_kumo | medium | 300 | functionally complete | 99.96 | 3 | wip/mobj_big_jump_kumo cace080 | functionally complete; only string-pool offsets differ (A_1, S_1) |
+| 1872 | evt_mobj.c | mobj_blk_decideItem | medium | 308 | incomplete | 84.34 | 6 | wip/mobj_blk_decideItem de9d148 | logic complete; branchless 0x226 select, head branch shape and table-sum loop induction not reproduced |

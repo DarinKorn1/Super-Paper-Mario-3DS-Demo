@@ -2465,6 +2465,20 @@
   },
   "size": 300
  },
+ "evt_mobj:mobj_blk_decideItem": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "logic complete; branchless 0x226 select, head branch shape and table-sum loop induction not reproduced",
+   "pct": 84.33766,
+   "ref": "wip/mobj_blk_decideItem de9d148",
+   "time": 1796722171
+  },
+  "size": 308
+ },
  "evt_mobj:mobj_hunmer_blk": {
   "builds": 2,
   "cap": 2,
