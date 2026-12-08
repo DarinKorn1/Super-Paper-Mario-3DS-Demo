@@ -1343,3 +1343,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2189 | imgdrv.c | func_80075530 | tiny | 36 | yes | 100 | 2 | 2fbbfe2 | tan wrapper; explicit f32 cast |
 | 2190 | imgdrv.c | func_80077178 | tiny | 16 | yes | 100 | 1 | 1050a65 | flag set |
 | 2191 | imgdrv.c | func_8007711c | small | 92 | yes | 100 | 1 | 5a47e09 | matched first build; 0x44-stride sub-entry struct, smartFree tail call |
+| 2192 | imgdrv.c | func_8007706c | medium | 176 | yes | 100 | 1 | 995b24f | matched first build; local overlay for type/name, own __assert2 prototype (no NORETURN) |
