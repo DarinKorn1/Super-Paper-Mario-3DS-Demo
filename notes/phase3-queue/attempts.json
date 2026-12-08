@@ -2157,6 +2157,20 @@
   },
   "size": 120
  },
+ "evt_mobj:evt_mobj_fire_block": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "inline set-position helper fixed Vec3 stack order; only label differences left",
+   "pct": 100.0,
+   "ref": "f580191",
+   "time": 1796724841
+  },
+  "size": 952
+ },
  "evt_mobj:evt_mobj_flag_onoff": {
   "builds": 2,
   "cap": 2,
