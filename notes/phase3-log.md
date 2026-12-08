@@ -1042,3 +1042,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1888 | evt_mobj.c | func_800f4018 | medium | 532 | yes | 100 | 1 | ec07a8e | same shape as the npc jump function; matched first build |
 | 1889 | evt_mobj.c | mobj_fire_block | medium | 564 | functionally complete | 99.93 | 4 | wip/mobj_fire_block 04515c1 | functionally complete: only fmuls operand order for 0.5*func_801318bc() left; header prototype changed to s32(MobjEntry*) |
 | 1890 | evt_mobj.c | evt_mobj_hip_kui | medium | 592 | yes | 100 | 2 | af7d425 | straight from m2c draft; header already declares mobj_hip_kui; float literals 50/75/10 |
+| 1891 | evt_mobj.c | evt_mobj_jump_kumo | medium | 616 | yes | 100 | 3 | 2089e35 | split flag0 ORs for order; mobj declared first for r30 |

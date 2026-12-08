@@ -2227,6 +2227,20 @@
   },
   "size": 380
  },
+ "evt_mobj:evt_mobj_jump_kumo": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "split flag0 ORs for order; mobj declared first for r30",
+   "pct": 100.0,
+   "ref": "2089e35",
+   "time": 1796723639
+  },
+  "size": 616
+ },
  "evt_mobj:evt_mobj_jumpstand": {
   "builds": 2,
   "cap": 2,
