@@ -2073,6 +2073,20 @@
   },
   "size": 1364
  },
+ "evt_mobj:evt_mobj_arrow": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "string pool offsets: used extern lbl_803303e0 + offset since earlier file strings are not emitted yet",
+   "pct": 100.0,
+   "ref": "e04e4bd",
+   "time": 1796722339
+  },
+  "size": 324
+ },
  "evt_mobj:evt_mobj_check": {
   "builds": 1,
   "cap": 1,
