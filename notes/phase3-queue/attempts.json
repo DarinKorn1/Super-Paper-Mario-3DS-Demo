@@ -4717,6 +4717,20 @@
   },
   "size": 8
  },
+ "fadedrv:func_800679d8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "loop calling inlined func_8006783c; matched first build",
+   "pct": 100.0,
+   "ref": "10ea16d",
+   "time": 1796763100
+  },
+  "size": 224
+ },
  "fontmgr:FontDrawCode": {
   "builds": 6,
   "cap": 6,
