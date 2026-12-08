@@ -3639,6 +3639,20 @@
   },
   "size": 88
  },
+ "evt_snd:evt_snd_sfxon_npc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "plain evt wrapper from asm",
+   "pct": 100.0,
+   "ref": "80ff2eb",
+   "time": 1796742642
+  },
+  "size": 112
+ },
  "evt_snd:func_800d2268": {
   "builds": 1,
   "cap": 1,
@@ -3765,6 +3779,20 @@
   },
   "size": 104
  },
+ "evt_snd:func_800d2c58": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "plain evt wrapper from asm",
+   "pct": 100.0,
+   "ref": "c1780cd",
+   "time": 1796742692
+  },
+  "size": 128
+ },
  "evt_snd:func_800d2fa4": {
   "builds": 3,
   "cap": 3,
@@ -3834,6 +3862,20 @@
    "time": 1796741244
   },
   "size": 48
+ },
+ "evt_snd:func_800d31d0": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "plain evt wrapper from asm",
+   "pct": 100.0,
+   "ref": "cad46cc",
+   "time": 1796742668
+  },
+  "size": 120
  },
  "evt_snd:func_800d3248": {
   "builds": 1,
@@ -3919,6 +3961,20 @@
   },
   "size": 68
  },
+ "evt_snd:func_800d35d8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "plain evt wrapper from asm",
+   "pct": 100.0,
+   "ref": "8b46b48",
+   "time": 1796742575
+  },
+  "size": 108
+ },
  "evt_snd:func_800d3644": {
   "builds": 1,
   "cap": 1,
@@ -3932,6 +3988,20 @@
    "time": 1796741872
   },
   "size": 68
+ },
+ "evt_snd:func_800d3688": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "plain evt wrapper from asm",
+   "pct": 100.0,
+   "ref": "c86f1fc",
+   "time": 1796742617
+  },
+  "size": 108
  },
  "fontmgr:FontDrawCode": {
   "builds": 6,

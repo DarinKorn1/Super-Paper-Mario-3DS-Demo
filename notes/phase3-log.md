@@ -1145,3 +1145,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1991 | evt_snd.c | func_800d231c | small | 108 | yes | 100 | 1 | 4b57731 | straightforward |
 | 1992 | evt_snd.c | func_800d23cc | small | 108 | yes | 100 | 1 | 0534f38 | straightforward |
 | 1993 | evt_snd.c | func_800d3528 | small | 108 | yes | 100 | 1 | 8472113 | straightforward |
+| 1994 | evt_snd.c | evt_snd_sfxon_npc | small | 112 | yes | 100 | 1 | 80ff2eb | plain evt wrapper from asm |
+| 1995 | evt_snd.c | func_800d2c58 | small | 128 | yes | 100 | 1 | c1780cd | plain evt wrapper from asm |
+| 1996 | evt_snd.c | func_800d31d0 | small | 120 | yes | 100 | 1 | cad46cc | plain evt wrapper from asm |
+| 1997 | evt_snd.c | func_800d35d8 | small | 108 | yes | 100 | 1 | 8b46b48 | plain evt wrapper from asm |
+| 1998 | evt_snd.c | func_800d3688 | small | 108 | yes | 100 | 2 | c86f1fc | plain evt wrapper from asm |
