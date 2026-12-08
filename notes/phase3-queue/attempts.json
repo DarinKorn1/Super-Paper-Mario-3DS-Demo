@@ -12256,6 +12256,20 @@
   },
   "size": 4
  },
+ "spmario_snd:spsndENVOn_f_d": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "overlay struct on lbl_80532d10 and inline name search got most; left: base+0xce0 not hoisted into r17 and one slot-search first load",
+   "pct": 97.16791,
+   "ref": "wip/spsndENVOn_f_d e59b2a1",
+   "time": 1796749535
+  },
+  "size": 1072
+ },
  "spmario_snd:spsndExit": {
   "builds": 3,
   "cap": 3,

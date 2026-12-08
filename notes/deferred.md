@@ -367,6 +367,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_802380b8 | spmario_snd.c | 404 | 97.57%, wip/func_802380b8 1344b58 |
 | spsndInit | spmario_snd.c | 664 | 99.85%, wip/spsndInit a577658 |
 | spsndENVMain | spmario_snd.c | 836 | 94.26%, wip/spsndENVMain da8794d |
+| spsndENVOn_f_d | spmario_snd.c | 1072 | 97.17%, wip/spsndENVOn_f_d e59b2a1 |
 <!-- retry-end -->
 
 - `seq_game.c`: `loadMapdataBin` is exact only with a made-up helper `seqGameStringPoolPad()` (holds the string "p_wii_" in place). Remove it once the earlier function using that string is decompiled, and before linking the file.
