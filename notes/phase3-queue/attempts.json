@@ -1094,6 +1094,20 @@
   },
   "size": 44
  },
+ "eff_cheri_shell:func_80255334": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "first build; string literals and ternary names, anim struct array",
+   "pct": 100.0,
+   "ref": "66c94f0",
+   "time": 1796769899
+  },
+  "size": 440
+ },
  "eff_cheri_shell:func_802554ec": {
   "builds": 2,
   "cap": 2,
