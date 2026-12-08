@@ -55,6 +55,20 @@
   },
   "size": 232
  },
+ "cam_road:func_80052158": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register/label differences only; __fabsf removed extra frsp, inline helpers for near and distance, segment locals",
+   "pct": 99.054054,
+   "ref": "wip/func_80052158 00eac66",
+   "time": 1796719030
+  },
+  "size": 888
+ },
  "cam_road:func_800524d0": {
   "builds": 6,
   "cap": 6,
