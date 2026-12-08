@@ -3513,6 +3513,20 @@
   },
   "size": 108
  },
+ "evt_snd:evt_snd_get_bgm_wait_time": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only r29/r30 swap between args pointer and BgmEntry; 13 strcmp chain over BGM FF names",
+   "pct": 98.44262,
+   "ref": "wip/evt_snd_get_bgm_wait_time 930aa1c",
+   "time": 1796743280
+  },
+  "size": 732
+ },
  "evt_snd:evt_snd_get_last_sfx_id": {
   "builds": 1,
   "cap": 1,

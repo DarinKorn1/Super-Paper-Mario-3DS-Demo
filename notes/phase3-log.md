@@ -1158,3 +1158,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2004 | evt_snd.c | evt_snd_sfxon_character | medium | 208 | yes | 100 | 1 | e0687cb | switch on (s8) mario character; matched first try |
 | 2005 | evt_snd.c | evt_snd_sfxon_3d_player_character | medium | 224 | yes | 100 | 1 | 41c247d | same switch shape as evt_snd_sfxon_character; matched first build |
 | 2006 | evt_snd.c | func_800d2db8 | medium | 280 | yes | 100 | 2 | f30dc7b | switch on character as in sibling; header declaration changed to evt user func |
+| 2007 | evt_snd.c | evt_snd_get_bgm_wait_time | large | 732 | functionally complete | 98.44 | 3 | wip/evt_snd_get_bgm_wait_time 930aa1c | only r29/r30 swap between args pointer and BgmEntry; 13 strcmp chain over BGM FF names |
