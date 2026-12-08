@@ -1115,3 +1115,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1961 | evt_snd.c | func_800d3000 | tiny | 48 | yes | 100 | 1 | b0bec68 | straightforward evt wrapper |
 | 1962 | evt_snd.c | func_800d31a0 | tiny | 48 | yes | 100 | 1 | c8e57ce | straightforward evt wrapper |
 | 1963 | evt_snd.c | func_800d34b8 | tiny | 44 | yes | 100 | 2 | 630fcda | straightforward evt wrapper |
+| 1964 | evt_snd.c | evt_snd_flag_on | tiny | 52 | yes | 100 | 3 | b9cadd1 | header decl changed to user func; u16 cast to spsndSetFlag |
+| 1965 | evt_snd.c | evt_snd_sfx_wait | tiny | 64 | yes | 100 | 1 | 972e2f6 | return x ? 0 : 2 |
+| 1966 | evt_snd.c | evt_snd_sfx_wait_name | tiny | 64 | yes | 100 | 1 | bd65198 | return x ? 0 : 2 |
+| 1967 | evt_snd.c | evt_snd_sfxon | tiny | 52 | yes | 100 | 1 | ebf1d7b | cast spsndSFXOn to return s32 |
+| 1968 | evt_snd.c | func_800d247c | tiny | 60 | yes | 100 | 1 | 2c92e3e | return x ? 0 : 2, s32 cast of callee |

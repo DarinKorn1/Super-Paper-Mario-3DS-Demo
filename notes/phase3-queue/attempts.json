@@ -3415,6 +3415,20 @@
   },
   "size": 52
  },
+ "evt_snd:evt_snd_flag_on": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "header decl changed to user func; u16 cast to spsndSetFlag",
+   "pct": 100.0,
+   "ref": "b9cadd1",
+   "time": 1796741371
+  },
+  "size": 52
+ },
  "evt_snd:evt_snd_get_last_sfx_id": {
   "builds": 1,
   "cap": 1,
@@ -3443,6 +3457,34 @@
   },
   "size": 48
  },
+ "evt_snd:evt_snd_sfx_wait": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "return x ? 0 : 2",
+   "pct": 100.0,
+   "ref": "972e2f6",
+   "time": 1796741460
+  },
+  "size": 64
+ },
+ "evt_snd:evt_snd_sfx_wait_name": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "return x ? 0 : 2",
+   "pct": 100.0,
+   "ref": "bd65198",
+   "time": 1796741492
+  },
+  "size": 64
+ },
  "evt_snd:evt_snd_sfxoff": {
   "builds": 1,
   "cap": 1,
@@ -3457,6 +3499,20 @@
   },
   "size": 48
  },
+ "evt_snd:evt_snd_sfxon": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "cast spsndSFXOn to return s32",
+   "pct": 100.0,
+   "ref": "ebf1d7b",
+   "time": 1796741402
+  },
+  "size": 52
+ },
  "evt_snd:func_800d2268": {
   "builds": 1,
   "cap": 1,
@@ -3470,6 +3526,20 @@
    "time": 1796741080
   },
   "size": 44
+ },
+ "evt_snd:func_800d247c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "return x ? 0 : 2, s32 cast of callee",
+   "pct": 100.0,
+   "ref": "2c92e3e",
+   "time": 1796741431
+  },
+  "size": 60
  },
  "evt_snd:func_800d3000": {
   "builds": 1,
