@@ -1104,3 +1104,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1950 | homebuttondrv.c | func_802418c8 | small | 76 | yes | 100 | 2 | e296bd9 | callback s32(s32); one-case switch gives beq/b |
 | 1951 | homebuttondrv.c | homebuttonDumpEfb | small | 120 | functionally complete | 99.00 | 3 | wip/homebuttonDumpEfb ef69bad | functionally complete; r30/r31 swapped, try declaring width first |
 | 1952 | homebuttondrv.c | homebuttonInit | medium | 192 | yes | 100 | 1 | 085b5a5 | m2c draft; local overlay struct for work fields; matched first build |
+| 1953 | homebuttondrv.c | homebuttonDisp | large | 1724 | yes | 100 | 6 | f6748fc | all remaining differences are pool labels; named GXColor copy for stack order, /2.0f for fmuls operand order |
