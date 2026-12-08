@@ -1178,6 +1178,20 @@
   },
   "size": 12
  },
+ "envdrv:func_80064a68": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "u32 shift into u16 locals before the branch; remaining: store/li scheduling after first smartAlloc",
+   "pct": 99.44444,
+   "ref": "wip/func_80064a68 678631f",
+   "time": 1796761238
+  },
+  "size": 144
+ },
  "envdrv:func_80064af8": {
   "builds": 2,
   "cap": 2,
