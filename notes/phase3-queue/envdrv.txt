@@ -1,0 +1,10 @@
+1 tiny func_80064a58:4 func_80064a5c:12 envInit:16 envReInit:16 func_80064004:16 func_800646b8:32
+2 small func_80064af8:96
+3 medium func_80064a68:144
+4 medium func_80063f20:228
+5 medium envCapture2:316
+6 medium envCapture:496
+7 large envMain:760
+8 large func_800646d8:896
+9 large func_80063aa4:1148
+10 large func_80064014:1700

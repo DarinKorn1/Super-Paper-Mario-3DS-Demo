@@ -1307,3 +1307,9 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2153 | dispdrv.c | dispEntry | medium | 388 | yes | 100 | 4 | 80f8650 | no extsb: renderMode is s32 in definition (header name renamed via define); fp_contract off; (f32)__fabs for frsp |
 | 2154 | dispdrv.c | func_8005bd04 | medium | 468 | incomplete | 89.87 | 6 | wip/func_8005bd04 296b698 | colour init needs dead stack copies of two RGBA constants that MWCC elides; rest matches apart from registers |
 | 2155 | dispdrv.c | func_8005b60c | large | 1784 | incomplete | 99.22 | 8 | wip/func_8005b60c b2d1a1d | switch over 6 tex matrix types; case 5 stack order fixed with inline pos/target helpers; left: one scheduling spot there, registers/pool labels |
+| 2156 | envdrv.c | envInit | tiny | 16 | yes | 100 | 1 | ba82f4c | memset tail call |
+| 2157 | envdrv.c | envReInit | tiny | 16 | yes | 100 | 1 | a5a8241 | memset tail call |
+| 2158 | envdrv.c | func_80064004 | tiny | 16 | yes | 100 | 1 | adf146a | flag bit extract |
+| 2159 | envdrv.c | func_800646b8 | tiny | 32 | yes | 100 | 1 | 9e449b5 | store and flag set |
+| 2160 | envdrv.c | func_80064a58 | tiny | 4 | yes | 100 | 2 | 0c97633 | added missing prototype |
+| 2161 | envdrv.c | func_80064a5c | tiny | 12 | yes | 100 | 1 | 45949e7 | byte store to work struct |
