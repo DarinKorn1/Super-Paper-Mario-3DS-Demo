@@ -167,6 +167,20 @@
   },
   "size": 84
  },
+ "cam_road:func_80053d1c": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "functionally complete: only register numbering differs; Vec3 by-value args, divide params in place, hit struct 0x30",
+   "pct": 98.25521,
+   "ref": "wip/func_80053d1c 7667a9d",
+   "time": 1796718851
+  },
+  "size": 768
+ },
  "cam_shift:func_8005401c": {
   "builds": 2,
   "cap": 2,
