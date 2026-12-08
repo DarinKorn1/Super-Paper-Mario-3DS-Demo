@@ -2647,6 +2647,20 @@
   },
   "size": 480
  },
+ "evt_mobj:func_800f97f0": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "m2c draft; work struct, header prototype; flip via s32 temp != 0",
+   "pct": 100.0,
+   "ref": "3da07b5",
+   "time": 1796724551
+  },
+  "size": 804
+ },
  "evt_mobj:func_800f9b14": {
   "builds": 8,
   "cap": 8,
