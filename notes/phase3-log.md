@@ -1105,3 +1105,13 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1951 | homebuttondrv.c | homebuttonDumpEfb | small | 120 | functionally complete | 99.00 | 3 | wip/homebuttonDumpEfb ef69bad | functionally complete; r30/r31 swapped, try declaring width first |
 | 1952 | homebuttondrv.c | homebuttonInit | medium | 192 | yes | 100 | 1 | 085b5a5 | m2c draft; local overlay struct for work fields; matched first build |
 | 1953 | homebuttondrv.c | homebuttonDisp | large | 1724 | yes | 100 | 6 | f6748fc | all remaining differences are pool labels; named GXColor copy for stack order, /2.0f for fmuls operand order |
+| 1954 | evt_snd.c | evt_snd_bgmoff | tiny | 44 | yes | 100 | 2 | dcbbede | straightforward evt wrapper |
+| 1955 | evt_snd.c | evt_snd_envon | tiny | 52 | yes | 100 | 1 | 5b629f2 | straightforward evt wrapper |
+| 1956 | evt_snd.c | evt_snd_flag_off | tiny | 52 | yes | 100 | 2 | bf90534 | u16 cast; header return type fixed |
+| 1957 | evt_snd.c | evt_snd_get_last_sfx_id | tiny | 48 | yes | 100 | 1 | cbafafe | straightforward evt wrapper |
+| 1958 | evt_snd.c | evt_snd_set_sfx_reverb_mode | tiny | 48 | yes | 100 | 1 | 9d54776 | straightforward evt wrapper |
+| 1959 | evt_snd.c | evt_snd_sfxoff | tiny | 48 | yes | 100 | 1 | 193923f | straightforward evt wrapper |
+| 1960 | evt_snd.c | func_800d2268 | tiny | 44 | yes | 100 | 1 | 43456ff | straightforward evt wrapper |
+| 1961 | evt_snd.c | func_800d3000 | tiny | 48 | yes | 100 | 1 | b0bec68 | straightforward evt wrapper |
+| 1962 | evt_snd.c | func_800d31a0 | tiny | 48 | yes | 100 | 1 | c8e57ce | straightforward evt wrapper |
+| 1963 | evt_snd.c | func_800d34b8 | tiny | 44 | yes | 100 | 2 | 630fcda | straightforward evt wrapper |

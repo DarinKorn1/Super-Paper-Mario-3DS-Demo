@@ -3373,6 +3373,146 @@
   },
   "size": 4
  },
+ "evt_snd:evt_snd_bgmoff": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward evt wrapper",
+   "pct": 100.0,
+   "ref": "dcbbede",
+   "time": 1796741056
+  },
+  "size": 44
+ },
+ "evt_snd:evt_snd_envon": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward evt wrapper",
+   "pct": 100.0,
+   "ref": "5b629f2",
+   "time": 1796741268
+  },
+  "size": 52
+ },
+ "evt_snd:evt_snd_flag_off": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "u16 cast; header return type fixed",
+   "pct": 100.0,
+   "ref": "bf90534",
+   "time": 1796741299
+  },
+  "size": 52
+ },
+ "evt_snd:evt_snd_get_last_sfx_id": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward evt wrapper",
+   "pct": 100.0,
+   "ref": "cbafafe",
+   "time": 1796741145
+  },
+  "size": 48
+ },
+ "evt_snd:evt_snd_set_sfx_reverb_mode": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward evt wrapper",
+   "pct": 100.0,
+   "ref": "9d54776",
+   "time": 1796741169
+  },
+  "size": 48
+ },
+ "evt_snd:evt_snd_sfxoff": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward evt wrapper",
+   "pct": 100.0,
+   "ref": "193923f",
+   "time": 1796741195
+  },
+  "size": 48
+ },
+ "evt_snd:func_800d2268": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward evt wrapper",
+   "pct": 100.0,
+   "ref": "43456ff",
+   "time": 1796741080
+  },
+  "size": 44
+ },
+ "evt_snd:func_800d3000": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward evt wrapper",
+   "pct": 100.0,
+   "ref": "b0bec68",
+   "time": 1796741220
+  },
+  "size": 48
+ },
+ "evt_snd:func_800d31a0": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward evt wrapper",
+   "pct": 100.0,
+   "ref": "c8e57ce",
+   "time": 1796741244
+  },
+  "size": 48
+ },
+ "evt_snd:func_800d34b8": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward evt wrapper",
+   "pct": 100.0,
+   "ref": "630fcda",
+   "time": 1796741120
+  },
+  "size": 44
+ },
  "fontmgr:FontDrawCode": {
   "builds": 6,
   "cap": 6,

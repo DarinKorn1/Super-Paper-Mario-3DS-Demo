@@ -1,0 +1,17 @@
+1 tiny evt_snd_bgmoff:44 func_800d2268:44 func_800d34b8:44 evt_snd_get_last_sfx_id:48 evt_snd_set_sfx_reverb_mode:48 evt_snd_sfxoff:48 func_800d3000:48 func_800d31a0:48 evt_snd_envon:52 evt_snd_flag_off:52
+2 tiny evt_snd_flag_on:52 evt_snd_sfxon:52 func_800d247c:60 evt_snd_sfx_wait:64 evt_snd_sfx_wait_name:64
+3 small evt_snd_bgmoff_f_d:68 evt_snd_bgmon:68 evt_snd_channel_fadeout:68 func_800d22d8:68 func_800d2388:68
+4 small func_800d2438:68 func_800d34e4:68 func_800d3594:68 func_800d3644:68 evt_snd_envon_f:84
+5 small func_800d33dc:84 evt_snd_sfxon_3d_player:88 evt_snd_sfx_flag_off:92 evt_snd_sfx_flag_on:92 func_800d2fa4:92
+6 small func_800d30e8:92 func_800d3144:92 func_800d3248:92 func_800d2834:96 func_800d2894:104
+7 small evt_snd_bgmon_f_d:108 evt_snd_get_bgm_name:108 func_800d231c:108 func_800d23cc:108 func_800d3528:108
+8 small func_800d35d8:108 func_800d3688:108 evt_snd_sfxon_npc:112 func_800d31d0:120 func_800d2c58:128
+9 medium func_800d3060:136
+10 medium evt_snd_sfxon_3d:140
+11 medium evt_snd_sfxon_npc_delay:156
+12 medium func_800d2a58:156
+13 medium func_800d2ed0:164
+14 medium evt_snd_sfxon_character:208
+15 medium evt_snd_sfxon_3d_player_character:224
+16 medium func_800d2db8:280
+17 large evt_snd_get_bgm_wait_time:732
