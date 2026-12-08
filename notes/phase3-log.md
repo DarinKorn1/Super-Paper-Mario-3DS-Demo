@@ -1095,3 +1095,9 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1941 | seq_gameover.c | seq_gameOverExit | small | 116 | yes | 100 | 2 | af61412 | straightforward; no namespaces in src |
 | 1942 | seq_gameover.c | seq_gameOverInit | medium | 256 | yes | 100 | 1 | 2eaa94a | first build; only pool/string label names differ |
 | 1943 | seq_gameover.c | seq_gameOverMain | large | 1128 | yes | 100 | 5 | c3d5b56 | jump-table switch; height term written as func_801318f8() / 2.0f to get fmadds operand order |
+| 1944 | homebuttondrv.c | homebuttonMain | huge | 2180 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 1945 | homebuttondrv.c | func_80242198 | tiny | 28 | yes | 100 | 1 | 3a485c5 | simple flag access on work struct |
+| 1946 | homebuttondrv.c | func_802421dc | tiny | 20 | yes | 100 | 2 | 5ea117a | simple flag access on work struct |
+| 1947 | homebuttondrv.c | func_802421f0 | tiny | 20 | yes | 100 | 2 | d8a7e46 | simple flag access on work struct |
+| 1948 | homebuttondrv.c | homebuttonAllowOpen | tiny | 20 | yes | 100 | 1 | 61bb17e | simple flag access on work struct |
+| 1949 | homebuttondrv.c | homebuttonForbidOpen | tiny | 20 | yes | 100 | 1 | 5c63e94 | simple flag access on work struct |

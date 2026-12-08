@@ -1,0 +1,4 @@
+1 tiny func_802421dc:20 func_802421f0:20 homebuttonAllowOpen:20 homebuttonForbidOpen:20 func_80242198:28
+2 small func_802418c8:76 homebuttonDumpEfb:120
+3 medium homebuttonInit:192
+4 large homebuttonDisp:1724

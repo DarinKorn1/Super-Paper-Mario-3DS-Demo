@@ -3828,6 +3828,76 @@
   },
   "size": 1432
  },
+ "homebuttondrv:func_80242198": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple flag access on work struct",
+   "pct": 100.0,
+   "ref": "3a485c5",
+   "time": 1796740604
+  },
+  "size": 28
+ },
+ "homebuttondrv:func_802421dc": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple flag access on work struct",
+   "pct": 100.0,
+   "ref": "5ea117a",
+   "time": 1796740493
+  },
+  "size": 20
+ },
+ "homebuttondrv:func_802421f0": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple flag access on work struct",
+   "pct": 100.0,
+   "ref": "d8a7e46",
+   "time": 1796740528
+  },
+  "size": 20
+ },
+ "homebuttondrv:homebuttonAllowOpen": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple flag access on work struct",
+   "pct": 100.0,
+   "ref": "61bb17e",
+   "time": 1796740553
+  },
+  "size": 20
+ },
+ "homebuttondrv:homebuttonForbidOpen": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple flag access on work struct",
+   "pct": 100.0,
+   "ref": "5c63e94",
+   "time": 1796740579
+  },
+  "size": 20
+ },
  "hud:func_80199b0c": {
   "builds": 1,
   "cap": 1,
