@@ -2591,6 +2591,20 @@
   },
   "size": 212
  },
+ "evt_mobj:mobj_jumpstand": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "m2c draft plus early-break shape; header signature changed to s32(MobjEntry*); matched first build",
+   "pct": 100.0,
+   "ref": "d032532",
+   "time": 1796722756
+  },
+  "size": 424
+ },
  "evt_mobj:mobj_kan": {
   "builds": 2,
   "cap": 2,

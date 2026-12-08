@@ -1031,3 +1031,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1877 | evt_mobj.c | evt_mobj_hunmer_blk | medium | 380 | yes | 100 | 1 | 7c98855 | matched first build: Vec3 initialised local with (f32)(f64) stores, like jumpstand family |
 | 1878 | evt_mobj.c | mobj_kaze | medium | 380 | yes | 100 | 5 | d7e8e0c | u32 sfx handle for addis/cmplwi -1 compare; (f32)(f64) on second scale store gives the frsp |
 | 1879 | evt_mobj.c | evt_mobj_zyo | medium | 416 | yes | 100 | 2 | 7b8db0d | m2c draft; separate /= statements for flag0 gave exact match |
+| 1880 | evt_mobj.c | mobj_jumpstand | medium | 424 | yes | 100 | 1 | d032532 | m2c draft plus early-break shape; header signature changed to s32(MobjEntry*); matched first build |
