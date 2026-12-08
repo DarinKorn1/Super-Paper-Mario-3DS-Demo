@@ -4,7 +4,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Harness state
 Phase 3 running since 2026-12-08 (harness plan: `dolphin-test-plan.md` sections 14-15).
-Files finished since the last replay: 3 of 5 (imgdrv, icondrv, eff_zunbaba). Replay 4 passes only with lightdrv and envdrv; offscreen, dispdrv and
+Files finished since the last replay: 4 of 5 (imgdrv, icondrv, eff_zunbaba, eff_spm_use). Replay 4 passes only with lightdrv and envdrv; offscreen, dispdrv and
 fadedrv hybrids fail because of duplicated variables (`dolphin-test-plan.md` section 19). Replay 1 passes only with every evt_door and evt_mobj near-miss left as
 original assembly; replay 2 passes; replay 3 passes without `spmario_snd.c`, whose hybrid does not boot
 (`dolphin-test-plan.md` sections 16-18).
@@ -15,6 +15,8 @@ Value check (2026-12-08): all fixed, 0 findings in 2,068 exact functions on mast
 now includes it. Not compared: relF, and references the check reports as NOSYM (e.g. casedrv `wp`).
 
 ## Current file
+- `eff_spm_use.c` (#91) **finished 2026-12-08**: 3 of 3 exactly 100%; linking failed (kept `NonMatching`).
+  Next: #92 `eff_cheri_shell.c`; replay due after it.
 - `eff_zunbaba.c` (#90) **finished 2026-12-08**: 3 checked, 2 exactly 100%; `func_800930d4` 94.40 on `wip/`. Not
   linkable. Next: #91 `eff_spm_use.c`.
 - `icondrv.c` (#89) **finished 2026-12-08**: 25 checked, 19 exactly 100%; on `wip/`: `func_80074fe8` 99.95,
