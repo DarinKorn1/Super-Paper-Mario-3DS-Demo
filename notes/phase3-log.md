@@ -1005,3 +1005,5 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1851 | evt_mobj.c | func_800f379c | small | 112 | yes | 100 | 2 | 363a944 | joint name getter; local prototype |
 | 1852 | evt_mobj.c | func_800f3fa8 | small | 112 | yes | 100 | 1 | a24cc70 | two-arg setter at 0x21c |
 | 1853 | evt_mobj.c | func_800f429c | small | 112 | yes | 100 | 1 | 1dbb34b | two-arg setter at 0x54 |
+| 1854 | evt_mobj.c | evt_mobj_entry | small | 124 | yes | 100 | 1 | ec0b0f2 | matched first build; header declared as user func |
+| 1855 | evt_mobj.c | evt_mobj_exec_cancel | small | 120 | yes | 100 | 1 | 1dceab8 | string literal "me" via strcmp |

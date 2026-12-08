@@ -2101,6 +2101,34 @@
   },
   "size": 48
  },
+ "evt_mobj:evt_mobj_entry": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "matched first build; header declared as user func",
+   "pct": 100.0,
+   "ref": "ec0b0f2",
+   "time": 1796720776
+  },
+  "size": 124
+ },
+ "evt_mobj:evt_mobj_exec_cancel": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "string literal \"me\" via strcmp",
+   "pct": 100.0,
+   "ref": "1dceab8",
+   "time": 1796720684
+  },
+  "size": 120
+ },
  "evt_mobj:evt_mobj_hit_onoff": {
   "builds": 1,
   "cap": 1,
