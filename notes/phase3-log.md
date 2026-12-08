@@ -1039,3 +1039,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1885 | evt_mobj.c | evt_mobj_thako | medium | 484 | incomplete | 96.24 | 6 | wip/evt_mobj_thako edaa2b3 | table struct copy + names pointer + 'type += 2' + declaration order; left: entry/names register swap |
 | 1886 | evt_mobj.c | func_800f8030 | medium | 484 | yes | 100 | 3 | 868fa7e | used !(x < 1.0f) for blt; clear flag before setting state |
 | 1887 | evt_mobj.c | func_800f821c | medium | 492 | yes | 100 | 2 | 840fa7a | flag clear before state=0 fixed register order |
+| 1888 | evt_mobj.c | func_800f4018 | medium | 532 | yes | 100 | 1 | ec07a8e | same shape as the npc jump function; matched first build |
