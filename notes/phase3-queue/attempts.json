@@ -1122,6 +1122,20 @@
   },
   "size": 16
  },
+ "envdrv:func_80063f20": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "capture work struct at 0x88 with OSTime; (u16)((u32)x >> 1) gives extrwi",
+   "pct": 100.0,
+   "ref": "8a646c5",
+   "time": 1796761325
+  },
+  "size": 228
+ },
  "envdrv:func_80064004": {
   "builds": 1,
   "cap": 1,
