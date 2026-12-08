@@ -3387,6 +3387,48 @@
   },
   "size": 44
  },
+ "evt_snd:evt_snd_bgmoff_f_d": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straight match: load arg0 before evtGetValue",
+   "pct": 100.0,
+   "ref": "351b862",
+   "time": 1796741565
+  },
+  "size": 68
+ },
+ "evt_snd:evt_snd_bgmon": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "explicit u32 cast for flags (-W error)",
+   "pct": 100.0,
+   "ref": "beb10ed",
+   "time": 1796741608
+  },
+  "size": 68
+ },
+ "evt_snd:evt_snd_channel_fadeout": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straight match",
+   "pct": 100.0,
+   "ref": "387325d",
+   "time": 1796741645
+  },
+  "size": 68
+ },
  "evt_snd:evt_snd_envon": {
   "builds": 1,
   "cap": 1,
@@ -3526,6 +3568,34 @@
    "time": 1796741080
   },
   "size": 44
+ },
+ "evt_snd:func_800d22d8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straight match",
+   "pct": 100.0,
+   "ref": "c22d395",
+   "time": 1796741674
+  },
+  "size": 68
+ },
+ "evt_snd:func_800d2388": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "header declared it UNKNOWN_FUNCTION; changed to EVT_UNKNOWN_USER_FUNC",
+   "pct": 100.0,
+   "ref": "20ac471",
+   "time": 1796741714
+  },
+  "size": 68
  },
  "evt_snd:func_800d247c": {
   "builds": 1,

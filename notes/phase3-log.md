@@ -1120,3 +1120,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1966 | evt_snd.c | evt_snd_sfx_wait_name | tiny | 64 | yes | 100 | 1 | bd65198 | return x ? 0 : 2 |
 | 1967 | evt_snd.c | evt_snd_sfxon | tiny | 52 | yes | 100 | 1 | ebf1d7b | cast spsndSFXOn to return s32 |
 | 1968 | evt_snd.c | func_800d247c | tiny | 60 | yes | 100 | 1 | 2c92e3e | return x ? 0 : 2, s32 cast of callee |
+| 1969 | evt_snd.c | evt_snd_bgmoff_f_d | small | 68 | yes | 100 | 1 | 351b862 | straight match: load arg0 before evtGetValue |
+| 1970 | evt_snd.c | evt_snd_bgmon | small | 68 | yes | 100 | 3 | beb10ed | explicit u32 cast for flags (-W error) |
+| 1971 | evt_snd.c | evt_snd_channel_fadeout | small | 68 | yes | 100 | 1 | 387325d | straight match |
+| 1972 | evt_snd.c | func_800d22d8 | small | 68 | yes | 100 | 1 | c22d395 | straight match |
+| 1973 | evt_snd.c | func_800d2388 | small | 68 | yes | 100 | 3 | 20ac471 | header declared it UNKNOWN_FUNCTION; changed to EVT_UNKNOWN_USER_FUNC |
