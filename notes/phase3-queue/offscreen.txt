@@ -1,0 +1,11 @@
+1 tiny func_800352b4:24 offscreenReset:24
+2 small func_800350a0:92 func_80035478:96 func_800350fc:112
+3 medium offscreenMain:136
+4 medium func_8003521c:152
+5 medium offscreenNameToId:176
+6 medium func_800353c4:180
+7 medium func_800352cc:248
+8 medium func_800354d8:252
+9 medium offscreenDisp:340
+10 medium offscreenEntry:396
+11 medium offscreenAddBoundingBox:408

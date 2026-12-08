@@ -1278,3 +1278,5 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2124 | lightdrv.c | lightInit | medium | 436 | incomplete | 97.94 | 6 | wip/lightInit 2f2f4a8 | straight field stores to static LightEntry; Vec3 locals after strcpy; only argument setup order (addi r3/r4/sth) and pool labels differ |
 | 2125 | lightdrv.c | lightGetNearObj | large | 676 | functionally complete | 99.08 | 5 | wip/lightGetNearObj 40795f3 | register swaps only: sort-pointer vs index in both fill loops and in the output loop; wp local needed for r7 reuse |
 | 2126 | lightdrv.c | lightEntry | large | 816 | incomplete | 90.45 | 7 | wip/lightEntry d6afeeb | gave up at 7/8: saved-register allocation (savegpr_18 vs 19) not matched; attn table copy needs a 3-step loop; dummy static puts PAPER/PAPERI first in string pool |
+| 2127 | offscreen.c | func_800352b4 | tiny | 24 | yes | 100 | 1 | c6b1a21 | entry pointer plus 4; header signature fixed |
+| 2128 | offscreen.c | offscreenReset | tiny | 24 | yes | 100 | 1 | f270b98 | memset of entries array |
