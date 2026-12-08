@@ -85,6 +85,8 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | seq_mapChangeMain | seq_mapchange.c | 2868 | huge (over 2,044 B): stub left |
 | seq_logoDisp | seq_logo.c | 3136 | huge (over 2,044 B): stub left |
 | homebuttonMain | homebuttondrv.c | 2180 | huge (over 2,044 B): stub left |
+| loadMain | seq_load_sub.c | 4468 | huge (over 2,044 B): stub left |
+| func_8017e880 | seq_load_sub.c | 9296 | huge (over 2,044 B): stub left |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)

@@ -1176,3 +1176,6 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2022 | gxsub.c | gxsubDrawTextureMtx | large | 820 | yes | 100 | 1 | 364f523 | matched first build; only pool labels differ in fdiff |
 | 2023 | gxsub.c | gxsubDrawTexture | large | 880 | yes | 100 | 1 | 4502226 | Followed gxsubDrawTextureMtx shape; __fabsf scale; first build only pool labels |
 | 2024 | gxsub.c | gxsubDrawDottedLine | large | 1168 | yes | 100 | 3 | 8a0289e | dotted line via u16 texcoords, ends with inlined gxsubInit_Cam; width / 8.0f gives the fmuls operand order |
+| 2025 | seq_load_sub.c | loadMain | huge | 4468 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2026 | seq_load_sub.c | func_8017e880 | huge | 9296 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2027 | seq_load_sub.c | loadExit | tiny | 12 | yes | 100 | 3 | b81d0b9 | fileFree of wp->fileselTpl via lbl_805ae0d0 |

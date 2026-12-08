@@ -1,0 +1,4 @@
+1 tiny loadExit:12
+2 medium loadInit:408
+3 large func_8017e5f8:648
+4 large func_8017e320:728
