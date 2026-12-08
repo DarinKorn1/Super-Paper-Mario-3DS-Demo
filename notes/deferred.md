@@ -334,4 +334,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | evt_door_enable_disable_door_desc | evt_door.c | 624 | 97.85%, wip/evt_door_enable_disable_door_desc 70fe94e |
 | evt_door_set_dokan_descs | evt_door.c | 636 | 99.96%, wip/evt_door_set_dokan_descs 8c43b5b |
 | evt_door_enable_disable_dokan_desc | evt_door.c | 720 | 96.67%, wip/evt_door_enable_disable_dokan_desc c01adfb |
+| func_800e3b60 | evt_door.c | 916 | 96.72%, wip/func_800e3b60 1ef4f07 |
 <!-- retry-end -->

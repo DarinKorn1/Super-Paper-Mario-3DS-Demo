@@ -969,3 +969,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1815 | evt_door.c | evt_door_set_door_descs | large | 760 | yes | 100 | 2 | 686faba | func_800e0d78 takes a 16-word args array; declaring n before caseFlags fixed r24/r25 |
 | 1816 | evt_door.c | func_800e1934 | large | 824 | yes | 100 | 8 | 33125a6 | block-scoped locals per loop; separate function-level counter for off-branch mario loop; header decl changed to EVT_DECLARE_USER_FUNC |
 | 1817 | evt_door.c | func_800e120c | large | 884 | yes | 100 | 1 | 7287df0 | switch cases 0/1, 2, 3 from m2c draft; matched on first build |
+| 1818 | evt_door.c | func_800e3b60 | large | 916 | incomplete | 96.72 | 8 | wip/func_800e3b60 1ef4f07 | switch matches; wp/i/num register order and final table index differ; last edit (no wp local) unverified by diff |
