@@ -1280,3 +1280,6 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2126 | lightdrv.c | lightEntry | large | 816 | incomplete | 90.45 | 7 | wip/lightEntry d6afeeb | gave up at 7/8: saved-register allocation (savegpr_18 vs 19) not matched; attn table copy needs a 3-step loop; dummy static puts PAPER/PAPERI first in string pool |
 | 2127 | offscreen.c | func_800352b4 | tiny | 24 | yes | 100 | 1 | c6b1a21 | entry pointer plus 4; header signature fixed |
 | 2128 | offscreen.c | offscreenReset | tiny | 24 | yes | 100 | 1 | f270b98 | memset of entries array |
+| 2129 | offscreen.c | func_800350a0 | small | 92 | yes | 100 | 1 | 22fce54 | flags word at entry start, four u16 outputs |
+| 2130 | offscreen.c | func_800350fc | small | 112 | yes | 100 | 3 | 3a2fa89 | re-read flags through pointer instead of local to get add+lwzx |
+| 2131 | offscreen.c | func_80035478 | small | 96 | yes | 100 | 1 | d498d2e | flag check then u16 range compare, four u16 outputs |

@@ -9963,6 +9963,34 @@
   },
   "size": 1304
  },
+ "offscreen:func_800350a0": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "flags word at entry start, four u16 outputs",
+   "pct": 100.0,
+   "ref": "22fce54",
+   "time": 1796758636
+  },
+  "size": 92
+ },
+ "offscreen:func_800350fc": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "re-read flags through pointer instead of local to get add+lwzx",
+   "pct": 100.0,
+   "ref": "3a2fa89",
+   "time": 1796758727
+  },
+  "size": 112
+ },
  "offscreen:func_800352b4": {
   "builds": 1,
   "cap": 1,
@@ -9976,6 +10004,20 @@
    "time": 1796758541
   },
   "size": 24
+ },
+ "offscreen:func_80035478": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "flag check then u16 range compare, four u16 outputs",
+   "pct": 100.0,
+   "ref": "d498d2e",
+   "time": 1796758672
+  },
+  "size": 96
  },
  "offscreen:offscreenReset": {
   "builds": 1,
