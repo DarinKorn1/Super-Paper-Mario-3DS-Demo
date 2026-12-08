@@ -354,6 +354,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | seqGameReadConnectedMapNames | seq_game.c | 516 | 97.83%, wip/seqGameReadConnectedMapNames a017289 |
 | seqGamePreloadConnectedMaps | seq_game.c | 972 | 97.74%, wip/seqGamePreloadConnectedMaps bb5ed87 |
 | wiiDvdCheckThread | spmario.c | 1064 | 99.96%, wip/wiiDvdCheckThread 2609847 |
+| spmarioInit | spmario.c | 1788 | 98.69%, wip/spmarioInit 1d023fe |
 <!-- retry-end -->
 
 - `seq_game.c`: `loadMapdataBin` is exact only with a made-up helper `seqGameStringPoolPad()` (holds the string "p_wii_" in place). Remove it once the earlier function using that string is decompiled, and before linking the file.

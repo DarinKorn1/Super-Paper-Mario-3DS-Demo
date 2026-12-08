@@ -1075,3 +1075,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1921 | spmario.c | spmarioMain | medium | 624 | yes | 100 | 4 | 11b6c13 | static inline shutdown helper; casts for header prototypes (DVDGetDriveStatus, wpadAllRumbleOff) |
 | 1922 | spmario.c | wiiRumbleCheck | large | 692 | yes | 100 | 3 | 4f41f5f | overlay struct for rumble fields; (s32)gp + i cast fixes add operand order; flag store before time store |
 | 1923 | spmario.c | wiiDvdCheckThread | large | 1064 | incomplete | 99.96 | 8 | wip/wiiDvdCheckThread 2609847 | store discIsEjected before messageId fixed constant reuse; non-static because unreferenced static is dropped until spmarioInit exists |
+| 1924 | spmario.c | spmarioInit | large | 1788 | incomplete | 98.69 | 8 | wip/spmarioInit 1d023fe | only r30/r31 swap (mode table base vs wide flag) left; table is likely file-local .data (pooled base), declared extern here; unusedZero is a byte |
