@@ -1338,3 +1338,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2184 | fadedrv.c | func_800679d8 | medium | 224 | yes | 100 | 1 | 10ea16d | loop calling inlined func_8006783c; matched first build |
 | 2185 | fadedrv.c | func_80067588 | medium | 624 | yes | 100 | 1 | aaff210 | m2c draft plus inline GXPosition3f32 and local GXColor initialisers matched first build |
 | 2186 | fadedrv.c | func_80066e4c | large | 1852 | yes | 100 | 8 | d0579d8 | no m2c draft (jumptable); fixed assert arg via u32 pointer, sdata section attr, /2.0f, repeated progress access |
+| 2187 | fadedrv.c | fadeEntry | large | 2040 | incomplete | 99.58 | 8 | wip/fadeEntry 6c33d01 | jump-table switches matched; only case 1-8 differs: original keeps wp->entries base in r3 for entries[1]/[0]/[2], ours folds offsets |

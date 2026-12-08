@@ -4549,6 +4549,20 @@
   },
   "size": 108
  },
+ "fadedrv:fadeEntry": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "jump-table switches matched; only case 1-8 differs: original keeps wp->entries base in r3 for entries[1]/[0]/[2], ours folds offsets",
+   "pct": 99.58235,
+   "ref": "wip/fadeEntry 6c33d01",
+   "time": 1796763543
+  },
+  "size": 2040
+ },
  "fadedrv:fadeGetFadeInLength": {
   "builds": 1,
   "cap": 1,
