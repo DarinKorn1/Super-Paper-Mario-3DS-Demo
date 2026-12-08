@@ -1366,3 +1366,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2212 | icondrv.c | iconFlagOff | medium | 140 | yes | 100 | 1 | 87916d5 | matched first build using the existing iconFindEntry inline (moved above) |
 | 2213 | icondrv.c | iconFlagOn | medium | 140 | yes | 100 | 1 | 233ac7d | reused iconFindEntry inline like iconFlagOff |
 | 2214 | icondrv.c | iconDelete | medium | 148 | yes | 100 | 1 | 70f7b3a | matched first build; same find loop as iconFlagOff, clearing flag 1 |
+| 2215 | icondrv.c | func_80074fe8 | medium | 164 | functionally complete | 99.95 | 2 | wip/func_80074fe8 b08b433 | gave up at 2/6: declare i before entry pointer fixed registers; functionally complete, only string-pool offsets differ (undecompiled earlier functions) |
