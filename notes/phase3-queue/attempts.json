@@ -1288,6 +1288,20 @@
   },
   "size": 16
  },
+ "evt_door:func_800e120c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "switch cases 0/1, 2, 3 from m2c draft; matched on first build",
+   "pct": 100.0,
+   "ref": "7287df0",
+   "time": 1796717395
+  },
+  "size": 884
+ },
  "evt_door:func_800e186c": {
   "builds": 1,
   "cap": 1,
