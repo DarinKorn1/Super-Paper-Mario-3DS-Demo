@@ -1,0 +1,45 @@
+1 tiny func_8023cc98:4 func_8023ce1c:4 func_8023dc90:4 spsndBGMOff_f_d_alt:4 spsndBGMOn_f_d_alt:4 spsndENVOn:4 func_8023cc90:8 func_8023dc88:8 spsndBGMOff:8 spsndBGMOn:8
+2 tiny spsndSFXOn_3D:8 func_8023e2a0:12 func_8023e324:16 spsndGetFlag:16 spsndSetSFXReverbMode:16 spsndClearFlag:24 spsndSFXOn:24 spsndSFXOnVol:24 spsndSFXOn_UnkEffect:24 spsndSetFlag:24
+3 tiny __arraydtor_spsndSfxPlayers:28 func_8023e308:28 func_8023d1f8:32 spsndCheckBgmPlaying:32 spsndGetSFXEntry:32 spsndGetBgmName:40 func_80237a10:56 func_80237b94:60 spsndSetPosDirListener:64
+4 small spsndSFX_vol:72 func_80238868:76 spsndMain:80 spsndSFX_flagOff:80 spsndSFX_flagOn:80
+5 small func_8023c484:84 spsndExit:84 func_8023e2ac:92 spsndSetSfxPlayerPos:92 spsndSFX_chk:96
+6 small spsndSFX_pit:96 func_8023824c:100 func_80238804:100 func_8023e334:104 func_8023e3b8:124
+7 small spsndSFX_chkName:128
+8 medium func_8023872c:136
+9 medium spsndSFX_getIdPlayingName:136
+10 medium spsndUnpause:144
+11 medium func_80237a48:160
+12 medium func_8023d218:160
+13 medium spsndSFX_delay:168
+14 medium func_80237ae8:172
+15 medium spsndPause:176
+16 medium func_8023cf14:212
+17 medium func_8023d0dc:212
+18 medium func_8023b77c:220
+19 medium func_8023b974:228
+20 medium func_8023dda4:236
+21 medium func_8023dfa0:236
+22 medium spsndSFXOff:236
+23 medium func_8023ce20:244
+24 medium func_8023cfe8:244
+25 medium func_8023b680:252
+26 medium __sinit_spmario_snd_c:260
+27 medium func_8023dc94:272
+28 medium func_8023de90:272
+29 medium func_8023e08c:272
+30 medium func_8023b858:284
+31 medium func_8023d2b8:300
+32 medium func_8023db5c:300
+33 medium func_8023b38c:328
+34 medium _spsndSFXOn:352
+35 medium spsndBGMOff_f_d:352
+36 medium func_8023cc9c:384
+37 medium func_802380b8:404
+38 medium func_8023cab4:476
+39 medium func_802388f4:528
+40 large spsndInit:664
+41 large spsndENVMain:836
+42 large spsndENVOn_f_d:1072
+43 large spsndBGMOn_f_d:1124
+44 large func_80237bd0:1256
+45 large func_80238b04:1484

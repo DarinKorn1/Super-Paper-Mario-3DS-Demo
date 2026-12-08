@@ -1182,3 +1182,16 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2028 | seq_load_sub.c | loadInit | medium | 408 | yes | 100 | 3 | fb9ebf7 | static inline byte-wise GXColor copy gave the per-colour address reuse |
 | 2029 | seq_load_sub.c | func_8017e5f8 | large | 648 | yes | 100 | 4 | 0274a7f | signed loop counter with unsigned bound (i < 8u) keeps add r4 instead of an induction variable |
 | 2030 | seq_load_sub.c | func_8017e320 | large | 728 | functionally complete | 99.78 | 4 | wip/func_8017e320 0498a08 | w/h assigned then *=4.0f separately fixed conversion order; remaining: pool labels and fmuls operand order on the half-size products (try constant order e.g. 0.5f*w vs w*0.5f) |
+| 2031 | spmario_snd.c | spsndSFXMain | huge | 5960 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2032 | spmario_snd.c | __spsndSFXOn | huge | 2264 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2033 | spmario_snd.c | spsndBGMMain | huge | 2052 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2034 | spmario_snd.c | func_8023cc90 | tiny | 8 | yes | 100 | 1 | bf01d20 | tail-call thunk |
+| 2035 | spmario_snd.c | func_8023cc98 | tiny | 4 | yes | 100 | 1 | b57839b | tail-call thunk |
+| 2036 | spmario_snd.c | func_8023ce1c | tiny | 4 | yes | 100 | 1 | c2a1b1b | tail-call thunk |
+| 2037 | spmario_snd.c | func_8023dc88 | tiny | 8 | yes | 100 | 1 | dabb5e7 | tail-call thunk |
+| 2038 | spmario_snd.c | func_8023dc90 | tiny | 4 | yes | 100 | 1 | 8f78b86 | tail-call thunk |
+| 2039 | spmario_snd.c | spsndBGMOff | tiny | 8 | yes | 100 | 1 | a2b8777 | tail-call thunk |
+| 2040 | spmario_snd.c | spsndBGMOff_f_d_alt | tiny | 4 | yes | 100 | 2 | 05ea023 | tail-call thunk |
+| 2041 | spmario_snd.c | spsndBGMOn | tiny | 8 | yes | 100 | 1 | 139cdb9 | tail-call thunk |
+| 2042 | spmario_snd.c | spsndBGMOn_f_d_alt | tiny | 4 | yes | 100 | 1 | 46d7c11 | tail-call thunk |
+| 2043 | spmario_snd.c | spsndENVOn | tiny | 4 | yes | 100 | 1 | 983c292 | tail-call thunk |

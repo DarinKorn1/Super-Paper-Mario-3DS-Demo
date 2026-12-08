@@ -87,6 +87,9 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | homebuttonMain | homebuttondrv.c | 2180 | huge (over 2,044 B): stub left |
 | loadMain | seq_load_sub.c | 4468 | huge (over 2,044 B): stub left |
 | func_8017e880 | seq_load_sub.c | 9296 | huge (over 2,044 B): stub left |
+| spsndSFXMain | spmario_snd.c | 5960 | huge (over 2,044 B): stub left |
+| __spsndSFXOn | spmario_snd.c | 2264 | huge (over 2,044 B): stub left |
+| spsndBGMMain | spmario_snd.c | 2052 | huge (over 2,044 B): stub left |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)

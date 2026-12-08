@@ -11500,6 +11500,146 @@
   },
   "size": 692
  },
+ "spmario_snd:func_8023cc90": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tail-call thunk",
+   "pct": 100.0,
+   "ref": "bf01d20",
+   "time": 1796745193
+  },
+  "size": 8
+ },
+ "spmario_snd:func_8023cc98": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tail-call thunk",
+   "pct": 100.0,
+   "ref": "b57839b",
+   "time": 1796745009
+  },
+  "size": 4
+ },
+ "spmario_snd:func_8023ce1c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tail-call thunk",
+   "pct": 100.0,
+   "ref": "c2a1b1b",
+   "time": 1796745040
+  },
+  "size": 4
+ },
+ "spmario_snd:func_8023dc88": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tail-call thunk",
+   "pct": 100.0,
+   "ref": "dabb5e7",
+   "time": 1796745222
+  },
+  "size": 8
+ },
+ "spmario_snd:func_8023dc90": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tail-call thunk",
+   "pct": 100.0,
+   "ref": "8f78b86",
+   "time": 1796745065
+  },
+  "size": 4
+ },
+ "spmario_snd:spsndBGMOff": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tail-call thunk",
+   "pct": 100.0,
+   "ref": "a2b8777",
+   "time": 1796745247
+  },
+  "size": 8
+ },
+ "spmario_snd:spsndBGMOff_f_d_alt": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tail-call thunk",
+   "pct": 100.0,
+   "ref": "05ea023",
+   "time": 1796745103
+  },
+  "size": 4
+ },
+ "spmario_snd:spsndBGMOn": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tail-call thunk",
+   "pct": 100.0,
+   "ref": "139cdb9",
+   "time": 1796745284
+  },
+  "size": 8
+ },
+ "spmario_snd:spsndBGMOn_f_d_alt": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tail-call thunk",
+   "pct": 100.0,
+   "ref": "46d7c11",
+   "time": 1796745136
+  },
+  "size": 4
+ },
+ "spmario_snd:spsndENVOn": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tail-call thunk",
+   "pct": 100.0,
+   "ref": "983c292",
+   "time": 1796745165
+  },
+  "size": 4
+ },
  "sptexture:sptextureGet": {
   "builds": 4,
   "cap": 4,
