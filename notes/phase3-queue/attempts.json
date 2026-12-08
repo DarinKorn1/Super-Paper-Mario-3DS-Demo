@@ -11668,6 +11668,20 @@
   },
   "size": 220
  },
+ "spmario_snd:func_8023b858": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "declaring target before p fixed r8/r9 swap; header UNKNOWN_FUNCTION replaced with prototype",
+   "pct": 100.0,
+   "ref": "5e7cdf5",
+   "time": 1796748378
+  },
+  "size": 284
+ },
  "spmario_snd:func_8023b974": {
   "builds": 2,
   "cap": 2,
