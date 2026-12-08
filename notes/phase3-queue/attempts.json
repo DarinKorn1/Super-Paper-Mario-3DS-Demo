@@ -6090,6 +6090,20 @@
   },
   "size": 84
  },
+ "icondrv:iconNumberDispGx": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "full body, right length (354 lines); returns s32 x offset (header changed from void), leftover is saved-register allocation",
+   "pct": 92.48036,
+   "ref": "wip/iconNumberDispGx c0690d5",
+   "time": 1796768914
+  },
+  "size": 1324
+ },
  "icondrv:iconReInit": {
   "builds": 1,
   "cap": 1,
