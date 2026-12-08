@@ -3653,6 +3653,20 @@
   },
   "size": 88
  },
+ "evt_snd:evt_snd_sfxon_character": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "switch on (s8) mario character; matched first try",
+   "pct": 100.0,
+   "ref": "e0687cb",
+   "time": 1796743064
+  },
+  "size": 208
+ },
  "evt_snd:evt_snd_sfxon_npc": {
   "builds": 1,
   "cap": 1,

@@ -1155,3 +1155,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2001 | evt_snd.c | evt_snd_sfxon_npc_delay | medium | 156 | yes | 100 | 1 | 867048d | matched first build: three evtGetValue locals, then npc lookup; id passed to cast spsndSFX_delay |
 | 2002 | evt_snd.c | func_800d2a58 | medium | 156 | yes | 100 | 2 | 32119e6 | modelled on evt_snd_sfxon_3d; header decl changed to EVT_UNKNOWN_USER_FUNC, s32/u32 casts |
 | 2003 | evt_snd.c | func_800d2ed0 | medium | 164 | yes | 100 | 2 | e7b2721 | delay pattern like func_800d2c58; header UNKNOWN_FUNCTION changed to EVT_UNKNOWN_USER_FUNC |
+| 2004 | evt_snd.c | evt_snd_sfxon_character | medium | 208 | yes | 100 | 1 | e0687cb | switch on (s8) mario character; matched first try |
