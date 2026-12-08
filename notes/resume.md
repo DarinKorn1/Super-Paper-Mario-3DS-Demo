@@ -4,7 +4,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Harness state
 Phase 3 running since 2026-12-08 (harness plan: `dolphin-test-plan.md` sections 14-15).
-Files finished since the last replay: 0 of 5. Replay 1 passes only with every evt_door and evt_mobj near-miss left as
+Files finished since the last replay: 1 of 5 (lightdrv). Replay 1 passes only with every evt_door and evt_mobj near-miss left as
 original assembly; replay 2 passes; replay 3 passes without `spmario_snd.c`, whose hybrid does not boot
 (`dolphin-test-plan.md` sections 16-18).
 m2c installed 2026-12-07 (`C:\Users\ender\m2c`, commit c632946; venv `m2c-venv` with graphviz 0.20.3) and added to
@@ -14,6 +14,8 @@ Value check (2026-12-08): all fixed, 0 findings in 2,068 exact functions on mast
 now includes it. Not compared: relF, and references the check reports as NOSYM (e.g. casedrv `wp`).
 
 ## Current file
+- `lightdrv.c` (#83) **finished 2026-12-08**: 11 checked, 8 exactly 100%; on `wip/`: `lightGetNearObj` 99.08,
+  `lightInit` 97.94, `lightEntry` 90.45. Not linkable. Next: #84 `offscreen.c`.
 - `spmario_snd.c` (#82) **finished 2026-12-08** (45 batches): 86 checked, 71 exactly 100%; 12 on `wip/` (closest
   `spsndInit` 99.85, `func_802388f4` 99.73; `func_8023ce20`/`func_8023cfe8` both 98.61, retry together), 3 huge. Not
   linkable. Next: #83 `lightdrv.c`.
