@@ -1164,6 +1164,20 @@
   },
   "size": 328
  },
+ "eff_map_bubble:func_80096714": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "2 builds lost to compile errors; remaining diff: original loads from r4, so pointer is the second argument (add an unused first parameter)",
+   "pct": 98.333336,
+   "ref": "wip/func_80096714 ad55a7b",
+   "time": 1796772266
+  },
+  "size": 12
+ },
  "eff_spm_use:func_80093520": {
   "builds": 3,
   "cap": 3,
