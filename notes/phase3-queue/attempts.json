@@ -5894,6 +5894,20 @@
   },
   "size": 140
  },
+ "icondrv:iconFlagOn": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "reused iconFindEntry inline like iconFlagOff",
+   "pct": 100.0,
+   "ref": "233ac7d",
+   "time": 1796767651
+  },
+  "size": 140
+ },
  "icondrv:iconGetTexObj2": {
   "builds": 1,
   "cap": 1,
