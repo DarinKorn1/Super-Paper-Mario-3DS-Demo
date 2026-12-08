@@ -1352,3 +1352,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2198 | imgdrv.c | func_8007508c | medium | 516 | yes | 100 | 2 | 40d830b | matched on first compile after adding header prototype and overlay structs |
 | 2199 | imgdrv.c | func_80076c8c | medium | 532 | yes | 100 | 3 | ad3a159 | local declaration order (id, newEntry, count, i, entry) fixed registers; only label names differ |
 | 2200 | imgdrv.c | func_80075290 | large | 672 | yes | 100 | 3 | 9968dde | tan wrapper inline fixed shape; FPR numbering of z/w/bottom/left and pool labels remained; last edit (decl order) not diffed |
+| 2201 | imgdrv.c | func_8007634c | large | 724 | yes | 100 | 3 | 94cacc8 | switch with case 0 return; local GXColor/Vec3 initialisers; header signature set |

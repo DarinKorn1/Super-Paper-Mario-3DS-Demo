@@ -5894,6 +5894,20 @@
   },
   "size": 36
  },
+ "imgdrv:func_8007634c": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "switch with case 0 return; local GXColor/Vec3 initialisers; header signature set",
+   "pct": 100.0,
+   "ref": "94cacc8",
+   "time": 1796766796
+  },
+  "size": 724
+ },
  "imgdrv:func_80076620": {
   "builds": 3,
   "cap": 3,
