@@ -1356,3 +1356,6 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2202 | imgdrv.c | func_80076750 | large | 876 | yes | 100 | 5 | 4ac25da | dont_inline around func_80076620 keeps the call; GXTexObj copied via u32[8] struct |
 | 2203 | imgdrv.c | func_80077240 | large | 1056 | incomplete | 99.95 | 8 | wip/func_80077240 7088803 | only diff: evaluation order of the two sub[].0x10 != -1 flag args to animSetPaperTexObj (original loads sub1 first) |
 | 2204 | imgdrv.c | func_80075554 | large | 1516 | incomplete | 99.88 | 8 | wip/func_80075554 eea0966 | only diff besides labels: load order of the two offscreenId != -1 args (sub1 loaded first in original) |
+| 2205 | icondrv.c | iconGX | huge | 3344 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2206 | icondrv.c | iconDispGx | tiny | 8 | yes | 100 | 1 | 6efab85 | thin wrapper from m2c draft |
+| 2207 | icondrv.c | iconReInit | tiny | 24 | yes | 100 | 1 | e5670fd | memset of entries; only wp label name differs |

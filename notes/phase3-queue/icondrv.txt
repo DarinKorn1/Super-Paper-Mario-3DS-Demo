@@ -1,0 +1,18 @@
+1 tiny iconDispGx:8 iconReInit:24
+2 small iconGetTexObj2:84 iconInit:84 func_80074f80:104
+3 medium iconSetAlpha:132
+4 medium iconFlagOff:140
+5 medium iconFlagOn:140
+6 medium iconDelete:148
+7 medium func_80074fe8:164
+8 medium iconSetScale:164
+9 medium iconDisp:196
+10 medium iconGetWidthHight:232
+11 medium func_80072da0:264
+12 medium iconGetTexObj:400
+13 medium iconDispGxCol:624
+14 large iconDispGx2:652
+15 large iconEntry:668
+16 large iconEntry2D:668
+17 large iconDispGxAlpha:776
+18 large iconNumberDispGx:1324

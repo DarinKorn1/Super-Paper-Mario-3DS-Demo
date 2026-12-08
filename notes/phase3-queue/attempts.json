@@ -5852,6 +5852,34 @@
   },
   "size": 980
  },
+ "icondrv:iconDispGx": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "thin wrapper from m2c draft",
+   "pct": 100.0,
+   "ref": "6efab85",
+   "time": 1796767301
+  },
+  "size": 8
+ },
+ "icondrv:iconReInit": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "memset of entries; only wp label name differs",
+   "pct": 100.0,
+   "ref": "e5670fd",
+   "time": 1796767329
+  },
+  "size": 24
+ },
  "imgdrv:func_8007508c": {
   "builds": 2,
   "cap": 2,
