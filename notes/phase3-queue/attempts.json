@@ -5964,6 +5964,20 @@
   },
   "size": 184
  },
+ "imgdrv:imgMain": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "for-loop with break over 3 sub-entries; label/pool-only diffs on first build",
+   "pct": 100.0,
+   "ref": "057d9cb",
+   "time": 1796766433
+  },
+  "size": 460
+ },
  "itemdrv:func_80077724": {
   "builds": 2,
   "cap": 2,
