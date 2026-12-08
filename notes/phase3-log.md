@@ -1174,3 +1174,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2020 | gxsub.c | gxsubDrawQuadGradient | medium | 536 | incomplete | 89.03 | 6 | wip/gxsubDrawQuadGradient 31cc864 | colour load / FIFO base scheduling: 48 variants (pipe type, geometry locals, colour locals) all stayed at 44 differing |
 | 2021 | gxsub.c | gxsubDrawLineSquareMtx | medium | 544 | yes | 100 | 1 | 2f67869 | matched first try, pattern from DrawQuadMtx plus camCheck3d zmode |
 | 2022 | gxsub.c | gxsubDrawTextureMtx | large | 820 | yes | 100 | 1 | 364f523 | matched first build; only pool labels differ in fdiff |
+| 2023 | gxsub.c | gxsubDrawTexture | large | 880 | yes | 100 | 1 | 4502226 | Followed gxsubDrawTextureMtx shape; __fabsf scale; first build only pool labels |
