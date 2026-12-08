@@ -1033,3 +1033,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1879 | evt_mobj.c | evt_mobj_zyo | medium | 416 | yes | 100 | 2 | 7b8db0d | m2c draft; separate /= statements for flag0 gave exact match |
 | 1880 | evt_mobj.c | mobj_jumpstand | medium | 424 | yes | 100 | 1 | d032532 | m2c draft plus early-break shape; header signature changed to s32(MobjEntry*); matched first build |
 | 1881 | evt_mobj.c | evt_mobj_kan | medium | 456 | yes | 100 | 3 | 6c81117 | declaring mobj first fixed registers; only float pool label differs (270.0f) |
+| 1882 | evt_mobj.c | func_800f7bac | medium | 464 | yes | 100 | 3 | 2de358e | flag0 clear before state=99 fixed register order; !(x<1.0f) avoided cror |

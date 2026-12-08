@@ -2479,6 +2479,20 @@
   },
   "size": 236
  },
+ "evt_mobj:func_800f7bac": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "flag0 clear before state=99 fixed register order; !(x<1.0f) avoided cror",
+   "pct": 100.0,
+   "ref": "2de358e",
+   "time": 1796722906
+  },
+  "size": 464
+ },
  "evt_mobj:func_800f8214": {
   "builds": 2,
   "cap": 2,
