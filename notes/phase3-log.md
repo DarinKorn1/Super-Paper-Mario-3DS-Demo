@@ -1235,3 +1235,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2081 | spmario_snd.c | spsndUnpause | medium | 144 | incomplete | 86.67 | 6 | wip/spsndUnpause f3e73db | logic complete; original keeps separate base pointers (r31=voices, r3=work) from TU-pooled bss that an extern overlay struct folds away |
 | 2082 | spmario_snd.c | func_80237a48 | medium | 160 | yes | 100 | 3 | ac9ce18 | unsigned literals (0xdu) give cmplwi; copy branch first in if/else |
 | 2083 | spmario_snd.c | func_8023d218 | medium | 160 | yes | 100 | 4 | d718052 | virtual SetPitch via local class; f32 pitch local before inline null check fixed order |
+| 2084 | spmario_snd.c | spsndSFX_delay | medium | 168 | yes | 100 | 1 | 13afe71 | matched first build; header signature set to (u32 id, s32 delay) |
