@@ -80,9 +80,21 @@ The coordinator reads no build output, diffs or source, and keeps **one line** p
    (`decomp-matcher`, model sonnet) with: "Follow `C:\Users\ender\SPM_N3DS_XL\notes\phase3-queue\BRIEF.md`.
    File <file>. Functions: <the batch line>. Size class <class>. Reply with one line."
    When it returns: `python -I notes/tools/land.py <file>` (one line per function; a REFUSED is a blocker). Then the next batch.
-4. File finished: `python -I notes/tools/check_matches.py --unit <file>`. All exactly 100%: flip to `Matching`, build, keep only
+4. File finished: `python -I notes/tools/check_matches.py --unit <file>` and `check_values.py --unit <file>`. All exactly 100%: flip to `Matching`, build, keep only
    if both checksums are OK (otherwise edit the line back). Update `notes/resume.md`; commit and push notes.
 5. Take the next file in plan order from `notes/resume.md` (skip rows marked ANTIGRAVITY in `phase3-plan.md`).
+
+## Verification harness (since 2026-12-07)
+
+- **Values, not just labels.** `check_values.py` compares the constants, calls and variables of every function scored 100%
+  (the official % compares pool labels only). `finish.py` and `land.py` run it on each new function.
+- **Every finished file:** besides `check_matches.py --unit`, run `python -I notes/tools/check_values.py --unit <file>.c`;
+  a finding on a newly matched function means it is not matched.
+- **Every hybrid build:** `hybrid_check.py <file>.c`, build with `hybrid.py --share-data` and `test_build.py`, then
+  `dolphin_test.py run original <build>` (see `notes/dolphin-test-plan.md` section 10) before asking the user to play it.
+- Emulators: only the harness's own folders (`C:\Users\ender\SPM_harness`), never the user's Dolphin/Azahar folders or an
+  `.iso`. The harness scripts close only the emulator they started themselves; never stop any other.
+- 3DS builds: `azahar_test.py` (see `notes/reference.md`).
 
 ## Build and diff facts
 

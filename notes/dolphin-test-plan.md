@@ -260,3 +260,56 @@ it is Dolphin/the game itself, not our build.
   `main.dol` = sanity (sha1 equal to the disc's). This is the true baseline.
 
 Next test: original, then sanity, then 4.
+
+## 9. Pause menu result (2026-12-07, with the data-value check)
+
+All 63 C functions of the hybrid pausewin were compared by VALUE, not just labels.
+
+| Symptom | Cause | Fix | Status |
+|---|---|---|---|
+| Launch warning, invisible background and item list | C and assembly halves each had their own copy of 5 variables (section 5) | `hybrid.py --share-data` | fixed, seen in build 4 |
+| Black screen / GX FIFO errors after loading a save | disc kept the original `relF.bin` while main.dol's data moved (section 6) | `test_build.py` writes `relF.bin`; copy both | fixed, seen in build 4 |
+| Wrong values in our C | `pausewinUpdate` 0.0f for 1.0f; `pluswinCursorDisp` {0,0,0} for {0,0,1}; `pluswinCloseChapters` 22, 24 for 25, 30 | write the original values (not done: master unchanged) | found; no other wrong value in pausewin |
+| Item use freezes (sanity + our relF.bin, and build 4) | **not yet known.** Not our C: sanity has the original main.dol. The only difference then was our compressed relF.bin (952,800 bytes, since reduced to 922,210) | replay `original` against `sanity` with the harness | **open** |
+
+## 10. Automated test harness (2026-12-07)
+
+`notes/tools/dolphin_test.py` (usage at its top). Files are in `C:\Users\ender\SPM_harness\` (disc copy, test user folder,
+runs): game data, never commit or upload. It samples map, game speed, Mario's position and the pause menu's fields every
+300 game frames, saves a screenshot at each, collects warnings from Dolphin's log and reports a stuck frame counter.
+Smoke-booted 2026-12-07: `original` and `sanity` (no input). Not yet tried: replaying a recording.
+
+Replays start **from boot** with the save in the test folder. A save state would put the old build's code back in memory.
+
+### Recording the input (you, once)
+1. In PowerShell, in the project folder: `python -I notes/tools/dolphin_test.py record original`.
+   A second Dolphin opens that uses only the test folder.
+2. Controllers: set Wii Remote 1 to "Emulated Wii Remote", Configure, map the buttons, tick "Sideways Wii Remote".
+3. Get a save into the test folder. It must be a **Europe** save (a USA save will not load), in Flipside with Chapter 1-1
+   open and at least one usable item. From your normal Dolphin: right-click the game > Export Wii Save. In the test
+   Dolphin: Tools > Import Wii Save. If you have no Europe save, play to that point in the test Dolphin and save in game.
+4. Check the settings the script set, and leave them: Config > General "Enable Dual Core" off; Audio: DSP HLE;
+   Advanced: custom clock (RTC) on, CPU clock override off.
+5. **Press Stop so that no game is running** (recording while a game runs makes a save-state recording, which cannot
+   be used). Then Movie > Start Recording Input, and only then File > Open the `main.dol` path the script printed.
+6. Play 3-5 minutes, starting by loading the save: walk around Flipside, flip to 3D and back, talk to an NPC, open the
+   pause menu and visit every tab, use an item, then enter Chapter 1-1. No save states while recording.
+7. Movie > Stop Playing/Recording Input, then Movie > Export Recording, and save as
+   `C:\Users\ender\SPM_harness\input\spm_test.dtm`. Close that Dolphin.
+   Correct recording: no new `spm_test.dtm.sav` file beside it.
+8. Do not save over the test folder's game save afterwards: the replay starts from it.
+
+### Running it (Claude or you)
+- Noise check first: `python -I notes/tools/dolphin_test.py run original original` (should report no differences).
+- Then `... run original sanity`, then `... run original <test build>`.
+- A test build needs `main.dol`, `relF.bin` and `main.elf` in one folder. Folders built before 2026-12-07 have no
+  `main.elf`: rebuild them with `test_build.py` first.
+
+## 11. First recording (2026-12-07): unusable, re-record
+It was made from a save state (`.dtm.sav` beside it). Replayed on `original`, Dolphin did not load the state and the game
+stuck at the wrist-strap screen (frame 196), twice. No replay comparison was possible, so whether the item freeze happens
+in original, sanity or build 4 is still **unknown**. The harness refuses such recordings and calls a run with no samples
+INVALID. Build 4 was rebuilt (identical files, now with `main.elf`) and boots.
+
+The three wrong pausewin values are fixed: `pausewinUpdate`, `pluswinCursorDisp` on master (still 100%);
+`pluswinCloseChapters` on `wip/pluswinCloseChapters-2` (99.99%, names only).

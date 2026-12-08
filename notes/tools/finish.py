@@ -12,6 +12,7 @@ import json
 import re
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 proj = Path(__file__).resolve().parents[2]
@@ -73,6 +74,14 @@ if changed:
         what = 'the full build failed' if pct is None else f'official {pct:.2f}%'
         sys.exit(f'REFUSED: {fn} is not exactly 100% ({what}) and {rec["cap"] - rec["builds"]} builds are left: '
                  f'keep trying with build.py (edits kept; only if no idea is left, add --give-up as the last argument)')
+    if pct == 100.0:  # the % ignores constant VALUES: check them too
+        v = subprocess.run([sys.executable, '-I', str(proj / 'notes/tools/check_values.py'), '--unit', unit + '.c',
+                            '--funcs', fn], capture_output=True, text=True, errors='replace', timeout=600)
+        if v.returncode:
+            found = (v.stdout + v.stderr).strip()[:900]
+            if rec['builds'] < rec['cap'] and not give_up:
+                sys.exit(f'REFUSED: {fn} scores 100% but a value differs (fix it, build with build.py):\n{found}')
+            pct, note = 99.99, f'100% by objdiff but wrong value: {note}'
     if pct == 100.0:
         git('add', '-A')
         git('commit', '-q', '-m', f'Decompile {fn}')
@@ -95,7 +104,7 @@ if changed:
             ref += ' (push failed)'
 if give_up:
     note = f'gave up at {rec["builds"]}/{rec["cap"]}: {note}'
-rec['result'] = {'pct': pct, 'ref': ref, 'note': note, 'logged': False}
+rec['result'] = {'pct': pct, 'ref': ref, 'note': note, 'logged': False, 'time': int(time.time())}
 rec['cap'] = rec['builds']
 data[f'{unit}:{fn}'] = rec
 store.write_text(json.dumps(data, indent=1, sort_keys=True) + '\n', encoding='utf-8', newline='\n')

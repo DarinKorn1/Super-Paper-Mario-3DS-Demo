@@ -101,7 +101,9 @@ class Dol:
 c = Elf(t / f'build/EU0/src/{stem}.o')
 o = Elf(t / f'build/EU0/obj/{stem}.o')
 syms = load_symbols()
-dol = Dol(t / 'build/dolphin/sanity/main.dol')
+sanity = t / 'build/dolphin/sanity/main.dol'
+# on master the normal build is byte-identical to the game when its checksums are OK
+dol = Dol(sanity if sanity.exists() else t / 'build/EU0/main.dol')
 cf, of = c.funcs(), o.funcs()
 lines, counts, dups = [], {}, {}
 
@@ -143,15 +145,27 @@ def show(bs):
     return repr(s[:24].decode('latin-1')) if s and all(32 <= x < 127 or x in (9, 10) for x in s) else f'{len(bs)} bytes'
 
 
-def compare(fn, cr, orr):
-    _, ctype, cs, ca = cr
+# bytes read by a PowerPC load, by primary opcode (lwz, lbz, lhz, lha, lfs, lfd and their update forms)
+LOADS = {32: 4, 33: 4, 34: 1, 35: 1, 40: 2, 41: 2, 42: 2, 43: 2, 48: 4, 49: 4, 50: 8, 51: 8}
+
+
+def compare(fn, cr, orr, text):
+    at, ctype, cs, ca = cr
+    width = LOADS.get(c.data(text, at & ~3, 4)[0] >> 2)
     _, otype, osym, oa = orr
     cname = cs['name'] if cs['type'] != 3 else c.secname(cs['shndx'])
     if osym['shndx']:  # original refers to something inside its own object (local label, extab): offset-level only
         return
     oname = osym['name']
+    tail = oname.rsplit('_', 1)[-1]
+    if oname not in syms and len(tail) == 8 and tail.startswith('80'):  # dtk suffixes repeated local names
+        addr = int(tail, 16)
+        for n2, v in syms.items():
+            if v[1] == addr:
+                oname = n2
+                break
     if oname not in syms:
-        note('EXTERN', fn, f'original target {oname} not in symbols.txt')
+        note('NOSYM', fn, f'original target {oname} not in symbols.txt (not compared)')
         return
     osec, oaddr, osize, olocal = syms[oname]
     if osec == '.text':
@@ -185,6 +199,14 @@ def compare(fn, cr, orr):
     if csec == '.data' and cname.startswith('@stringBase'):
         n = len(dol.read(oaddr + oa, 256).split(b'\0')[0]) + 1
     n = min(n, 64)
+    if cs['type'] != 3 and cs['size'] > ca and not cs['name'].startswith('@stringBase'):
+        n = min(n, cs['size'] - ca)  # do not read past C's own object into its neighbour
+    if width:
+        n = width  # a direct load: only these bytes are used
+    else:  # address taken: if the original holds a string here, compare just the string
+        first = dol.read(oaddr + oa, 256).split(b'\0')[0]
+        if first and all(32 <= x < 127 or x in (9, 10) for x in first):
+            n = len(first) + 1
     cb, ob = c.data(cs['shndx'], coff, n), dol.read(oaddr + oa, n)
     ptrs = {r[0] - coff: r for r in c.rela.get(cs['shndx'], []) if coff <= r[0] < coff + n and r[1] == 1}
     if ptrs:  # a table of pointers: compare what each entry points at, word by word
@@ -228,7 +250,7 @@ for fn, s in sorted(cf.items(), key=lambda kv: kv[1]['value']):
     if [r[0] - s['value'] for r in cr] != [r[0] - so['value'] for r in orr]:
         note('LAYOUT', fn, f'{len(cr)} relocations in C, {len(orr)} in original at different offsets: paired by order')
     for a, b in zip(cr, orr):
-        compare(fn, a, b)
+        compare(fn, a, b, s['shndx'])
     checked += 1
 
 # data defined by C that no C function maps to an original symbol (C-only copies, e.g. tables used only by asm)
@@ -241,8 +263,9 @@ for s in c.syms:
 
 head = f'{f}: {checked} C functions checked; ' + ', '.join(f'{k} {v}' for k, v in sorted(counts.items())) if counts \
     else f'{f}: {checked} C functions checked; no differences'
-out = t / 'hybrid' / f'{Path(stem).name}.check.txt'
-out.parent.mkdir(exist_ok=True)
+outdir = Path(args[args.index('--out') + 1]) if '--out' in args else t / 'hybrid'
+out = outdir / f'{Path(stem).name}.check.txt'
+out.parent.mkdir(parents=True, exist_ok=True)
 out.write_text(head + '\n' + '\n'.join(lines) + '\n', encoding='utf-8')
 # for hybrid.py --share-data: "<C name> <original name> <global|local>" per duplicated variable
 (out.parent / f'{Path(stem).name}.dups.txt').write_text(

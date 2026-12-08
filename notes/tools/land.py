@@ -56,6 +56,10 @@ if on_master:
     if c.returncode:
         print('\n'.join(c.stdout.splitlines()[:20]))
         sys.exit('REFUSED: functions on master are not exactly 100%')
+    v = run([sys.executable, '-I', str(tools / 'check_values.py'), '--unit', unit + '.c', '--funcs', ','.join(on_master)])
+    if v.returncode:
+        print('\n'.join((v.stdout + v.stderr).strip().splitlines()[:20]))
+        sys.exit('REFUSED: functions on master use a wrong value')
     p = run([sys.executable, '-I', str(tools / 'safe_push.py')])
     print('\n'.join((p.stdout + p.stderr).strip().splitlines()[-3:]))
     if p.returncode:

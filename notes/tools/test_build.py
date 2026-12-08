@@ -44,6 +44,8 @@ if mode == 'sanity':
 out = t / 'build/dolphin' / (sys.argv[sys.argv.index('--out') + 1] if '--out' in sys.argv else mode)
 out.mkdir(parents=True, exist_ok=True)
 shutil.copy2(dol, out / 'main.dol')
+if (t / 'build/EU0/main.elf').exists():  # dolphin_test.py needs the addresses of builds that move data
+    shutil.copy2(t / 'build/EU0/main.elf', out / 'main.elf')
 print(f'OK: {out / "main.dol"} ({dol.stat().st_size} bytes)')
 # relF.rel refers to main.dol's code and data by fixed address, so it is rebuilt against every new main.dol and must
 # go on the test disc with it (files/rel/relF.bin, LZ10-compressed), or relF reads moved data once a save is loaded.

@@ -199,3 +199,15 @@ regenerate forever ("still dirty after 100 tries"; `ninja -d explain` showed "st
 Fix: moved the two (git-ignored) files out of the way into the scratchpad (`.../scratchpad/ninjabak/`), ran `ninja` once (full rebuild, exit 0, main.dol OK, relF.rel OK).
 If it recurs: stop ninja/objdiff-cli running in spm-decomp only, move `.ninja_deps` and `.ninja_log` aside, re-run ninja. Never force-kill ninja mid-build.
 
+## Testing 3DS builds in Azahar (2026-12-07)
+`python -I notes/tools/azahar_test.py <file.3dsx|.cia> [--seconds N]` runs a portable copy of Azahar
+(`C:\Users\ender\SPM_harness\azahar`, own `user` folder), saves a screenshot and the log, and counts error lines. Tried
+with `spm3ds-demo.3dsx`. Never run `azahar.exe --help`: it opens the GUI on the normal user folder.
+
+For a future 3DS build of the game, to test it like the Wii harness:
+- The build prints its own state (map, player position, menu state, frame number) with `svcOutputDebugString` every N
+  frames; Azahar logs it (enable the `Debug.Emulated` log filter). No memory reading needed.
+- Input: have a test build read a recorded button file from the SD card, one entry per frame. Convert it from the same
+  play session as the Wii recording. (Azahar also has its own movie record/playback in the GUI.)
+- Compare the printed values with the Wii harness's samples at the same game frame, plus screenshots between 3DS builds.
+- The errors seen today (missing config/mac address files, no title id for a .3dsx) are normal for an empty user folder.

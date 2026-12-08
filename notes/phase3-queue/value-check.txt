@@ -1,0 +1,59 @@
+2068 exact functions in 82 files checked; 58 findings
+itemdrv.c  VALUE  func_8007be24: @2604+0x0 = 4.0f/0x40800000 but original lbl_805b00e4+0x0 = 100.0f/0x42c80000
+itemdrv.c  VALUE  func_8007dd60: @2611+0x0 = 0.5f/0x3f000000 but original lbl_805b0144+0x0 = 20.0f/0x41a00000
+evt_door.c  VALUE  func_800e3ef4: door_color+0x3 = 1 zero bytes but original lbl_805b1dcf+0x0 = 1 bytes
+evt_mario.c  VALUE  evt_mario_direction_face: @3822+0x0 = 360.0f/0x43b40000 but original lbl_805b1ed4+0x0 = 270.0f/0x43870000
+evt_mario.c  VALUE  func_800f1778: @3894+0x0 = 1.0f/0x3f800000 but original lbl_805b1ed8+0x0 = 180.0f/0x43340000
+evt_npc.c  EXTERN evt_npc_set_property: C uses npcTribes+0x0, original uses lbl_8043bf30+0x0
+evt_npc.c  EXTERN func_801053b4: C uses npcTribes+0x0, original uses lbl_8043bf30+0x0
+evt_npc.c  EXTERN evt_npc_get_coin_drop_count: C uses npcTribes+0x0, original uses lbl_8043bf30+0x0
+mot_swim.c  VALUE  func_80115838: @3321+0x0 = 2.0f/0x40000000 but original lbl_805b2144+0x0 = 1.0f/0x3f800000
+mot_swim.c  VALUE  func_8011727c: @3248+0x0 = 1.0f/0x3f800000 but original lbl_805b2104+0x0 = 75.0f/0x42960000
+mot_swim.c  VALUE  func_80117b34: @3248+0x0 = 1.0f/0x3f800000 but original lbl_805b20f0+0x0 = 24.0f/0x41c00000
+mot_swim.c  VALUE  func_80117b34: @3321+0x0 = 2.0f/0x40000000 but original lbl_805b20f4+0x0 = 22.0f/0x41b00000
+mot_swim.c  VALUE  func_80117b34: @3775+0x0 = 0.5f/0x3f000000 but original lbl_805b20f8+0x0 = 0.4000000059604645f/0x3ecccccd
+mot_swim.c  VALUE  func_80117b34: @3248+0x0 = 1.0f/0x3f800000 but original lbl_805b21b0+0x0 = 28.0f/0x41e00000
+mot_swim.c  VALUE  func_80117b34: @3321+0x0 = 2.0f/0x40000000 but original lbl_805b21b4+0x0 = 32.0f/0x42000000
+mot_swim.c  VALUE  func_80117b34: @3882+0x0 = 3.0f/0x40400000 but original lbl_805b2138+0x0 = 30.0f/0x41f00000
+mot_swim.c  VALUE  func_80117c78: @3123+0x0 = 0.0f/0x00000000 but original lbl_805b2144+0x0 = 1.0f/0x3f800000
+mot_swim.c  VALUE  func_80117c78: @3248+0x0 = 1.0f/0x3f800000 but original lbl_805b2120+0x0 = 2.0f/0x40000000
+mot_walk.c  VALUE  func_80118e88: @1842+0x0 = 0.5f/0x3f000000 but original lbl_805b2220+0x0 = 0.75f/0x3f400000
+mot_walk.c  VALUE  func_80118e88: @1843+0x0 = 0.75f/0x3f400000 but original lbl_805b2224+0x0 = 0.5f/0x3f000000
+mot_walk.c  VALUE  func_80118e88: @1844+0x0 = 1.0f/0x3f800000 but original lbl_805b2228+0x0 = 0.0f/0x00000000
+fairy.c  VALUE  func_8011c920: @3198+0x0 = 45.0f/0x42340000 but original lbl_805b22ec+0x0 = 30.0f/0x41f00000
+fairy.c  VALUE  func_8011f2d4: @3668+0x0 = 0.5f/0x3f000000 but original lbl_805b22ec+0x0 = 30.0f/0x41f00000
+fairy.c  VALUE  func_8011f2d4: @3669+0x0 = 2.0f/0x40000000 but original lbl_805b22ac+0x0 = 0.4000000059604645f/0x3ecccccd
+fairy.c  VALUE  func_8011f320: @3668+0x0 = 0.5f/0x3f000000 but original lbl_805b22ec+0x0 = 30.0f/0x41f00000
+fairy.c  VALUE  func_8011f320: @3669+0x0 = 2.0f/0x40000000 but original lbl_805b22ac+0x0 = 0.4000000059604645f/0x3ecccccd
+mario_acrobat.c  VALUE  func_8012fb0c: @2229+0x0 = 36.0f/0x42100000 but original lbl_805b25a8+0x0 = 30.0f/0x41f00000
+mario_acrobat.c  VALUE  func_8012fcb4: @2182+0x0 = 0.0f/0x00000000 but original lbl_805b25f0+0x0 = 180.0f/0x43340000
+mario_acrobat.c  VALUE  func_8012fcb4: @2229+0x0 = 36.0f/0x42100000 but original lbl_805b25a8+0x0 = 30.0f/0x41f00000
+mario_acrobat.c  VALUE  func_8012ffe0: @2182+0x0 = 0.0f/0x00000000 but original lbl_805b25ec+0x0 = 36.0f/0x42100000
+mario_acrobat.c  VALUE  func_8012ffe0: @2295+0x0 = 1.0f/0x3f800000 but original lbl_805b25f4+0x0 = 24.0f/0x41c00000
+mario_acrobat.c  VALUE  func_80130164: @2182+0x0 = 0.0f/0x00000000 but original lbl_805b25ec+0x0 = 36.0f/0x42100000
+mario_acrobat.c  VALUE  func_80130164: @2295+0x0 = 1.0f/0x3f800000 but original lbl_805b25f4+0x0 = 24.0f/0x41c00000
+mario_acrobat.c  VALUE  func_801302e8: @2182+0x0 = 0.0f/0x00000000 but original lbl_805b25ec+0x0 = 36.0f/0x42100000
+mario_acrobat.c  VALUE  func_801302e8: @2295+0x0 = 1.0f/0x3f800000 but original lbl_805b25f4+0x0 = 24.0f/0x41c00000
+mario_acrobat.c  VALUE  func_8012fe5c: @2182+0x0 = 0.0f/0x00000000 but original lbl_805b25ec+0x0 = 36.0f/0x42100000
+mario_acrobat.c  VALUE  func_8012fe5c: @2295+0x0 = 1.0f/0x3f800000 but original lbl_805b25f4+0x0 = 24.0f/0x41c00000
+mario_hit.c  VALUE  func_80133000: @6047+0x0 = 100.0f/0x42c80000 but original lbl_805b26b0+0x0 = 1000.0f/0x447a0000
+mario_motion.c  VALUE  func_801466a8: @3895+0x0 = 0.0f/0x00000000 but original lbl_805b2838+0x0 = 10.0f/0x41200000
+mario_sbr.c  VALUE  func_80150c1c: @3577+0x0 = 1000.0f/0x447a0000 but original lbl_805b28e0+0x0 = 100.0f/0x42c80000
+mario_sbr.c  VALUE  func_801513d8: @3520+0x0 = 0.0f/0x00000000 but original lbl_805b28ec+0x0 = 30.0f/0x41f00000
+mario_sbr.c  VALUE  func_80151694: @3520+0x0 = 0.0f/0x00000000 but original lbl_805b28ec+0x0 = 30.0f/0x41f00000
+mario_sbr.c  VALUE  func_80151800: @3520+0x0 = 0.0f/0x00000000 but original lbl_805b28ec+0x0 = 30.0f/0x41f00000
+mario_sbr.c  VALUE  func_80151c00: @3520+0x0 = 0.0f/0x00000000 but original lbl_805b28ec+0x0 = 30.0f/0x41f00000
+mario_status.c  VALUE  func_8015640c: @6341+0x0 = 0.0f/0x00000000 but original lbl_805b293c+0x0 = 1800.0f/0x44e10000
+mario_status.c  VALUE  func_8015640c: @6342+0x0 = 1.0f/0x3f800000 but original lbl_805b2940+0x0 = 0.0f/0x00000000
+mario_status.c  VALUE  func_801566bc: @6341+0x0 = 0.0f/0x00000000 but original lbl_805b293c+0x0 = 1800.0f/0x44e10000
+mario_status.c  VALUE  func_801568f0: @6341+0x0 = 0.0f/0x00000000 but original lbl_805b293c+0x0 = 1800.0f/0x44e10000
+mario_status.c  VALUE  func_80156b24: @6341+0x0 = 0.0f/0x00000000 but original lbl_805b293c+0x0 = 1800.0f/0x44e10000
+mario_status.c  VALUE  func_80156d58: @6341+0x0 = 0.0f/0x00000000 but original lbl_805b293c+0x0 = 1800.0f/0x44e10000
+mario_status.c  VALUE  func_80158c98: @6495+0x0 = 2400.0f/0x45160000 but original lbl_805b29a8+0x0 = 600.0f/0x44160000
+mario_status.c  VALUE  func_8015bc00: @6341+0x0 = 0.0f/0x00000000 but original lbl_805b2994+0x0 = 1.0f/0x3f800000
+mario_status.c  VALUE  func_8015c310: @7101+0x0 = 30.0f/0x41f00000 but original lbl_805b29b4+0x0 = 5.0f/0x40a00000
+mot_slit.c  VALUE  func_80176918: @2916+0x0 = 270.0f/0x43870000 but original lbl_805b2ec0+0x0 = 180.0f/0x43340000
+mot_slit.c  VALUE  func_80176dd4: @2916+0x0 = 270.0f/0x43870000 but original lbl_805b2ec0+0x0 = 180.0f/0x43340000
+levelupwindow.c  VALUE  func_801818e8: @2036+0x0 = 60.0f/0x42700000 but original lbl_805b3200+0x0 = 255.0f/0x437f0000
+charmwindow.c  VALUE  func_80182644: @701+0x0 = 0.0f/0x00000000 but original lbl_805b3218+0x0 = 20.0f/0x41a00000
+charmwindow.c  VALUE  func_80182ba0: @752+0x0 = 60.0f/0x42700000 but original lbl_805b3270+0x0 = 255.0f/0x437f0000

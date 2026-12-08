@@ -2,6 +2,16 @@
 
 Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator loop: `CLAUDE.md`.
 
+## Paused (2026-12-07, user request)
+Do not resume phase 3 until the user has recorded the input file and the harness has replayed it once
+(`dolphin-test-plan.md` sections 9-10).
+m2c installed 2026-12-07 (`C:\Users\ender\m2c`, commit c632946; venv `m2c-venv` with graphviz 0.20.3) and added to
+BRIEF.md. After 20 functions run `python -I notes/tools/m2c_measure.py` and record the result here.
+First recording was from a save state: re-record from boot (section 11).
+Value check: pausewin fixed (master 0993acd). Still 58 findings in 42 "exact" master functions
+(39 wrong values, 3 unknown names in evt_npc; `phase3-queue/value-check.txt`); not fixed. relF not checked.
+Push of `wip/pluswinCloseChapters-2` failed (github.com unreachable); it is committed locally, push it later.
+
 ## Current file
 - `npcdrv.c` (#26) **finished 2026-11-28** (all 145 batches). `check_matches.py --unit`: 254 checked, 134 exactly 100%, 120 not
   (24 huge deferred + 96 on `wip/<function>` branches). Master builds, both checksums OK, pushed. Not linkable.
