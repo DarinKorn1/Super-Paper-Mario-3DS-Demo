@@ -977,3 +977,7 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1823 | cam_road.c | func_80052734 | huge | 2660 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
 | 1824 | cam_road.c | func_800533cc | huge | 2300 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
 | 1825 | cam_road.c | func_80053198 | tiny | 8 | yes | 100 | 2 | 23af2d7 | simple global getter; needed a prototype |
+| 1826 | cam_road.c | func_800531a0 | small | 116 | yes | 100 | 1 | 30b0263 | save/restore four fields around call |
+| 1827 | cam_road.c | func_8005333c | small | 72 | yes | 100 | 1 | c824bbd | plain for loop reloading global |
+| 1828 | cam_road.c | func_80053384 | small | 72 | yes | 100 | 1 | 8a9c6cf | same shape as func_8005333c |
+| 1829 | cam_road.c | func_80053cc8 | small | 84 | yes | 100 | 3 | 5f5c18c | extern C angleABf, Vec3 out params |

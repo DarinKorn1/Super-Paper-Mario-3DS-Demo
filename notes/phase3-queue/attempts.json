@@ -13,6 +13,62 @@
   },
   "size": 8
  },
+ "cam_road:func_800531a0": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "save/restore four fields around call",
+   "pct": 100.0,
+   "ref": "30b0263",
+   "time": 1796718019
+  },
+  "size": 116
+ },
+ "cam_road:func_8005333c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "plain for loop reloading global",
+   "pct": 100.0,
+   "ref": "c824bbd",
+   "time": 1796717919
+  },
+  "size": 72
+ },
+ "cam_road:func_80053384": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "same shape as func_8005333c",
+   "pct": 100.0,
+   "ref": "8a9c6cf",
+   "time": 1796717946
+  },
+  "size": 72
+ },
+ "cam_road:func_80053cc8": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "extern C angleABf, Vec3 out params",
+   "pct": 100.0,
+   "ref": "5f5c18c",
+   "time": 1796717990
+  },
+  "size": 84
+ },
  "cam_shift:func_8005401c": {
   "builds": 2,
   "cap": 2,
