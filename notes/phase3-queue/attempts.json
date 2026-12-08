@@ -1314,6 +1314,20 @@
   },
   "size": 100
  },
+ "evt_door:func_800e1934": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "block-scoped locals per loop; separate function-level counter for off-branch mario loop; header decl changed to EVT_DECLARE_USER_FUNC",
+   "pct": 100.0,
+   "ref": "33125a6",
+   "time": 1796717315
+  },
+  "size": 824
+ },
  "evt_door:func_800e1c6c": {
   "builds": 3,
   "cap": 3,
