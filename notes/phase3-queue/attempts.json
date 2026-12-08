@@ -5863,6 +5863,20 @@
   },
   "size": 56
  },
+ "lightdrv:lightNameToPtr": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "register order: declare num before entries pointer, assign entries first",
+   "pct": 100.0,
+   "ref": "4ac9b00",
+   "time": 1796758051
+  },
+  "size": 144
+ },
  "lightdrv:lightReInit": {
   "builds": 1,
   "cap": 1,
