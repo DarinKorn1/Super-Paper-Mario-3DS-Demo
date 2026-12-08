@@ -2227,6 +2227,20 @@
   },
   "size": 320
  },
+ "evt_mobj:evt_mobj_kan": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "declaring mobj first fixed registers; only float pool label differs (270.0f)",
+   "pct": 100.0,
+   "ref": "6c81117",
+   "time": 1796722832
+  },
+  "size": 456
+ },
  "evt_mobj:evt_mobj_save_blk": {
   "builds": 1,
   "cap": 1,
