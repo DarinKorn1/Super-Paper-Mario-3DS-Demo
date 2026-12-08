@@ -2325,6 +2325,20 @@
   },
   "size": 144
  },
+ "evt_mobj:func_800f7ac0": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only string-pool offsets differ (pool lacks earlier stubbed strings); !(x<1.0f) and flags temp fixed the rest",
+   "pct": 99.94915,
+   "ref": "wip/func_800f7ac0 e51279a",
+   "time": 1796721778
+  },
+  "size": 236
+ },
  "evt_mobj:func_800f8214": {
   "builds": 2,
   "cap": 2,
