@@ -2171,6 +2171,20 @@
   },
   "size": 112
  },
+ "evt_mobj:func_800f3714": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "header declared UNKNOWN_FUNCTION; changed to EVT_DECLARE_USER_FUNC with 3 args",
+   "pct": 100.0,
+   "ref": "f431afc",
+   "time": 1796721060
+  },
+  "size": 136
+ },
  "evt_mobj:func_800f379c": {
   "builds": 2,
   "cap": 2,

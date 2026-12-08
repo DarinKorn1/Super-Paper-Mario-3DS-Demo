@@ -1008,3 +1008,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1854 | evt_mobj.c | evt_mobj_entry | small | 124 | yes | 100 | 1 | ec0b0f2 | matched first build; header declared as user func |
 | 1855 | evt_mobj.c | evt_mobj_exec_cancel | small | 120 | yes | 100 | 1 | 1dceab8 | string literal "me" via strcmp |
 | 1856 | evt_mobj.c | func_800fab88 | medium | 132 | yes | 100 | 1 | 25a27ee | f32 params with initialised local Vec3, stored via (f32)(f64) casts |
+| 1857 | evt_mobj.c | func_800f3714 | medium | 136 | yes | 100 | 2 | f431afc | header declared UNKNOWN_FUNCTION; changed to EVT_DECLARE_USER_FUNC with 3 args |
