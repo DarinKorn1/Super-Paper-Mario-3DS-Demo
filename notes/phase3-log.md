@@ -1275,3 +1275,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2121 | lightdrv.c | lightGetAmbient | small | 68 | yes | 100 | 1 | 3b88a48 | simple loop; header return type fixed |
 | 2122 | lightdrv.c | lightGetCharaAmbient | small | 68 | yes | 100 | 1 | 26209b0 | simple loop |
 | 2123 | lightdrv.c | lightNameToPtr | medium | 144 | yes | 100 | 3 | 4ac9b00 | register order: declare num before entries pointer, assign entries first |
+| 2124 | lightdrv.c | lightInit | medium | 436 | incomplete | 97.94 | 6 | wip/lightInit 2f2f4a8 | straight field stores to static LightEntry; Vec3 locals after strcpy; only argument setup order (addi r3/r4/sth) and pool labels differ |

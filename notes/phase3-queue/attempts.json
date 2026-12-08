@@ -5863,6 +5863,20 @@
   },
   "size": 56
  },
+ "lightdrv:lightInit": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "straight field stores to static LightEntry; Vec3 locals after strcpy; only argument setup order (addi r3/r4/sth) and pool labels differ",
+   "pct": 97.93578,
+   "ref": "wip/lightInit 2f2f4a8",
+   "time": 1796758189
+  },
+  "size": 436
+ },
  "lightdrv:lightNameToPtr": {
   "builds": 3,
   "cap": 3,
