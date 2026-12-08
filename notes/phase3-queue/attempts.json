@@ -2255,6 +2255,20 @@
   },
   "size": 96
  },
+ "evt_mobj:func_800fab88": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "f32 params with initialised local Vec3, stored via (f32)(f64) casts",
+   "pct": 100.0,
+   "ref": "25a27ee",
+   "time": 1796720917
+  },
+  "size": 132
+ },
  "evt_mobj:func_800fac0c": {
   "builds": 2,
   "cap": 2,
