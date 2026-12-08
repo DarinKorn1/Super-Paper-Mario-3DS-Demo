@@ -1243,3 +1243,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2089 | spmario_snd.c | func_8023b77c | medium | 220 | yes | 100 | 1 | 83fa27c | matched first build; fade fields added to SpsndSfx, header prototype takes s32 time |
 | 2090 | spmario_snd.c | func_8023b974 | medium | 228 | yes | 100 | 2 | 0b43d5f | same shape as func_8023d0dc; header prototype added |
 | 2091 | spmario_snd.c | func_8023dda4 | medium | 236 | yes | 100 | 2 | 2d613e8 | fade-in loop like func_8023b77c over 10 ENV entries; header prototype replaced UNKNOWN_FUNCTION |
+| 2092 | spmario_snd.c | func_8023dfa0 | medium | 236 | yes | 100 | 2 | 4e0f9ef | same shape as func_8023dda4 on second fade field set; gave header real signature |
