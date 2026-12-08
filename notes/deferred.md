@@ -347,4 +347,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | evt_mobj_thako | evt_mobj.c | 484 | 96.24%, wip/evt_mobj_thako edaa2b3 |
 | evt_mobj_kaze | evt_mobj.c | 720 | 98.89%, wip/evt_mobj_kaze 2e3e033 |
 | func_800f9b14 | evt_mobj.c | 732 | 99.96%, wip/func_800f9b14 581b320 |
+| mobj_sui_15 | evt_mobj.c | 788 | 99.57%, wip/mobj_sui_15 4c2bad9 |
 <!-- retry-end -->
