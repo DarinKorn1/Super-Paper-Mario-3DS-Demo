@@ -1061,3 +1061,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 1907 | seq_game.c | seq_gameExit | tiny | 4 | yes | 100 | 1 | 1ebaed1 | tail call to wpadCursorOff |
 | 1908 | seq_game.c | loadMapdataBin | small | 80 | yes | 100 | 4 | e16bb6d | only string-pool offset differs: needs p_wii_ before the format string (earlier undecompiled function); pad helper added, last prototype fix unbuilt before finish |
 | 1909 | seq_game.c | seq_gameInit | medium | 196 | functionally complete | 98.98 | 3 | wip/seq_gameInit d20baee | register numbering only (r28-r30 for globals/flag/mapName); functionally complete |
+| 1910 | seq_game.c | seqGameReadConnectedMapNames | medium | 516 | incomplete | 97.83 | 3 | wip/seqGameReadConnectedMapNames a017289 | functionally complete; static inline add-name helper; only register numbering differs |

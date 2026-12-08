@@ -9836,6 +9836,20 @@
   },
   "size": 80
  },
+ "seq_game:seqGameReadConnectedMapNames": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "functionally complete; static inline add-name helper; only register numbering differs",
+   "pct": 97.82946,
+   "ref": "wip/seqGameReadConnectedMapNames a017289",
+   "time": 1796725755
+  },
+  "size": 516
+ },
  "seq_game:seq_gameExit": {
   "builds": 1,
   "cap": 1,
