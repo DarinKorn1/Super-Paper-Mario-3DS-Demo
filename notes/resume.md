@@ -4,9 +4,9 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Harness state
 Phase 3 running since 2026-12-08 (harness plan: `dolphin-test-plan.md` sections 14-15).
-Files finished since the last replay: 5 of 5 (`homebuttondrv.c`, `evt_snd.c`, `gxsub.c`, `seq_load_sub.c`,
-`spmario_snd.c`): **replay 3 is due**. Replay 1 passes only with every evt_door and evt_mobj near-miss left as
-original assembly; replay 2 passes (`dolphin-test-plan.md` sections 16-17).
+Files finished since the last replay: 0 of 5. Replay 1 passes only with every evt_door and evt_mobj near-miss left as
+original assembly; replay 2 passes; replay 3 passes without `spmario_snd.c`, whose hybrid does not boot
+(`dolphin-test-plan.md` sections 16-18).
 m2c installed 2026-12-07 (`C:\Users\ender\m2c`, commit c632946; venv `m2c-venv` with graphviz 0.20.3) and added to
 BRIEF.md. Measured after 20 functions (2026-12-08), builds / exact, before -> with m2c: small 1.9/83% -> 1.5/100%
 (4 fns), medium 3.7/46% -> 2.3/86% (7), large 6.7/14% -> 5.1/62% (8). Small samples from two files; keep m2c.

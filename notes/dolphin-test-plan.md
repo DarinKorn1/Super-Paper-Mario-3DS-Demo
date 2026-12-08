@@ -382,3 +382,15 @@ in memory values, log or freeze detection. Use `4b-padded`; the other old hybrid
 - By hand in the test copy: `spmario`, `gp`, `_spmarioSystemLevel` declared extern (all functions are C, so
   `hybrid_check` could not map them and the link had them twice).
 
+## 18. Replay 3 (2026-12-08): homebuttondrv, evt_snd, gxsub, seq_load_sub, spmario_snd
+- All five: **crash at boot** (ISI exception, no samples).
+- Without `spmario_snd.c`: **pass** (only the mario.x/y jitter). Near-misses that ran as C in that build:
+  `homebuttonDumpEfb`, `evt_snd_get_bgm_wait_time`, `gxsubDrawQuadGradient`, `func_8017e320`. Reach not checked, so
+  none is claimed "replayed".
+- `spmario_snd.c` still crashes with its six imported near-misses as assembly, so the cause is in the rest of that
+  hybrid: either the test setup (the file has its own static objects and a static constructor, which a hybrid can easily
+  duplicate or lose) or something in its exact C that the byte check does not cover. **Not found**; its near-misses are
+  **untested**. Linking this file later is the real proof.
+- Six of its twelve near-misses were not imported (their wip commits declare the same things differently).
+- Test branch `test/dolphin-r3b` (local only).
+
