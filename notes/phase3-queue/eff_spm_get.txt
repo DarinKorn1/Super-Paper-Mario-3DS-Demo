@@ -1,0 +1,7 @@
+1 tiny func_800941a4:12
+2 medium func_800941b0:196
+3 medium func_80093b28:268
+4 medium func_800939e0:328
+5 medium func_80094020:388
+6 large func_80094274:936
+7 large func_80093c34:1004
