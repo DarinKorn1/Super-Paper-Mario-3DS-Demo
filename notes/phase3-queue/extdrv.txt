@@ -1,0 +1,10 @@
+1 tiny extLoadTextureExit:4 extGetPosePtr:12 func_80065848:12 extInit:24 compare:40
+2 small extLoadRenderMode:96
+3 medium extLoadVertex:152
+4 medium extReset:212
+5 medium extDraw:236
+6 medium extLoadTev:276
+7 medium extLoadTexture:296
+8 large extMakeTexture:928
+9 large extEntry:1032
+10 large extMain:1064
