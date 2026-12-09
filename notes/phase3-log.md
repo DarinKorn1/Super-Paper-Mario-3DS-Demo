@@ -1493,3 +1493,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2339 | effdrv.c | effNameToPtr | medium | 152 | yes | 100 | 1 | 5bb065d | for loop with break; matched first build |
 | 2340 | effdrv.c | effSoftDelete | medium | 156 | yes | 100 | 1 | 56878a6 | first build; calls effDelete, which MWCC auto-inlines |
 | 2341 | effdrv.c | func_80061d78 | medium | 160 | yes | 100 | 2 | 5a8edc4 | reversed local declaration order fixed register numbering |
+| 2342 | effdrv.c | func_80061e18 | medium | 160 | yes | 100 | 2 | 9c993a7 | declare entry, i, max; init i in for header; typed prototype in header |

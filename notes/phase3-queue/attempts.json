@@ -2298,6 +2298,20 @@
   },
   "size": 160
  },
+ "effdrv:func_80061e18": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "declare entry, i, max; init i in for header; typed prototype in header",
+   "pct": 100.0,
+   "ref": "9c993a7",
+   "time": 1796784103
+  },
+  "size": 160
+ },
  "effdrv:func_800630b8": {
   "builds": 1,
   "cap": 1,
