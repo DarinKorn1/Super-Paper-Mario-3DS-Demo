@@ -1515,3 +1515,13 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2361 | shadowdrv.c | shadowGetProjShadowProjTexMtx | tiny | 12 | yes | 100 | 1 | 4439ecd | trivial getter |
 | 2362 | shadowdrv.c | shadowGetRamp16TexObj | tiny | 12 | yes | 100 | 1 | 6e8c80a | trivial getter |
 | 2363 | shadowdrv.c | shadowGetRamp8TexObj | tiny | 12 | yes | 100 | 1 | 3cd5b31 | trivial getter |
+| 2364 | shadowdrv.c | func_800375e4 | tiny | 24 | yes | 100 | 1 | b1b1afb | entry array at 0x108, stride 0x60 |
+| 2365 | shadowdrv.c | func_8003763c | tiny | 32 | yes | 100 | 1 | cd775d0 | three float setters |
+| 2366 | shadowdrv.c | func_8003765c | tiny | 28 | yes | 100 | 1 | 2d113d4 | entry field copy |
+| 2367 | shadowdrv.c | shadowFlagOff | tiny | 28 | yes | 100 | 1 | 430afbb | u16 flags and-not |
+| 2368 | shadowdrv.c | shadowGetDepthShadowConfig | tiny | 28 | yes | 100 | 1 | e855bf0 | config table, stride 0x48 |
+| 2369 | shadowdrv.c | shadowGetProjShadowConfig | tiny | 28 | yes | 100 | 1 | 6f212c3 | config table, stride 0x48 |
+| 2370 | shadowdrv.c | shadowProjShadowDrawCountUp | tiny | 20 | yes | 100 | 1 | 2d0fdce | simple counter |
+| 2371 | shadowdrv.c | shadowSetSize | tiny | 24 | yes | 100 | 1 | cbaacc8 | entry field setter |
+| 2372 | shadowdrv.c | shadowSetType | tiny | 24 | yes | 100 | 1 | 074c845 | entry field setter |
+| 2373 | shadowdrv.c | shadowSetVolumeDecay | tiny | 28 | yes | 100 | 1 | 6813cd5 | two float setters |

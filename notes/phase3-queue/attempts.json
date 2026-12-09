@@ -14664,6 +14664,48 @@
   },
   "size": 176
  },
+ "shadowdrv:func_800375e4": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "entry array at 0x108, stride 0x60",
+   "pct": 100.0,
+   "ref": "b1b1afb",
+   "time": 1796785501
+  },
+  "size": 24
+ },
+ "shadowdrv:func_8003763c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "three float setters",
+   "pct": 100.0,
+   "ref": "cd775d0",
+   "time": 1796785745
+  },
+  "size": 32
+ },
+ "shadowdrv:func_8003765c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "entry field copy",
+   "pct": 100.0,
+   "ref": "2d113d4",
+   "time": 1796785593
+  },
+  "size": 28
+ },
  "shadowdrv:shadowDepthShadowDrawCountUp": {
   "builds": 1,
   "cap": 1,
@@ -14677,6 +14719,20 @@
    "time": 1796785405
   },
   "size": 20
+ },
+ "shadowdrv:shadowFlagOff": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "u16 flags and-not",
+   "pct": 100.0,
+   "ref": "430afbb",
+   "time": 1796785635
+  },
+  "size": 28
  },
  "shadowdrv:shadowGetCharShadowColor": {
   "builds": 1,
@@ -14720,6 +14776,20 @@
   },
   "size": 12
  },
+ "shadowdrv:shadowGetDepthShadowConfig": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "config table, stride 0x48",
+   "pct": 100.0,
+   "ref": "e855bf0",
+   "time": 1796785660
+  },
+  "size": 28
+ },
  "shadowdrv:shadowGetDepthShadowDepthMtx": {
   "builds": 1,
   "cap": 1,
@@ -14762,6 +14832,20 @@
   },
   "size": 12
  },
+ "shadowdrv:shadowGetProjShadowConfig": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "config table, stride 0x48",
+   "pct": 100.0,
+   "ref": "6f212c3",
+   "time": 1796785688
+  },
+  "size": 28
+ },
  "shadowdrv:shadowGetProjShadowProjTexMtx": {
   "builds": 1,
   "cap": 1,
@@ -14803,6 +14887,62 @@
    "time": 1796785379
   },
   "size": 12
+ },
+ "shadowdrv:shadowProjShadowDrawCountUp": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple counter",
+   "pct": 100.0,
+   "ref": "2d0fdce",
+   "time": 1796785470
+  },
+  "size": 20
+ },
+ "shadowdrv:shadowSetSize": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "entry field setter",
+   "pct": 100.0,
+   "ref": "cbaacc8",
+   "time": 1796785532
+  },
+  "size": 24
+ },
+ "shadowdrv:shadowSetType": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "entry field setter",
+   "pct": 100.0,
+   "ref": "074c845",
+   "time": 1796785567
+  },
+  "size": 24
+ },
+ "shadowdrv:shadowSetVolumeDecay": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "two float setters",
+   "pct": 100.0,
+   "ref": "6813cd5",
+   "time": 1796785715
+  },
+  "size": 28
  },
  "spmario:spmarioInit": {
   "builds": 8,
