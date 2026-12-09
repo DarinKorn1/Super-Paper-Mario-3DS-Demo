@@ -1976,6 +1976,20 @@
   },
   "size": 304
  },
+ "eff_spm_recovery:func_80092ac4": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "matched first build, same shape as func_80092994",
+   "pct": 100.0,
+   "ref": "199d6ef",
+   "time": 1796782388
+  },
+  "size": 452
+ },
  "eff_spm_recovery:func_80092c88": {
   "builds": 1,
   "cap": 1,
