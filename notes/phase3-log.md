@@ -1412,3 +1412,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2258 | extdrv.c | extInit | tiny | 24 | yes | 100 | 1 | 5466b67 | work struct pointer |
 | 2259 | extdrv.c | extLoadTextureExit | tiny | 4 | yes | 100 | 1 | e0554f1 | tail call |
 | 2260 | extdrv.c | func_80065848 | tiny | 12 | yes | 100 | 1 | 508a0f2 | getter |
+| 2261 | extdrv.c | extLoadRenderMode | small | 96 | yes | 100 | 1 | 84142cd | straight GX calls, matched first build |
