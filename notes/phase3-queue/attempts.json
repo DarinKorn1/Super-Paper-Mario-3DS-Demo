@@ -5081,6 +5081,20 @@
   },
   "size": 152
  },
+ "extdrv:extMakeTexture": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "indices i*12 then n++, local v=i*4 for FIFO; strings via lbl_80328120 offsets; second assert passes lbl_805ae7b0 as vararg",
+   "pct": 100.0,
+   "ref": "8d0d813",
+   "time": 1796778270
+  },
+  "size": 928
+ },
  "extdrv:extReset": {
   "builds": 2,
   "cap": 2,
