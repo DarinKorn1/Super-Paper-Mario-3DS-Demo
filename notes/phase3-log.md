@@ -1481,3 +1481,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2327 | effdrv.c | func_800632fc | tiny | 12 | yes | 100 | 1 | 504cb9c | int setter |
 | 2328 | effdrv.c | func_80063374 | tiny | 40 | yes | 100 | 1 | 45e71e5 | r3 passthrough via cast, header kept for mario_sbr |
 | 2329 | effdrv.c | func_800633fc | tiny | 12 | yes | 100 | 1 | c86f5de | work global getter |
+| 2330 | effdrv.c | func_80061a44 | tiny | 48 | yes | 100 | 2 | 4e4f6aa | tail call to func_8005bf5c; header prototype changed from UNKNOWN_FUNCTION to s32 |

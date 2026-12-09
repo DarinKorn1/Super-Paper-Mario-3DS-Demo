@@ -2200,6 +2200,20 @@
   },
   "size": 16
  },
+ "effdrv:func_80061a44": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tail call to func_8005bf5c; header prototype changed from UNKNOWN_FUNCTION to s32",
+   "pct": 100.0,
+   "ref": "4e4f6aa",
+   "time": 1796783533
+  },
+  "size": 48
+ },
  "effdrv:func_80063198": {
   "builds": 1,
   "cap": 1,
