@@ -4983,6 +4983,20 @@
   },
   "size": 236
  },
+ "extdrv:extEntry": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "signed id for sort index, 4-byte sdata extern for lbl_805adfa4, param used directly (not cast local) fixed registers",
+   "pct": 100.0,
+   "ref": "a594425",
+   "time": 1796778376
+  },
+  "size": 1032
+ },
  "extdrv:extGetPosePtr": {
   "builds": 2,
   "cap": 2,

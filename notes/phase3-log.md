@@ -1419,3 +1419,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2265 | extdrv.c | extLoadTev | medium | 276 | yes | 100 | 1 | 8f246ee | white GXColor initialised local; matched first build |
 | 2266 | extdrv.c | extLoadTexture | medium | 296 | incomplete | 93.22 | 3 | wip/extLoadTexture 2042906 | gave up at 3/6: registers fixed by decl order; only string pool base differs (earlier pool strings belong to undecompiled extEntry/extMakeTexture) |
 | 2267 | extdrv.c | extMakeTexture | large | 928 | yes | 100 | 8 | 8d0d813 | indices i*12 then n++, local v=i*4 for FIFO; strings via lbl_80328120 offsets; second assert passes lbl_805ae7b0 as vararg |
+| 2268 | extdrv.c | extEntry | large | 1032 | yes | 100 | 5 | a594425 | signed id for sort index, 4-byte sdata extern for lbl_805adfa4, param used directly (not cast local) fixed registers |
