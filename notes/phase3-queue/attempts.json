@@ -2396,6 +2396,20 @@
   },
   "size": 160
  },
+ "effdrv:func_80062f9c": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "if-chain on type; static const GXColor white per return gives direct lwz; ternary for npc validity",
+   "pct": 100.0,
+   "ref": "402b26e",
+   "time": 1796784654
+  },
+  "size": 284
+ },
  "effdrv:func_800630b8": {
   "builds": 1,
   "cap": 1,
