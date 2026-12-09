@@ -1346,6 +1346,20 @@
   },
   "size": 268
  },
+ "eff_spm_get:func_80093c34": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gray GXColor temporaries via inline getter: frame 8 bytes short, final gray stored late",
+   "pct": 84.59761,
+   "ref": "wip/func_80093c34 72c1ed3",
+   "time": 1796777446
+  },
+  "size": 1004
+ },
  "eff_spm_get:func_80094020": {
   "builds": 3,
   "cap": 3,
