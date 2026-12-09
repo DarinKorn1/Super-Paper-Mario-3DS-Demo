@@ -14678,6 +14678,20 @@
   },
   "size": 24
  },
+ "shadowdrv:func_800375fc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "initialised Vec3 local, (f32)(f64) stores",
+   "pct": 100.0,
+   "ref": "c86783f",
+   "time": 1796785866
+  },
+  "size": 64
+ },
  "shadowdrv:func_8003763c": {
   "builds": 1,
   "cap": 1,
@@ -14776,6 +14790,20 @@
   },
   "size": 12
  },
+ "shadowdrv:shadowGetCharShadowTexObj": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "flag test then tail call smartTexObj",
+   "pct": 100.0,
+   "ref": "bda633e",
+   "time": 1796785898
+  },
+  "size": 36
+ },
  "shadowdrv:shadowGetDepthShadowConfig": {
   "builds": 1,
   "cap": 1,
@@ -14817,6 +14845,20 @@
    "time": 1796785275
   },
   "size": 12
+ },
+ "shadowdrv:shadowGetDepthShadowTexObj": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "same pattern as char variant",
+   "pct": 100.0,
+   "ref": "9517c29",
+   "time": 1796785928
+  },
+  "size": 36
  },
  "shadowdrv:shadowGetProjShadowColor": {
   "builds": 1,
@@ -14860,6 +14902,20 @@
   },
   "size": 12
  },
+ "shadowdrv:shadowGetProjShadowTexObj": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "same pattern as char variant",
+   "pct": 100.0,
+   "ref": "4759f4a",
+   "time": 1796785955
+  },
+  "size": 36
+ },
  "shadowdrv:shadowGetRamp16TexObj": {
   "builds": 1,
   "cap": 1,
@@ -14901,6 +14957,20 @@
    "time": 1796785470
   },
   "size": 20
+ },
+ "shadowdrv:shadowSetCollision": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "explicit byte offset local to hoist mulli before branch",
+   "pct": 100.0,
+   "ref": "78a13b7",
+   "time": 1796785834
+  },
+  "size": 52
  },
  "shadowdrv:shadowSetSize": {
   "builds": 1,

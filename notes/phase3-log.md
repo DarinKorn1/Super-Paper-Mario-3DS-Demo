@@ -1525,3 +1525,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2371 | shadowdrv.c | shadowSetSize | tiny | 24 | yes | 100 | 1 | cbaacc8 | entry field setter |
 | 2372 | shadowdrv.c | shadowSetType | tiny | 24 | yes | 100 | 1 | 074c845 | entry field setter |
 | 2373 | shadowdrv.c | shadowSetVolumeDecay | tiny | 28 | yes | 100 | 1 | 6813cd5 | two float setters |
+| 2374 | shadowdrv.c | func_800375fc | tiny | 64 | yes | 100 | 1 | c86783f | initialised Vec3 local, (f32)(f64) stores |
+| 2375 | shadowdrv.c | shadowGetCharShadowTexObj | tiny | 36 | yes | 100 | 1 | bda633e | flag test then tail call smartTexObj |
+| 2376 | shadowdrv.c | shadowGetDepthShadowTexObj | tiny | 36 | yes | 100 | 1 | 9517c29 | same pattern as char variant |
+| 2377 | shadowdrv.c | shadowGetProjShadowTexObj | tiny | 36 | yes | 100 | 1 | 4759f4a | same pattern as char variant |
+| 2378 | shadowdrv.c | shadowSetCollision | tiny | 52 | yes | 100 | 4 | 78a13b7 | explicit byte offset local to hoist mulli before branch |
