@@ -1262,6 +1262,20 @@
   },
   "size": 232
  },
+ "eff_map_water:func_800949dc": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "GXColor by-value args; merged byte symbols lbl_805ae880/884 into 4-byte objects in symbols.txt",
+   "pct": 100.0,
+   "ref": "41d9306",
+   "time": 1796776248
+  },
+  "size": 1128
+ },
  "eff_spm_use:func_80093520": {
   "builds": 3,
   "cap": 3,
