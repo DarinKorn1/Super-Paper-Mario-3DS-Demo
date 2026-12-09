@@ -1470,3 +1470,14 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2316 | eff_spm_recovery.c | func_8009192c | large | 692 | functionally complete | 99.99 | 6 | wip/func_8009192c 0e2dc62 | range as in-loop f32 local avoids folding 0.5*4.5; only string-pool offset of "B" differs ("C" literal not yet in file) |
 | 2317 | eff_spm_recovery.c | func_80092e08 | large | 716 | yes | 100 | 1 | 24561d6 | matched first build; star overlay struct, 4 Mtx34 locals |
 | 2318 | eff_spm_recovery.c | func_80091dc4 | large | 1032 | incomplete | 94.95 | 8 | wip/func_80091dc4 4c15c1f | code and registers match; only string-pool offsets differ until func_8009192c/func_80091be0 (strings C,B,D,E) are decompiled; icon creation hand-inlined, dead Vec3 inline for stack layout |
+| 2319 | effdrv.c | func_800623f8 | huge | 2316 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2320 | effdrv.c | effEntry | tiny | 8 | yes | 100 | 1 | 59c1435 | plain tail call |
+| 2321 | effdrv.c | func_800615cc | tiny | 20 | yes | 100 | 1 | c765841 | two out params |
+| 2322 | effdrv.c | func_80061a34 | tiny | 16 | incomplete | 97.50 | 3 | wip/func_80061a34 fedac2d | unused first param puts base in r4 |
+| 2323 | effdrv.c | func_80063198 | tiny | 12 | yes | 100 | 1 | 512d983 | int setter |
+| 2324 | effdrv.c | func_800631a4 | tiny | 8 | yes | 100 | 1 | 54a933c | int getter |
+| 2325 | effdrv.c | func_800631ac | tiny | 12 | yes | 100 | 1 | c22b979 | int setter |
+| 2326 | effdrv.c | func_800632ec | tiny | 16 | yes | 100 | 1 | 91193ac | two stores |
+| 2327 | effdrv.c | func_800632fc | tiny | 12 | yes | 100 | 1 | 504cb9c | int setter |
+| 2328 | effdrv.c | func_80063374 | tiny | 40 | yes | 100 | 1 | 45e71e5 | r3 passthrough via cast, header kept for mario_sbr |
+| 2329 | effdrv.c | func_800633fc | tiny | 12 | yes | 100 | 1 | c86f5de | work global getter |

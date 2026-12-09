@@ -2158,6 +2158,146 @@
   },
   "size": 280
  },
+ "effdrv:effEntry": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "plain tail call",
+   "pct": 100.0,
+   "ref": "59c1435",
+   "time": 1796783144
+  },
+  "size": 8
+ },
+ "effdrv:func_800615cc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "two out params",
+   "pct": 100.0,
+   "ref": "c765841",
+   "time": 1796783439
+  },
+  "size": 20
+ },
+ "effdrv:func_80061a34": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "unused first param puts base in r4",
+   "pct": 97.5,
+   "ref": "wip/func_80061a34 fedac2d",
+   "time": 1796783373
+  },
+  "size": 16
+ },
+ "effdrv:func_80063198": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "int setter",
+   "pct": 100.0,
+   "ref": "512d983",
+   "time": 1796783208
+  },
+  "size": 12
+ },
+ "effdrv:func_800631a4": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "int getter",
+   "pct": 100.0,
+   "ref": "54a933c",
+   "time": 1796783176
+  },
+  "size": 8
+ },
+ "effdrv:func_800631ac": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "int setter",
+   "pct": 100.0,
+   "ref": "c22b979",
+   "time": 1796783236
+  },
+  "size": 12
+ },
+ "effdrv:func_800632ec": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "two stores",
+   "pct": 100.0,
+   "ref": "91193ac",
+   "time": 1796783411
+  },
+  "size": 16
+ },
+ "effdrv:func_800632fc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "int setter",
+   "pct": 100.0,
+   "ref": "504cb9c",
+   "time": 1796783266
+  },
+  "size": 12
+ },
+ "effdrv:func_80063374": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "r3 passthrough via cast, header kept for mario_sbr",
+   "pct": 100.0,
+   "ref": "45e71e5",
+   "time": 1796783466
+  },
+  "size": 40
+ },
+ "effdrv:func_800633fc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "work global getter",
+   "pct": 100.0,
+   "ref": "c86f5de",
+   "time": 1796783298
+  },
+  "size": 12
+ },
  "envdrv:envCapture": {
   "builds": 2,
   "cap": 2,

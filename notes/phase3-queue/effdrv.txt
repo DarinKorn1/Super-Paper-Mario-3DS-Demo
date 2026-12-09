@@ -1,0 +1,19 @@
+1 tiny effEntry:8 func_800631a4:8 func_80063198:12 func_800631ac:12 func_800632fc:12 func_800633fc:12 func_80061a34:16 func_800632ec:16 func_800615cc:20 func_80063374:40
+2 tiny func_80061a44:48
+3 small effGetTexObj:68 effGetTexObjN64:68 func_80063290:92 func_8006339c:96 func_80063130:104
+4 small func_80063308:108 func_800630b8:120 effDelete:128
+5 medium effNameToPtr:152
+6 medium effSoftDelete:156
+7 medium func_80061d78:160
+8 medium func_80061e18:160
+9 medium effInit:168
+10 medium func_80061c28:168
+11 medium func_80061cd0:168
+12 medium effSetName:180
+13 medium effAutoRelease:184
+14 medium func_800631b8:216
+15 medium effEntryType:280
+16 medium func_80062f9c:284
+17 medium effMain:388
+18 large func_80062d04:664
+19 large func_80061eb8:1344
