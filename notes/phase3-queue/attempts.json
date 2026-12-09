@@ -1850,6 +1850,34 @@
   },
   "size": 936
  },
+ "eff_spm_recovery:func_80091788": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tail call via cast",
+   "pct": 100.0,
+   "ref": "a746f38",
+   "time": 1796781403
+  },
+  "size": 12
+ },
+ "eff_spm_recovery:func_80091794": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tail call via cast",
+   "pct": 100.0,
+   "ref": "5da7da2",
+   "time": 1796781489
+  },
+  "size": 12
+ },
  "eff_spm_use:func_80093520": {
   "builds": 3,
   "cap": 3,

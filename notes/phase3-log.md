@@ -1454,3 +1454,5 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2300 | eff_pure_heart.c | func_80095444 | medium | 292 | yes | 100 | 3 | 10e4bb2 | switch with jump table; case 5 returns early, cases 3 and 2/4 written separately |
 | 2301 | eff_pure_heart.c | func_80094e44 | large | 1024 | functionally complete | 99.80 | 4 | wip/func_80094e44 1ab0ac9 | functionally complete: only fmuls operand order (4) and labels differ |
 | 2302 | eff_pure_heart.c | func_80095568 | large | 1928 | yes | 100 | 4 | a951073 | jumptable switch; Vec3 pos2 initialiser plus (f32)(f64) copy fixed frame; local radius var fixed fmuls order |
+| 2303 | eff_spm_recovery.c | func_80091788 | tiny | 12 | yes | 100 | 2 | a746f38 | tail call via cast |
+| 2304 | eff_spm_recovery.c | func_80091794 | tiny | 12 | yes | 100 | 1 | 5da7da2 | tail call via cast |
