@@ -1397,3 +1397,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2243 | eff_map_water.c | func_800948f4 | medium | 232 | yes | 100 | 6 | 1f47657 | two member-wise Vec3 copies; isMaMap result stored before render mode; dispEntry cast to s32 mode |
 | 2244 | eff_map_water.c | func_8009461c | medium | 500 | yes | 100 | 2 | 8367520 | m2c draft; string literals for map_water names; only string-base label differs |
 | 2245 | eff_map_water.c | func_800949dc | large | 1128 | yes | 100 | 2 | 41d9306 | GXColor by-value args; merged byte symbols lbl_805ae880/884 into 4-byte objects in symbols.txt |
+| 2246 | eff_score.c | func_800d1a54 | medium | 556 | yes | 100 | 3 | 60da1b1 | m2c draft with struct overlay; matched on first successful compile, only pool labels differ |

@@ -1,0 +1,3 @@
+1 medium func_800d1a54:556
+2 large func_800d17c8:652
+3 large func_800d1c80:1224
