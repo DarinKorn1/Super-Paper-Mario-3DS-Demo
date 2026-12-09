@@ -1393,3 +1393,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2239 | eff_map_bubble.c | func_80096b64 | medium | 524 | yes | 100 | 2 | d568479 | GXColor by value, two initialised white GXColor locals after the loop; only pool labels differed |
 | 2240 | eff_map_bubble.c | func_80096948 | medium | 540 | functionally complete | 99.63 | 4 | wip/func_80096948 ef7e749 | near: only f0/f1 swap in the three scale <= 0 compares (local zero); Vec3 pair order and (f32)(f64) copy fixed frame; functionally complete |
 | 2241 | eff_map_bubble.c | func_80096720 | medium | 552 | yes | 100 | 4 | 5ced826 | local stack order reversed for hit outputs; ternary for groundY |
+| 2242 | eff_map_water.c | func_80094810 | medium | 228 | yes | 100 | 3 | deaa3e5 | stack locals declared in reverse address order; header funcs cast; only pool labels differ |

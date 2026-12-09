@@ -1220,6 +1220,20 @@
   },
   "size": 524
  },
+ "eff_map_water:func_80094810": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "stack locals declared in reverse address order; header funcs cast; only pool labels differ",
+   "pct": 100.0,
+   "ref": "deaa3e5",
+   "time": 1796775884
+  },
+  "size": 228
+ },
  "eff_spm_use:func_80093520": {
   "builds": 3,
   "cap": 3,
