@@ -1178,6 +1178,20 @@
   },
   "size": 12
  },
+ "eff_map_bubble:func_80096720": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "local stack order reversed for hit outputs; ternary for groundY",
+   "pct": 100.0,
+   "ref": "5ced826",
+   "time": 1796775770
+  },
+  "size": 552
+ },
  "eff_map_bubble:func_80096948": {
   "builds": 4,
   "cap": 4,
