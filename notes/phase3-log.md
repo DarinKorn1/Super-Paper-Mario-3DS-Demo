@@ -1420,3 +1420,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2266 | extdrv.c | extLoadTexture | medium | 296 | incomplete | 93.22 | 3 | wip/extLoadTexture 2042906 | gave up at 3/6: registers fixed by decl order; only string pool base differs (earlier pool strings belong to undecompiled extEntry/extMakeTexture) |
 | 2267 | extdrv.c | extMakeTexture | large | 928 | yes | 100 | 8 | 8d0d813 | indices i*12 then n++, local v=i*4 for FIFO; strings via lbl_80328120 offsets; second assert passes lbl_805ae7b0 as vararg |
 | 2268 | extdrv.c | extEntry | large | 1032 | yes | 100 | 5 | a594425 | signed id for sort index, 4-byte sdata extern for lbl_805adfa4, param used directly (not cast local) fixed registers |
+| 2269 | extdrv.c | extMain | large | 1064 | yes | 100 | 6 | 8514467 | inline cam-angle and revise helpers; sin table lookup, sin local before cos fixed load order |

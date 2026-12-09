@@ -5095,6 +5095,20 @@
   },
   "size": 152
  },
+ "extdrv:extMain": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "inline cam-angle and revise helpers; sin table lookup, sin local before cos fixed load order",
+   "pct": 100.0,
+   "ref": "8514467",
+   "time": 1796778486
+  },
+  "size": 1064
+ },
  "extdrv:extMakeTexture": {
   "builds": 8,
   "cap": 8,
