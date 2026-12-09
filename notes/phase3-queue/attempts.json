@@ -27,6 +27,20 @@
   },
   "size": 56
  },
+ "bgdrv:func_8004e608": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "recursive self-inlining source works; only saved-register numbering of bit/image/offset left",
+   "pct": 99.01515,
+   "ref": "wip/func_8004e608 6f61c2f",
+   "time": 1796779847
+  },
+  "size": 264
+ },
  "bgdrv:func_8004e710": {
   "builds": 2,
   "cap": 2,
