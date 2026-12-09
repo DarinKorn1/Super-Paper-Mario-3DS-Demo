@@ -4,7 +4,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Harness state
 Phase 3 running since 2026-12-08 (harness plan: `dolphin-test-plan.md` sections 14-15).
-Files finished since the last replay: 1 of 5 (bgdrv). Replay 5 passes only without imgdrv and icondrv (duplicated variables again,
+Files finished since the last replay: 2 of 5 (bgdrv, eff_pure_heart). Replay 5 passes only without imgdrv and icondrv (duplicated variables again,
 section 20). Replay 4 passes only with lightdrv and envdrv; offscreen, dispdrv and
 fadedrv hybrids fail because of duplicated variables (`dolphin-test-plan.md` section 19). Replay 1 passes only with every evt_door and evt_mobj near-miss left as
 original assembly; replay 2 passes; replay 3 passes without `spmario_snd.c`, whose hybrid does not boot
@@ -16,6 +16,8 @@ Value check (2026-12-08): all fixed, 0 findings in 2,068 exact functions on mast
 now includes it. Not compared: relF, and references the check reports as NOSYM (e.g. casedrv `wp`).
 
 ## Current file
+- `eff_pure_heart.c` (#99) **finished 2026-12-08**: 16 checked, 15 exactly 100%; `func_80094e44` 99.80 on `wip/`;
+  huge one deferred. Not linkable. Next: #100 `eff_spm_recovery.c`.
 - `bgdrv.c` (#98) **finished 2026-12-08**: 15 checked, 10 exactly 100%; on `wip/`: `bgMain` 99.19,
   `func_8004e608` 99.02, `func_8004e10c` 97.34, `func_8004e4b0` 96.16, `func_8004f5f0` 94.52; huge one deferred.
   Not linkable. Next: #99 `eff_pure_heart.c`.
