@@ -1534,3 +1534,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2380 | shadowdrv.c | _filter | medium | 164 | yes | 100 | 5 | 83ef2be | bool query filter; __fabsf avoids frsp; removed UNKNOWN_FUNCTION(_filter) from shadowdrv.h |
 | 2381 | shadowdrv.c | shadowInit | medium | 192 | yes | 100 | 1 | 635430a | two local GXColor {0,0,0,0x40} initialisers give the byte-wise copy |
 | 2382 | shadowdrv.c | shadowCharShadowInit | medium | 232 | incomplete | 0 | 2 | wip/shadowCharShadowInit | matches alone, but the compiler inlines it into shadowInit and dont_inline/never_inline all failed; moved to wip |
+| 2383 | shadowdrv.c | shadowCharShadowDisp_Polygon | medium | 348 | yes | 100 | 2 | 82169f2 | m2c draft, struct fields added; matched first compile after header fix |
