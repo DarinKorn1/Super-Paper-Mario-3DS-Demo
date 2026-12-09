@@ -1499,3 +1499,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2345 | effdrv.c | func_80061cd0 | medium | 168 | yes | 100 | 2 | 58512f1 | declaration order entry, i, n set registers |
 | 2346 | effdrv.c | effSetName | medium | 180 | yes | 100 | 1 | 83c50c0 | same search loop as effNameToPtr, assert via lbl_80327fd8 offsets; matched first build |
 | 2347 | effdrv.c | effAutoRelease | medium | 184 | yes | 100 | 1 | ae09e1c | plain loop calling effDelete (auto-inlined); first build |
+| 2348 | effdrv.c | func_800631b8 | medium | 216 | yes | 100 | 5 | 123f3e0 | header signature replaced UNKNOWN_FUNCTION; store order type then unk10, ok/evt set after stores |
