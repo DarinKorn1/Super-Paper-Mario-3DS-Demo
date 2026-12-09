@@ -94,6 +94,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_80075b40 | imgdrv.c | 2060 | huge (over 2,044 B): stub left |
 | iconGX | icondrv.c | 3344 | huge (over 2,044 B): stub left |
 | func_8004ec64 | bgdrv.c | 2264 | huge (over 2,044 B): stub left |
+| func_80095cf0 | eff_pure_heart.c | 2596 | huge (over 2,044 B): stub left |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)

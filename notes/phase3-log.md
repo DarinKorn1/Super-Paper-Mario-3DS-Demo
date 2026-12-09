@@ -1437,3 +1437,14 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2283 | bgdrv.c | func_8004e4b0 | medium | 344 | incomplete | 96.16 | 6 | wip/func_8004e4b0 9df894e | same length, mostly register numbering in colour/rect copy; union for zeroed rect, GXColor locals copied bytewise |
 | 2284 | bgdrv.c | func_8004e10c | large | 932 | incomplete | 97.34 | 8 | wip/func_8004e10c c5d485c | structure and size match (239 lines); register allocation differs in the colour/rect blocks (wp/zero/colour regs); header signature added |
 | 2285 | bgdrv.c | bgMain | large | 1160 | incomplete | 99.19 | 8 | wip/bgMain c916243 | functionally complete; one extra saved register (string pool base hi not coalesced, likely because func_8004e10c's earlier string is missing); retry after that function is decompiled |
+| 2286 | eff_pure_heart.c | func_80095cf0 | huge | 2596 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2287 | eff_pure_heart.c | func_80095244 | tiny | 20 | yes | 100 | 1 | f2ceca3 | position setter |
+| 2288 | eff_pure_heart.c | func_80095258 | tiny | 32 | yes | 100 | 1 | 85fd4c1 | position getter |
+| 2289 | eff_pure_heart.c | func_80095278 | tiny | 16 | yes | 100 | 1 | 0d6def2 | simple getter |
+| 2290 | eff_pure_heart.c | func_800952d8 | tiny | 12 | yes | 100 | 2 | 1399e94 | simple setter; needed prototype |
+| 2291 | eff_pure_heart.c | func_800952e4 | tiny | 24 | yes | 100 | 1 | afbcbd7 | simple setter |
+| 2292 | eff_pure_heart.c | func_800952fc | tiny | 16 | yes | 100 | 1 | 247c3ea | chained assignment |
+| 2293 | eff_pure_heart.c | func_8009530c | tiny | 12 | yes | 100 | 1 | fbab47e | simple setter |
+| 2294 | eff_pure_heart.c | func_800953a8 | tiny | 12 | yes | 100 | 1 | a2c9d5e | simple setter |
+| 2295 | eff_pure_heart.c | func_800953b4 | tiny | 12 | yes | 100 | 1 | 29a1f3b | simple setter |
+| 2296 | eff_pure_heart.c | func_800953c0 | tiny | 32 | yes | 100 | 1 | 371d8e4 | ternary |

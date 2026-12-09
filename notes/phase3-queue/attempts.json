@@ -1486,6 +1486,146 @@
   },
   "size": 1128
  },
+ "eff_pure_heart:func_80095244": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "position setter",
+   "pct": 100.0,
+   "ref": "f2ceca3",
+   "time": 1796780603
+  },
+  "size": 20
+ },
+ "eff_pure_heart:func_80095258": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "position getter",
+   "pct": 100.0,
+   "ref": "85fd4c1",
+   "time": 1796780658
+  },
+  "size": 32
+ },
+ "eff_pure_heart:func_80095278": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple getter",
+   "pct": 100.0,
+   "ref": "0d6def2",
+   "time": 1796780548
+  },
+  "size": 16
+ },
+ "eff_pure_heart:func_800952d8": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple setter; needed prototype",
+   "pct": 100.0,
+   "ref": "1399e94",
+   "time": 1796780422
+  },
+  "size": 12
+ },
+ "eff_pure_heart:func_800952e4": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "simple setter",
+   "pct": 100.0,
+   "ref": "afbcbd7",
+   "time": 1796780630
+  },
+  "size": 24
+ },
+ "eff_pure_heart:func_800952fc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "chained assignment",
+   "pct": 100.0,
+   "ref": "247c3ea",
+   "time": 1796780576
+  },
+  "size": 16
+ },
+ "eff_pure_heart:func_8009530c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple setter",
+   "pct": 100.0,
+   "ref": "fbab47e",
+   "time": 1796780465
+  },
+  "size": 12
+ },
+ "eff_pure_heart:func_800953a8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple setter",
+   "pct": 100.0,
+   "ref": "a2c9d5e",
+   "time": 1796780492
+  },
+  "size": 12
+ },
+ "eff_pure_heart:func_800953b4": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple setter",
+   "pct": 100.0,
+   "ref": "29a1f3b",
+   "time": 1796780520
+  },
+  "size": 12
+ },
+ "eff_pure_heart:func_800953c0": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "ternary",
+   "pct": 100.0,
+   "ref": "371d8e4",
+   "time": 1796780686
+  },
+  "size": 32
+ },
  "eff_score:func_800d17c8": {
   "builds": 4,
   "cap": 4,
