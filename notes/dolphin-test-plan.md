@@ -418,3 +418,13 @@ in memory values, log or freeze detection. Use `4b-padded`; the other old hybrid
 - Near-misses left out (conflict or no build): `iconGetTexObj`, `iconEntry`, `iconEntry2D`, `func_800930d4`,
   `func_80075554`.
 - Test branches `test/dolphin-r5*` (local only).
+
+## 21. Replay 6 (2026-12-08): pass
+
+Files: `eff_map_bubble`, `eff_map_water`, `eff_score`, `eff_spm_get`, `extdrv` (branch `test/dolphin-r62`, build `r6`).
+Two runs: no freeze, no new log lines; only `mario.x`/`mario.y` jitter, at different frames each run.
+
+- Near-misses in the build: `func_80094020`, `extLoadTexture`.
+- Untested (cherry-pick conflict): `func_80096714`, `func_80096948`, `func_800d17c8`, `func_80093c34`.
+- Untested (does not build in the hybrid): `func_80094274`.
+- Whether the recording reaches these functions was not checked, so none is labelled "replayed".
