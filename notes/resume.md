@@ -4,7 +4,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Harness state
 Phase 3 running since 2026-12-08 (harness plan: `dolphin-test-plan.md` sections 14-15).
-Files finished since the last replay: 3 of 5 (eff_map_bubble, eff_map_water, eff_score). Replay 5 passes only without imgdrv and icondrv (duplicated variables again,
+Files finished since the last replay: 4 of 5 (eff_map_bubble, eff_map_water, eff_score, eff_spm_get). Replay 5 passes only without imgdrv and icondrv (duplicated variables again,
 section 20). Replay 4 passes only with lightdrv and envdrv; offscreen, dispdrv and
 fadedrv hybrids fail because of duplicated variables (`dolphin-test-plan.md` section 19). Replay 1 passes only with every evt_door and evt_mobj near-miss left as
 original assembly; replay 2 passes; replay 3 passes without `spmario_snd.c`, whose hybrid does not boot
@@ -16,6 +16,8 @@ Value check (2026-12-08): all fixed, 0 findings in 2,068 exact functions on mast
 now includes it. Not compared: relF, and references the check reports as NOSYM (e.g. casedrv `wp`).
 
 ## Current file
+- `eff_spm_get.c` (#96) **finished 2026-12-08**: 7 checked, 4 exactly 100%; on `wip/`: `func_80094020` 97.16,
+  `func_80094274` 92.45, `func_80093c34` 84.60. Not linkable. Next: #97 `extdrv.c`; replay due after it.
 - `eff_score.c` (#95) **finished 2026-12-08**: 3 checked, 2 exactly 100%; `func_800d17c8` 99.14 on `wip/`. Not
   linkable. Next: #96 in `phase3-plan.md`.
 - `eff_map_water.c` (#94) **finished 2026-12-08**: 4 of 4 exactly 100% (merged eight byte symbols at 0x805AE880 into
