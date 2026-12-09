@@ -1486,6 +1486,20 @@
   },
   "size": 1128
  },
+ "eff_pure_heart:func_80094e44": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "functionally complete: only fmuls operand order (4) and labels differ",
+   "pct": 99.80469,
+   "ref": "wip/func_80094e44 1ab0ac9",
+   "time": 1796781066
+  },
+  "size": 1024
+ },
  "eff_pure_heart:func_80095244": {
   "builds": 1,
   "cap": 1,
