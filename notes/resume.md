@@ -237,7 +237,9 @@ Older near-misses: rows below 100% in `archive/phase3-results.md` and `phase2-re
 ## Blockers
 **OPEN (2026-12-08):** `land.py shadowdrv.c` REFUSED after batch 7. `shadowCharShadowInit` (`d9992f9`, reported 100%)
 makes the already matched `shadowInit` no longer exact. Likely cause (not confirmed): the compiler now inlines it
-into `shadowInit`. `d9992f9` is local on spm-decomp `master`, **not pushed**. Waiting for the user.
+into `shadowInit`. Tried, none worked: `dont_inline` around `shadowInit` (it drops to 65.19%), around
+`shadowCharShadowInit` (that one drops to 24.81%), `__attribute__((never_inline))` (build fails). Edits removed.
+The commit is local on spm-decomp `master`, **not pushed**. Waiting for the user (suggested: move it to `wip/`).
 
 Earlier, resolved: (2026-12-08: five `fadedrv.c` stubs used old names, which `land.py` took for 0% functions; renamed.) (2026-12-08: `python` hit the Microsoft Store placeholder; the user turned the app execution aliases off.)
 
