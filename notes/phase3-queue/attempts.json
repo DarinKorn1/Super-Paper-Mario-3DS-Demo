@@ -2200,6 +2200,20 @@
   },
   "size": 8
  },
+ "effdrv:effEntryType": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only register numbering differs (count/index/entry); 2 of 3 builds were compile errors",
+   "pct": 98.42857,
+   "ref": "wip/effEntryType 2c64e11",
+   "time": 1796784564
+  },
+  "size": 280
+ },
  "effdrv:effGetTexObj": {
   "builds": 2,
   "cap": 2,
