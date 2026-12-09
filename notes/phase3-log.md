@@ -1505,3 +1505,13 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2351 | effdrv.c | effMain | medium | 388 | yes | 100 | 3 | 30b3556 | nested if with continue for releaseType filter |
 | 2352 | effdrv.c | func_80062d04 | large | 664 | yes | 100 | 8 | de05577 | inline joint-mtx helper, real m_Anim/animPoseId fields, const param fixed prologue scheduling |
 | 2353 | effdrv.c | func_80061eb8 | large | 1344 | incomplete | 94.68 | 8 | wip/func_80061eb8 3786ae1 | if-chain on type, inline angle/npc-validate helpers; remaining diffs in npc bounds FP scheduling and pool labels; header prototype added |
+| 2354 | shadowdrv.c | shadowDepthShadowDrawCountUp | tiny | 20 | yes | 100 | 1 | a17e202 | trivial increment |
+| 2355 | shadowdrv.c | shadowGetCharShadowColor | tiny | 12 | yes | 100 | 1 | 3c0eb0e | trivial getter |
+| 2356 | shadowdrv.c | shadowGetCharShadowProjTexMtx | tiny | 12 | yes | 100 | 1 | 63d58e7 | trivial getter |
+| 2357 | shadowdrv.c | shadowGetCharShadowProjection | tiny | 12 | yes | 100 | 1 | dc4d499 | trivial getter; header return type s32 |
+| 2358 | shadowdrv.c | shadowGetDepthShadowDepthMtx | tiny | 12 | yes | 100 | 1 | 120e6fa | trivial getter |
+| 2359 | shadowdrv.c | shadowGetDepthShadowProjTexMtx | tiny | 12 | yes | 100 | 1 | d5b94a4 | trivial getter |
+| 2360 | shadowdrv.c | shadowGetProjShadowColor | tiny | 12 | yes | 100 | 1 | 0df8574 | trivial getter |
+| 2361 | shadowdrv.c | shadowGetProjShadowProjTexMtx | tiny | 12 | yes | 100 | 1 | 4439ecd | trivial getter |
+| 2362 | shadowdrv.c | shadowGetRamp16TexObj | tiny | 12 | yes | 100 | 1 | 6e8c80a | trivial getter |
+| 2363 | shadowdrv.c | shadowGetRamp8TexObj | tiny | 12 | yes | 100 | 1 | 3cd5b31 | trivial getter |

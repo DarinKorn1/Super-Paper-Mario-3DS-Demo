@@ -14664,6 +14664,146 @@
   },
   "size": 176
  },
+ "shadowdrv:shadowDepthShadowDrawCountUp": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial increment",
+   "pct": 100.0,
+   "ref": "a17e202",
+   "time": 1796785405
+  },
+  "size": 20
+ },
+ "shadowdrv:shadowGetCharShadowColor": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial getter",
+   "pct": 100.0,
+   "ref": "3c0eb0e",
+   "time": 1796785170
+  },
+  "size": 12
+ },
+ "shadowdrv:shadowGetCharShadowProjTexMtx": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial getter",
+   "pct": 100.0,
+   "ref": "63d58e7",
+   "time": 1796785196
+  },
+  "size": 12
+ },
+ "shadowdrv:shadowGetCharShadowProjection": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial getter; header return type s32",
+   "pct": 100.0,
+   "ref": "dc4d499",
+   "time": 1796785222
+  },
+  "size": 12
+ },
+ "shadowdrv:shadowGetDepthShadowDepthMtx": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial getter",
+   "pct": 100.0,
+   "ref": "120e6fa",
+   "time": 1796785247
+  },
+  "size": 12
+ },
+ "shadowdrv:shadowGetDepthShadowProjTexMtx": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial getter",
+   "pct": 100.0,
+   "ref": "d5b94a4",
+   "time": 1796785275
+  },
+  "size": 12
+ },
+ "shadowdrv:shadowGetProjShadowColor": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial getter",
+   "pct": 100.0,
+   "ref": "0df8574",
+   "time": 1796785301
+  },
+  "size": 12
+ },
+ "shadowdrv:shadowGetProjShadowProjTexMtx": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial getter",
+   "pct": 100.0,
+   "ref": "4439ecd",
+   "time": 1796785327
+  },
+  "size": 12
+ },
+ "shadowdrv:shadowGetRamp16TexObj": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial getter",
+   "pct": 100.0,
+   "ref": "6e8c80a",
+   "time": 1796785353
+  },
+  "size": 12
+ },
+ "shadowdrv:shadowGetRamp8TexObj": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial getter",
+   "pct": 100.0,
+   "ref": "3cd5b31",
+   "time": 1796785379
+  },
+  "size": 12
+ },
  "spmario:spmarioInit": {
   "builds": 8,
   "cap": 8,

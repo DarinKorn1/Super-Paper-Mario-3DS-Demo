@@ -1,0 +1,22 @@
+1 tiny shadowGetCharShadowColor:12 shadowGetCharShadowProjTexMtx:12 shadowGetCharShadowProjection:12 shadowGetDepthShadowDepthMtx:12 shadowGetDepthShadowProjTexMtx:12 shadowGetProjShadowColor:12 shadowGetProjShadowProjTexMtx:12 shadowGetRamp16TexObj:12 shadowGetRamp8TexObj:12 shadowDepthShadowDrawCountUp:20
+2 tiny shadowProjShadowDrawCountUp:20 func_800375e4:24 shadowSetSize:24 shadowSetType:24 func_8003765c:28 shadowFlagOff:28 shadowGetDepthShadowConfig:28 shadowGetProjShadowConfig:28 shadowSetVolumeDecay:28 func_8003763c:32
+3 tiny shadowGetCharShadowTexObj:36 shadowGetDepthShadowTexObj:36 shadowGetProjShadowTexObj:36 shadowSetCollision:52 func_800375fc:64
+4 medium shadowGetDepthShadowColor:148
+5 medium _filter:164
+6 medium shadowInit:192
+7 medium shadowCharShadowInit:232
+8 medium shadowCharShadowDisp_Polygon:348
+9 medium shadowEntry:364
+10 medium shadowEntryMode:368
+11 medium cylinder:424
+12 medium shadowMain:428
+13 medium polygonInit:436
+14 medium func_800378c8:452
+15 medium shadowCharShadowDisp_Texture:480
+16 medium depthShadowEnd:492
+17 medium textureInit:504
+18 medium projShadowEnd:564
+19 medium shadowCharShadowDisp_Collision:628
+20 large cylinderShadowDraw:860
+21 large shadowCharShadowDisp_Projection:1068
+22 large shadowDisp:1688
