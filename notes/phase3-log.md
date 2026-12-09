@@ -1416,3 +1416,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2262 | extdrv.c | extLoadVertex | medium | 152 | yes | 100 | 1 | 62bfb4f | straightforward GX setup; added ExtWork fields at 0x14 and 0x20 |
 | 2263 | extdrv.c | extReset | medium | 212 | yes | 100 | 2 | a083d0d | free-if-nonnull chain; added ExtWork fields; __memFree is not namespaced here |
 | 2264 | extdrv.c | extDraw | medium | 236 | yes | 100 | 1 | 3a81578 | matched first build; local struct overlay for ext work |
+| 2265 | extdrv.c | extLoadTev | medium | 276 | yes | 100 | 1 | 8f246ee | white GXColor initialised local; matched first build |
