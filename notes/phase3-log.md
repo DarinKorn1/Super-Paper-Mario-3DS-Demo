@@ -1487,3 +1487,6 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2333 | effdrv.c | func_80063130 | small | 104 | yes | 100 | 1 | d0a8004 | struct copy; header prototype added |
 | 2334 | effdrv.c | func_80063290 | small | 92 | yes | 100 | 2 | 6fbe245 | local Vec3s with (f32)(f64) stores |
 | 2335 | effdrv.c | func_8006339c | small | 96 | yes | 100 | 2 | ed3e8a4 | cast offscreenNameToId; assert strings from pool label |
+| 2336 | effdrv.c | effDelete | small | 128 | yes | 100 | 1 | 3680151 | straightforward |
+| 2337 | effdrv.c | func_800630b8 | small | 120 | yes | 100 | 1 | 82c8b44 | struct copy, early return 0 |
+| 2338 | effdrv.c | func_80063308 | small | 108 | yes | 100 | 2 | c7f3162 | static inline validity getter with if/else return |

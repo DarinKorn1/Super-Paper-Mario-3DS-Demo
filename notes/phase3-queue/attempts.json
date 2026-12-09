@@ -2158,6 +2158,20 @@
   },
   "size": 280
  },
+ "effdrv:effDelete": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward",
+   "pct": 100.0,
+   "ref": "3680151",
+   "time": 1796783870
+  },
+  "size": 128
+ },
  "effdrv:effEntry": {
   "builds": 1,
   "cap": 1,
@@ -2241,6 +2255,20 @@
    "time": 1796783533
   },
   "size": 48
+ },
+ "effdrv:func_800630b8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "struct copy, early return 0",
+   "pct": 100.0,
+   "ref": "82c8b44",
+   "time": 1796783840
+  },
+  "size": 120
  },
  "effdrv:func_80063130": {
   "builds": 1,
@@ -2339,6 +2367,20 @@
    "time": 1796783266
   },
   "size": 12
+ },
+ "effdrv:func_80063308": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "static inline validity getter with if/else return",
+   "pct": 100.0,
+   "ref": "c7f3162",
+   "time": 1796783806
+  },
+  "size": 108
  },
  "effdrv:func_80063374": {
   "builds": 1,
