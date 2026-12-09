@@ -1413,3 +1413,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2259 | extdrv.c | extLoadTextureExit | tiny | 4 | yes | 100 | 1 | e0554f1 | tail call |
 | 2260 | extdrv.c | func_80065848 | tiny | 12 | yes | 100 | 1 | 508a0f2 | getter |
 | 2261 | extdrv.c | extLoadRenderMode | small | 96 | yes | 100 | 1 | 84142cd | straight GX calls, matched first build |
+| 2262 | extdrv.c | extLoadVertex | medium | 152 | yes | 100 | 1 | 62bfb4f | straightforward GX setup; added ExtWork fields at 0x14 and 0x20 |
