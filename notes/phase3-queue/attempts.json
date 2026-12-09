@@ -111,6 +111,20 @@
   },
   "size": 28
  },
+ "bgdrv:func_8004f53c": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "draft matched; replaced UNKNOWN_FUNCTION prototypes with (s32, s32) in bgdrv.h",
+   "pct": 100.0,
+   "ref": "4c99adb",
+   "time": 1796779754
+  },
+  "size": 140
+ },
  "bgdrv:func_8004f5c8": {
   "builds": 2,
   "cap": 2,

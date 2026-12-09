@@ -1432,3 +1432,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2278 | bgdrv.c | func_8004f5c8 | tiny | 40 | yes | 100 | 2 | d129b32 | store offscreenNameToId result |
 | 2279 | bgdrv.c | func_8004e738 | small | 68 | yes | 100 | 2 | 12e7772 | gave real signature in bgdrv.h; entry array stride 0x18 |
 | 2280 | bgdrv.c | func_8004f5f0 | small | 100 | incomplete | 94.52 | 1 | wip/func_8004f5f0 408d668 | gave up at 1/4: only string-pool offset: strings of undecompiled earlier functions (0x18 bytes) missing; rematch after bgMain etc. |
+| 2281 | bgdrv.c | func_8004f53c | medium | 140 | yes | 100 | 2 | 4c99adb | draft matched; replaced UNKNOWN_FUNCTION prototypes with (s32, s32) in bgdrv.h |
