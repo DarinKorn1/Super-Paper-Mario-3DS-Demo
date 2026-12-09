@@ -2214,6 +2214,20 @@
   },
   "size": 68
  },
+ "effdrv:effInit": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "matched first build from m2c draft with EffWork fields; func_8005bd04 takes one pointer arg",
+   "pct": 100.0,
+   "ref": "d6e1318",
+   "time": 1796784163
+  },
+  "size": 168
+ },
  "effdrv:effNameToPtr": {
   "builds": 1,
   "cap": 1,
