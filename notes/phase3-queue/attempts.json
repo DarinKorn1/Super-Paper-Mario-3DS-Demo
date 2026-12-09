@@ -1388,6 +1388,20 @@
   },
   "size": 196
  },
+ "eff_spm_get:func_80094274": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "loop1 keeps pair pointer (add r27,r29,r30) in original, ours strength-reduces it; byte color symbols lbl_805b02e4..e7 emitted as e4+n",
+   "pct": 92.448715,
+   "ref": "wip/func_80094274 eb9fcc3",
+   "time": 1796777241
+  },
+  "size": 936
+ },
  "eff_spm_use:func_80093520": {
   "builds": 3,
   "cap": 3,

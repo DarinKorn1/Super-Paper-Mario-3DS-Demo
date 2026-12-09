@@ -1405,3 +1405,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2251 | eff_spm_get.c | func_80093b28 | medium | 268 | yes | 100 | 1 | 0aa405d | matched first build; switch for cameraId, Vec3 double copy like sibling |
 | 2252 | eff_spm_get.c | func_800939e0 | medium | 328 | yes | 100 | 1 | 5e9e68c | matched first build: string literals pooled, work struct extended |
 | 2253 | eff_spm_get.c | func_80094020 | medium | 388 | incomplete | 97.16 | 3 | wip/func_80094020 ec7c420 | register numbering only (entry/work/pointer saved regs); 2 builds lost to s16 cast errors |
+| 2254 | eff_spm_get.c | func_80094274 | large | 936 | incomplete | 92.45 | 8 | wip/func_80094274 eb9fcc3 | loop1 keeps pair pointer (add r27,r29,r30) in original, ours strength-reduces it; byte color symbols lbl_805b02e4..e7 emitted as e4+n |
