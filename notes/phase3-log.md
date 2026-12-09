@@ -1497,3 +1497,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2343 | effdrv.c | effInit | medium | 168 | yes | 100 | 1 | d6e1318 | matched first build from m2c draft with EffWork fields; func_8005bd04 takes one pointer arg |
 | 2344 | effdrv.c | func_80061c28 | medium | 168 | yes | 100 | 2 | 8ee2220 | table search loop; replaced UNKNOWN_FUNCTION in header with prototype |
 | 2345 | effdrv.c | func_80061cd0 | medium | 168 | yes | 100 | 2 | 58512f1 | declaration order entry, i, n set registers |
+| 2346 | effdrv.c | effSetName | medium | 180 | yes | 100 | 1 | 83c50c0 | same search loop as effNameToPtr, assert via lbl_80327fd8 offsets; matched first build |
