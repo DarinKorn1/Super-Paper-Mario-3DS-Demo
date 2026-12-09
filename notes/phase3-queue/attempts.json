@@ -2172,6 +2172,34 @@
   },
   "size": 8
  },
+ "effdrv:effGetTexObj": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "cast id to u32; matched",
+   "pct": 100.0,
+   "ref": "155d58c",
+   "time": 1796783612
+  },
+  "size": 68
+ },
+ "effdrv:effGetTexObjN64": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "same as effGetTexObj",
+   "pct": 100.0,
+   "ref": "c069222",
+   "time": 1796783640
+  },
+  "size": 68
+ },
  "effdrv:func_800615cc": {
   "builds": 1,
   "cap": 1,
@@ -2213,6 +2241,20 @@
    "time": 1796783533
   },
   "size": 48
+ },
+ "effdrv:func_80063130": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "struct copy; header prototype added",
+   "pct": 100.0,
+   "ref": "d0a8004",
+   "time": 1796783742
+  },
+  "size": 104
  },
  "effdrv:func_80063198": {
   "builds": 1,
@@ -2256,6 +2298,20 @@
   },
   "size": 12
  },
+ "effdrv:func_80063290": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "local Vec3s with (f32)(f64) stores",
+   "pct": 100.0,
+   "ref": "6fbe245",
+   "time": 1796783673
+  },
+  "size": 92
+ },
  "effdrv:func_800632ec": {
   "builds": 1,
   "cap": 1,
@@ -2297,6 +2353,20 @@
    "time": 1796783466
   },
   "size": 40
+ },
+ "effdrv:func_8006339c": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "cast offscreenNameToId; assert strings from pool label",
+   "pct": 100.0,
+   "ref": "ed3e8a4",
+   "time": 1796783708
+  },
+  "size": 96
  },
  "effdrv:func_800633fc": {
   "builds": 1,

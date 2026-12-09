@@ -1482,3 +1482,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2328 | effdrv.c | func_80063374 | tiny | 40 | yes | 100 | 1 | 45e71e5 | r3 passthrough via cast, header kept for mario_sbr |
 | 2329 | effdrv.c | func_800633fc | tiny | 12 | yes | 100 | 1 | c86f5de | work global getter |
 | 2330 | effdrv.c | func_80061a44 | tiny | 48 | yes | 100 | 2 | 4e4f6aa | tail call to func_8005bf5c; header prototype changed from UNKNOWN_FUNCTION to s32 |
+| 2331 | effdrv.c | effGetTexObj | small | 68 | yes | 100 | 2 | 155d58c | cast id to u32; matched |
+| 2332 | effdrv.c | effGetTexObjN64 | small | 68 | yes | 100 | 1 | c069222 | same as effGetTexObj |
+| 2333 | effdrv.c | func_80063130 | small | 104 | yes | 100 | 1 | d0a8004 | struct copy; header prototype added |
+| 2334 | effdrv.c | func_80063290 | small | 92 | yes | 100 | 2 | 6fbe245 | local Vec3s with (f32)(f64) stores |
+| 2335 | effdrv.c | func_8006339c | small | 96 | yes | 100 | 2 | ed3e8a4 | cast offscreenNameToId; assert strings from pool label |
