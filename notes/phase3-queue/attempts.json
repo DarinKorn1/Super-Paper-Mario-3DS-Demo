@@ -5039,6 +5039,20 @@
   },
   "size": 152
  },
+ "extdrv:extReset": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "free-if-nonnull chain; added ExtWork fields; __memFree is not namespaced here",
+   "pct": 100.0,
+   "ref": "a083d0d",
+   "time": 1796777862
+  },
+  "size": 212
+ },
  "extdrv:func_80065848": {
   "builds": 1,
   "cap": 1,
