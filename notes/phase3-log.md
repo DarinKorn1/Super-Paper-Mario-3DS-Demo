@@ -1451,3 +1451,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2297 | eff_pure_heart.c | func_80095288 | small | 80 | yes | 100 | 2 | 6ee0901 | two separate u32/255.0f divisions |
 | 2298 | eff_pure_heart.c | func_800953e0 | small | 100 | yes | 100 | 1 | d66b4c4 | matched first try; chained 0.0f assignment |
 | 2299 | eff_pure_heart.c | func_80095318 | medium | 144 | yes | 100 | 1 | 6a89a4b | Straightforward from m2c draft; first build had only label differences |
+| 2300 | eff_pure_heart.c | func_80095444 | medium | 292 | yes | 100 | 3 | 10e4bb2 | switch with jump table; case 5 returns early, cases 3 and 2/4 written separately |

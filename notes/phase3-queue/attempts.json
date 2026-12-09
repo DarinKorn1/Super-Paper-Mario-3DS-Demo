@@ -1668,6 +1668,20 @@
   },
   "size": 100
  },
+ "eff_pure_heart:func_80095444": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "switch with jump table; case 5 returns early, cases 3 and 2/4 written separately",
+   "pct": 100.0,
+   "ref": "10e4bb2",
+   "time": 1796780927
+  },
+  "size": 292
+ },
  "eff_score:func_800d17c8": {
   "builds": 4,
   "cap": 4,
