@@ -1448,3 +1448,5 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2294 | eff_pure_heart.c | func_800953a8 | tiny | 12 | yes | 100 | 1 | a2c9d5e | simple setter |
 | 2295 | eff_pure_heart.c | func_800953b4 | tiny | 12 | yes | 100 | 1 | 29a1f3b | simple setter |
 | 2296 | eff_pure_heart.c | func_800953c0 | tiny | 32 | yes | 100 | 1 | 371d8e4 | ternary |
+| 2297 | eff_pure_heart.c | func_80095288 | small | 80 | yes | 100 | 2 | 6ee0901 | two separate u32/255.0f divisions |
+| 2298 | eff_pure_heart.c | func_800953e0 | small | 100 | yes | 100 | 1 | d66b4c4 | matched first try; chained 0.0f assignment |
