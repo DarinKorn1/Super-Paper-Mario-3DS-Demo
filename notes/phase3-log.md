@@ -1457,3 +1457,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2303 | eff_spm_recovery.c | func_80091788 | tiny | 12 | yes | 100 | 2 | a746f38 | tail call via cast |
 | 2304 | eff_spm_recovery.c | func_80091794 | tiny | 12 | yes | 100 | 1 | 5da7da2 | tail call via cast |
 | 2305 | eff_spm_recovery.c | func_800928f8 | medium | 156 | yes | 100 | 2 | 6eaa8de | straightforward; Mtx34 declaration order fixed stack slots |
+| 2306 | eff_spm_recovery.c | func_80092994 | medium | 304 | yes | 100 | 2 | cf0f1d5 | matched from m2c draft; work struct, three Mtx34 locals; only pool labels differ |

@@ -1892,6 +1892,20 @@
   },
   "size": 156
  },
+ "eff_spm_recovery:func_80092994": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "matched from m2c draft; work struct, three Mtx34 locals; only pool labels differ",
+   "pct": 100.0,
+   "ref": "cf0f1d5",
+   "time": 1796781773
+  },
+  "size": 304
+ },
  "eff_spm_use:func_80093520": {
   "builds": 3,
   "cap": 3,
