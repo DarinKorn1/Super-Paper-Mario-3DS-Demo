@@ -1467,3 +1467,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2313 | eff_spm_recovery.c | func_80092ac4 | medium | 452 | yes | 100 | 1 | 199d6ef | matched first build, same shape as func_80092994 |
 | 2314 | eff_spm_recovery.c | func_80091be0 | medium | 484 | functionally complete | 99.98 | 3 | wip/func_80091be0 3bb2735 | functionally complete; only string-pool offsets differ ("C"/"B" literals come from not-yet-decompiled func_8009192c) |
 | 2315 | eff_spm_recovery.c | func_80092674 | large | 644 | incomplete | 99.08 | 8 | wip/func_80092674 d47b4b8 | only diff: digit-timer loop (5, unrolled) uses r4=work+0x18 base for last 3 in original; loop/pointer/inline forms all give r31 offsets |
+| 2316 | eff_spm_recovery.c | func_8009192c | large | 692 | functionally complete | 99.99 | 6 | wip/func_8009192c 0e2dc62 | range as in-loop f32 local avoids folding 0.5*4.5; only string-pool offset of "B" differs ("C" literal not yet in file) |

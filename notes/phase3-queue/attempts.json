@@ -1906,6 +1906,20 @@
   },
   "size": 396
  },
+ "eff_spm_recovery:func_8009192c": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "range as in-loop f32 local avoids folding 0.5*4.5; only string-pool offset of \"B\" differs (\"C\" literal not yet in file)",
+   "pct": 99.99422,
+   "ref": "wip/func_8009192c 0e2dc62",
+   "time": 1796782742
+  },
+  "size": 692
+ },
  "eff_spm_recovery:func_80091be0": {
   "builds": 3,
   "cap": 3,
