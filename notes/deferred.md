@@ -392,6 +392,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_80094020 | eff_spm_get.c | 388 | 97.16%, wip/func_80094020 ec7c420 |
 | func_80094274 | eff_spm_get.c | 936 | 92.45%, wip/func_80094274 eb9fcc3 |
 | func_80093c34 | eff_spm_get.c | 1004 | 84.60%, wip/func_80093c34 72c1ed3 |
+| extLoadTexture | extdrv.c | 296 | 93.22%, wip/extLoadTexture 2042906 |
 <!-- retry-end -->
 
 - `seq_game.c`: `loadMapdataBin` is exact only with a made-up helper `seqGameStringPoolPad()` (holds the string "p_wii_" in place). Remove it once the earlier function using that string is decompiled, and before linking the file.
