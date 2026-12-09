@@ -1434,3 +1434,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2280 | bgdrv.c | func_8004f5f0 | small | 100 | incomplete | 94.52 | 1 | wip/func_8004f5f0 408d668 | gave up at 1/4: only string-pool offset: strings of undecompiled earlier functions (0x18 bytes) missing; rematch after bgMain etc. |
 | 2281 | bgdrv.c | func_8004f53c | medium | 140 | yes | 100 | 2 | 4c99adb | draft matched; replaced UNKNOWN_FUNCTION prototypes with (s32, s32) in bgdrv.h |
 | 2282 | bgdrv.c | func_8004e608 | medium | 264 | functionally complete | 99.02 | 3 | wip/func_8004e608 6f61c2f | recursive self-inlining source works; only saved-register numbering of bit/image/offset left |
+| 2283 | bgdrv.c | func_8004e4b0 | medium | 344 | incomplete | 96.16 | 6 | wip/func_8004e4b0 9df894e | same length, mostly register numbering in colour/rect copy; union for zeroed rect, GXColor locals copied bytewise |
