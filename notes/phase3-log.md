@@ -1459,3 +1459,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2305 | eff_spm_recovery.c | func_800928f8 | medium | 156 | yes | 100 | 2 | 6eaa8de | straightforward; Mtx34 declaration order fixed stack slots |
 | 2306 | eff_spm_recovery.c | func_80092994 | medium | 304 | yes | 100 | 2 | cf0f1d5 | matched from m2c draft; work struct, three Mtx34 locals; only pool labels differ |
 | 2307 | eff_spm_recovery.c | func_80091654 | medium | 308 | yes | 100 | 1 | 5328b63 | Vec3 local init with (f32)(f64) store; first build matched |
+| 2308 | eff_spm_recovery.c | func_800921cc | medium | 376 | yes | 100 | 1 | f79a46d | cast func_80061eb8 signature; pos copy via initialised Vec3 temp and (f32)(f64) |
