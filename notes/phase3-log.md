@@ -1399,3 +1399,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2245 | eff_map_water.c | func_800949dc | large | 1128 | yes | 100 | 2 | 41d9306 | GXColor by-value args; merged byte symbols lbl_805ae880/884 into 4-byte objects in symbols.txt |
 | 2246 | eff_score.c | func_800d1a54 | medium | 556 | yes | 100 | 3 | 60da1b1 | m2c draft with struct overlay; matched on first successful compile, only pool labels differ |
 | 2247 | eff_score.c | func_800d17c8 | large | 652 | functionally complete | 99.14 | 4 | wip/func_800d17c8 772a343 | first compile near-exact; only float register numbering in second loop differs |
+| 2248 | eff_score.c | func_800d1c80 | large | 1224 | yes | 100 | 4 | 357a7cc | byte-wise GXColor copies from initialised locals; GXColor by-value cast for GXSetChanMatColor; size/2.0f for fmuls operand order |
