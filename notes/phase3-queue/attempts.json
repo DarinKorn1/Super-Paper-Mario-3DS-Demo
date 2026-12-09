@@ -14734,6 +14734,20 @@
   },
   "size": 28
  },
+ "shadowdrv:shadowCharShadowInit": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": false,
+   "note": "local GXColor init alpha 0x6e; cached work pointer before smartAlloc call fixed frame",
+   "pct": 100.0,
+   "ref": "d9992f9",
+   "time": 1796786260
+  },
+  "size": 232
+ },
  "shadowdrv:shadowDepthShadowDrawCountUp": {
   "builds": 1,
   "cap": 1,
