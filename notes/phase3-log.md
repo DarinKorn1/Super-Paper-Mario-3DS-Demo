@@ -1465,3 +1465,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2311 | eff_spm_recovery.c | func_80092344 | medium | 408 | yes | 100 | 1 | 1ff968d | followed sibling func_800921cc; matched first build |
 | 2312 | eff_spm_recovery.c | func_800924dc | medium | 408 | yes | 100 | 1 | 952f567 | like func_800921cc; digit array x,y,vx,vy with anim at 0x22c; matched first build |
 | 2313 | eff_spm_recovery.c | func_80092ac4 | medium | 452 | yes | 100 | 1 | 199d6ef | matched first build, same shape as func_80092994 |
+| 2314 | eff_spm_recovery.c | func_80091be0 | medium | 484 | functionally complete | 99.98 | 3 | wip/func_80091be0 3bb2735 | functionally complete; only string-pool offsets differ ("C"/"B" literals come from not-yet-decompiled func_8009192c) |

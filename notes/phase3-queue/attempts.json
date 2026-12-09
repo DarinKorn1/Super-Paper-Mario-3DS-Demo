@@ -1906,6 +1906,20 @@
   },
   "size": 396
  },
+ "eff_spm_recovery:func_80091be0": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "functionally complete; only string-pool offsets differ (\"C\"/\"B\" literals come from not-yet-decompiled func_8009192c)",
+   "pct": 99.983475,
+   "ref": "wip/func_80091be0 3bb2735",
+   "time": 1796782470
+  },
+  "size": 484
+ },
  "eff_spm_recovery:func_800921cc": {
   "builds": 1,
   "cap": 1,
