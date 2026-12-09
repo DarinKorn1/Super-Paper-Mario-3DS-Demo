@@ -1421,3 +1421,12 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2267 | extdrv.c | extMakeTexture | large | 928 | yes | 100 | 8 | 8d0d813 | indices i*12 then n++, local v=i*4 for FIFO; strings via lbl_80328120 offsets; second assert passes lbl_805ae7b0 as vararg |
 | 2268 | extdrv.c | extEntry | large | 1032 | yes | 100 | 5 | a594425 | signed id for sort index, 4-byte sdata extern for lbl_805adfa4, param used directly (not cast local) fixed registers |
 | 2269 | extdrv.c | extMain | large | 1064 | yes | 100 | 6 | 8514467 | inline cam-angle and revise helpers; sin table lookup, sin local before cos fixed load order |
+| 2270 | bgdrv.c | func_8004ec64 | huge | 2264 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2271 | bgdrv.c | bgInit | tiny | 56 | yes | 100 | 1 | 0c41fc9 | memset work then id -1 |
+| 2272 | bgdrv.c | func_8004e0d4 | tiny | 56 | yes | 100 | 1 | 68bcedf | same body as bgInit |
+| 2273 | bgdrv.c | func_8004e710 | tiny | 40 | yes | 100 | 2 | e703c6b | local work pointer avoids reloads |
+| 2274 | bgdrv.c | func_8004e77c | tiny | 20 | yes | 100 | 2 | ee414d3 | plain or into u16 flags |
+| 2275 | bgdrv.c | func_8004e790 | tiny | 20 | yes | 100 | 1 | b7ecd10 | andc on u16 flags |
+| 2276 | bgdrv.c | func_8004e7a4 | tiny | 28 | yes | 100 | 1 | b96d875 | clear bit in flags8 |
+| 2277 | bgdrv.c | func_8004e7c0 | tiny | 28 | yes | 100 | 1 | c6663ee | set bit in flags8 |
+| 2278 | bgdrv.c | func_8004f5c8 | tiny | 40 | yes | 100 | 2 | d129b32 | store offscreenNameToId result |

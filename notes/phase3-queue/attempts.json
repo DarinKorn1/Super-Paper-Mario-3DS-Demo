@@ -1,4 +1,116 @@
 {
+ "bgdrv:bgInit": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "memset work then id -1",
+   "pct": 100.0,
+   "ref": "0c41fc9",
+   "time": 1796779487
+  },
+  "size": 56
+ },
+ "bgdrv:func_8004e0d4": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "same body as bgInit",
+   "pct": 100.0,
+   "ref": "68bcedf",
+   "time": 1796779515
+  },
+  "size": 56
+ },
+ "bgdrv:func_8004e710": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "local work pointer avoids reloads",
+   "pct": 100.0,
+   "ref": "e703c6b",
+   "time": 1796779422
+  },
+  "size": 40
+ },
+ "bgdrv:func_8004e77c": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "plain or into u16 flags",
+   "pct": 100.0,
+   "ref": "ee414d3",
+   "time": 1796779298
+  },
+  "size": 20
+ },
+ "bgdrv:func_8004e790": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "andc on u16 flags",
+   "pct": 100.0,
+   "ref": "b7ecd10",
+   "time": 1796779327
+  },
+  "size": 20
+ },
+ "bgdrv:func_8004e7a4": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "clear bit in flags8",
+   "pct": 100.0,
+   "ref": "b96d875",
+   "time": 1796779358
+  },
+  "size": 28
+ },
+ "bgdrv:func_8004e7c0": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "set bit in flags8",
+   "pct": 100.0,
+   "ref": "c6663ee",
+   "time": 1796779388
+  },
+  "size": 28
+ },
+ "bgdrv:func_8004f5c8": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "store offscreenNameToId result",
+   "pct": 100.0,
+   "ref": "d129b32",
+   "time": 1796779456
+  },
+  "size": 40
+ },
  "cam_road:func_8004f654": {
   "builds": 1,
   "cap": 1,

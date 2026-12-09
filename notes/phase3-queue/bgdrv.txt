@@ -1,0 +1,7 @@
+1 tiny func_8004e77c:20 func_8004e790:20 func_8004e7a4:28 func_8004e7c0:28 func_8004e710:40 func_8004f5c8:40 bgInit:56 func_8004e0d4:56
+2 small func_8004e738:68 func_8004f5f0:100
+3 medium func_8004f53c:140
+4 medium func_8004e608:264
+5 medium func_8004e4b0:344
+6 large func_8004e10c:932
+7 large bgMain:1160
