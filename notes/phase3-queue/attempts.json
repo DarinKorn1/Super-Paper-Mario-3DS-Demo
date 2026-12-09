@@ -1318,6 +1318,20 @@
   },
   "size": 1224
  },
+ "eff_spm_get:func_80093b28": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "matched first build; switch for cameraId, Vec3 double copy like sibling",
+   "pct": 100.0,
+   "ref": "0aa405d",
+   "time": 1796776915
+  },
+  "size": 268
+ },
  "eff_spm_get:func_800941a4": {
   "builds": 2,
   "cap": 2,

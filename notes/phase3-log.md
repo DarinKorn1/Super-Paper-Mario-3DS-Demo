@@ -1402,3 +1402,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2248 | eff_score.c | func_800d1c80 | large | 1224 | yes | 100 | 4 | 357a7cc | byte-wise GXColor copies from initialised locals; GXColor by-value cast for GXSetChanMatColor; size/2.0f for fmuls operand order |
 | 2249 | eff_spm_get.c | func_800941a4 | tiny | 12 | yes | 100 | 2 | ef5ef9b | userWork+0x2c setter; needed a prototype |
 | 2250 | eff_spm_get.c | func_800941b0 | medium | 196 | yes | 100 | 3 | 4de5675 | two Vec3 locals copied member by member, found with variants |
+| 2251 | eff_spm_get.c | func_80093b28 | medium | 268 | yes | 100 | 1 | 0aa405d | matched first build; switch for cameraId, Vec3 double copy like sibling |
