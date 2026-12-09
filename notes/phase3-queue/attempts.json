@@ -1934,6 +1934,20 @@
   },
   "size": 408
  },
+ "eff_spm_recovery:func_800924dc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "like func_800921cc; digit array x,y,vx,vy with anim at 0x22c; matched first build",
+   "pct": 100.0,
+   "ref": "952f567",
+   "time": 1796782330
+  },
+  "size": 408
+ },
  "eff_spm_recovery:func_800928f8": {
   "builds": 2,
   "cap": 2,
