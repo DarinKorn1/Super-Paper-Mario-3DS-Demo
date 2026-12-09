@@ -13,6 +13,20 @@
   },
   "size": 56
  },
+ "bgdrv:bgMain": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "build failed",
+  "result": {
+   "logged": true,
+   "note": "functionally complete; one extra saved register (string pool base hi not coalesced, likely because func_8004e10c's earlier string is missing); retry after that function is decompiled",
+   "pct": 99.18621,
+   "ref": "wip/bgMain c916243",
+   "time": 1796780300
+  },
+  "size": 1160
+ },
  "bgdrv:func_8004e0d4": {
   "builds": 1,
   "cap": 1,
