@@ -1531,3 +1531,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2377 | shadowdrv.c | shadowGetProjShadowTexObj | tiny | 36 | yes | 100 | 1 | 4759f4a | same pattern as char variant |
 | 2378 | shadowdrv.c | shadowSetCollision | tiny | 52 | yes | 100 | 4 | 78a13b7 | explicit byte offset local to hoist mulli before branch |
 | 2379 | shadowdrv.c | shadowGetDepthShadowColor | medium | 148 | incomplete | 94.32 | 3 | wip/shadowGetDepthShadowColor 4c401b4 | register numbering only: divisor constant and zero land in different registers; u8 pointer and GXColor pointer give same code |
+| 2380 | shadowdrv.c | _filter | medium | 164 | yes | 100 | 5 | 83ef2be | bool query filter; __fabsf avoids frsp; removed UNKNOWN_FUNCTION(_filter) from shadowdrv.h |

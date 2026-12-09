@@ -14664,6 +14664,20 @@
   },
   "size": 176
  },
+ "shadowdrv:_filter": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "bool query filter; __fabsf avoids frsp; removed UNKNOWN_FUNCTION(_filter) from shadowdrv.h",
+   "pct": 100.0,
+   "ref": "83ef2be",
+   "time": 1796786122
+  },
+  "size": 164
+ },
  "shadowdrv:func_800375e4": {
   "builds": 1,
   "cap": 1,
