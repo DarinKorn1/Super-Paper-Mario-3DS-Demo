@@ -1934,6 +1934,20 @@
   },
   "size": 484
  },
+ "eff_spm_recovery:func_80091dc4": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "code and registers match; only string-pool offsets differ until func_8009192c/func_80091be0 (strings C,B,D,E) are decompiled; icon creation hand-inlined, dead Vec3 inline for stack layout",
+   "pct": 94.95349,
+   "ref": "wip/func_80091dc4 4c15c1f",
+   "time": 1796783016
+  },
+  "size": 1032
+ },
  "eff_spm_recovery:func_800921cc": {
   "builds": 1,
   "cap": 1,
