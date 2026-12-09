@@ -41,6 +41,20 @@
   },
   "size": 40
  },
+ "bgdrv:func_8004e738": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "gave real signature in bgdrv.h; entry array stride 0x18",
+   "pct": 100.0,
+   "ref": "12e7772",
+   "time": 1796779594
+  },
+  "size": 68
+ },
  "bgdrv:func_8004e77c": {
   "builds": 2,
   "cap": 2,
@@ -110,6 +124,20 @@
    "time": 1796779456
   },
   "size": 40
+ },
+ "bgdrv:func_8004f5f0": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 1/4: only string-pool offset: strings of undecompiled earlier functions (0x18 bytes) missing; rematch after bgMain etc.",
+   "pct": 94.52,
+   "ref": "wip/func_8004f5f0 408d668",
+   "time": 1796779637
+  },
+  "size": 100
  },
  "cam_road:func_8004f654": {
   "builds": 1,
