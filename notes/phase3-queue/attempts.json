@@ -14804,6 +14804,20 @@
   },
   "size": 36
  },
+ "shadowdrv:shadowGetDepthShadowColor": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering only: divisor constant and zero land in different registers; u8 pointer and GXColor pointer give same code",
+   "pct": 94.324326,
+   "ref": "wip/shadowGetDepthShadowColor 4c401b4",
+   "time": 1796786047
+  },
+  "size": 148
+ },
  "shadowdrv:shadowGetDepthShadowConfig": {
   "builds": 1,
   "cap": 1,
