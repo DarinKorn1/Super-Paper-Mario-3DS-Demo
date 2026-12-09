@@ -14776,6 +14776,20 @@
   },
   "size": 20
  },
+ "shadowdrv:shadowEntry": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "frame 0x80 vs 0x60, r30/r31 and frsp pattern not reproduced",
+   "pct": 88.69231,
+   "ref": "wip/shadowEntry b6a30c3",
+   "time": 1796794097
+  },
+  "size": 364
+ },
  "shadowdrv:shadowFlagOff": {
   "builds": 1,
   "cap": 1,
