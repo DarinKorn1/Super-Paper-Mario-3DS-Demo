@@ -1332,6 +1332,20 @@
   },
   "size": 12
  },
+ "eff_spm_get:func_800941b0": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "two Vec3 locals copied member by member, found with variants",
+   "pct": 100.0,
+   "ref": "4de5675",
+   "time": 1796776849
+  },
+  "size": 196
+ },
  "eff_spm_use:func_80093520": {
   "builds": 3,
   "cap": 3,

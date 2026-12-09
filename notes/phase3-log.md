@@ -1401,3 +1401,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2247 | eff_score.c | func_800d17c8 | large | 652 | functionally complete | 99.14 | 4 | wip/func_800d17c8 772a343 | first compile near-exact; only float register numbering in second loop differs |
 | 2248 | eff_score.c | func_800d1c80 | large | 1224 | yes | 100 | 4 | 357a7cc | byte-wise GXColor copies from initialised locals; GXColor by-value cast for GXSetChanMatColor; size/2.0f for fmuls operand order |
 | 2249 | eff_spm_get.c | func_800941a4 | tiny | 12 | yes | 100 | 2 | ef5ef9b | userWork+0x2c setter; needed a prototype |
+| 2250 | eff_spm_get.c | func_800941b0 | medium | 196 | yes | 100 | 3 | 4de5675 | two Vec3 locals copied member by member, found with variants |
