@@ -2410,6 +2410,20 @@
   },
   "size": 160
  },
+ "effdrv:func_80061eb8": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "if-chain on type, inline angle/npc-validate helpers; remaining diffs in npc bounds FP scheduling and pool labels; header prototype added",
+   "pct": 94.68155,
+   "ref": "wip/func_80061eb8 3786ae1",
+   "time": 1796785035
+  },
+  "size": 1344
+ },
  "effdrv:func_80062d04": {
   "builds": 8,
   "cap": 8,

@@ -1504,3 +1504,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2350 | effdrv.c | func_80062f9c | medium | 284 | yes | 100 | 5 | 402b26e | if-chain on type; static const GXColor white per return gives direct lwz; ternary for npc validity |
 | 2351 | effdrv.c | effMain | medium | 388 | yes | 100 | 3 | 30b3556 | nested if with continue for releaseType filter |
 | 2352 | effdrv.c | func_80062d04 | large | 664 | yes | 100 | 8 | de05577 | inline joint-mtx helper, real m_Anim/animPoseId fields, const param fixed prologue scheduling |
+| 2353 | effdrv.c | func_80061eb8 | large | 1344 | incomplete | 94.68 | 8 | wip/func_80061eb8 3786ae1 | if-chain on type, inline angle/npc-validate helpers; remaining diffs in npc bounds FP scheduling and pool labels; header prototype added |
