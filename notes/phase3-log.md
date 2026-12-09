@@ -1395,3 +1395,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2241 | eff_map_bubble.c | func_80096720 | medium | 552 | yes | 100 | 4 | 5ced826 | local stack order reversed for hit outputs; ternary for groundY |
 | 2242 | eff_map_water.c | func_80094810 | medium | 228 | yes | 100 | 3 | deaa3e5 | stack locals declared in reverse address order; header funcs cast; only pool labels differ |
 | 2243 | eff_map_water.c | func_800948f4 | medium | 232 | yes | 100 | 6 | 1f47657 | two member-wise Vec3 copies; isMaMap result stored before render mode; dispEntry cast to s32 mode |
+| 2244 | eff_map_water.c | func_8009461c | medium | 500 | yes | 100 | 2 | 8367520 | m2c draft; string literals for map_water names; only string-base label differs |

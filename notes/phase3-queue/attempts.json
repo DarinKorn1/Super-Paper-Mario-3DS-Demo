@@ -1220,6 +1220,20 @@
   },
   "size": 524
  },
+ "eff_map_water:func_8009461c": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "m2c draft; string literals for map_water names; only string-base label differs",
+   "pct": 100.0,
+   "ref": "8367520",
+   "time": 1796776107
+  },
+  "size": 500
+ },
  "eff_map_water:func_80094810": {
   "builds": 3,
   "cap": 3,
