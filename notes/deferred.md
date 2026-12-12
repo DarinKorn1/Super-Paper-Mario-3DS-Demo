@@ -406,6 +406,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_80061eb8 | effdrv.c | 1344 | 94.68%, wip/func_80061eb8 3786ae1 |
 | shadowGetDepthShadowColor | shadowdrv.c | 148 | 94.32%, wip/shadowGetDepthShadowColor 4c401b4 |
 | shadowEntry | shadowdrv.c | 364 | 88.69%, wip/shadowEntry b6a30c3 |
+| shadowEntryMode | shadowdrv.c | 368 | 85.18%, wip/shadowEntryMode 8caff71 |
 <!-- retry-end -->
 
 - `seq_game.c`: `loadMapdataBin` is exact only with a made-up helper `seqGameStringPoolPad()` (holds the string "p_wii_" in place). Remove it once the earlier function using that string is decompiled, and before linking the file.
