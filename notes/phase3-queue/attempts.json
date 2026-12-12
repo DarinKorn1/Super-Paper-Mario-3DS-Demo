@@ -7036,6 +7036,20 @@
   },
   "size": 176
  },
+ "framedrv:func_80069334": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register numbering wp/fp/num swapped; could not fix",
+   "pct": 89.66102,
+   "ref": "wip/func_80069334 ffa81c6",
+   "time": 1797074070
+  },
+  "size": 236
+ },
  "framedrv:func_8006958c": {
   "builds": 6,
   "cap": 6,
