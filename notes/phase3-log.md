@@ -1588,3 +1588,7 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2434 | eff_sub.c | func_800611cc | tiny | 12 | yes | 100 | 1 | 850acae | trivial |
 | 2435 | eff_sub.c | func_800611d8 | tiny | 12 | yes | 100 | 1 | 2ff6010 | trivial |
 | 2436 | eff_sub.c | func_800611e4 | tiny | 20 | yes | 100 | 1 | da7d850 | rodata table |
+| 2437 | eff_sub.c | func_8005fa44 | tiny | 36 | yes | 100 | 1 | e505efb | simple stores |
+| 2438 | eff_sub.c | func_8005fa68 | tiny | 52 | yes | 100 | 4 | 59d2d60 | arg s32 not s8 |
+| 2439 | eff_sub.c | func_8005fab0 | tiny | 40 | incomplete | 76.30 | 4 | wip/func_8005fab0 4319521 | struct copy; scheduling differs |
+| 2440 | eff_sub.c | func_8005fad8 | tiny | 40 | incomplete | 76.30 | 4 | wip/func_8005fad8 75b82dc | scheduling of byte copy differs |

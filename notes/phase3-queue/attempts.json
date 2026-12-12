@@ -2130,6 +2130,34 @@
   },
   "size": 12
  },
+ "eff_sub:func_8005fa44": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "simple stores",
+   "pct": 100.0,
+   "ref": "e505efb",
+   "time": 1797076914
+  },
+  "size": 36
+ },
+ "eff_sub:func_8005fa68": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "arg s32 not s8",
+   "pct": 100.0,
+   "ref": "59d2d60",
+   "time": 1797076986
+  },
+  "size": 52
+ },
  "eff_sub:func_8005fa9c": {
   "builds": 1,
   "cap": 1,
@@ -2143,6 +2171,34 @@
    "time": 1797076585
   },
   "size": 20
+ },
+ "eff_sub:func_8005fab0": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "struct copy; scheduling differs",
+   "pct": 76.3,
+   "ref": "wip/func_8005fab0 4319521",
+   "time": 1797077040
+  },
+  "size": 40
+ },
+ "eff_sub:func_8005fad8": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "scheduling of byte copy differs",
+   "pct": 76.3,
+   "ref": "wip/func_8005fad8 75b82dc",
+   "time": 1797077088
+  },
+  "size": 40
  },
  "eff_sub:func_8005fb5c": {
   "builds": 1,
