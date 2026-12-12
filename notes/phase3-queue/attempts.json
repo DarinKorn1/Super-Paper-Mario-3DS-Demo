@@ -16920,6 +16920,20 @@
   },
   "size": 696
  },
+ "search:func_80243f64": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "jump table via case 0; Vec3 tmp copy; fp reg numbering of x/ang and const order unresolved",
+   "pct": 94.35189,
+   "ref": "wip/func_80243f64 9293788",
+   "time": 1797103498
+  },
+  "size": 2012
+ },
  "search:func_80245b9c": {
   "builds": 4,
   "cap": 4,

@@ -492,6 +492,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_802498f4 | search.c | 456 | 90.70%, wip/func_802498f4 b3ab211 |
 | func_80243cac | search.c | 696 | 79.22%, wip/func_80243cac 7a820ef |
 | func_8024602c | search.c | 1200 | 95.15%, wip/func_8024602c 23b627a |
+| func_80243f64 | search.c | 2012 | 94.35%, wip/func_80243f64 9293788 |
 <!-- retry-end -->
 
 - `seq_game.c`: `loadMapdataBin` is exact only with a made-up helper `seqGameStringPoolPad()` (holds the string "p_wii_" in place). Remove it once the earlier function using that string is decompiled, and before linking the file.
