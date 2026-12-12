@@ -4,7 +4,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Harness state
 Phase 3 running since 2026-12-08 (harness plan: `dolphin-test-plan.md` sections 14-15).
-Files finished since the last replay: 2 of 5. Replay 9 passed (section 24). Replay 8 done (exact functions pass; 7 near-misses suspect, section 23). Replay 5 passes only without imgdrv and icondrv (duplicated variables again,
+Files finished since the last replay: 3 of 5. Replay 9 passed (section 24). Replay 8 done (exact functions pass; 7 near-misses suspect, section 23). Replay 5 passes only without imgdrv and icondrv (duplicated variables again,
 section 20). Replay 4 passes only with lightdrv and envdrv; offscreen, dispdrv and
 fadedrv hybrids fail because of duplicated variables (`dolphin-test-plan.md` section 19). Replay 1 passes only with every evt_door and evt_mobj near-miss left as
 original assembly; replay 2 passes; replay 3 passes without `spmario_snd.c`, whose hybrid does not boot
@@ -16,6 +16,8 @@ Value check (2026-12-08): all fixed, 0 findings in 2,068 exact functions on mast
 now includes it. Not compared: relF, and references the check reports as NOSYM (e.g. casedrv `wp`).
 
 ## Current file
+- `ac_scissor.c` (#115) **finished 2026-12-12** (14 batches): 16 checked, 4 exactly 100%; 12 on `wip/` (best 99.65% `func_80021a30`,
+  worst 86.34% `func_800221f8`); 2 huge deferred. check_values: 0 findings. Not linkable. Next: #116 `search.c` (76 functions, huge `func_802473a8`).
 - `acdrv.c` (#114) **finished 2026-12-12** (10 batches): 18 checked, 10 exactly 100%; 8 on `wip/` (best 99.86% `acMsgDisp`,
   worst 86.41% `acEntry`); 1 huge deferred (`func_8003f934`). check_values: 0 findings. Not linkable. Next: #115 `ac_scissor.c`.
 - `ac_target_row.c` (#113) **finished 2026-12-12** (8 batches): 2 of 8 exactly 100% (`func_8002411c`, `func_8002443c`); 6 on `wip/`
