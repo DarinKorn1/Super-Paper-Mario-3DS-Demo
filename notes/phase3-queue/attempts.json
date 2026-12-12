@@ -16822,6 +16822,20 @@
   },
   "size": 172
  },
+ "search:func_80243958": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "memAlloc size_t cast, SmartAlloc casts",
+   "pct": 100.0,
+   "ref": "9c4c2ef",
+   "time": 1797095691
+  },
+  "size": 208
+ },
  "search:func_80243a28": {
   "builds": 4,
   "cap": 4,
