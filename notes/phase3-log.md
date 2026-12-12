@@ -1632,3 +1632,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2478 | ac_timing_button.c | func_80024b00 | tiny | 16 | yes | 100 | 1 | 8c281fc | trivial memFree wrapper |
 | 2479 | ac_timing_button.c | func_80024b10 | large | 660 | incomplete | 92.18 | 8 | wip/func_80024b10 322f1b2 | color struct init loaded as aggregate pool, not per-byte; frame size differs |
 | 2480 | ac_timing_button.c | func_800244e8 | large | 1560 | incomplete | 97.76 | 8 | wip/func_800244e8 3730a3a | mode const-folded; fixed with opt_propagation off; 52 lines differ at cap |
+| 2481 | ac_signal_timing.c | func_8002309c | tiny | 16 | yes | 100 | 2 | e616810 | trivial; needed prototype |

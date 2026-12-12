@@ -1,0 +1,4 @@
+1 tiny func_8002309c:16
+2 medium func_80022e6c:560
+3 large func_80022b34:824
+4 large func_800230ac:1536
