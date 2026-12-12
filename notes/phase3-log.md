@@ -1625,3 +1625,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2471 | evt_search.c | func_8024a62c | small | 124 | yes | 100 | 2 | 915fc0a | simple loop |
 | 2472 | evt_search.c | func_8024a6dc | medium | 232 | yes | 100 | 5 | 2858fb0 | GX stage param u8 clrlwi avoided via fn-ptr casts; colour passed by pointer |
 | 2473 | evt_search.c | func_8024a7c4 | large | 1312 | incomplete | 86.12 | 8 | wip/func_8024a7c4 9ff5757 | large; m2c draft; stack GXColor copies and reg numbering differ |
+| 2474 | ac_shake_timing.c | func_8001df28 | tiny | 16 | yes | 100 | 2 | 48da03c | needed prototype |
