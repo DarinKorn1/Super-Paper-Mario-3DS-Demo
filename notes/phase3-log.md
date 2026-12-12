@@ -1570,3 +1570,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2416 | framedrv.c | func_800698ac | medium | 412 | incomplete | 96.85 | 6 | wip/func_800698ac c8349dc | register numbering of wp/num/i/frame and bge/b branch shape not matched |
 | 2417 | framedrv.c | func_800680a4 | medium | 432 | functionally complete | 99.12 | 5 | wip/func_800680a4 3db9bbd | int-to-float const needed local; case 10 float scheduling differs |
 | 2418 | framedrv.c | func_80068e60 | medium | 496 | incomplete | 87.40 | 6 | wip/func_80068e60 f1b2e10 | stack GXColor temp copy and prologue size not matched; scheduling of color loads |
+| 2419 | framedrv.c | func_8006a1b0 | medium | 508 | incomplete | 83.13 | 6 | wip/func_8006a1b0 ba8b523 | color temp struct layout/pool of white bytes not matched |
