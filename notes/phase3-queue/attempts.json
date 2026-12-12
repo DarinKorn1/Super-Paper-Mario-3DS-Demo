@@ -2452,6 +2452,20 @@
   },
   "size": 20
  },
+ "eff_sub:func_800611f8": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "straight m2c draft, only pool labels differ",
+   "pct": 100.0,
+   "ref": "c212a22",
+   "time": 1797078013
+  },
+  "size": 744
+ },
  "eff_zunbaba:func_800930d4": {
   "builds": 6,
   "cap": 6,
