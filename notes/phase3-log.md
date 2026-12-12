@@ -1560,3 +1560,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2406 | framedrv.c | func_8006972c | medium | 192 | incomplete | 85.21 | 6 | wip/func_8006972c 7e4ec61 | reg order wp/frame, empty-if shape, return ternary differ |
 | 2407 | framedrv.c | func_800697ec | medium | 192 | functionally complete | 98.23 | 3 | wip/func_800697ec 17e2c8a | register numbering only; inline name at +4 |
 | 2408 | framedrv.c | func_800691c0 | medium | 196 | incomplete | 95.92 | 6 | wip/func_800691c0 dacc438 | register numbering and branch shape of inlined name lookup not matched |
+| 2409 | framedrv.c | func_8006958c | medium | 224 | incomplete | 93.00 | 6 | wip/func_8006958c 56ce554 | inline name lookup fixed regs; final f32 >= return lowered to mfcr instead of branch |

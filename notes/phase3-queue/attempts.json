@@ -7036,6 +7036,20 @@
   },
   "size": 176
  },
+ "framedrv:func_8006958c": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "inline name lookup fixed regs; final f32 >= return lowered to mfcr instead of branch",
+   "pct": 93.0,
+   "ref": "wip/func_8006958c 56ce554",
+   "time": 1797073902
+  },
+  "size": 224
+ },
  "framedrv:func_8006966c": {
   "builds": 6,
   "cap": 6,
