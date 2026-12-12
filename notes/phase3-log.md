@@ -1642,3 +1642,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2488 | ac_shake.c | func_802406a0 | medium | 484 | yes | 100 | 3 | 23233a6 | w->a/120 avoids const fold; only pool label diffs |
 | 2489 | ac_shake.c | func_80240f3c | large | 916 | incomplete | 79.46 | 8 | wip/func_80240f3c 4a95221 | first call arg r3 is flags; reg numbering off, extra saved reg |
 | 2490 | ac_shake.c | func_80240884 | large | 1648 | incomplete | 99.28 | 8 | wip/func_80240884 82ffc4d | Vec3 acc on stack via refs; only fp reg numbering/pool labels differ |
+| 2491 | ac_target_row.c | func_8002411c | tiny | 16 | yes | 100 | 3 | 83645c3 | tiny memFree wrapper |
