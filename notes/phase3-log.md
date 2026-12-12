@@ -1638,3 +1638,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2484 | ac_signal_timing.c | func_800230ac | large | 1536 | incomplete | 82.72 | 8 | wip/func_800230ac 8794624 | large, reg numbering/stack layout unresolved, frame size and loop var regs |
 | 2485 | ac_shake.c | func_802413fc | tiny | 12 | yes | 100 | 2 | a4709c8 | trivial getter |
 | 2486 | ac_shake.c | func_80240ef4 | small | 72 | yes | 100 | 4 | 39ab2a9 | sfx+0x10000 != 0xFFFF idiom |
+| 2487 | ac_shake.c | func_802412d0 | medium | 300 | incomplete | 92.19 | 6 | wip/func_802412d0 5c130f5 | loop register order and switch shape differ |
