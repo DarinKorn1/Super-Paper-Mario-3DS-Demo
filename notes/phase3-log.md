@@ -1634,3 +1634,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2480 | ac_timing_button.c | func_800244e8 | large | 1560 | incomplete | 97.76 | 8 | wip/func_800244e8 3730a3a | mode const-folded; fixed with opt_propagation off; 52 lines differ at cap |
 | 2481 | ac_signal_timing.c | func_8002309c | tiny | 16 | yes | 100 | 2 | e616810 | trivial; needed prototype |
 | 2482 | ac_signal_timing.c | func_80022e6c | medium | 560 | yes | 100 | 6 | 77ff375 | switch needed explicit empty cases for jump table; entry pointer via byte offset fixed regs |
+| 2483 | ac_signal_timing.c | func_80022b34 | large | 824 | incomplete | 85.61 | 8 | wip/func_80022b34 f06226d | m2c draft; register numbering/local count off, struct copy and inlined loops |

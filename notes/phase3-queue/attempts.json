@@ -167,6 +167,20 @@
   },
   "size": 976
  },
+ "ac_signal_timing:func_80022b34": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "m2c draft; register numbering/local count off, struct copy and inlined loops",
+   "pct": 85.61165,
+   "ref": "wip/func_80022b34 f06226d",
+   "time": 1797086571
+  },
+  "size": 824
+ },
  "ac_signal_timing:func_80022e6c": {
   "builds": 6,
   "cap": 6,
