@@ -1622,3 +1622,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2468 | evt_search.c | func_8024a6a8 | tiny | 52 | incomplete | 78.08 | 4 | wip/func_8024a6a8 f403141 | andc idiom not reproduced |
 | 2469 | evt_search.c | func_8024ace4 | tiny | 36 | yes | 100 | 1 | 7a32d35 | trivial |
 | 2470 | evt_search.c | func_8024ad08 | tiny | 64 | yes | 100 | 1 | 614b0ec | trivial |
+| 2471 | evt_search.c | func_8024a62c | small | 124 | yes | 100 | 2 | 915fc0a | simple loop |
