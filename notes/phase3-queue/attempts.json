@@ -335,6 +335,20 @@
   },
   "size": 168
  },
+ "ac_target_row:func_8002443c": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "float pool labels; data array extern avoids sda",
+   "pct": 100.0,
+   "ref": "c7de917",
+   "time": 1797088241
+  },
+  "size": 172
+ },
  "ac_timing_button:func_800244e8": {
   "builds": 8,
   "cap": 8,

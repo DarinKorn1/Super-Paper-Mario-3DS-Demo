@@ -1644,3 +1644,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2490 | ac_shake.c | func_80240884 | large | 1648 | incomplete | 99.28 | 8 | wip/func_80240884 82ffc4d | Vec3 acc on stack via refs; only fp reg numbering/pool labels differ |
 | 2491 | ac_target_row.c | func_8002411c | tiny | 16 | yes | 100 | 3 | 83645c3 | tiny memFree wrapper |
 | 2492 | ac_target_row.c | func_8002412c | medium | 168 | incomplete | 55.57 | 6 | wip/func_8002412c 68b2b03 | register allocation of row/p and f-reg order differ; constants loaded in different order |
+| 2493 | ac_target_row.c | func_8002443c | medium | 172 | yes | 100 | 2 | c7de917 | float pool labels; data array extern avoids sda |
