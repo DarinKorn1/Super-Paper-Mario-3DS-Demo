@@ -237,6 +237,20 @@
   },
   "size": 1216
  },
+ "ac_scissor:func_80021a30": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering only; sz1/j register swap",
+   "pct": 99.6496,
+   "ref": "wip/func_80021a30 98c0fe1",
+   "time": 1797092316
+  },
+  "size": 1484
+ },
  "ac_scissor:func_80021ffc": {
   "builds": 3,
   "cap": 3,
