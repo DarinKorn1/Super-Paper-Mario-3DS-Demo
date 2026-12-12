@@ -27,6 +27,20 @@
   },
   "size": 16
  },
+ "ac_crane_timing:func_80022994": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 5/6: rodata array init copy scheduling differs (lwzu/lhzu in orig)",
+   "pct": 88.375,
+   "ref": "wip/func_80022994 97c48e8",
+   "time": 1797079969
+  },
+  "size": 416
+ },
  "ac_pendulum_crane_timing:func_8001e308": {
   "builds": 4,
   "cap": 4,

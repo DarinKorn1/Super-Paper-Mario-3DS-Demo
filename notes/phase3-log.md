@@ -1617,3 +1617,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2463 | ac_timing_hold.c | func_80024e00 | medium | 620 | incomplete | 98.03 | 5 | wip/func_80024e00 7dac019 | gave up at 5/6: switch needs case 21 for jumptable; only label/pool diffs seen |
 | 2464 | ac_crane_timing.c | func_80022984 | tiny | 16 | yes | 100 | 2 | 979ca7b | trivial memFree wrapper |
 | 2465 | ac_crane_timing.c | func_80022510 | small | 128 | incomplete | 70.62 | 4 | wip/func_80022510 1918291 | reg numbering and float load order differ |
+| 2466 | ac_crane_timing.c | func_80022994 | medium | 416 | incomplete | 88.38 | 5 | wip/func_80022994 97c48e8 | gave up at 5/6: rodata array init copy scheduling differs (lwzu/lhzu in orig) |
