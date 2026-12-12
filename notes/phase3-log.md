@@ -1567,3 +1567,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2413 | framedrv.c | func_80069420 | medium | 364 | incomplete | 46.42 | 6 | wip/func_80069420 572aa96 | register numbering of fp/i/num/wp and tail branch shape would not match |
 | 2414 | framedrv.c | frameMain | medium | 368 | yes | 100 | 2 | 3fb0efb | m2c draft; declare i before frame; header FrameEntry fields |
 | 2415 | framedrv.c | func_80069050 | medium | 368 | functionally complete | 98.58 | 4 | wip/func_80069050 e68a169 | register numbering differs; assert strings guessed |
+| 2416 | framedrv.c | func_800698ac | medium | 412 | incomplete | 96.85 | 6 | wip/func_800698ac c8349dc | register numbering of wp/num/i/frame and bge/b branch shape not matched |
