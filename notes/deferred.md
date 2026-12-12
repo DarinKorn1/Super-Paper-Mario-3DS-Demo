@@ -99,6 +99,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_8006a3ac | framedrv.c | 2544 | huge (over 2,044 B): stub left |
 | func_8005c47c | eff_sub.c | 11564 | huge (over 2,044 B): stub left |
 | func_800603b0 | eff_sub.c | 2072 | huge (over 2,044 B): stub left |
+| func_8003f934 | acdrv.c | 3656 | huge (over 2,044 B): stub left |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)

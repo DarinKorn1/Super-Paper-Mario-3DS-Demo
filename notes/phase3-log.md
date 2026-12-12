@@ -1650,3 +1650,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2496 | ac_target_row.c | func_800241d4 | medium | 616 | incomplete | 98.67 | 6 | wip/func_800241d4 5419bba | frame 0x10 smaller, rodata table base differs |
 | 2497 | ac_target_row.c | func_800239a8 | large | 860 | functionally complete | 99.86 | 4 | wip/func_800239a8 0c5effd | rect overlap loop, hs copy of slot ptr; only pool labels/fadds operand order differ |
 | 2498 | ac_target_row.c | func_80023d04 | large | 1048 | incomplete | 99.96 | 8 | wip/func_80023d04 c502184 | switch needed case 0 for table; unrolled irand search became loop with pointer local |
+| 2499 | acdrv.c | func_8003f934 | huge | 3656 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2500 | acdrv.c | acPauseAll | tiny | 64 | yes | 100 | 2 | 1299683 | decl order i before entry |
+| 2501 | acdrv.c | acReInit | tiny | 24 | yes | 100 | 3 | 0787141 | symbol name only |
+| 2502 | acdrv.c | acUnpauseAll | tiny | 64 | yes | 100 | 1 | 3fa3d54 | same as pause |
+| 2503 | acdrv.c | func_8003f5d8 | tiny | 8 | yes | 100 | 1 | bdc01bd | trivial |

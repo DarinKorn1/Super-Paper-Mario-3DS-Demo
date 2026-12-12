@@ -517,6 +517,62 @@
   },
   "size": 232
  },
+ "acdrv:acPauseAll": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "decl order i before entry",
+   "pct": 100.0,
+   "ref": "1299683",
+   "time": 1797089244
+  },
+  "size": 64
+ },
+ "acdrv:acReInit": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "symbol name only",
+   "pct": 100.0,
+   "ref": "0787141",
+   "time": 1797089164
+  },
+  "size": 24
+ },
+ "acdrv:acUnpauseAll": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "same as pause",
+   "pct": 100.0,
+   "ref": "3fa3d54",
+   "time": 1797089276
+  },
+  "size": 64
+ },
+ "acdrv:func_8003f5d8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "bdc01bd",
+   "time": 1797089196
+  },
+  "size": 8
+ },
  "bgdrv:bgInit": {
   "builds": 1,
   "cap": 1,

@@ -1,0 +1,10 @@
+1 tiny func_8003f5d8:8 acReInit:24 acPauseAll:64 acUnpauseAll:64
+2 small acIsRunning:80 acInit:84 acDelete:92 func_8003ebb8:108 func_8003f6bc:116
+3 medium acNameToPtr:152
+4 medium func_80040dac:264
+5 medium acMsgDisp:284
+6 medium func_8003ec24:544
+7 medium acEntry:592
+8 large acMain:1348
+9 large func_8004077c:1584
+10 large func_80040eb4:1752
