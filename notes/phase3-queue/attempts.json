@@ -223,6 +223,20 @@
   },
   "size": 224
  },
+ "ac_scissor:func_80021570": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register numbering only: cur/prev and hit/next swapped",
+   "pct": 98.052635,
+   "ref": "wip/func_80021570 ec34dc5",
+   "time": 1797092228
+  },
+  "size": 1216
+ },
  "ac_scissor:func_80021ffc": {
   "builds": 3,
   "cap": 3,
