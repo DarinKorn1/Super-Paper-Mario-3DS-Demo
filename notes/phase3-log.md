@@ -1647,3 +1647,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2493 | ac_target_row.c | func_8002443c | medium | 172 | yes | 100 | 2 | c7de917 | float pool labels; data array extern avoids sda |
 | 2494 | ac_target_row.c | func_800236ac | medium | 260 | incomplete | 84.15 | 6 | wip/func_800236ac 57e43ab | float pool+reg numbering (zero reg r30/r31 swap), frsp f0 copy unsolved |
 | 2495 | ac_target_row.c | func_800237b0 | medium | 504 | functionally complete | 99.84 | 5 | wip/func_800237b0 c16fdf7 | casts for header sig mismatches; only fmuls operand order differs |
+| 2496 | ac_target_row.c | func_800241d4 | medium | 616 | incomplete | 98.67 | 6 | wip/func_800241d4 5419bba | frame 0x10 smaller, rodata table base differs |

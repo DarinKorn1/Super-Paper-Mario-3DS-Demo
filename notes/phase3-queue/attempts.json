@@ -363,6 +363,20 @@
   },
   "size": 168
  },
+ "ac_target_row:func_800241d4": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "frame 0x10 smaller, rodata table base differs",
+   "pct": 98.66883,
+   "ref": "wip/func_800241d4 5419bba",
+   "time": 1797088749
+  },
+  "size": 616
+ },
  "ac_target_row:func_8002443c": {
   "builds": 2,
   "cap": 2,
