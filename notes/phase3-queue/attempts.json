@@ -1,4 +1,18 @@
 {
+ "ac_pendulum_crane_timing:func_8001e308": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register swap only",
+   "pct": 82.6,
+   "ref": "wip/func_8001e308 111ff90",
+   "time": 1797078912
+  },
+  "size": 100
+ },
  "ac_pendulum_crane_timing:func_8001e5e0": {
   "builds": 2,
   "cap": 2,

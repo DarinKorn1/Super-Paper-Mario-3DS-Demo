@@ -443,6 +443,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_8005fc64 | eff_sub.c | 544 | 97.42%, wip/func_8005fc64 d55beee |
 | func_80060cf4 | eff_sub.c | 1240 | 92.58%, wip/func_80060cf4 90812eb |
 | func_8005f1a8 | eff_sub.c | 1668 | 62.41%, wip/func_8005f1a8 148d4d9 |
+| func_8001e308 | ac_pendulum_crane_timing.c | 100 | 82.60%, wip/func_8001e308 111ff90 |
 <!-- retry-end -->
 
 - `seq_game.c`: `loadMapdataBin` is exact only with a made-up helper `seqGameStringPoolPad()` (holds the string "p_wii_" in place). Remove it once the earlier function using that string is decompiled, and before linking the file.
