@@ -55,6 +55,20 @@
   },
   "size": 172
  },
+ "ac_timing_hold:func_80024da4": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register numbering only (r30/r31 swapped)",
+   "pct": 81.304344,
+   "ref": "wip/func_80024da4 4ac0352",
+   "time": 1797079394
+  },
+  "size": 92
+ },
  "ac_timing_hold:func_8002506c": {
   "builds": 2,
   "cap": 2,

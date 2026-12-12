@@ -1612,3 +1612,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2458 | ac_pendulum_crane_timing.c | func_8001e5f0 | medium | 172 | incomplete | 96.98 | 5 | wip/func_8001e5f0 5487bc0 | gave up at 5/6: only lbz scheduling differs |
 | 2459 | ac_pendulum_crane_timing.c | func_8001e36c | medium | 628 | yes | 100 | 5 | 158cece | no jumptable symbol/case labels; case 31 added; fabsf(sinf) |
 | 2460 | ac_timing_hold.c | func_8002506c | tiny | 16 | yes | 100 | 2 | 5e75f11 | tiny, needed prototype |
+| 2461 | ac_timing_hold.c | func_80024da4 | small | 92 | incomplete | 81.30 | 4 | wip/func_80024da4 4ac0352 | register numbering only (r30/r31 swapped) |
