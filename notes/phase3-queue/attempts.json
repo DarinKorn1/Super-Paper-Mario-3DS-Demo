@@ -16164,6 +16164,20 @@
   },
   "size": 44
  },
+ "search:func_80242964": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "plain",
+   "pct": 100.0,
+   "ref": "10acfb2",
+   "time": 1797093766
+  },
+  "size": 72
+ },
  "search:func_802429ac": {
   "builds": 1,
   "cap": 1,
@@ -16191,6 +16205,20 @@
    "time": 1797092727
   },
   "size": 48
+ },
+ "search:func_80242a0c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "plain",
+   "pct": 100.0,
+   "ref": "1abb7da",
+   "time": 1797093799
+  },
+  "size": 72
  },
  "search:func_80242af4": {
   "builds": 1,
@@ -16303,6 +16331,20 @@
    "time": 1797093260
   },
   "size": 64
+ },
+ "search:func_80242d7c": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "xori/srawi idiom not reproduced",
+   "pct": 75.0,
+   "ref": "wip/func_80242d7c 2e0a583",
+   "time": 1797093857
+  },
+  "size": 72
  },
  "search:func_80242dc4": {
   "builds": 1,
@@ -16486,6 +16528,20 @@
   },
   "size": 20
  },
+ "search:func_80247364": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "operand order of fmuls",
+   "pct": 98.82353,
+   "ref": "wip/func_80247364 0a16193",
+   "time": 1797093904
+  },
+  "size": 68
+ },
  "search:func_802498b0": {
   "builds": 1,
   "cap": 1,
@@ -16513,6 +16569,20 @@
    "time": 1797092963
   },
   "size": 24
+ },
+ "search:func_8024a5e8": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "decl order",
+   "pct": 100.0,
+   "ref": "8352d87",
+   "time": 1797093942
+  },
+  "size": 68
  },
  "seq_game:loadMapdataBin": {
   "builds": 4,

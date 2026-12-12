@@ -1713,3 +1713,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2559 | search.c | func_802437ec | tiny | 64 | yes | 100 | 1 | c15c253 | < |
 | 2560 | search.c | func_8024382c | tiny | 64 | yes | 100 | 1 | 773e6e2 | < |
 | 2561 | search.c | func_8024386c | tiny | 64 | yes | 100 | 1 | 1cf3b93 | >= |
+| 2562 | search.c | func_80242964 | small | 72 | yes | 100 | 2 | 10acfb2 | plain |
+| 2563 | search.c | func_80242a0c | small | 72 | yes | 100 | 1 | 1abb7da | plain |
+| 2564 | search.c | func_80242d7c | small | 72 | incomplete | 75.00 | 4 | wip/func_80242d7c 2e0a583 | xori/srawi idiom not reproduced |
+| 2565 | search.c | func_80247364 | small | 68 | functionally complete | 98.82 | 3 | wip/func_80247364 0a16193 | operand order of fmuls |
+| 2566 | search.c | func_8024a5e8 | small | 68 | yes | 100 | 2 | 8352d87 | decl order |
