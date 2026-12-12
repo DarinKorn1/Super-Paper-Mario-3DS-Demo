@@ -1764,3 +1764,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2610 | relf_00.c | func_80c4595c | small | 80 | yes | 100 | 2 | 80423aa | own proto for mapSearchAnmObj |
 | 2611 | relf_00.c | func_80c45a50 | small | 124 | yes | 100 | 2 | 841cb76 | signed offset constant |
 | 2612 | relf_00.c | func_80c459ac | medium | 164 | yes | 100 | 1 | 607158a | effect ctor call, extern decls local |
+| 2613 | relf_00.c | func_80c45acc | medium | 272 | yes | 100 | 3 | b09410a | i before p order; local rodata string and data script defs |
