@@ -424,3 +424,5 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 - `imgdrv.c`, `icondrv.c`: same `DUP` variable problem as replay 4 (section 20). Worth one fix pass over all five files: our C should use the original variables.
 
 - `shadowCharShadowInit` (shadowdrv.c, `wip/shadowCharShadowInit`): matches alone, but then the compiler inlines it into `shadowInit`. `dont_inline` around either function and `never_inline` all failed (65% / 24% / build error). Cleanup retry: find the original function order or flags.
+
+- `shadowEntry` (shadowdrv.c, `wip/shadowEntry`, 88.69%): **wrong behaviour**, replay 7 froze the game with it (invalid memory read/write). Do not use it in any hybrid until fixed; compare its logic with the original.

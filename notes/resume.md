@@ -4,7 +4,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Harness state
 Phase 3 running since 2026-12-08 (harness plan: `dolphin-test-plan.md` sections 14-15).
-Files finished since the last replay: 5 of 5 (bgdrv, eff_pure_heart, eff_spm_recovery, effdrv, shadowdrv): replay 7 due. Replay 5 passes only without imgdrv and icondrv (duplicated variables again,
+Files finished since the last replay: 0 of 5. Replay 5 passes only without imgdrv and icondrv (duplicated variables again,
 section 20). Replay 4 passes only with lightdrv and envdrv; offscreen, dispdrv and
 fadedrv hybrids fail because of duplicated variables (`dolphin-test-plan.md` section 19). Replay 1 passes only with every evt_door and evt_mobj near-miss left as
 original assembly; replay 2 passes; replay 3 passes without `spmario_snd.c`, whose hybrid does not boot
@@ -17,7 +17,7 @@ now includes it. Not compared: relF, and references the check reports as NOSYM (
 
 ## Current file
 - `shadowdrv.c` (#102) **finished 2026-12-09**: 44 checked, 33 exactly 100%; 11 on `wip/` (`shadowCharShadowInit`
-  is inlined into `shadowInit`, see `deferred.md`). Not linkable. Next: replay 7, then #103 `framedrv.c`.
+  is inlined into `shadowInit`, see `deferred.md`). Not linkable. Replay 7 done (`shadowEntry` is a wrong near-miss, see `dolphin-test-plan.md`). Next: #103 `framedrv.c`.
 - `effdrv.c` (#101) **finished 2026-12-08**: 34 checked, 31 exactly 100%; on `wip/`: `effEntryType` 98.43,
   `func_80061a34` 97.50, `func_80061eb8` 94.68; huge one deferred. Not linkable. Next: #102 in `phase3-plan.md`.
 - `eff_spm_recovery.c` (#100) **finished 2026-12-08**: 16 checked, 12 exactly 100%; on `wip/`: `func_8009192c` 99.99,

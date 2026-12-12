@@ -428,3 +428,17 @@ Two runs: no freeze, no new log lines; only `mario.x`/`mario.y` jitter, at diffe
 - Untested (cherry-pick conflict): `func_80096714`, `func_80096948`, `func_800d17c8`, `func_80093c34`.
 - Untested (does not build in the hybrid): `func_80094274`.
 - Whether the recording reaches these functions was not checked, so none is labelled "replayed".
+
+## 22. Replay 7 (2026-12-09): one wrong near-miss found
+
+Files: `bgdrv`, `eff_pure_heart`, `eff_spm_recovery`, `effdrv`, `shadowdrv`.
+First run (branch `test/dolphin-r72`, all 5 files): FROZEN at frame counter 58851, plus "Invalid write/read" log lines. Run per file:
+
+- `bgdrv` (with near-misses `bgMain`, `func_8004e608`), `eff_pure_heart`, `eff_spm_recovery` (with `func_8009192c`, `func_80092674`),
+  `effdrv` (with `func_80061eb8`): each alone pass, and the four together pass (only `mario.x`/`mario.y` jitter).
+- `shadowdrv`: exact functions only pass with no differences; with `shadowGetDepthShadowColor` alone pass; with `depthShadowEnd`
+  alone pass (jitter only); with **`shadowEntry` (88.69%) alone: FROZEN + invalid memory access**. So that near-miss is wrong
+  in a way the % hides; it stays on `wip/shadowEntry` and must be fixed before it can go anywhere.
+- Not tested (cherry-pick conflict or no build): 16 other near-misses of these files.
+- Not tested together: the four passing files plus the two passing `shadowdrv` near-misses.
+- Whether the recording reaches these functions was not checked, so none is labelled "replayed".
