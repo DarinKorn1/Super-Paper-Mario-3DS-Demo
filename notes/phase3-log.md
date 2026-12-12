@@ -1573,3 +1573,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2419 | framedrv.c | func_8006a1b0 | medium | 508 | incomplete | 83.13 | 6 | wip/func_8006a1b0 ba8b523 | color temp struct layout/pool of white bytes not matched |
 | 2420 | framedrv.c | func_80068b84 | large | 688 | incomplete | 97.93 | 8 | wip/func_80068b84 6d19b64 | frame size/regs; color local copy, num cache |
 | 2421 | framedrv.c | func_80068358 | large | 944 | incomplete | 97.64 | 8 | wip/func_80068358 8760929 | register numbering of first loop locals (wp/e/num/j) not matched |
+| 2422 | framedrv.c | func_80067c94 | large | 1040 | incomplete | 83.83 | 8 | wip/func_80067c94 3708191 | gave up at 8/8: frame 0x10 short, flag-clear regs; fake EvtEntry args; switch needs case 3 |
