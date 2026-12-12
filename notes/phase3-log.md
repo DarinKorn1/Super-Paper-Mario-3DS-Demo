@@ -1667,3 +1667,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2513 | acdrv.c | acEntry | medium | 592 | incomplete | 86.41 | 6 | wip/acEntry 20c8fda | gave up at 6/6: type CSE: orig reloads entry->type for msgName lookup, ours forwards; color stack stores dropped |
 | 2514 | acdrv.c | acMain | large | 1348 | incomplete | 98.00 | 7 | wip/acMain 6f4a51b | gave up at 7/8: no m2c draft (jumptable); int regs match after decl reorder; float-const hoist order (magic double f31 vs f27) and 6 extra lines unresolved |
 | 2515 | acdrv.c | func_8004077c | large | 1584 | incomplete | 92.59 | 8 | wip/func_8004077c 3490a83 | stack slot layout of GXColor temps and fpr numbering of params unresolved; colors via aggregate init with alpha |
+| 2516 | acdrv.c | func_80040eb4 | large | 1752 | incomplete | 97.32 | 8 | wip/func_80040eb4 94795e9 | frame fixed by pointer casts for GXColor args; color byte load order differs |
