@@ -7022,6 +7022,20 @@
   },
   "size": 44
  },
+ "framedrv:func_80069050": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering differs; assert strings guessed",
+   "pct": 98.57609,
+   "ref": "wip/func_80069050 e68a169",
+   "time": 1797074847
+  },
+  "size": 368
+ },
  "framedrv:func_800691c0": {
   "builds": 6,
   "cap": 6,
