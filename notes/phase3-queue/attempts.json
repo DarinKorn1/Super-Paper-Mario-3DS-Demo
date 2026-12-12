@@ -69,6 +69,20 @@
   },
   "size": 92
  },
+ "ac_timing_hold:func_80024e00": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 5/6: switch needs case 21 for jumptable; only label/pool diffs seen",
+   "pct": 98.03226,
+   "ref": "wip/func_80024e00 7dac019",
+   "time": 1797079621
+  },
+  "size": 620
+ },
  "ac_timing_hold:func_8002506c": {
   "builds": 2,
   "cap": 2,

@@ -1614,3 +1614,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2460 | ac_timing_hold.c | func_8002506c | tiny | 16 | yes | 100 | 2 | 5e75f11 | tiny, needed prototype |
 | 2461 | ac_timing_hold.c | func_80024da4 | small | 92 | incomplete | 81.30 | 4 | wip/func_80024da4 4ac0352 | register numbering only (r30/r31 swapped) |
 | 2462 | ac_timing_hold.c | func_8002507c | medium | 232 | incomplete | 94.31 | 5 | wip/func_8002507c 4df54ae | gave up at 5/6: load scheduling of two pool floats differs |
+| 2463 | ac_timing_hold.c | func_80024e00 | medium | 620 | incomplete | 98.03 | 5 | wip/func_80024e00 7dac019 | gave up at 5/6: switch needs case 21 for jumptable; only label/pool diffs seen |
