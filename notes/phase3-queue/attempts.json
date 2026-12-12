@@ -1,4 +1,18 @@
 {
+ "ac_crane_timing:func_80022984": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial memFree wrapper",
+   "pct": 100.0,
+   "ref": "979ca7b",
+   "time": 1797079717
+  },
+  "size": 16
+ },
  "ac_pendulum_crane_timing:func_8001e308": {
   "builds": 4,
   "cap": 4,
