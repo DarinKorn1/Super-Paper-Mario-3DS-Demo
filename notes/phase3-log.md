@@ -1678,3 +1678,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2524 | ac_scissor.c | func_8001e69c | medium | 304 | incomplete | 95.42 | 6 | wip/func_8001e69c e346a50 | register numbering: zero/work swap r29/r30 |
 | 2525 | ac_scissor.c | func_800208a0 | medium | 320 | functionally complete | 99.38 | 3 | wip/func_800208a0 0f82538 | frand/sincosf particle init; only reg/pool diffs |
 | 2526 | ac_scissor.c | func_80021ffc | medium | 508 | yes | 100 | 3 | ad8bf41 | 5-arg callee via fn-pointer cast; local ox for f1 reg |
+| 2527 | ac_scissor.c | func_800221f8 | medium | 528 | incomplete | 86.34 | 6 | wip/func_800221f8 d432f2f | frame/pool order differences, cap reached |

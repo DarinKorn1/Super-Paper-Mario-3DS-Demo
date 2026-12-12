@@ -209,6 +209,20 @@
   },
   "size": 508
  },
+ "ac_scissor:func_800221f8": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "frame/pool order differences, cap reached",
+   "pct": 86.34091,
+   "ref": "wip/func_800221f8 d432f2f",
+   "time": 1797091788
+  },
+  "size": 528
+ },
  "ac_scissor:func_80022408": {
   "builds": 3,
   "cap": 3,
