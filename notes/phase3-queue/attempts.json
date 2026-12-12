@@ -1,4 +1,18 @@
 {
+ "ac_crane_timing:func_80022510": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "reg numbering and float load order differ",
+   "pct": 70.625,
+   "ref": "wip/func_80022510 1918291",
+   "time": 1797079810
+  },
+  "size": 128
+ },
  "ac_crane_timing:func_80022984": {
   "builds": 2,
   "cap": 2,
