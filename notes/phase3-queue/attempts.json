@@ -7022,6 +7022,20 @@
   },
   "size": 128
  },
+ "framedrv:func_80068358": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register numbering of first loop locals (wp/e/num/j) not matched",
+   "pct": 97.644066,
+   "ref": "wip/func_80068358 8760929",
+   "time": 1797075748
+  },
+  "size": 944
+ },
  "framedrv:func_80068b84": {
   "builds": 8,
   "cap": 8,
