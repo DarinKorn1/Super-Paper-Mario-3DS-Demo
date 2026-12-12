@@ -153,6 +153,20 @@
   },
   "size": 268
  },
+ "ac_scissor:func_800208a0": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "frand/sincosf particle init; only reg/pool diffs",
+   "pct": 99.375,
+   "ref": "wip/func_800208a0 0f82538",
+   "time": 1797091603
+  },
+  "size": 320
+ },
  "ac_scissor:func_80021380": {
   "builds": 4,
   "cap": 4,
