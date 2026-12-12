@@ -16528,6 +16528,20 @@
   },
   "size": 100
  },
+ "search:func_8024308c": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "inlined func_80243028 negated",
+   "pct": 100.0,
+   "ref": "20f488d",
+   "time": 1797094968
+  },
+  "size": 136
+ },
  "search:func_80243114": {
   "builds": 1,
   "cap": 1,
