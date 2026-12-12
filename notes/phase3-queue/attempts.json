@@ -6966,6 +6966,20 @@
   },
   "size": 24
  },
+ "framedrv:func_80068254": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering only; wp/num swapped",
+   "pct": 99.09091,
+   "ref": "wip/func_80068254 00651aa",
+   "time": 1797072998
+  },
+  "size": 132
+ },
  "framedrv:func_800682d8": {
   "builds": 1,
   "cap": 1,
