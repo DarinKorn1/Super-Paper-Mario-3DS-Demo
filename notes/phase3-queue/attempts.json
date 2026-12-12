@@ -14748,6 +14748,20 @@
   },
   "size": 28
  },
+ "shadowdrv:func_800378c8": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "mode idiom is unsigned >2; ortho branch leaves [2][2] zero; only pool labels differ",
+   "pct": 100.0,
+   "ref": "f60e669",
+   "time": 1797067014
+  },
+  "size": 452
+ },
  "shadowdrv:polygonInit": {
   "builds": 1,
   "cap": 1,
