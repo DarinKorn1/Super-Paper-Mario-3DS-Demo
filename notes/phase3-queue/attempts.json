@@ -559,6 +559,20 @@
   },
   "size": 80
  },
+ "acdrv:acMsgDisp": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "decl order for regs/stack; fmadds operand order left",
+   "pct": 99.85915,
+   "ref": "wip/acMsgDisp 6311249",
+   "time": 1797089760
+  },
+  "size": 284
+ },
  "acdrv:acNameToPtr": {
   "builds": 3,
   "cap": 3,

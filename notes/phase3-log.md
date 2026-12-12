@@ -1662,3 +1662,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2508 | acdrv.c | func_8003f6bc | small | 116 | yes | 100 | 2 | 94cfeff | decl order n before entry |
 | 2509 | acdrv.c | acNameToPtr | medium | 152 | yes | 100 | 3 | 8081a19 | register order via decl order num,i,entry |
 | 2510 | acdrv.c | func_80040dac | medium | 264 | yes | 100 | 1 | 25bc3bb | matched first build |
+| 2511 | acdrv.c | acMsgDisp | medium | 284 | functionally complete | 99.86 | 3 | wip/acMsgDisp 6311249 | decl order for regs/stack; fmadds operand order left |
