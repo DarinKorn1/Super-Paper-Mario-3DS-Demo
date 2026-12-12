@@ -1609,3 +1609,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2455 | eff_sub.c | func_8005f1a8 | large | 1668 | incomplete | 62.41 | 8 | wip/func_8005f1a8 148d4d9 | no m2c draft (jumptable); written from asm, ours uses 4 extra saved GPRs (_savegpr_20 vs 24), unresolved |
 | 2456 | ac_pendulum_crane_timing.c | func_8001e5e0 | tiny | 16 | yes | 100 | 2 | 9f89ce3 | needed prototype and memory.h |
 | 2457 | ac_pendulum_crane_timing.c | func_8001e308 | small | 100 | incomplete | 82.60 | 4 | wip/func_8001e308 111ff90 | register swap only |
+| 2458 | ac_pendulum_crane_timing.c | func_8001e5f0 | medium | 172 | incomplete | 96.98 | 5 | wip/func_8001e5f0 5487bc0 | gave up at 5/6: only lbz scheduling differs |
