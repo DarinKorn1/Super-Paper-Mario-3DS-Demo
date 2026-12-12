@@ -139,6 +139,20 @@
   },
   "size": 268
  },
+ "ac_scissor:func_80021380": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "5-arg prototype kept: unnamed unused params, tail return of s32 callee; p0 declared before p1",
+   "pct": 100.0,
+   "ref": "5068fa9",
+   "time": 1797091390
+  },
+  "size": 272
+ },
  "ac_scissor:func_80021490": {
   "builds": 3,
   "cap": 3,
