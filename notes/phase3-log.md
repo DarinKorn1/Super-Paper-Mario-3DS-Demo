@@ -1733,3 +1733,5 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2579 | search.c | func_802433d8 | small | 100 | yes | 100 | 1 | d59e778 | same shape |
 | 2580 | search.c | func_802434c4 | small | 100 | yes | 100 | 1 | a8a7dfc | same shape |
 | 2581 | search.c | func_802435b0 | small | 100 | yes | 100 | 1 | 8d16e6f | same shape |
+| 2582 | search.c | func_80243a28 | small | 128 | yes | 100 | 4 | 5e8b84b | failed compiles ate cap; memset include and u32 cast |
+| 2583 | search.c | func_80249abc | small | 108 | yes | 100 | 1 | d800021 | casts for GX unknown fns |

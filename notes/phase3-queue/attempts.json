@@ -16696,6 +16696,20 @@
   },
   "size": 64
  },
+ "search:func_80243a28": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "build failed",
+  "result": {
+   "logged": true,
+   "note": "failed compiles ate cap; memset include and u32 cast",
+   "pct": 100.0,
+   "ref": "5e8b84b",
+   "time": 1797094781
+  },
+  "size": 128
+ },
  "search:func_80243aa8": {
   "builds": 3,
   "cap": 3,
@@ -16779,6 +16793,20 @@
    "time": 1797092963
   },
   "size": 24
+ },
+ "search:func_80249abc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "casts for GX unknown fns",
+   "pct": 100.0,
+   "ref": "d800021",
+   "time": 1797094813
+  },
+  "size": 108
  },
  "search:func_8024a5e8": {
   "builds": 2,
