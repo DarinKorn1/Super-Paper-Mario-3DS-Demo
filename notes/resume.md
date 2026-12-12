@@ -4,7 +4,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Harness state
 Phase 3 running since 2026-12-08 (harness plan: `dolphin-test-plan.md` sections 14-15).
-Files finished since the last replay: 3 of 5. Replay 8 done (exact functions pass; 7 near-misses suspect, section 23). Replay 5 passes only without imgdrv and icondrv (duplicated variables again,
+Files finished since the last replay: 4 of 5. Replay 8 done (exact functions pass; 7 near-misses suspect, section 23). Replay 5 passes only without imgdrv and icondrv (duplicated variables again,
 section 20). Replay 4 passes only with lightdrv and envdrv; offscreen, dispdrv and
 fadedrv hybrids fail because of duplicated variables (`dolphin-test-plan.md` section 19). Replay 1 passes only with every evt_door and evt_mobj near-miss left as
 original assembly; replay 2 passes; replay 3 passes without `spmario_snd.c`, whose hybrid does not boot
@@ -16,6 +16,8 @@ Value check (2026-12-08): all fixed, 0 findings in 2,068 exact functions on mast
 now includes it. Not compared: relF, and references the check reports as NOSYM (e.g. casedrv `wp`).
 
 ## Current file
+- `ac_signal_timing.c` (#111) **finished 2026-12-12** (4 batches): 2 of 4 exactly 100% (`func_8002309c`, `func_80022e6c`);
+  `func_80022b34` 85.61 and `func_800230ac` 82.72 on `wip/`. check_values: 0 findings. Not linkable. Next: #112 `ac_shake.c`.
 - `ac_timing_button.c` (#110) **finished 2026-12-12** (3 batches): 1 of 3 exactly 100% (`func_80024b00`); `func_80024b10` 92.18
   and `func_800244e8` 97.76 on `wip/`. check_values: 0 findings. Not linkable. Next: #111 `ac_signal_timing.c`.
 - `ac_shake_timing.c` (#109) **finished 2026-12-12** (4 batches): 1 of 4 exactly 100% (`func_8001df28`); `func_8001da88` 68.26,
