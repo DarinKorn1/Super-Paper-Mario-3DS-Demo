@@ -1748,3 +1748,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2594 | search.c | func_80243958 | medium | 208 | yes | 100 | 3 | 9c4c2ef | memAlloc size_t cast, SmartAlloc casts |
 | 2595 | search.c | func_80246bd4 | medium | 228 | yes | 100 | 3 | 46f8b6a | string via extern lbl_8034f6c0+0x570; float pool label only diff |
 | 2596 | search.c | func_80245d40 | medium | 356 | yes | 100 | 3 | b66f008 | switch string pick then two sprintf; needed prototype |
+| 2597 | search.c | func_80245ea4 | medium | 392 | yes | 100 | 2 | a474cac | m2c draft, needed prototype |
