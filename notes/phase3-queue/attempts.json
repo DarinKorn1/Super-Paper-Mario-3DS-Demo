@@ -16962,6 +16962,20 @@
   },
   "size": 392
  },
+ "search:func_802464dc": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only add operand order r30/r3 differs; tried 3 forms",
+   "pct": 99.96063,
+   "ref": "wip/func_802464dc 9b70e3d",
+   "time": 1797103101
+  },
+  "size": 1016
+ },
  "search:func_802468d4": {
   "builds": 3,
   "cap": 3,
