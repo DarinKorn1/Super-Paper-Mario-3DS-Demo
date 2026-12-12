@@ -1756,3 +1756,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2602 | search.c | func_80243cac | large | 696 | incomplete | 79.22 | 8 | wip/func_80243cac 7a820ef | float const reg order differs; tried locals/ternary/branch swap |
 | 2603 | search.c | func_802468d4 | large | 768 | yes | 100 | 3 | 8812af8 | switch jump tables, id s16 at 0x10, nested range switch |
 | 2604 | search.c | func_80247028 | large | 828 | yes | 100 | 7 | b6514be | jump-table switch, loop/case tail order differs, no m2c draft |
+| 2605 | search.c | func_80246cb8 | large | 880 | yes | 100 | 6 | a5b026a | jump table labels only; written from asm mirroring func_80247028 |
