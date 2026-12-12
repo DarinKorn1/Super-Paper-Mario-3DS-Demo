@@ -7260,6 +7260,20 @@
   },
   "size": 324
  },
+ "framedrv:func_80069b8c": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 8/8: frame 0x10 too big and savegpr_24 vs r28-r31; Vec3 up const copy unresolved",
+   "pct": 81.68957,
+   "ref": "wip/func_80069b8c 03b6c6b",
+   "time": 1797076410
+  },
+  "size": 1572
+ },
  "framedrv:func_8006a1b0": {
   "builds": 6,
   "cap": 6,
