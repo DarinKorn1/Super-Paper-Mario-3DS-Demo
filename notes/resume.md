@@ -4,7 +4,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Harness state
 Phase 3 running since 2026-12-08 (harness plan: `dolphin-test-plan.md` sections 14-15).
-Files finished since the last replay: 1 of 5. Replay 5 passes only without imgdrv and icondrv (duplicated variables again,
+Files finished since the last replay: 2 of 5. Replay 5 passes only without imgdrv and icondrv (duplicated variables again,
 section 20). Replay 4 passes only with lightdrv and envdrv; offscreen, dispdrv and
 fadedrv hybrids fail because of duplicated variables (`dolphin-test-plan.md` section 19). Replay 1 passes only with every evt_door and evt_mobj near-miss left as
 original assembly; replay 2 passes; replay 3 passes without `spmario_snd.c`, whose hybrid does not boot
@@ -16,6 +16,9 @@ Value check (2026-12-08): all fixed, 0 findings in 2,068 exact functions on mast
 now includes it. Not compared: relF, and references the check reports as NOSYM (e.g. casedrv `wp`).
 
 ## Current file
+- `eff_sub.c` (#104) **finished 2026-12-12** (14 batches): 31 checked, 16 exactly 100%; 15 on `wip/` (best 99.73%,
+  worst 62.41% `func_8005f1a8`); 2 huge deferred (`func_8005c47c` and one more). check_values: 0 findings. Not linkable.
+  Next: #105 `ac_pendulum_crane_timing.c`.
 - `framedrv.c` (#103) **finished 2026-12-12** (24 batches): 27 checked, 5 exactly 100% (`frameReInit`, `func_80068e34`,
   `frameInit`, `func_800682d8`, `frameMain`); 22 on `wip/` (best 99.12%, worst 46.42% `func_80069420`); 1 huge deferred.
   check_values: 0 findings. Not linkable. Next: #104 `eff_sub.c` (huge `func_8005c47c`).
