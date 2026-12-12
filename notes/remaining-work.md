@@ -1,63 +1,75 @@
 # Remaining work: functions not yet decompiled (EU0)
 
-Counted on 2026-11-12 from the EU0 config only (`spm-decomp` master at `d53393b`): read-only, nothing built.
-Scope: `main.dol` and `relF`. Library code (SDK, NW4R, MSL, runtime) is excluded.
+Counted on 2026-12-12 (after `search.c`, file #116) from `spm-decomp` master, the EU0 config and the `wip/` branches: read-only, nothing built.
+The previous count (2026-11-12) is replaced. Scope: `main.dol` and `relF`; library code is shown separately.
+Counting script: scratchpad `count10.py` (not kept in the repo); the rules are listed under "How it was counted".
 
-## Table
+Size classes are the project's matching classes: **tiny** up to 64 B, **small** 65-128, **medium** 129-640, **large** 641-2,044, **huge** over 2,044
+(huge are deferred, see `deferred.md`).
 
-Size classes use the pilot's thresholds (small 32-128 bytes, medium 200-640, large 700-2,044 as the top of the
-pilot's large bucket) plus a fourth class, **huge, over 2,044 bytes**. The pilot's buckets leave gaps, so
-three extra rows (under 32, 129-199, 641-699) are shown so that every function is counted once. (The pilot's
-own large bucket was written as 700-2,100; per your instruction everything above 2,044 is in "huge".)
+## main.dol (9,183 functions in `.text`)
 
-| Size class | main.dol, split files | relF | **Firm total** | main.dol, unsplit gaps (unverified) | Total incl. unverified |
+| Category | tiny | small | medium | large | huge | Functions | Bytes |
+|---|---|---|---|---|---|---|---|
+| Done: file linked as Matching | 120 | 116 | 129 | 27 | 1 | 393 | 80,968 |
+| Done: exact function in a NonMatching file | 654 | 537 | 899 | 165 | 4 | 2,259 | 492,424 |
+| **Near-miss on a `wip/` branch** (stub on master) | 24 | 42 | 393 | 301 | 24 | 784 | 573,384 |
+| **Deferred huge** (stub, no `wip/` branch) | 0 | 0 | 0 | 0 | 96 | 96 | 346,880 |
+| **Not attempted yet**, inside a started file | 20 | 18 | 21 | 18 | 0 | 77 | 29,000 |
+| **Split file with no source yet** (16 `NonStarted` files) | 32 | 58 | 143 | 35 | 8 | 276 | 108,676 |
+| **Unsplit gaps** (no file boundaries yet, inside the game range) | 396 | 298 | 989 | 256 | 28 | 1,967 | 696,908 |
+| Tail after the last split (OS, GX, Bluetooth, MSL: library) | 1,046 | 581 | 1,451 | 200 | 32 | 3,310 | 808,900 |
+| Library split units (Runtime, DEMOInit) | 3 | 0 | 4 | 0 | 0 | 7 | 1,560 |
+
+Files: 16 `Matching`, 105 `NonMatching`, 16 `NonStarted` (137 game files, not counting library units).
+
+## relF (1,033 functions; one game module, `relF.rel`)
+
+| Category | tiny | small | medium | large | huge | Functions | Bytes |
+|---|---|---|---|---|---|---|---|
+| Done: exact function (`rel/dan.c`) | 4 | 6 | 8 | 5 | 0 | 23 | 7,948 |
+| Not attempted yet in `dan.c` (2 left as stubs) | 0 | 1 | 1 | 0 | 0 | 2 | 536 |
+| **Unsplit** (everything except `dan.c`) | 148 | 265 | 471 | 98 | 24 | 1,006 | 401,480 |
+| Library split units (Runtime) | 1 | 1 | 0 | 0 | 0 | 2 | 112 |
+
+Of the 23 in `dan.c`, 7 are not exact (upstream code, not ours); they were left as upstream had them.
+
+## What is open, in one place
+
+| Bucket | Functions | Bytes | Note |
+|---|---|---|---|
+| Near-misses (`wip/`) | 784 | 573,384 | 99% and above are mostly register-number differences; the rest are the cleanup retries in `deferred.md`. 843 `wip/` branches exist in total (some older, for functions since matched). |
+| Deferred huge, split files | 96 | 346,880 | 24 more huge ones in relF, 28 in the unsplit main.dol gaps. |
+| Not attempted, split files | 353 | 137,676 | 77 inside started files, 276 in the 16 `NonStarted` files (`item_event_data.c` 60, `animdrv.c` 76, `evt_shop.c` 54, `evt_frame.c` 16, ...). |
+| relF, unsplit | 1,006 | 401,480 | needs file boundaries first (see `phase3b-plan.md`). |
+| main.dol, unsplit gaps | 1,967 | 696,908 | needs file boundaries first; one gap is library (below). |
+
+## main.dol unsplit gaps
+
+| Gap | Between | Functions | Bytes | Named | Reading |
 |---|---|---|---|---|---|
-| under 32 | 339 | 37 | **376** | 250 | 626 |
-| small 32-128 | 1,048 | 387 | **1,435** | 444 | 1,879 |
-| between small and medium 129-199 | 482 | 192 | **674** | 269 | 943 |
-| medium 200-640 | 957 | 288 | **1,245** | 720 | 1,965 |
-| between medium and large 641-699 | 70 | 16 | **86** | 38 | 124 |
-| large 700-2,044 | 438 | 87 | **525** | 218 | 743 |
-| huge over 2,044 | 132 | 24 | **156** | 28 | 184 |
-| **Total functions** | **3,466** | **1,031** | **4,497** | **1,967** | **6,464** |
-| Total bytes | 1,536,576 | 409,964 | 1,946,540 | 696,908 | 2,643,448 |
+| `0x80096D70-0x800D17C8` | `eff_map_bubble.c` and `eff_score.c` | 545 | 240,216 | 2 | game code (effects); two names are `effSpmConfetti`, `effSmallStar` |
+| `0x801D25F4-0x8023697C` | `npcdrv.c` and `wpadmgr.c` | 1,219 | 410,504 | 0 | probably game code; the biggest block |
+| `0x8024AD48-0x80255334` | `evt_search.c` and `eff_cheri_shell.c` | 176 | 42,476 | 0 | unknown; sits next to the runtime code |
+| `0x80255838-0x802566B8` | `eff_cheri_shell.c` and the first Runtime unit | 27 | 3,712 | 27 | **library**: `strlen`, `terminate`, `unexpected`, `dthandler`...; fully named |
 
-- **Firm total** = game code that is in a source-file split of `main.dol` or in `relF` and is not decompiled yet.
-  Total: **4,497 functions, 1,946,540 bytes**. The four named classes (small, medium, large, huge) make up
-  3,361 of them.
-- **Unverified column**: 1,967 functions sit in `main.dol` address gaps that have no split yet, inside the game-code
-  address range, nearly all with placeholder `func_` names. They are probably game code but nothing in the config says so;
-  some may be library code. Gaps: `0x80096D70-0x800D17C8` (545 functions), `0x801D25F4-0x8023697C` (1,219) and
-  `0x8024AD48-0x80255334` (176); the last one sits just before the runtime code, so it is the likeliest to include library code.
+The tail after `0x80256728` (3,310 functions, 808,900 B) is library: 2,237 of its functions are already named by the
+config (`bta_`, `btm_`, `btsnd_`, `GKI_`, `RFCOMM_`, `ISFS_`...), and only about 1,070 have placeholder names.
 
 ## How it was counted
 
-1. Functions = `type:function` symbols in `.text` of `config/EU0/symbols.txt` (main.dol, 9,183) and
-   `config/EU0/relF/symbols.txt` (1,033); every one has a size.
-2. Each function is put in a split unit by address (`splits.txt`).
-3. **main.dol, split files:** a unit that is `Matching` in `configure.py` counts 0. A `NonStarted` unit (no source
-   file): all its functions count (2,267 functions). A `NonMatching` unit: the
-   functions marked `// NOT_DECOMPILED <name>` in its source file count (1,199 functions). Functions with a real
-   body in a NonMatching file are counted as decompiled (99 of them), even if not yet matching.
-4. **relF:** only `dan.c` is split (NonMatching, 25 not-decompiled functions); everything else in relF
-   (1,006 functions) is unsplit. relF is treated as game code throughout (it is a game module, with no library
-   splits), which is an assumption.
-
-## Excluded as library or runtime
-
-| What | Functions | Bytes |
-|---|---|---|
-| `main.dol` split library units (`Runtime.PPCEABI.H/*`, `DEMOInit.c`) | 2 | 112 |
-| `main.dol` tail after the last split (`0x80256728` to the end of `.text`): OS, GX, VI, MEM, Bluetooth, USB, MSL and similar | 3,310 | 808,900 |
-| `main.dol` `.init` section (14 functions: memcpy, TRK, start-up) | 14 | not counted |
-
-The tail has 1,073 functions that still have placeholder names, so some of it may be game code or other libraries that
-the names do not reveal; it was excluded as a whole, since nothing in the config separates it.
+1. Functions are the `type:function` symbols in `.text` of `config/EU0/symbols.txt` and `config/EU0/relF/symbols.txt`, with their sizes.
+2. Each function is placed in a split unit by address (`splits.txt`). `Matching` file: done. `NonStarted` (no source): not attempted.
+   `NonMatching` file: the source marks stubs with `// NOT_DECOMPILED name`; a function without that mark is done (exact on master).
+3. A stub whose name has a `wip/<name>` branch is a near-miss; a stub over 2,044 B with no branch is a deferred huge one;
+   any other stub is not attempted yet.
+4. relF source lives in `rel/dan.c`; everything outside `dan.c` is unsplit.
+5. Library = a unit under `Runtime.PPCEABI.H/` or `DEMOInit.c`, the tail after the last split, and the 27-function gap above.
 
 ## Caveats
 
-- The classification into game vs library for unsplit code is by address and symbol names only.
-- Cross-check: this method gives 3,466 for split `main.dol` files; the pilot's start-of-pilot
-  figure was 3,516 (a slightly different count, taken before the pilot's roughly 39 matches). The two agree within about 11
-  functions, which I did not trace further.
-- "Not decompiled" means no C body in the source. A function with a body that does not match yet counts as decompiled (see step 3).
+- "Done" means exact on master (100% and values checked); near-misses are not counted as done.
+- Near-misses from before phase 3 are included because their stubs are on master with a `wip/` branch; some branches belong to functions
+  that are exact now, so 784 may be a few too high.
+- The unsplit totals changed by 0 since 2026-11-12 (1,967 and 1,006): nothing in those ranges has been split yet.
+- The game-versus-library reading of the gaps is by symbol names and neighbours only.

@@ -2,6 +2,26 @@
 
 Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator loop: `CLAUDE.md`.
 
+## Phase 3b (started 2026-12-12; plan: `phase3b-plan.md`, counts: `remaining-work.md`)
+Phase 3 ended with `search.c` (#116, last plan row). Two strands, approved by the user 2026-12-12; roughly 75% of each usage window for A, 25% for B.
+Only one emulator at a time across both folders (the replay test uses `spm-decomp-test`; no lock file yet).
+
+**A. relF (main folder `spm-decomp`, master).** relF is the game's single big module (1,033 functions); Flipside room code is its whole body.
+- 2026-12-12: split into 5 units `relf_00`-`relf_04` (level A, strongest data cuts; asm only), checksums OK, pushed as `c83b739`. Details and the
+  weaker levels B and C: `relf-splits-proposal.md`. The middle is two big linked blocks (704 and 219 functions) that data and calls cannot divide.
+- No `he1` (Chapter 1) code block exists in relF: `he1_*` strings are door destinations in Flipside's tables.
+- Next: choose the first relF units to match (small first: `relf_00` 5 functions, `relf_04` 3, `relf_01` 53), queue them with `phase3_queue.py` (check that it accepts `rel/` units),
+  add `check_values.py` support for relF, then match; move a boundary if a pool or table does not line up.
+
+**B. cleanup (worktree `spm-decomp-cleanup`, branch `cleanup/work`, never pushed).** Tools: `notes/tools/cleanup_link.py` (flip files to Matching, build, checksums),
+`cleanup_data.py` (finds a file's data ranges). Worktree has its own build; `orig/EU0/sys`, `files/rel` and `build/{compilers,tools,binutils}` were copied (not the .iso).
+- Linking test (2026-12-12): flipping the six exact files plus `seq_load.c` and `seq_gameover.c` fails both checksums, alone and together; base build of the worktree is OK.
+  **Shared cause found:** their `splits.txt` blocks list only `.text`/extab, so the constants and strings they use stay in the unassigned gap and the compiled file adds a second copy.
+  Fix being tried: add the unit's own `.rodata`/`.sdata2` ranges (sizes equal to the compiled object's). Variables the C does not define stay in the gap as original asm.
+  This probably explains most of the "Not linkable" files, not only these eight.
+- Next in order: finish that fix and flip what links, then bisect door/object near-misses, `spmario_snd.c`, the DUP pass, `shadowEntry`.
+- Replay 10 (#113-#116) FAILED (see `dolphin-test-plan.md` section 25); the isolation is in progress.
+
 ## Harness state
 Phase 3 running since 2026-12-08 (harness plan: `dolphin-test-plan.md` sections 14-15).
 Files finished since the last replay: 4 of 5 (#113 to #116). Replay 9 passed (section 24). Replay 8 done (exact functions pass; 7 near-misses suspect, section 23). Replay 5 passes only without imgdrv and icondrv (duplicated variables again,
