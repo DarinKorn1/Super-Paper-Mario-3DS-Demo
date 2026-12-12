@@ -7036,6 +7036,20 @@
   },
   "size": 44
  },
+ "framedrv:func_80068e60": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "stack GXColor temp copy and prologue size not matched; scheduling of color loads",
+   "pct": 87.395164,
+   "ref": "wip/func_80068e60 f1b2e10",
+   "time": 1797075222
+  },
+  "size": 496
+ },
  "framedrv:func_80069050": {
   "builds": 4,
   "cap": 4,
