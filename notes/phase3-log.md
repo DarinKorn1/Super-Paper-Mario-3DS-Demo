@@ -1668,3 +1668,6 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2514 | acdrv.c | acMain | large | 1348 | incomplete | 98.00 | 7 | wip/acMain 6f4a51b | gave up at 7/8: no m2c draft (jumptable); int regs match after decl reorder; float-const hoist order (magic double f31 vs f27) and 6 extra lines unresolved |
 | 2515 | acdrv.c | func_8004077c | large | 1584 | incomplete | 92.59 | 8 | wip/func_8004077c 3490a83 | stack slot layout of GXColor temps and fpr numbering of params unresolved; colors via aggregate init with alpha |
 | 2516 | acdrv.c | func_80040eb4 | large | 1752 | incomplete | 97.32 | 8 | wip/func_80040eb4 94795e9 | frame fixed by pointer casts for GXColor args; color byte load order differs |
+| 2517 | ac_scissor.c | func_8001e7cc | huge | 2060 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2518 | ac_scissor.c | func_8001f344 | huge | 5468 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2519 | ac_scissor.c | func_8001efd8 | tiny | 60 | yes | 100 | 2 | 8210288 | tiny, matched on 2nd build (needed prototype) |

@@ -111,6 +111,20 @@
   },
   "size": 172
  },
+ "ac_scissor:func_8001efd8": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tiny, matched on 2nd build (needed prototype)",
+   "pct": 100.0,
+   "ref": "8210288",
+   "time": 1797091050
+  },
+  "size": 60
+ },
  "ac_shake:func_802406a0": {
   "builds": 3,
   "cap": 3,
