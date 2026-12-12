@@ -1552,3 +1552,5 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2398 | framedrv.c | func_8006a3ac | huge | 2544 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
 | 2399 | framedrv.c | frameReInit | tiny | 24 | yes | 100 | 3 | 9987649 | needed local static framedrv_wp and msl/string.h |
 | 2400 | framedrv.c | func_80068e34 | tiny | 44 | yes | 100 | 1 | 16cd240 | header sig FrameEntry* for func_80068b84 |
+| 2401 | framedrv.c | frameInit | small | 84 | yes | 100 | 1 | 846b0b8 | easy |
+| 2402 | framedrv.c | func_800682d8 | small | 128 | yes | 100 | 1 | 0e1de7f | easy |

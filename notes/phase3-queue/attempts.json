@@ -6938,6 +6938,20 @@
   },
   "size": 4
  },
+ "framedrv:frameInit": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "846b0b8",
+   "time": 1797072844
+  },
+  "size": 84
+ },
  "framedrv:frameReInit": {
   "builds": 3,
   "cap": 3,
@@ -6951,6 +6965,20 @@
    "time": 1797072679
   },
   "size": 24
+ },
+ "framedrv:func_800682d8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "easy",
+   "pct": 100.0,
+   "ref": "0e1de7f",
+   "time": 1797072895
+  },
+  "size": 128
  },
  "framedrv:func_80068e34": {
   "builds": 1,
