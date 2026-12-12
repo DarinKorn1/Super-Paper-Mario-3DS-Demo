@@ -1629,3 +1629,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2475 | ac_shake_timing.c | func_8001da88 | medium | 152 | incomplete | 68.26 | 6 | wip/func_8001da88 93a7937 | register numbering r30/r31 swap, zero var vs arg reg |
 | 2476 | ac_shake_timing.c | func_8001df38 | large | 976 | incomplete | 82.15 | 6 | wip/func_8001df38 4b4835c | gave up at 6/8: one fewer hoisted float reg (f23) than original; frame 0x170 vs 0x180 |
 | 2477 | ac_shake_timing.c | func_8001db20 | large | 1032 | incomplete | 69.16 | 8 | wip/func_8001db20 c5460bb | jumptable ok; accel-sum loop unrolled/shaped differently, timer fadds operand order |
+| 2478 | ac_timing_button.c | func_80024b00 | tiny | 16 | yes | 100 | 1 | 8c281fc | trivial memFree wrapper |

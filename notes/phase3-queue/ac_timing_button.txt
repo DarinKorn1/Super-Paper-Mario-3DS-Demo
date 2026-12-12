@@ -1,0 +1,3 @@
+1 tiny func_80024b00:16
+2 large func_80024b10:660
+3 large func_800244e8:1560
