@@ -1707,3 +1707,9 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2553 | search.c | func_80242e04 | tiny | 56 | yes | 100 | 1 | 1c0a384 | ok |
 | 2554 | search.c | func_80242e3c | tiny | 64 | yes | 100 | 1 | 66c6773 | ok |
 | 2555 | search.c | func_80242e7c | tiny | 64 | yes | 100 | 1 | 9ea2bea | ok |
+| 2556 | search.c | func_80242ebc | tiny | 64 | yes | 100 | 3 | f35dce5 | simple >= compare |
+| 2557 | search.c | func_80242efc | tiny | 64 | yes | 100 | 2 | 87eaee2 | < not <= |
+| 2558 | search.c | func_802437ac | tiny | 64 | yes | 100 | 1 | 77bf09c | simple |
+| 2559 | search.c | func_802437ec | tiny | 64 | yes | 100 | 1 | c15c253 | < |
+| 2560 | search.c | func_8024382c | tiny | 64 | yes | 100 | 1 | 773e6e2 | < |
+| 2561 | search.c | func_8024386c | tiny | 64 | yes | 100 | 1 | 1cf3b93 | >= |

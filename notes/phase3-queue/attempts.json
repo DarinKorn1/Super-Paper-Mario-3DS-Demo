@@ -16360,6 +16360,90 @@
   },
   "size": 64
  },
+ "search:func_80242ebc": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple >= compare",
+   "pct": 100.0,
+   "ref": "f35dce5",
+   "time": 1797093484
+  },
+  "size": 64
+ },
+ "search:func_80242efc": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "< not <=",
+   "pct": 100.0,
+   "ref": "87eaee2",
+   "time": 1797093526
+  },
+  "size": 64
+ },
+ "search:func_802437ac": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple",
+   "pct": 100.0,
+   "ref": "77bf09c",
+   "time": 1797093558
+  },
+  "size": 64
+ },
+ "search:func_802437ec": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "<",
+   "pct": 100.0,
+   "ref": "c15c253",
+   "time": 1797093592
+  },
+  "size": 64
+ },
+ "search:func_8024382c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "<",
+   "pct": 100.0,
+   "ref": "773e6e2",
+   "time": 1797093623
+  },
+  "size": 64
+ },
+ "search:func_8024386c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": ">=",
+   "pct": 100.0,
+   "ref": "1cf3b93",
+   "time": 1797093653
+  },
+  "size": 64
+ },
  "search:func_80243aa8": {
   "builds": 3,
   "cap": 3,
