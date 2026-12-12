@@ -464,3 +464,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 - `shadowCharShadowInit` (shadowdrv.c, `wip/shadowCharShadowInit`): matches alone, but then the compiler inlines it into `shadowInit`. `dont_inline` around either function and `never_inline` all failed (65% / 24% / build error). Cleanup retry: find the original function order or flags.
 
 - `shadowEntry` (shadowdrv.c, `wip/shadowEntry`, 88.69%): **wrong behaviour**, replay 7 froze the game with it (invalid memory read/write). Do not use it in any hybrid until fixed; compare its logic with the original.
+
+- Replay 8 (2026-12-12): near-misses `func_800680a4`, `func_80068358`, `func_80068e60`, `func_800691c0` (framedrv), `func_8005bf88`,
+  `func_8005f82c` (eff_sub) and `func_8001e5f0` (ac_pendulum_crane_timing) broke their hybrids (freeze or zeroed values); which one
+  is not isolated. Do not use these in a hybrid until bisected. See `dolphin-test-plan.md` section 23.

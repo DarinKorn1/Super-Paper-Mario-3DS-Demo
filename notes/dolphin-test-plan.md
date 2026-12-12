@@ -442,3 +442,15 @@ First run (branch `test/dolphin-r72`, all 5 files): FROZEN at frame counter 5885
 - Not tested (cherry-pick conflict or no build): 16 other near-misses of these files.
 - Not tested together: the four passing files plus the two passing `shadowdrv` near-misses.
 - Whether the recording reaches these functions was not checked, so none is labelled "replayed".
+
+## 23. Replay 8 (2026-12-12): framedrv, eff_sub, ac_pendulum_crane_timing, ac_timing_hold, ac_crane_timing
+- Build `test/dolphin-r86` with 10 of 28 near-misses (the rest: cherry-pick conflict or no build): **failed**
+  (mario and pause values 0 from frame 1500 = game stopped).
+- Alone with near-misses: `ac_timing_hold` and `ac_crane_timing` pass (also together); `framedrv` FROZEN,
+  `eff_sub` values 0, `ac_pendulum_crane_timing` shifted mario x/z at frame 7200.
+- The same three files with exact functions only (no near-misses), together: pass (mario x/y jitter only). `framedrv`
+  alone showed an x/z difference at frame 7200; the rerun showed other jitter only, so pass.
+- So the exact functions of all five files pass. The failing builds contained these near-misses, which are
+  **suspect, not isolated**: framedrv `func_800680a4`, `func_80068358`, `func_80068e60`, `func_800691c0`; eff_sub `func_8005bf88`,
+  `func_8005f82c`; ac_pendulum_crane_timing `func_8001e5f0`. Passing together: `func_80024e00`, `func_80022590`, `func_80022994`.
+- Not tested: the 18 near-misses left out. Nothing is labelled "replayed".
