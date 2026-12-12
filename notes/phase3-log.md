@@ -1742,3 +1742,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2588 | search.c | func_80243350 | medium | 136 | yes | 100 | 2 | da11f25 | inlined !func_802432ec after <0xB1 check |
 | 2589 | search.c | func_8024343c | medium | 136 | yes | 100 | 2 | cf9c53c | inlined !func_802433d8 after first check |
 | 2590 | search.c | func_80243528 | medium | 136 | yes | 100 | 2 | b81f681 | inlined !func_802434c4 |
+| 2591 | search.c | func_80243614 | medium | 136 | yes | 100 | 2 | f6a2226 | inlined func_802435b0 via !call; needed header prototype |
