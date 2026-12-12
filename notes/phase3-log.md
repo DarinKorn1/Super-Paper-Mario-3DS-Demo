@@ -1565,3 +1565,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2411 | framedrv.c | func_8006ad9c | medium | 300 | functionally complete | 99.01 | 4 | wip/func_8006ad9c 4826dbb | register numbering of fp/num/i swapped; inline lookup helper |
 | 2412 | framedrv.c | func_80069a48 | medium | 324 | incomplete | 79.48 | 6 | wip/func_80069a48 854860f | frame 0x90-0x100 too big unexplained; dead Vec3 stores; 1.0f/1.0f quirk |
 | 2413 | framedrv.c | func_80069420 | medium | 364 | incomplete | 46.42 | 6 | wip/func_80069420 572aa96 | register numbering of fp/i/num/wp and tail branch shape would not match |
+| 2414 | framedrv.c | frameMain | medium | 368 | yes | 100 | 2 | 3fb0efb | m2c draft; declare i before frame; header FrameEntry fields |
