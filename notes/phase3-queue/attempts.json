@@ -111,6 +111,20 @@
   },
   "size": 172
  },
+ "ac_shake:func_80240ef4": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "sfx+0x10000 != 0xFFFF idiom",
+   "pct": 100.0,
+   "ref": "39ab2a9",
+   "time": 1797086931
+  },
+  "size": 72
+ },
  "ac_shake:func_802413fc": {
   "builds": 2,
   "cap": 2,
