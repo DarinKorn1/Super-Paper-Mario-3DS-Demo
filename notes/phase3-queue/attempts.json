@@ -13,6 +13,20 @@
   },
   "size": 100
  },
+ "ac_pendulum_crane_timing:func_8001e36c": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "no jumptable symbol/case labels; case 31 added; fabsf(sinf)",
+   "pct": 100.0,
+   "ref": "158cece",
+   "time": 1797079188
+  },
+  "size": 628
+ },
  "ac_pendulum_crane_timing:func_8001e5e0": {
   "builds": 2,
   "cap": 2,

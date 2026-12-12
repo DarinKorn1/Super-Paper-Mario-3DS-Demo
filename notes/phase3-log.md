@@ -1610,3 +1610,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2456 | ac_pendulum_crane_timing.c | func_8001e5e0 | tiny | 16 | yes | 100 | 2 | 9f89ce3 | needed prototype and memory.h |
 | 2457 | ac_pendulum_crane_timing.c | func_8001e308 | small | 100 | incomplete | 82.60 | 4 | wip/func_8001e308 111ff90 | register swap only |
 | 2458 | ac_pendulum_crane_timing.c | func_8001e5f0 | medium | 172 | incomplete | 96.98 | 5 | wip/func_8001e5f0 5487bc0 | gave up at 5/6: only lbz scheduling differs |
+| 2459 | ac_pendulum_crane_timing.c | func_8001e36c | medium | 628 | yes | 100 | 5 | 158cece | no jumptable symbol/case labels; case 31 added; fabsf(sinf) |
