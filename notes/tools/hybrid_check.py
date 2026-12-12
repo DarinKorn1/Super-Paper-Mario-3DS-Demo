@@ -25,6 +25,7 @@ f = args[0]
 stem = Path(f).with_suffix('').as_posix()
 t = root / (args[args.index('--root') + 1] if '--root' in args else 'spm-decomp-test')
 only = set(args[args.index('--funcs') + 1].split(',')) if '--funcs' in args else None
+RELF = '--rel' in args  # a relF unit: original = build/EU0/relF/obj/<unit>.o, symbols = config/EU0/relF/symbols.txt, values read from that object
 WRITABLE = ('.bss', '.sbss', '.data', '.sdata', '.sbss2')
 CONST = ('.rodata', '.sdata2')
 
@@ -73,7 +74,7 @@ class Elf:
 
 def load_symbols():
     out = {}
-    for ln in (t / 'config/EU0/symbols.txt').read_text(encoding='utf-8', errors='replace').splitlines():
+    for ln in (t / ('config/EU0/relF/symbols.txt' if RELF else 'config/EU0/symbols.txt')).read_text(encoding='utf-8', errors='replace').splitlines():
         if ' = ' not in ln or ':0x' not in ln:
             continue
         name, rest = ln.split(' = ', 1)
@@ -103,9 +104,18 @@ lst = t / 'spm-headers/linker/spm.eu0.lst'
 named = {n: int(a, 16) for a, _, n in (ln.strip().partition(':') for ln in lst.read_text().splitlines())
          if len(a) == 8 and n and all(x in '0123456789abcdefABCDEF' for x in a)}
 c = Elf(t / f'build/EU0/src/{stem}.o')
-o = Elf(t / f'build/EU0/obj/{stem}.o')
+o = Elf(t / (f'build/EU0/relF/obj/{stem}.o' if RELF else f'build/EU0/obj/{stem}.o'))
 syms = load_symbols()
+main_syms = {}
+if RELF:
+    for ln in (t / 'config/EU0/symbols.txt').read_text(encoding='utf-8', errors='replace').splitlines():
+        if ' = ' in ln and ':0x' in ln:
+            nm, rest = ln.split(' = ', 1)
+            sc, ad = rest.split(';')[0].strip().split(':0x')
+            main_syms[nm.strip()] = (sc, int(ad, 16))
 sanity = t / 'build/dolphin/sanity/main.dol'
+if RELF:
+    sanity = t / 'build/EU0/main.dol'  # unused for relF values
 # on master the normal build is byte-identical to the game when its checksums are OK
 dol = Dol(sanity if sanity.exists() else t / 'build/EU0/main.dol')
 cf, of = c.funcs(), o.funcs()
@@ -159,6 +169,32 @@ def compare(fn, cr, orr, text):
     _, otype, osym, oa = orr
     cname = cs['name'] if cs['type'] != 3 else c.secname(cs['shndx'])
     if osym['shndx']:  # original refers to something inside its own object (local label, extab): offset-level only
+        if not RELF:
+            return
+        osn = o.secname(osym['shndx'])
+        oname = osym['name']
+        if osn not in ('.rodata', '.sdata2', '.data', '.sdata') or oname.startswith('jumptable_'):
+            return
+        if cs['shndx'] == 0:
+            note('EXTERN', fn, f'C uses {cname}+{ca:#x}, original uses its own {oname or osn}+{oa:#x}')
+            return
+        base = osym['value'] + oa
+        n = width or (osym['size'] - oa if osym['size'] > oa else 8)
+        n = min(n, 64)
+        cnt = cs['size'] - ca if cs['type'] != 3 and cs['size'] > ca else n
+        n = min(n, cnt)
+        orel = {r[0] - base for r in o.rela.get(osym['shndx'], []) if base <= r[0] < base + n}
+        crel = {r[0] - (cs['value'] + ca) for r in c.rela.get(cs['shndx'], []) if cs['value'] + ca <= r[0] < cs['value'] + ca + n}
+        cb, ob = c.data(cs['shndx'], cs['value'] + ca, n), o.data(osym['shndx'], base, n)
+        if not width:
+            first = ob.split(bytes(1))[0]
+            if first and all(32 <= x < 127 or x in (9, 10) for x in first):
+                cb, ob = c.data(cs['shndx'], cs['value'] + ca, len(first) + 1), ob[:len(first) + 1]
+        bad = [k for k in range(0, len(ob) - len(ob) % 4, 4) if k not in orel and k not in crel and cb[k:k + 4] != ob[k:k + 4]]
+        if orel != crel:
+            note('VALUE', fn, f'{cname}+{ca:#x}: relocated words differ (C {sorted(crel)}, original {sorted(orel)})')
+        elif bad or (len(ob) % 4 and cb[-(len(ob) % 4):] != ob[-(len(ob) % 4):]):
+            note('VALUE', fn, f'{cname}+{ca:#x} = {show(cb)} but original {oname or osn}+{oa:#x} = {show(ob)}')
         return
     oname = osym['name']
     tail = oname.rsplit('_', 1)[-1]
@@ -168,6 +204,13 @@ def compare(fn, cr, orr, text):
             if v[1] == addr:
                 oname = n2
                 break
+    if oname not in syms and RELF and cs['shndx'] == 0:  # relF: the target is in main.dol (or another module): compare names / addresses
+        if cname != oname:
+            ma = main_syms.get(oname, (None, -1))[1]
+            mc = main_syms.get(cname, (None, -2))[1]
+            if ma != mc:
+                note('CALL', fn, f'C refers to {cname}, original refers to {oname}')
+        return
     if oname not in syms:
         note('NOSYM', fn, f'original target {oname} not in symbols.txt (not compared)')
         return

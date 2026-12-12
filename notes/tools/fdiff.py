@@ -96,7 +96,7 @@ def pool_shape(line):
     return re.sub(r'^(addi \S+ \S+) -?(0x)?[0-9a-fA-F]+$', r'\1 IMM', shape(line))
 
 
-orig_file = root / f'build/EU0/asm/{unit}.s'
+orig_file = root / ('build/EU0/relF/asm' if (root / 'rel' / f'{unit}.c').exists() else 'build/EU0/asm') / f'{unit}.s'
 orig_all = functions(orig_file)
 if a.function not in orig_all:
     sys.exit(f'{a.function} not found in {orig_file}')

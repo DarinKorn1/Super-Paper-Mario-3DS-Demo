@@ -74,10 +74,8 @@ units = {}
 relf_unchecked = []
 for n in names:
     for u, p in pct.get(n, []):
-        if p == 100.0 and u.startswith('main/'):
-            units.setdefault(u[5:], []).append(n)
-        elif p == 100.0 and u.startswith('relF/'):
-            relf_unchecked.append(n)  # check_values does not cover relF yet: the % is label-only
+        if p == 100.0 and u.startswith(('main/', 'relF/')):
+            units.setdefault(u.split('/', 1)[1], []).append(n)
 for unit, fns in units.items():
     r = subprocess.run([sys.executable, '-I', str(Path(__file__).with_name('check_values.py')), '--root',
                         str(root.resolve()), '--unit', unit + '.c', '--funcs', ','.join(fns)],
@@ -86,7 +84,5 @@ for unit, fns in units.items():
         wrong = {ln.split()[2].rstrip(':') for ln in r.stdout.splitlines() if ln.startswith(unit + '.c ')}
         bad += max(1, len(wrong))
         print('\n'.join((r.stdout + r.stderr).strip().splitlines()[:12]))
-if relf_unchecked:
-    print(f'NOTE: {len(relf_unchecked)} relF functions are 100% by label only; their values are not checked yet')
 print(f'checked {len(names)}, not exactly 100%: {bad}')
 sys.exit(1 if bad else 0)

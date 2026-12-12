@@ -18,7 +18,7 @@ args = [a for a in sys.argv[1:] if a != '--no-context']
 if len(args) != 2:
     sys.exit(__doc__)
 stem, fn = args[0].removesuffix('.c'), args[1]
-asm = dec / f'build/EU0/asm/{stem}.s'
+asm = dec / ('build/EU0/relF/asm' if (dec / 'rel' / f'{stem}.c').exists() else 'build/EU0/asm') / f'{stem}.s'
 if not (python.exists() and (m2c / 'm2c/main.py').exists() and asm.exists()):
     sys.exit(f'no draft: m2c or {asm.name} missing; carry on without it')
 
@@ -35,7 +35,7 @@ with tempfile.TemporaryDirectory() as tmp:
     runner = Path(tmp) / 'run_m2c.py'
     ctx, out, used = Path(tmp) / 'ctx.c', None, False
     if '--no-context' not in sys.argv:
-        src = (dec / f'src/{stem}.c').read_text(encoding='utf-8', errors='replace')
+        src = (dec / ('rel' if (dec / 'rel' / f'{stem}.c').exists() else 'src') / f'{stem}.c').read_text(encoding='utf-8', errors='replace')
         inc = Path(tmp) / 'inc.c'
         inc.write_text(''.join(ln.strip() + '\n' for ln in src.splitlines() if ln.lstrip().startswith('#include')),
                        encoding='utf-8')

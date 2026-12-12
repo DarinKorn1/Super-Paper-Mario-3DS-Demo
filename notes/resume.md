@@ -17,6 +17,11 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
 - animdrv: upstream/animdrv-test is only a test hack (own heap in `animPoseRefresh`, not original code) plus struct guesses; our header is already richer. Took only the `wp` symbol and `.sdata` split (master, pushed). animdrv.c stays a NonStarted file (76 functions); matching it needs `phase3_queue.py make animdrv.c --stub`, listed in `phase3b-plan.md`.
 - Emulator lock tested 2026-12-12: a second process waits and gets it when the first exits; a lock left by a dead pid is taken over at once (test file via `EMU_LOCK_FILE`).
 - Replay 11: all five DUP files together with `--share-data` still FREEZE (dispdrv 6 and icondrv 2 DUP lines remain). So `--share-data` is NOT shown to fix them; do not make it the default. Single-file runs were disturbed by two loops sharing one worktree; rerun one loop only.
+- relf_00.c: all 5 functions exact (measured, values clean), pushed; relf_04 and relf_01 next. **Blocker for linking relF C (not for matching):** flipping `relf_00.c` to Matching fails the REL link
+  (`_eti_init_info` / `__init_cpp_exceptions.cpp` needed when C++ exceptions are on: relF has no extab sections and the Runtime unit sits outside the Rel link). Reverted, master OK. `dan.c` has the same problem.
+  Needs a decision on how the REL gets its exception runtime (or compiling rel with `-Cpp_exceptions off`, which changes bytes only if functions use exceptions). Matching continues meanwhile.
+- Replay 11 single-file runs (`--share-data`): `imgdrv` PASSES (only a mario.y jitter; before it froze), so share-data fixes imgdrv. offscreen/dispdrv/icondrv/fadedrv could not be tested:
+  the test worktree's non-matching builds now fail on relF (relF.bin roundtrip / REL link), caused by the new relF split. The hybrid harness needs relF fixed first (same blocker).
 - Linked files merged: the four cleanup files are on master (`6c4c4ac`), main.dol OK, relF.rel OK.
 - Next: choose the first relF units to match (small first: `relf_00` 5 functions, `relf_04` 3, `relf_01` 53), queue them with `phase3_queue.py` (check that it accepts `rel/` units),
   add `check_values.py` support for relF, then match; move a boundary if a pool or table does not line up.

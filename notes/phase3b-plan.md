@@ -133,6 +133,16 @@ Order inside the cleanup track: (1) tool setup and the worktree, (2) `seq_load`/
 (3) bisects (door/object, framedrv/eff_sub/ac_pendulum), (4) `spmario_snd`, (5) DUP pass, (6) `shadowEntry`.
 Cleanup totals: about **5-6 windows**, but only a quarter of each window while relF runs, so about 4-5 weeks of calendar time at the same pace as relF.
 
+### 3b. Four stubborn exact files (added 2026-12-12; work through them after `acdrv.c` and `search.c`)
+All four are exactly 100% but do not link even with data ranges, because the C defines different data from the original (`cleanup_diffdata.py`).
+| File | What the original has that the C does not | What it needs |
+|---|---|---|
+| `mot_slit.c` | `.rodata` 152 B used only here; the C defines 8 B (a 144 B table is missing); `.sdata2` 88 B vs 84 B | define the 144 B table in the C (its address/values are in the original); then re-find `.data` (ambiguous) |
+| `eff_spm_use.c` | `.rodata` 48 B vs 42 B compiled; `.sdata2` 24 B vs 20 B: single-byte variables | add the byte-sized variables the C lacks, or keep them in the gap as asm by splitting the range |
+| `sptexture.c` | `.sdata` 8 B variable the C lacks; `.sbss` 16 B compiled vs 8 B | replace the C's `.sbss` variable by the original 8 B one and define the 8 B `.sdata` one |
+| `mot_crouch.c` | `.sdata2` 56 B compiled but only 36 B are unique to this file | the other 20 B are constants shared with other units: needs those units' ranges split first, or the shared constants left in the gap |
+Order on the cleanup list: `acdrv.c`, `search.c`, then these four.
+
 ## 4. Order of work and checkpoints
 1. Replay 10 result recorded (see `dolphin-test-plan.md` section 25 once finished).
 2. Set up the cleanup worktree and tool changes (1 hour); relF step A1.

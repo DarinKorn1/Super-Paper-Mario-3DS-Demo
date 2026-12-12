@@ -28,16 +28,17 @@ found, checked, files = [], 0, 0
 with tempfile.TemporaryDirectory() as tmp:
     for u in rep['units']:
         module, stem = u['name'].split('/', 1)
-        if module != 'main' or (unit and stem != Path(unit).with_suffix('').as_posix()):
+        rel = module == 'relF'
+        if module not in ('main', 'relF') or (unit and stem != Path(unit).with_suffix('').as_posix()):
             continue
-        if not (root / f'build/EU0/src/{stem}.o').exists() or not (root / f'build/EU0/obj/{stem}.o').exists():
+        if not (root / f'build/EU0/src/{stem}.o').exists() or not (root / (f'build/EU0/relF/obj/{stem}.o' if rel else f'build/EU0/obj/{stem}.o')).exists():
             continue
         exact = [f['name'] for f in u.get('functions', [])
                  if f.get('fuzzy_match_percent', 0.0) == 100 and (not only or f['name'] in only)]
         if not exact:
             continue
         r = subprocess.run([sys.executable, '-I', str(here / 'hybrid_check.py'), stem + '.c', '--root', str(root),
-                            '--funcs', ','.join(exact), '--out', tmp], capture_output=True, text=True)
+                            '--funcs', ','.join(exact), '--out', tmp] + (['--rel'] if rel else []), capture_output=True, text=True)
         if r.returncode:
             sys.exit(f'hybrid_check failed on {stem}: {r.stderr.strip()[-400:]}')
         files += 1

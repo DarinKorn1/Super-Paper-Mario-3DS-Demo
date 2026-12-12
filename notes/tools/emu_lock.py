@@ -15,7 +15,7 @@ import sys
 import time
 from pathlib import Path
 
-LOCK = Path('C:/Users/ender/SPM_harness/emulator.lock')
+LOCK = Path(os.environ.get('EMU_LOCK_FILE') or 'C:/Users/ender/SPM_harness/emulator.lock')
 _mine = False
 
 

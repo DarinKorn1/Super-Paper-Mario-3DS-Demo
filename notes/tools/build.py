@@ -27,7 +27,7 @@ store = proj / 'notes/phase3-queue/attempts.json'
 
 
 def size_of(fn):
-    for line in open(dec / 'config/EU0/symbols.txt', encoding='utf-8'):
+    for line in list(open(dec / 'config/EU0/symbols.txt', encoding='utf-8')) + list(open(dec / 'config/EU0/relF/symbols.txt', encoding='utf-8')):
         m = re.match(r'(\S+) = \.text:0x[0-9A-F]+; // type:function size:0x([0-9A-F]+)', line)
         if m and m.group(1) == fn:
             return int(m.group(2), 16)
