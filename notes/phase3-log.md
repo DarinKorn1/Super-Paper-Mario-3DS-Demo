@@ -1556,3 +1556,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2402 | framedrv.c | func_800682d8 | small | 128 | yes | 100 | 1 | 0e1de7f | easy |
 | 2403 | framedrv.c | func_80068254 | medium | 132 | functionally complete | 99.09 | 3 | wip/func_80068254 00651aa | register numbering only; wp/num swapped |
 | 2404 | framedrv.c | func_80069284 | medium | 176 | incomplete | 95.34 | 6 | wip/func_80069284 f2d5756 | register order and empty-then branch shape not matched |
+| 2405 | framedrv.c | func_8006966c | medium | 192 | incomplete | 81.23 | 6 | wip/func_8006966c d90b2f2 | register order wp/num/frame, assert strings guessed |
