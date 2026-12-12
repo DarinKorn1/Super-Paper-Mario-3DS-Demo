@@ -7008,6 +7008,20 @@
   },
   "size": 44
  },
+ "framedrv:func_80069284": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register order and empty-then branch shape not matched",
+   "pct": 95.34091,
+   "ref": "wip/func_80069284 f2d5756",
+   "time": 1797073154
+  },
+  "size": 176
+ },
  "gxsub:gxsubDrawDottedLine": {
   "builds": 3,
   "cap": 3,
