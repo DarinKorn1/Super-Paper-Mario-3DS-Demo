@@ -1723,3 +1723,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2569 | search.c | func_80242b64 | small | 88 | yes | 100 | 1 | 22d6eea | trivial |
 | 2570 | search.c | func_80242bbc | small | 88 | yes | 100 | 1 | 9b9025b | trivial |
 | 2571 | search.c | func_8024369c | small | 88 | yes | 100 | 3 | 0bc5b63 | bool temp for pane==2 |
+| 2572 | search.c | func_80242f3c | small | 100 | incomplete | 73.20 | 4 | wip/func_80242f3c f8949f4 | range compare idiom differs |
+| 2573 | search.c | func_80243028 | small | 100 | yes | 100 | 2 | cf8b9af | x < N+1 form gives xor N idiom |
+| 2574 | search.c | func_80243114 | small | 100 | yes | 100 | 1 | 48d62fc | x < N+1 form |
+| 2575 | search.c | func_802436f4 | small | 96 | yes | 100 | 2 | 65a7d1a | return res==0 form |
+| 2576 | search.c | func_80243754 | small | 88 | yes | 100 | 2 | d79641c | pool const fix |

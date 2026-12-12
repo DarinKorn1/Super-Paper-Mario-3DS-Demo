@@ -16486,6 +16486,48 @@
   },
   "size": 64
  },
+ "search:func_80242f3c": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "range compare idiom differs",
+   "pct": 73.2,
+   "ref": "wip/func_80242f3c f8949f4",
+   "time": 1797094306
+  },
+  "size": 100
+ },
+ "search:func_80243028": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "x < N+1 form gives xor N idiom",
+   "pct": 100.0,
+   "ref": "cf8b9af",
+   "time": 1797094352
+  },
+  "size": 100
+ },
+ "search:func_80243114": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "x < N+1 form",
+   "pct": 100.0,
+   "ref": "48d62fc",
+   "time": 1797094385
+  },
+  "size": 100
+ },
  "search:func_8024369c": {
   "builds": 3,
   "cap": 3,
@@ -16497,6 +16539,34 @@
    "pct": 100.0,
    "ref": "0bc5b63",
    "time": 1797094202
+  },
+  "size": 88
+ },
+ "search:func_802436f4": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "return res==0 form",
+   "pct": 100.0,
+   "ref": "65a7d1a",
+   "time": 1797094425
+  },
+  "size": 96
+ },
+ "search:func_80243754": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "pool const fix",
+   "pct": 100.0,
+   "ref": "d79641c",
+   "time": 1797094458
   },
   "size": 88
  },
