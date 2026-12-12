@@ -1718,3 +1718,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2564 | search.c | func_80242d7c | small | 72 | incomplete | 75.00 | 4 | wip/func_80242d7c 2e0a583 | xori/srawi idiom not reproduced |
 | 2565 | search.c | func_80247364 | small | 68 | functionally complete | 98.82 | 3 | wip/func_80247364 0a16193 | operand order of fmuls |
 | 2566 | search.c | func_8024a5e8 | small | 68 | yes | 100 | 2 | 8352d87 | decl order |
+| 2567 | search.c | func_80242a54 | small | 80 | yes | 100 | 2 | 15b6ae9 | trivial |
+| 2568 | search.c | func_80242aa4 | small | 80 | yes | 100 | 1 | 6de6018 | trivial |
+| 2569 | search.c | func_80242b64 | small | 88 | yes | 100 | 1 | 22d6eea | trivial |
+| 2570 | search.c | func_80242bbc | small | 88 | yes | 100 | 1 | 9b9025b | trivial |
+| 2571 | search.c | func_8024369c | small | 88 | yes | 100 | 3 | 0bc5b63 | bool temp for pane==2 |

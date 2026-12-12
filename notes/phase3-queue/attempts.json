@@ -16220,6 +16220,34 @@
   },
   "size": 72
  },
+ "search:func_80242a54": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "15b6ae9",
+   "time": 1797094032
+  },
+  "size": 80
+ },
+ "search:func_80242aa4": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "6de6018",
+   "time": 1797094063
+  },
+  "size": 80
+ },
  "search:func_80242af4": {
   "builds": 1,
   "cap": 1,
@@ -16247,6 +16275,34 @@
    "time": 1797093087
   },
   "size": 60
+ },
+ "search:func_80242b64": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "22d6eea",
+   "time": 1797094097
+  },
+  "size": 88
+ },
+ "search:func_80242bbc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "9b9025b",
+   "time": 1797094129
+  },
+  "size": 88
  },
  "search:func_80242c14": {
   "builds": 2,
@@ -16429,6 +16485,20 @@
    "time": 1797093526
   },
   "size": 64
+ },
+ "search:func_8024369c": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "bool temp for pane==2",
+   "pct": 100.0,
+   "ref": "0bc5b63",
+   "time": 1797094202
+  },
+  "size": 88
  },
  "search:func_802437ac": {
   "builds": 1,
