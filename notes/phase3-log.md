@@ -1683,3 +1683,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2529 | ac_scissor.c | func_800209e0 | medium | 604 | incomplete | 98.74 | 6 | wip/func_800209e0 ccf1e4c | register numbering and tail scheduling; float values guessed |
 | 2530 | ac_scissor.c | func_80021570 | large | 1216 | incomplete | 98.05 | 8 | wip/func_80021570 ec34dc5 | register numbering only: cur/prev and hit/next swapped |
 | 2531 | ac_scissor.c | func_80021a30 | large | 1484 | functionally complete | 99.65 | 3 | wip/func_80021a30 98c0fe1 | register numbering only; sz1/j register swap |
+| 2532 | ac_scissor.c | func_80020c3c | large | 1860 | incomplete | 95.78 | 8 | wip/func_80020c3c 6e1815f | 5 args, box structs; (0,1)/(1,0) schedule off; pool 35c guessed |
