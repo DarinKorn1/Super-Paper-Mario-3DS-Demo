@@ -1539,3 +1539,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2385 | shadowdrv.c | shadowEntryMode | medium | 368 | incomplete | 85.18 | 6 | wip/shadowEntryMode 8caff71 | agent stalled after its 6 builds; filed from the saved leftover edits |
 | 2386 | shadowdrv.c | cylinder | medium | 424 | incomplete | 99.98 | 6 | wip/cylinder 4eba399 | stack slot for fctiwz differs; cror dead compare reproduced |
 | 2387 | shadowdrv.c | shadowMain | medium | 428 | yes | 100 | 1 | a3ca2c2 | pool-label only diff, first build |
+| 2388 | shadowdrv.c | polygonInit | medium | 436 | yes | 100 | 1 | 0331e7e | straight GX sequence; only pool label differs |
