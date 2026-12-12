@@ -111,6 +111,20 @@
   },
   "size": 172
  },
+ "ac_shake:func_802406a0": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "w->a/120 avoids const fold; only pool label diffs",
+   "pct": 100.0,
+   "ref": "23233a6",
+   "time": 1797087148
+  },
+  "size": 484
+ },
  "ac_shake:func_80240ef4": {
   "builds": 4,
   "cap": 4,
