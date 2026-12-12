@@ -559,6 +559,20 @@
   },
   "size": 80
  },
+ "acdrv:acNameToPtr": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register order via decl order num,i,entry",
+   "pct": 100.0,
+   "ref": "8081a19",
+   "time": 1797089603
+  },
+  "size": 152
+ },
  "acdrv:acPauseAll": {
   "builds": 2,
   "cap": 2,

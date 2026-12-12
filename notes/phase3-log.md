@@ -1660,3 +1660,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2506 | acdrv.c | acIsRunning | small | 80 | functionally complete | 98.00 | 4 | wip/acIsRunning 6c22967 | break-loop shape; reg numbering swap |
 | 2507 | acdrv.c | func_8003ebb8 | small | 108 | yes | 100 | 3 | 1a761e9 | header prototype added; unnamed arg |
 | 2508 | acdrv.c | func_8003f6bc | small | 116 | yes | 100 | 2 | 94cfeff | decl order n before entry |
+| 2509 | acdrv.c | acNameToPtr | medium | 152 | yes | 100 | 3 | 8081a19 | register order via decl order num,i,entry |
