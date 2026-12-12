@@ -2382,6 +2382,20 @@
   },
   "size": 180
  },
+ "eff_sub:func_8006002c": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "recursive self-inline 3 levels via static inline helper; register order of inner node ptrs swapped",
+   "pct": 99.73333,
+   "ref": "wip/func_8006002c 0baa358",
+   "time": 1797078162
+  },
+  "size": 900
+ },
  "eff_sub:func_80060bc8": {
   "builds": 6,
   "cap": 6,

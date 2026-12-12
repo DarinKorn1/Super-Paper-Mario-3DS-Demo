@@ -1603,3 +1603,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2449 | eff_sub.c | func_8005f82c | medium | 432 | incomplete | 89.58 | 6 | wip/func_8005f82c 1354038 | register numbering of id-derived locals vs mtx and loop vars |
 | 2450 | eff_sub.c | func_8005fc64 | medium | 544 | incomplete | 97.42 | 6 | wip/func_8005fc64 d55beee | register numbering and add operand order differences |
 | 2451 | eff_sub.c | func_800611f8 | large | 744 | yes | 100 | 3 | c212a22 | straight m2c draft, only pool labels differ |
+| 2452 | eff_sub.c | func_8006002c | large | 900 | functionally complete | 99.73 | 8 | wip/func_8006002c 0baa358 | recursive self-inline 3 levels via static inline helper; register order of inner node ptrs swapped |
