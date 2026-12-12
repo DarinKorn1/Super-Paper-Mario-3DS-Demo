@@ -2424,6 +2424,20 @@
   },
   "size": 156
  },
+ "eff_sub:func_80060cf4": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "interp block float regs f9/f10 vs f8/f9 and stack slot order of last two color blocks unresolved; other cases match",
+   "pct": 92.57742,
+   "ref": "wip/func_80060cf4 90812eb",
+   "time": 1797078316
+  },
+  "size": 1240
+ },
  "eff_sub:func_800611cc": {
   "builds": 1,
   "cap": 1,
