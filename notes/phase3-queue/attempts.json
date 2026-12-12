@@ -573,6 +573,20 @@
   },
   "size": 80
  },
+ "acdrv:acMain": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 7/8: no m2c draft (jumptable); int regs match after decl reorder; float-const hoist order (magic double f31 vs f27) and 6 extra lines unresolved",
+   "pct": 97.99703,
+   "ref": "wip/acMain 6f4a51b",
+   "time": 1797090352
+  },
+  "size": 1348
+ },
  "acdrv:acMsgDisp": {
   "builds": 3,
   "cap": 3,
