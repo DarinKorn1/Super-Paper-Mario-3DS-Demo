@@ -7022,6 +7022,20 @@
   },
   "size": 128
  },
+ "framedrv:func_80068b84": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "frame size/regs; color local copy, num cache",
+   "pct": 97.93023,
+   "ref": "wip/func_80068b84 6d19b64",
+   "time": 1797075534
+  },
+  "size": 688
+ },
  "framedrv:func_80068e34": {
   "builds": 1,
   "cap": 1,
