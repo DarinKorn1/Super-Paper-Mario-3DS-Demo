@@ -5935,6 +5935,20 @@
   },
   "size": 52
  },
+ "evt_search:func_8024a6dc": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "GX stage param u8 clrlwi avoided via fn-ptr casts; colour passed by pointer",
+   "pct": 100.0,
+   "ref": "2858fb0",
+   "time": 1797084957
+  },
+  "size": 232
+ },
  "evt_search:func_8024ace4": {
   "builds": 1,
   "cap": 1,

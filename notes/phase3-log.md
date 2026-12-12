@@ -1623,3 +1623,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2469 | evt_search.c | func_8024ace4 | tiny | 36 | yes | 100 | 1 | 7a32d35 | trivial |
 | 2470 | evt_search.c | func_8024ad08 | tiny | 64 | yes | 100 | 1 | 614b0ec | trivial |
 | 2471 | evt_search.c | func_8024a62c | small | 124 | yes | 100 | 2 | 915fc0a | simple loop |
+| 2472 | evt_search.c | func_8024a6dc | medium | 232 | yes | 100 | 5 | 2858fb0 | GX stage param u8 clrlwi avoided via fn-ptr casts; colour passed by pointer |
