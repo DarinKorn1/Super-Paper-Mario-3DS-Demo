@@ -102,6 +102,9 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_8003f934 | acdrv.c | 3656 | huge (over 2,044 B): stub left |
 | func_8001e7cc | ac_scissor.c | 2060 | huge (over 2,044 B): stub left |
 | func_8001f344 | ac_scissor.c | 5468 | huge (over 2,044 B): stub left |
+| func_80244740 | search.c | 5212 | huge (over 2,044 B): stub left |
+| func_802473a8 | search.c | 8880 | huge (over 2,044 B): stub left |
+| func_80249b28 | search.c | 2752 | huge (over 2,044 B): stub left |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)

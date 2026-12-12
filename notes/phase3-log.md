@@ -1684,3 +1684,16 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2530 | ac_scissor.c | func_80021570 | large | 1216 | incomplete | 98.05 | 8 | wip/func_80021570 ec34dc5 | register numbering only: cur/prev and hit/next swapped |
 | 2531 | ac_scissor.c | func_80021a30 | large | 1484 | functionally complete | 99.65 | 3 | wip/func_80021a30 98c0fe1 | register numbering only; sz1/j register swap |
 | 2532 | ac_scissor.c | func_80020c3c | large | 1860 | incomplete | 95.78 | 8 | wip/func_80020c3c 6e1815f | 5 args, box structs; (0,1)/(1,0) schedule off; pool 35c guessed |
+| 2533 | search.c | func_80244740 | huge | 5212 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2534 | search.c | func_802473a8 | huge | 8880 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2535 | search.c | func_80249b28 | huge | 2752 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2536 | search.c | func_80242938 | tiny | 44 | yes | 100 | 2 | fbd89c4 | tiny |
+| 2537 | search.c | func_802429ac | tiny | 48 | yes | 100 | 1 | 1dfc2d0 | tiny |
+| 2538 | search.c | func_802429dc | tiny | 48 | yes | 100 | 1 | c40b7a5 | tiny |
+| 2539 | search.c | func_80242af4 | tiny | 52 | yes | 100 | 1 | 63180b6 | tiny |
+| 2540 | search.c | func_80242c8c | tiny | 52 | yes | 100 | 1 | 9fe7b0e | tiny |
+| 2541 | search.c | func_80243aa8 | tiny | 20 | yes | 100 | 3 | 8068acc | tiny; global lbl_ var |
+| 2542 | search.c | func_80243abc | tiny | 20 | yes | 100 | 1 | 044078c | tiny |
+| 2543 | search.c | func_80243ad0 | tiny | 20 | yes | 100 | 1 | 527b960 | tiny |
+| 2544 | search.c | func_802498b0 | tiny | 44 | yes | 100 | 1 | 1df7dfe | tiny |
+| 2545 | search.c | func_802498dc | tiny | 24 | yes | 100 | 1 | b701953 | tiny |

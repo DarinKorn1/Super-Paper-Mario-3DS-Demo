@@ -16150,6 +16150,146 @@
   },
   "size": 8
  },
+ "search:func_80242938": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tiny",
+   "pct": 100.0,
+   "ref": "fbd89c4",
+   "time": 1797092662
+  },
+  "size": 44
+ },
+ "search:func_802429ac": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tiny",
+   "pct": 100.0,
+   "ref": "1dfc2d0",
+   "time": 1797092695
+  },
+  "size": 48
+ },
+ "search:func_802429dc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tiny",
+   "pct": 100.0,
+   "ref": "c40b7a5",
+   "time": 1797092727
+  },
+  "size": 48
+ },
+ "search:func_80242af4": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tiny",
+   "pct": 100.0,
+   "ref": "63180b6",
+   "time": 1797092767
+  },
+  "size": 52
+ },
+ "search:func_80242c8c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tiny",
+   "pct": 100.0,
+   "ref": "9fe7b0e",
+   "time": 1797092798
+  },
+  "size": 52
+ },
+ "search:func_80243aa8": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tiny; global lbl_ var",
+   "pct": 100.0,
+   "ref": "8068acc",
+   "time": 1797092838
+  },
+  "size": 20
+ },
+ "search:func_80243abc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tiny",
+   "pct": 100.0,
+   "ref": "044078c",
+   "time": 1797092868
+  },
+  "size": 20
+ },
+ "search:func_80243ad0": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tiny",
+   "pct": 100.0,
+   "ref": "527b960",
+   "time": 1797092901
+  },
+  "size": 20
+ },
+ "search:func_802498b0": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tiny",
+   "pct": 100.0,
+   "ref": "1df7dfe",
+   "time": 1797092933
+  },
+  "size": 44
+ },
+ "search:func_802498dc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "tiny",
+   "pct": 100.0,
+   "ref": "b701953",
+   "time": 1797092963
+  },
+  "size": 24
+ },
  "seq_game:loadMapdataBin": {
   "builds": 4,
   "cap": 4,

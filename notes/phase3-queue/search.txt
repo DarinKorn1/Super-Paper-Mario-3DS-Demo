@@ -1,0 +1,33 @@
+1 tiny func_80243aa8:20 func_80243abc:20 func_80243ad0:20 func_802498dc:24 func_80242938:44 func_802498b0:44 func_802429ac:48 func_802429dc:48 func_80242af4:52 func_80242c8c:52
+2 tiny func_80242c54:56 func_80242e04:56 func_80242b28:60 func_80242cc0:60 func_80242c14:64 func_80242cfc:64 func_80242d3c:64 func_80242dc4:64 func_80242e3c:64 func_80242e7c:64
+3 tiny func_80242ebc:64 func_80242efc:64 func_802437ac:64 func_802437ec:64 func_8024382c:64 func_8024386c:64
+4 small func_80247364:68 func_8024a5e8:68 func_80242964:72 func_80242a0c:72 func_80242d7c:72
+5 small func_80242a54:80 func_80242aa4:80 func_80242b64:88 func_80242bbc:88 func_8024369c:88
+6 small func_80243754:88 func_802436f4:96 func_80242f3c:100 func_80243028:100 func_80243114:100
+7 small func_80243200:100 func_802432ec:100 func_802433d8:100 func_802434c4:100 func_802435b0:100
+8 small func_80249abc:108 func_80243a28:128
+9 medium func_80242fa0:136
+10 medium func_8024308c:136
+11 medium func_80243178:136
+12 medium func_80243264:136
+13 medium func_80243350:136
+14 medium func_8024343c:136
+15 medium func_80243528:136
+16 medium func_80243614:136
+17 medium func_802438ac:172
+18 medium func_802497e8:200
+19 medium func_80243958:208
+20 medium func_80246bd4:228
+21 medium func_80245d40:356
+22 medium func_80245ea4:392
+23 medium func_80249658:400
+24 medium func_80245b9c:420
+25 medium func_80243ae4:456
+26 medium func_802498f4:456
+27 large func_80243cac:696
+28 large func_802468d4:768
+29 large func_80247028:828
+30 large func_80246cb8:880
+31 large func_802464dc:1016
+32 large func_8024602c:1200
+33 large func_80243f64:2012
