@@ -16962,6 +16962,20 @@
   },
   "size": 392
  },
+ "search:func_802468d4": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "switch jump tables, id s16 at 0x10, nested range switch",
+   "pct": 100.0,
+   "ref": "8812af8",
+   "time": 1797102722
+  },
+  "size": 768
+ },
  "search:func_80246bd4": {
   "builds": 3,
   "cap": 3,

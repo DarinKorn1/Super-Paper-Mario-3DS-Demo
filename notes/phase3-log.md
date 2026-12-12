@@ -1754,3 +1754,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2600 | search.c | func_80243ae4 | medium | 456 | incomplete | 90.82 | 6 | wip/func_80243ae4 68d82f8 | GXColor temp copies and loads of pool bytes did not match; changed gx.h tevstage params to s32 |
 | 2601 | search.c | func_802498f4 | medium | 456 | incomplete | 90.70 | 5 | wip/func_802498f4 b3ab211 | gave up at 5/6: u8 stage casts add clrlwi; GXColor bytes loaded from sdata2 not matched |
 | 2602 | search.c | func_80243cac | large | 696 | incomplete | 79.22 | 8 | wip/func_80243cac 7a820ef | float const reg order differs; tried locals/ternary/branch swap |
+| 2603 | search.c | func_802468d4 | large | 768 | yes | 100 | 3 | 8812af8 | switch jump tables, id s16 at 0x10, nested range switch |
