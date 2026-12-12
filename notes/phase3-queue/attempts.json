@@ -13,6 +13,20 @@
   },
   "size": 128
  },
+ "ac_crane_timing:func_80022590": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "off-select branch order, cror compare scheduling, power-add tail layout not matched",
+   "pct": 98.774704,
+   "ref": "wip/func_80022590 cfc1fa6",
+   "time": 1797080132
+  },
+  "size": 1012
+ },
  "ac_crane_timing:func_80022984": {
   "builds": 2,
   "cap": 2,
