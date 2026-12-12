@@ -1746,3 +1746,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2592 | search.c | func_802438ac | medium | 172 | yes | 100 | 3 | 0c7c7c7 | struct overlay, locals p,e,i,j order |
 | 2593 | search.c | func_802497e8 | medium | 200 | incomplete | 97.26 | 5 | wip/func_802497e8 b5523c0 | gave up at 5/6: only string-pool base register differs (r3 vs r6) |
 | 2594 | search.c | func_80243958 | medium | 208 | yes | 100 | 3 | 9c4c2ef | memAlloc size_t cast, SmartAlloc casts |
+| 2595 | search.c | func_80246bd4 | medium | 228 | yes | 100 | 3 | 46f8b6a | string via extern lbl_8034f6c0+0x570; float pool label only diff |
