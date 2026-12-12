@@ -16808,6 +16808,20 @@
   },
   "size": 64
  },
+ "search:func_802438ac": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "struct overlay, locals p,e,i,j order",
+   "pct": 100.0,
+   "ref": "0c7c7c7",
+   "time": 1797095481
+  },
+  "size": 172
+ },
  "search:func_80243a28": {
   "builds": 4,
   "cap": 4,
