@@ -1672,3 +1672,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2518 | ac_scissor.c | func_8001f344 | huge | 5468 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
 | 2519 | ac_scissor.c | func_8001efd8 | tiny | 60 | yes | 100 | 2 | 8210288 | tiny, matched on 2nd build (needed prototype) |
 | 2520 | ac_scissor.c | func_80021490 | medium | 224 | yes | 100 | 3 | b4abc8e | struct copy for out fixed reloads |
+| 2521 | ac_scissor.c | func_80022408 | medium | 264 | functionally complete | 98.86 | 3 | wip/func_80022408 2a3f212 | pragma opt_unroll_loops off; only register numbering differs |

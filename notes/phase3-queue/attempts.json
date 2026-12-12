@@ -139,6 +139,20 @@
   },
   "size": 224
  },
+ "ac_scissor:func_80022408": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "pragma opt_unroll_loops off; only register numbering differs",
+   "pct": 98.86364,
+   "ref": "wip/func_80022408 2a3f212",
+   "time": 1797091195
+  },
+  "size": 264
+ },
  "ac_shake:func_802406a0": {
   "builds": 3,
   "cap": 3,
