@@ -14790,6 +14790,20 @@
   },
   "size": 436
  },
+ "shadowdrv:projShadowEnd": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "r4 param; viewport/scissor base-pointer folding and TexObj arg order unmatched",
+   "pct": 93.56029,
+   "ref": "wip/projShadowEnd 86e69b2",
+   "time": 1797067612
+  },
+  "size": 564
+ },
  "shadowdrv:shadowCharShadowDisp_Polygon": {
   "builds": 2,
   "cap": 2,
