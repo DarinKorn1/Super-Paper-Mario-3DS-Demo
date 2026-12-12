@@ -2340,6 +2340,20 @@
   },
   "size": 144
  },
+ "eff_sub:func_80060c58": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "overlay struct, result var init 0 for beqlr shape",
+   "pct": 100.0,
+   "ref": "1120a18",
+   "time": 1797077532
+  },
+  "size": 156
+ },
  "eff_sub:func_800611cc": {
   "builds": 1,
   "cap": 1,

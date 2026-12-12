@@ -1597,3 +1597,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2443 | eff_sub.c | func_8005fb80 | small | 100 | yes | 100 | 3 | c032f7a | register numbering only; w local order |
 | 2444 | eff_sub.c | func_8005fbe4 | small | 88 | yes | 100 | 1 | 23c59f0 | straightforward |
 | 2445 | eff_sub.c | func_80060bc8 | medium | 144 | incomplete | 90.00 | 6 | wip/func_80060bc8 5476f2a | loop index register numbering (r4/r6 vs r5/r4) not solved |
+| 2446 | eff_sub.c | func_80060c58 | medium | 156 | yes | 100 | 3 | 1120a18 | overlay struct, result var init 0 for beqlr shape |
