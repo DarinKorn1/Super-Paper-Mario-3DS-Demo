@@ -1537,3 +1537,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2383 | shadowdrv.c | shadowCharShadowDisp_Polygon | medium | 348 | yes | 100 | 2 | 82169f2 | m2c draft, struct fields added; matched first compile after header fix |
 | 2384 | shadowdrv.c | shadowEntry | medium | 364 | incomplete | 88.69 | 6 | wip/shadowEntry b6a30c3 | frame 0x80 vs 0x60, r30/r31 and frsp pattern not reproduced |
 | 2385 | shadowdrv.c | shadowEntryMode | medium | 368 | incomplete | 85.18 | 6 | wip/shadowEntryMode 8caff71 | agent stalled after its 6 builds; filed from the saved leftover edits |
+| 2386 | shadowdrv.c | cylinder | medium | 424 | incomplete | 99.98 | 6 | wip/cylinder 4eba399 | stack slot for fctiwz differs; cror dead compare reproduced |
