@@ -16640,6 +16640,20 @@
   },
   "size": 100
  },
+ "search:func_8024343c": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "inlined !func_802433d8 after first check",
+   "pct": 100.0,
+   "ref": "cf9c53c",
+   "time": 1797095249
+  },
+  "size": 136
+ },
  "search:func_802434c4": {
   "builds": 1,
   "cap": 1,
