@@ -1592,3 +1592,7 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2438 | eff_sub.c | func_8005fa68 | tiny | 52 | yes | 100 | 4 | 59d2d60 | arg s32 not s8 |
 | 2439 | eff_sub.c | func_8005fab0 | tiny | 40 | incomplete | 76.30 | 4 | wip/func_8005fab0 4319521 | struct copy; scheduling differs |
 | 2440 | eff_sub.c | func_8005fad8 | tiny | 40 | incomplete | 76.30 | 4 | wip/func_8005fad8 75b82dc | scheduling of byte copy differs |
+| 2441 | eff_sub.c | func_8005f9e8 | small | 92 | incomplete | 69.35 | 4 | wip/func_8005f9e8 f6ad709 | byte copy scheduling differs (orig loads all then stores) |
+| 2442 | eff_sub.c | func_8005fb00 | small | 92 | incomplete | 78.70 | 4 | wip/func_8005fb00 2c913e2 | byte copy scheduling differs |
+| 2443 | eff_sub.c | func_8005fb80 | small | 100 | yes | 100 | 3 | c032f7a | register numbering only; w local order |
+| 2444 | eff_sub.c | func_8005fbe4 | small | 88 | yes | 100 | 1 | 23c59f0 | straightforward |

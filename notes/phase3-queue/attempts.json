@@ -2130,6 +2130,20 @@
   },
   "size": 12
  },
+ "eff_sub:func_8005f9e8": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "byte copy scheduling differs (orig loads all then stores)",
+   "pct": 69.347824,
+   "ref": "wip/func_8005f9e8 f6ad709",
+   "time": 1797077230
+  },
+  "size": 92
+ },
  "eff_sub:func_8005fa44": {
   "builds": 1,
   "cap": 1,
@@ -2200,6 +2214,20 @@
   },
   "size": 40
  },
+ "eff_sub:func_8005fb00": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "byte copy scheduling differs",
+   "pct": 78.695656,
+   "ref": "wip/func_8005fb00 2c913e2",
+   "time": 1797077286
+  },
+  "size": 92
+ },
  "eff_sub:func_8005fb5c": {
   "builds": 1,
   "cap": 1,
@@ -2241,6 +2269,34 @@
    "time": 1797076685
   },
   "size": 12
+ },
+ "eff_sub:func_8005fb80": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering only; w local order",
+   "pct": 100.0,
+   "ref": "c032f7a",
+   "time": 1797077332
+  },
+  "size": 100
+ },
+ "eff_sub:func_8005fbe4": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "straightforward",
+   "pct": 100.0,
+   "ref": "23c59f0",
+   "time": 1797077369
+  },
+  "size": 88
  },
  "eff_sub:func_8005fc3c": {
   "builds": 1,
