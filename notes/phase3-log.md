@@ -1547,3 +1547,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2393 | shadowdrv.c | projShadowEnd | medium | 564 | incomplete | 93.56 | 6 | wip/projShadowEnd 86e69b2 | r4 param; viewport/scissor base-pointer folding and TexObj arg order unmatched |
 | 2394 | shadowdrv.c | shadowCharShadowDisp_Collision | medium | 628 | incomplete | 88.99 | 5 | wip/shadowCharShadowDisp_Collision 01250b4 | gave up at 5/6: extra saved reg r26 for query addr and dir temp stack layout not matched |
 | 2395 | shadowdrv.c | cylinderShadowDraw | large | 860 | incomplete | 95.47 | 7 | wip/cylinderShadowDraw 76b66d4 | gave up at 7/8: register numbering: int zero reg r26 vs r31; pool label for 0.0f |
+| 2396 | shadowdrv.c | shadowCharShadowDisp_Projection | large | 1068 | functionally complete | 99.89 | 7 | wip/shadowCharShadowDisp_Projection f71d6c8 | frame/locals: block-scoped Vec3 inits, drawCount cond; f27/f28 swap left |

@@ -14846,6 +14846,20 @@
   },
   "size": 348
  },
+ "shadowdrv:shadowCharShadowDisp_Projection": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "frame/locals: block-scoped Vec3 inits, drawCount cond; f27/f28 swap left",
+   "pct": 99.88764,
+   "ref": "wip/shadowCharShadowDisp_Projection f71d6c8",
+   "time": 1797068152
+  },
+  "size": 1068
+ },
  "shadowdrv:shadowCharShadowDisp_Texture": {
   "builds": 3,
   "cap": 3,
