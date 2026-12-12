@@ -1607,3 +1607,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2453 | eff_sub.c | func_80060cf4 | large | 1240 | incomplete | 92.58 | 8 | wip/func_80060cf4 90812eb | interp block float regs f9/f10 vs f8/f9 and stack slot order of last two color blocks unresolved; other cases match |
 | 2454 | eff_sub.c | func_8005bf88 | large | 1268 | functionally complete | 99.70 | 6 | wip/func_8005bf88 7e88a7b | m2c draft overlay struct; char* for cmpwi; only reg numbering left (func_800603b0 arg li r4 vs r3) |
 | 2455 | eff_sub.c | func_8005f1a8 | large | 1668 | incomplete | 62.41 | 8 | wip/func_8005f1a8 148d4d9 | no m2c draft (jumptable); written from asm, ours uses 4 extra saved GPRs (_savegpr_20 vs 24), unresolved |
+| 2456 | ac_pendulum_crane_timing.c | func_8001e5e0 | tiny | 16 | yes | 100 | 2 | 9f89ce3 | needed prototype and memory.h |

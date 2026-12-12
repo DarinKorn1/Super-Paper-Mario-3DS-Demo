@@ -1,4 +1,18 @@
 {
+ "ac_pendulum_crane_timing:func_8001e5e0": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "needed prototype and memory.h",
+   "pct": 100.0,
+   "ref": "9f89ce3",
+   "time": 1797078799
+  },
+  "size": 16
+ },
  "bgdrv:bgInit": {
   "builds": 1,
   "cap": 1,
