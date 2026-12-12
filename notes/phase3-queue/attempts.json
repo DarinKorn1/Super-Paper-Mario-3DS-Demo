@@ -7106,6 +7106,20 @@
   },
   "size": 192
  },
+ "framedrv:func_8006ad9c": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering of fp/num/i swapped; inline lookup helper",
+   "pct": 99.013336,
+   "ref": "wip/func_8006ad9c 4826dbb",
+   "time": 1797074222
+  },
+  "size": 300
+ },
  "gxsub:gxsubDrawDottedLine": {
   "builds": 3,
   "cap": 3,
