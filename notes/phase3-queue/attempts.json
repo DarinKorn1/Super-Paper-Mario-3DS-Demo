@@ -125,6 +125,20 @@
   },
   "size": 60
  },
+ "ac_scissor:func_80021490": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "struct copy for out fixed reloads",
+   "pct": 100.0,
+   "ref": "b4abc8e",
+   "time": 1797091123
+  },
+  "size": 224
+ },
  "ac_shake:func_802406a0": {
   "builds": 3,
   "cap": 3,
