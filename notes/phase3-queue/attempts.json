@@ -5907,6 +5907,48 @@
   },
   "size": 4
  },
+ "evt_search:func_8024a6a8": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "andc idiom not reproduced",
+   "pct": 78.07692,
+   "ref": "wip/func_8024a6a8 f403141",
+   "time": 1797084717
+  },
+  "size": 52
+ },
+ "evt_search:func_8024ace4": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "7a32d35",
+   "time": 1797084753
+  },
+  "size": 36
+ },
+ "evt_search:func_8024ad08": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "614b0ec",
+   "time": 1797084787
+  },
+  "size": 64
+ },
  "evt_snd:evt_snd_bgmoff": {
   "builds": 2,
   "cap": 2,
