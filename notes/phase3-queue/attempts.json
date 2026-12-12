@@ -2326,6 +2326,20 @@
   },
   "size": 28
  },
+ "eff_sub:func_8005ff78": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register numbering w/s swap and lhaux temp reg r11 vs r0",
+   "pct": 94.111115,
+   "ref": "wip/func_8005ff78 47beef2",
+   "time": 1797077631
+  },
+  "size": 180
+ },
  "eff_sub:func_80060bc8": {
   "builds": 6,
   "cap": 6,
