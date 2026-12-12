@@ -1737,3 +1737,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2583 | search.c | func_80249abc | small | 108 | yes | 100 | 1 | d800021 | casts for GX unknown fns |
 | 2584 | search.c | func_80242fa0 | medium | 136 | functionally complete | 98.97 | 3 | wip/func_80242fa0 29eb853 | register numbering only in xori/andi chain; m2c draft form |
 | 2585 | search.c | func_8024308c | medium | 136 | yes | 100 | 3 | 20f488d | inlined func_80243028 negated |
+| 2586 | search.c | func_80243178 | medium | 136 | yes | 100 | 2 | d6a8ef5 | inlined !func_80243114 after <0x64 check |
