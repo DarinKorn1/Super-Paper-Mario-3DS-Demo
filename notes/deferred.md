@@ -456,6 +456,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_8001da88 | ac_shake_timing.c | 152 | 68.26%, wip/func_8001da88 93a7937 |
 | func_8001df38 | ac_shake_timing.c | 976 | 82.15%, wip/func_8001df38 4b4835c |
 | func_8001db20 | ac_shake_timing.c | 1032 | 69.16%, wip/func_8001db20 c5460bb |
+| func_80024b10 | ac_timing_button.c | 660 | 92.18%, wip/func_80024b10 322f1b2 |
 <!-- retry-end -->
 
 - `seq_game.c`: `loadMapdataBin` is exact only with a made-up helper `seqGameStringPoolPad()` (holds the string "p_wii_" in place). Remove it once the earlier function using that string is decompiled, and before linking the file.

@@ -181,6 +181,20 @@
   },
   "size": 16
  },
+ "ac_timing_button:func_80024b10": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "color struct init loaded as aggregate pool, not per-byte; frame size differs",
+   "pct": 92.17576,
+   "ref": "wip/func_80024b10 322f1b2",
+   "time": 1797086017
+  },
+  "size": 660
+ },
  "ac_timing_hold:func_80024da4": {
   "builds": 4,
   "cap": 4,
