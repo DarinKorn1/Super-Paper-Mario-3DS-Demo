@@ -7050,6 +7050,20 @@
   },
   "size": 192
  },
+ "framedrv:func_800697ec": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering only; inline name at +4",
+   "pct": 98.229164,
+   "ref": "wip/func_800697ec 17e2c8a",
+   "time": 1797073606
+  },
+  "size": 192
+ },
  "gxsub:gxsubDrawDottedLine": {
   "builds": 3,
   "cap": 3,
