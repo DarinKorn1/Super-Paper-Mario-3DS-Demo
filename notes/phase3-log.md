@@ -1697,3 +1697,13 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2543 | search.c | func_80243ad0 | tiny | 20 | yes | 100 | 1 | 527b960 | tiny |
 | 2544 | search.c | func_802498b0 | tiny | 44 | yes | 100 | 1 | 1df7dfe | tiny |
 | 2545 | search.c | func_802498dc | tiny | 24 | yes | 100 | 1 | b701953 | tiny |
+| 2546 | search.c | func_80242b28 | tiny | 60 | yes | 100 | 3 | 8fc8ece | double negation |
+| 2547 | search.c | func_80242c14 | tiny | 64 | yes | 100 | 2 | 7f7bd24 | x>=c |
+| 2548 | search.c | func_80242c54 | tiny | 56 | yes | 100 | 1 | 685d43c | ok |
+| 2549 | search.c | func_80242cc0 | tiny | 60 | yes | 100 | 1 | 2f92339 | ok |
+| 2550 | search.c | func_80242cfc | tiny | 64 | yes | 100 | 1 | cdfb382 | ok |
+| 2551 | search.c | func_80242d3c | tiny | 64 | yes | 100 | 1 | 6f66a22 | ok |
+| 2552 | search.c | func_80242dc4 | tiny | 64 | yes | 100 | 1 | 39d8b71 | ok |
+| 2553 | search.c | func_80242e04 | tiny | 56 | yes | 100 | 1 | 1c0a384 | ok |
+| 2554 | search.c | func_80242e3c | tiny | 64 | yes | 100 | 1 | 66c6773 | ok |
+| 2555 | search.c | func_80242e7c | tiny | 64 | yes | 100 | 1 | 9ea2bea | ok |
