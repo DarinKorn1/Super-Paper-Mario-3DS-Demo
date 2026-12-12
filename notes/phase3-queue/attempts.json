@@ -17032,6 +17032,20 @@
   },
   "size": 24
  },
+ "search:func_802498f4": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 5/6: u8 stage casts add clrlwi; GXColor bytes loaded from sdata2 not matched",
+   "pct": 90.70175,
+   "ref": "wip/func_802498f4 b3ab211",
+   "time": 1797102454
+  },
+  "size": 456
+ },
  "search:func_80249abc": {
   "builds": 1,
   "cap": 1,

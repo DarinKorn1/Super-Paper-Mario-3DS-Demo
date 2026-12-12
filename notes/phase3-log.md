@@ -1752,3 +1752,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2598 | search.c | func_80249658 | medium | 400 | functionally complete | 99.60 | 4 | wip/func_80249658 7bf18e0 | m2c draft; needed prototype, SWP reload via macro, two hoisted locals; fmuls operand order only |
 | 2599 | search.c | func_80245b9c | medium | 420 | functionally complete | 99.41 | 4 | wip/func_80245b9c 8fe5c22 | register numbering only; needle/i/msg order |
 | 2600 | search.c | func_80243ae4 | medium | 456 | incomplete | 90.82 | 6 | wip/func_80243ae4 68d82f8 | GXColor temp copies and loads of pool bytes did not match; changed gx.h tevstage params to s32 |
+| 2601 | search.c | func_802498f4 | medium | 456 | incomplete | 90.70 | 5 | wip/func_802498f4 b3ab211 | gave up at 5/6: u8 stage casts add clrlwi; GXColor bytes loaded from sdata2 not matched |
