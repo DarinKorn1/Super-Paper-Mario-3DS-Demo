@@ -2116,6 +2116,20 @@
   },
   "size": 728
  },
+ "eff_sub:func_8005f82c": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register numbering of id-derived locals vs mtx and loop vars",
+   "pct": 89.583336,
+   "ref": "wip/func_8005f82c 1354038",
+   "time": 1797077845
+  },
+  "size": 432
+ },
  "eff_sub:func_8005f9dc": {
   "builds": 2,
   "cap": 2,
