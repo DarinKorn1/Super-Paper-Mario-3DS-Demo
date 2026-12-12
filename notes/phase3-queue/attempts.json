@@ -7036,6 +7036,20 @@
   },
   "size": 192
  },
+ "framedrv:func_8006972c": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "reg order wp/frame, empty-if shape, return ternary differ",
+   "pct": 85.208336,
+   "ref": "wip/func_8006972c 7e4ec61",
+   "time": 1797073489
+  },
+  "size": 192
+ },
  "gxsub:gxsubDrawDottedLine": {
   "builds": 3,
   "cap": 3,
