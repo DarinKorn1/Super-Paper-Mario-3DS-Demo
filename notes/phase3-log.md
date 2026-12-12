@@ -1750,3 +1750,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2596 | search.c | func_80245d40 | medium | 356 | yes | 100 | 3 | b66f008 | switch string pick then two sprintf; needed prototype |
 | 2597 | search.c | func_80245ea4 | medium | 392 | yes | 100 | 2 | a474cac | m2c draft, needed prototype |
 | 2598 | search.c | func_80249658 | medium | 400 | functionally complete | 99.60 | 4 | wip/func_80249658 7bf18e0 | m2c draft; needed prototype, SWP reload via macro, two hoisted locals; fmuls operand order only |
+| 2599 | search.c | func_80245b9c | medium | 420 | functionally complete | 99.41 | 4 | wip/func_80245b9c 8fe5c22 | register numbering only; needle/i/msg order |
