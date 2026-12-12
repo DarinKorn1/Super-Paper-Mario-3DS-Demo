@@ -14692,6 +14692,20 @@
   },
   "size": 424
  },
+ "shadowdrv:cylinderShadowDraw": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 7/8: register numbering: int zero reg r26 vs r31; pool label for 0.0f",
+   "pct": 95.46512,
+   "ref": "wip/cylinderShadowDraw 76b66d4",
+   "time": 1797067979
+  },
+  "size": 860
+ },
  "shadowdrv:depthShadowEnd": {
   "builds": 6,
   "cap": 6,
