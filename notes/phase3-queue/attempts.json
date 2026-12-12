@@ -6980,6 +6980,20 @@
   },
   "size": 24
  },
+ "framedrv:func_800680a4": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "int-to-float const needed local; case 10 float scheduling differs",
+   "pct": 99.12037,
+   "ref": "wip/func_800680a4 3db9bbd",
+   "time": 1797075116
+  },
+  "size": 432
+ },
  "framedrv:func_80068254": {
   "builds": 3,
   "cap": 3,
