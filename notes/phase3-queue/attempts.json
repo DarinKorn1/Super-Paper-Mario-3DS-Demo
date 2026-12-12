@@ -14790,6 +14790,20 @@
   },
   "size": 348
  },
+ "shadowdrv:shadowCharShadowDisp_Texture": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "pool-only diffs; declare z,a,b order",
+   "pct": 100.0,
+   "ref": "540a0ca",
+   "time": 1797067172
+  },
+  "size": 480
+ },
  "shadowdrv:shadowCharShadowInit": {
   "builds": 2,
   "cap": 2,

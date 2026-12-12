@@ -1541,3 +1541,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2387 | shadowdrv.c | shadowMain | medium | 428 | yes | 100 | 1 | a3ca2c2 | pool-label only diff, first build |
 | 2388 | shadowdrv.c | polygonInit | medium | 436 | yes | 100 | 1 | 0331e7e | straight GX sequence; only pool label differs |
 | 2389 | shadowdrv.c | func_800378c8 | medium | 452 | yes | 100 | 6 | f60e669 | mode idiom is unsigned >2; ortho branch leaves [2][2] zero; only pool labels differ |
+| 2390 | shadowdrv.c | shadowCharShadowDisp_Texture | medium | 480 | yes | 100 | 3 | 540a0ca | pool-only diffs; declare z,a,b order |
