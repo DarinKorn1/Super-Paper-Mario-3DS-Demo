@@ -713,6 +713,20 @@
   },
   "size": 116
  },
+ "acdrv:func_8004077c": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "stack slot layout of GXColor temps and fpr numbering of params unresolved; colors via aggregate init with alpha",
+   "pct": 92.59091,
+   "ref": "wip/func_8004077c 3490a83",
+   "time": 1797090727
+  },
+  "size": 1584
+ },
  "acdrv:func_80040dac": {
   "builds": 1,
   "cap": 1,
