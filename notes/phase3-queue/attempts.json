@@ -16500,6 +16500,20 @@
   },
   "size": 100
  },
+ "search:func_80242fa0": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering only in xori/andi chain; m2c draft form",
+   "pct": 98.97059,
+   "ref": "wip/func_80242fa0 29eb853",
+   "time": 1797094892
+  },
+  "size": 136
+ },
  "search:func_80243028": {
   "builds": 2,
   "cap": 2,
