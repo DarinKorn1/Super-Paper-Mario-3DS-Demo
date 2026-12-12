@@ -7106,6 +7106,20 @@
   },
   "size": 192
  },
+ "framedrv:func_80069a48": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "frame 0x90-0x100 too big unexplained; dead Vec3 stores; 1.0f/1.0f quirk",
+   "pct": 79.48148,
+   "ref": "wip/func_80069a48 854860f",
+   "time": 1797074401
+  },
+  "size": 324
+ },
  "framedrv:func_8006ad9c": {
   "builds": 4,
   "cap": 4,

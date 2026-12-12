@@ -1563,3 +1563,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2409 | framedrv.c | func_8006958c | medium | 224 | incomplete | 93.00 | 6 | wip/func_8006958c 56ce554 | inline name lookup fixed regs; final f32 >= return lowered to mfcr instead of branch |
 | 2410 | framedrv.c | func_80069334 | medium | 236 | incomplete | 89.66 | 6 | wip/func_80069334 ffa81c6 | register numbering wp/fp/num swapped; could not fix |
 | 2411 | framedrv.c | func_8006ad9c | medium | 300 | functionally complete | 99.01 | 4 | wip/func_8006ad9c 4826dbb | register numbering of fp/num/i swapped; inline lookup helper |
+| 2412 | framedrv.c | func_80069a48 | medium | 324 | incomplete | 79.48 | 6 | wip/func_80069a48 854860f | frame 0x90-0x100 too big unexplained; dead Vec3 stores; 1.0f/1.0f quirk |
