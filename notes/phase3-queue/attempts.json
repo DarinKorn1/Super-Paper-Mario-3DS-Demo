@@ -16990,6 +16990,20 @@
   },
   "size": 228
  },
+ "search:func_80247028": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "jump-table switch, loop/case tail order differs, no m2c draft",
+   "pct": 100.0,
+   "ref": "b6514be",
+   "time": 1797102874
+  },
+  "size": 828
+ },
  "search:func_80247364": {
   "builds": 3,
   "cap": 3,
