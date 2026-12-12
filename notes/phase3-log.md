@@ -1675,3 +1675,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2521 | ac_scissor.c | func_80022408 | medium | 264 | functionally complete | 98.86 | 3 | wip/func_80022408 2a3f212 | pragma opt_unroll_loops off; only register numbering differs |
 | 2522 | ac_scissor.c | func_8001f238 | medium | 268 | incomplete | 95.54 | 6 | wip/func_8001f238 c2eb17f | unknown sdata2 float/byte values; color loaded from pool bytes, not matched |
 | 2523 | ac_scissor.c | func_80021380 | medium | 272 | yes | 100 | 4 | 5068fa9 | 5-arg prototype kept: unnamed unused params, tail return of s32 callee; p0 declared before p1 |
+| 2524 | ac_scissor.c | func_8001e69c | medium | 304 | incomplete | 95.42 | 6 | wip/func_8001e69c e346a50 | register numbering: zero/work swap r29/r30 |
