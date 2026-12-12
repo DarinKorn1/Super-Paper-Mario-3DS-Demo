@@ -2116,6 +2116,146 @@
   },
   "size": 728
  },
+ "eff_sub:func_8005f9dc": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "static wp",
+   "pct": 100.0,
+   "ref": "c698d9b",
+   "time": 1797076549
+  },
+  "size": 12
+ },
+ "eff_sub:func_8005fa9c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "bf6747c",
+   "time": 1797076585
+  },
+  "size": 20
+ },
+ "eff_sub:func_8005fb5c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "aac26d0",
+   "time": 1797076617
+  },
+  "size": 12
+ },
+ "eff_sub:func_8005fb68": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "9be7662",
+   "time": 1797076656
+  },
+  "size": 12
+ },
+ "eff_sub:func_8005fb74": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "b7dfc1b",
+   "time": 1797076685
+  },
+  "size": 12
+ },
+ "eff_sub:func_8005fc3c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "007e6aa",
+   "time": 1797076716
+  },
+  "size": 12
+ },
+ "eff_sub:func_8005fc48": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "77451a2",
+   "time": 1797076832
+  },
+  "size": 28
+ },
+ "eff_sub:func_800611cc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "850acae",
+   "time": 1797076745
+  },
+  "size": 12
+ },
+ "eff_sub:func_800611d8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "trivial",
+   "pct": 100.0,
+   "ref": "2ff6010",
+   "time": 1797076774
+  },
+  "size": 12
+ },
+ "eff_sub:func_800611e4": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "rodata table",
+   "pct": 100.0,
+   "ref": "da7d850",
+   "time": 1797076802
+  },
+  "size": 20
+ },
  "eff_zunbaba:func_800930d4": {
   "builds": 6,
   "cap": 6,

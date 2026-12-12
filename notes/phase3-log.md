@@ -1576,3 +1576,15 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2422 | framedrv.c | func_80067c94 | large | 1040 | incomplete | 83.83 | 8 | wip/func_80067c94 3708191 | gave up at 8/8: frame 0x10 short, flag-clear regs; fake EvtEntry args; switch needs case 3 |
 | 2423 | framedrv.c | func_80068708 | large | 1148 | incomplete | 89.78 | 8 | wip/func_80068708 30313e5 | register numbering of frame/i differs (r31/r24 expected); strings in pool |
 | 2424 | framedrv.c | func_80069b8c | large | 1572 | incomplete | 81.69 | 8 | wip/func_80069b8c 03b6c6b | gave up at 8/8: frame 0x10 too big and savegpr_24 vs r28-r31; Vec3 up const copy unresolved |
+| 2425 | eff_sub.c | func_8005c47c | huge | 11564 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2426 | eff_sub.c | func_800603b0 | huge | 2072 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2427 | eff_sub.c | func_8005f9dc | tiny | 12 | yes | 100 | 2 | c698d9b | static wp |
+| 2428 | eff_sub.c | func_8005fa9c | tiny | 20 | yes | 100 | 1 | bf6747c | trivial |
+| 2429 | eff_sub.c | func_8005fb5c | tiny | 12 | yes | 100 | 1 | aac26d0 | trivial |
+| 2430 | eff_sub.c | func_8005fb68 | tiny | 12 | yes | 100 | 1 | 9be7662 | trivial |
+| 2431 | eff_sub.c | func_8005fb74 | tiny | 12 | yes | 100 | 1 | b7dfc1b | trivial |
+| 2432 | eff_sub.c | func_8005fc3c | tiny | 12 | yes | 100 | 1 | 007e6aa | trivial |
+| 2433 | eff_sub.c | func_8005fc48 | tiny | 28 | yes | 100 | 1 | 77451a2 | trivial |
+| 2434 | eff_sub.c | func_800611cc | tiny | 12 | yes | 100 | 1 | 850acae | trivial |
+| 2435 | eff_sub.c | func_800611d8 | tiny | 12 | yes | 100 | 1 | 2ff6010 | trivial |
+| 2436 | eff_sub.c | func_800611e4 | tiny | 20 | yes | 100 | 1 | da7d850 | rodata table |

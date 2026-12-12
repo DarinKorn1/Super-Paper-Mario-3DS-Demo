@@ -1,0 +1,14 @@
+1 tiny func_8005f9dc:12 func_8005fb5c:12 func_8005fb68:12 func_8005fb74:12 func_8005fc3c:12 func_800611cc:12 func_800611d8:12 func_8005fa9c:20 func_800611e4:20 func_8005fc48:28
+2 tiny func_8005fa44:36 func_8005fab0:40 func_8005fad8:40 func_8005fa68:52
+3 small func_8005fbe4:88 func_8005f9e8:92 func_8005fb00:92 func_8005fb80:100
+4 medium func_80060bc8:144
+5 medium func_80060c58:156
+6 medium func_8005ff78:180
+7 medium func_8005fe84:244
+8 medium func_8005f82c:432
+9 medium func_8005fc64:544
+10 large func_800611f8:744
+11 large func_8006002c:900
+12 large func_80060cf4:1240
+13 large func_8005bf88:1268
+14 large func_8005f1a8:1668

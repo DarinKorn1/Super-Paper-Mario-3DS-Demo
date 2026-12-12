@@ -97,6 +97,8 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_80095cf0 | eff_pure_heart.c | 2596 | huge (over 2,044 B): stub left |
 | func_800623f8 | effdrv.c | 2316 | huge (over 2,044 B): stub left |
 | func_8006a3ac | framedrv.c | 2544 | huge (over 2,044 B): stub left |
+| func_8005c47c | eff_sub.c | 11564 | huge (over 2,044 B): stub left |
+| func_800603b0 | eff_sub.c | 2072 | huge (over 2,044 B): stub left |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)
