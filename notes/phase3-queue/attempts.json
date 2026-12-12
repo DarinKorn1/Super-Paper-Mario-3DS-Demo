@@ -7050,6 +7050,20 @@
   },
   "size": 944
  },
+ "framedrv:func_80068708": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register numbering of frame/i differs (r31/r24 expected); strings in pool",
+   "pct": 89.78049,
+   "ref": "wip/func_80068708 30313e5",
+   "time": 1797076168
+  },
+  "size": 1148
+ },
  "framedrv:func_80068b84": {
   "builds": 8,
   "cap": 8,
