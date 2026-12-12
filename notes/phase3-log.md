@@ -1645,3 +1645,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2491 | ac_target_row.c | func_8002411c | tiny | 16 | yes | 100 | 3 | 83645c3 | tiny memFree wrapper |
 | 2492 | ac_target_row.c | func_8002412c | medium | 168 | incomplete | 55.57 | 6 | wip/func_8002412c 68b2b03 | register allocation of row/p and f-reg order differ; constants loaded in different order |
 | 2493 | ac_target_row.c | func_8002443c | medium | 172 | yes | 100 | 2 | c7de917 | float pool labels; data array extern avoids sda |
+| 2494 | ac_target_row.c | func_800236ac | medium | 260 | incomplete | 84.15 | 6 | wip/func_800236ac 57e43ab | float pool+reg numbering (zero reg r30/r31 swap), frsp f0 copy unsolved |

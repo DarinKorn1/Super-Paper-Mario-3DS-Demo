@@ -307,6 +307,20 @@
   },
   "size": 1536
  },
+ "ac_target_row:func_800236ac": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "float pool+reg numbering (zero reg r30/r31 swap), frsp f0 copy unsolved",
+   "pct": 84.15385,
+   "ref": "wip/func_800236ac 57e43ab",
+   "time": 1797088389
+  },
+  "size": 260
+ },
  "ac_target_row:func_8002411c": {
   "builds": 3,
   "cap": 3,
