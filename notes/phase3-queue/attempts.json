@@ -2340,6 +2340,20 @@
   },
   "size": 28
  },
+ "eff_sub:func_8005fc64": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register numbering and add operand order differences",
+   "pct": 97.41912,
+   "ref": "wip/func_8005fc64 d55beee",
+   "time": 1797077932
+  },
+  "size": 544
+ },
  "eff_sub:func_8005fe84": {
   "builds": 6,
   "cap": 6,

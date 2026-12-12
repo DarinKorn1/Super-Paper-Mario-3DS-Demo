@@ -1601,3 +1601,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2447 | eff_sub.c | func_8005ff78 | medium | 180 | incomplete | 94.11 | 6 | wip/func_8005ff78 47beef2 | register numbering w/s swap and lhaux temp reg r11 vs r0 |
 | 2448 | eff_sub.c | func_8005fe84 | medium | 244 | incomplete | 95.41 | 6 | wip/func_8005fe84 9fae37a | register numbering of sub/e/i; cap reached |
 | 2449 | eff_sub.c | func_8005f82c | medium | 432 | incomplete | 89.58 | 6 | wip/func_8005f82c 1354038 | register numbering of id-derived locals vs mtx and loop vars |
+| 2450 | eff_sub.c | func_8005fc64 | medium | 544 | incomplete | 97.42 | 6 | wip/func_8005fc64 d55beee | register numbering and add operand order differences |
