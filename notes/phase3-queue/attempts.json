@@ -2130,6 +2130,20 @@
   },
   "size": 1268
  },
+ "eff_sub:func_8005f1a8": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "no m2c draft (jumptable); written from asm, ours uses 4 extra saved GPRs (_savegpr_20 vs 24), unresolved",
+   "pct": 62.405277,
+   "ref": "wip/func_8005f1a8 148d4d9",
+   "time": 1797078702
+  },
+  "size": 1668
+ },
  "eff_sub:func_8005f82c": {
   "builds": 6,
   "cap": 6,
