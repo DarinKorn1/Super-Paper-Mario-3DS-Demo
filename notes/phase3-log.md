@@ -1545,3 +1545,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2391 | shadowdrv.c | depthShadowEnd | medium | 492 | incomplete | 94.60 | 6 | wip/depthShadowEnd 34c4b38 | base reg r30 and addi-hoisted viewport/scissor ptrs not reproduced |
 | 2392 | shadowdrv.c | textureInit | medium | 504 | yes | 100 | 1 | 4d365a2 | copy of polygonInit pattern |
 | 2393 | shadowdrv.c | projShadowEnd | medium | 564 | incomplete | 93.56 | 6 | wip/projShadowEnd 86e69b2 | r4 param; viewport/scissor base-pointer folding and TexObj arg order unmatched |
+| 2394 | shadowdrv.c | shadowCharShadowDisp_Collision | medium | 628 | incomplete | 88.99 | 5 | wip/shadowCharShadowDisp_Collision 01250b4 | gave up at 5/6: extra saved reg r26 for query addr and dir temp stack layout not matched |

@@ -14804,6 +14804,20 @@
   },
   "size": 564
  },
+ "shadowdrv:shadowCharShadowDisp_Collision": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 5/6: extra saved reg r26 for query addr and dir temp stack layout not matched",
+   "pct": 88.99363,
+   "ref": "wip/shadowCharShadowDisp_Collision 01250b4",
+   "time": 1797067786
+  },
+  "size": 628
+ },
  "shadowdrv:shadowCharShadowDisp_Polygon": {
   "builds": 2,
   "cap": 2,

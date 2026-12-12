@@ -410,6 +410,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | cylinder | shadowdrv.c | 424 | 99.98%, wip/cylinder 4eba399 |
 | depthShadowEnd | shadowdrv.c | 492 | 94.60%, wip/depthShadowEnd 34c4b38 |
 | projShadowEnd | shadowdrv.c | 564 | 93.56%, wip/projShadowEnd 86e69b2 |
+| shadowCharShadowDisp_Collision | shadowdrv.c | 628 | 88.99%, wip/shadowCharShadowDisp_Collision 01250b4 |
 <!-- retry-end -->
 
 - `seq_game.c`: `loadMapdataBin` is exact only with a made-up helper `seqGameStringPoolPad()` (holds the string "p_wii_" in place). Remove it once the earlier function using that string is decompiled, and before linking the file.
