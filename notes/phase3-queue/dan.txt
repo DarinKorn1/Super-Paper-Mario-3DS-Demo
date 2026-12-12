@@ -1,0 +1,2 @@
+1 small func_80c83c48:80
+2 medium wracktailDispCb:456

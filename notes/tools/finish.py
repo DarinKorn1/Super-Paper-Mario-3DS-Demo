@@ -17,6 +17,15 @@ from pathlib import Path
 
 proj = Path(__file__).resolve().parents[2]
 dec = proj / 'spm-decomp'
+
+
+def _sd(unit):
+    """Source folder of a unit: relF units (rel/) or main.dol units (src/)."""
+    return 'rel' if (dec / 'rel' / f'{unit}.c').exists() else 'src'
+
+
+def _mod(unit):
+    return 'relF' if _sd(unit) == 'rel' else 'main'
 store = proj / 'notes/phase3-queue/attempts.json'
 BAD = re.compile(r'^(build|orig)/|\.(o|dol|rel|elf|s|iso|rvz|wbfs)$')
 
@@ -31,7 +40,7 @@ def git(*c, check=True):
 def official(unit, fn):
     rep = json.load(open(dec / 'build/EU0/report.json', encoding='utf-8'))
     for u in rep['units']:
-        if u['name'] == f'main/{unit}':
+        if u['name'] == f'{_mod(unit)}/{unit}':
             for f in u.get('functions', []):
                 if f['name'] == fn:
                     return f.get('fuzzy_match_percent', 0.0)
@@ -56,8 +65,8 @@ if rec.get('last') == 'build failed' and rec['builds'] < rec['cap']:
     sys.exit(f'REFUSED: the last build of {fn} failed to compile and {rec["cap"] - rec["builds"]} builds are left: '
              f'fix the error and build again with build.py (or put the stub back if you cannot)')
 pat = r'^// NOT_DECOMPILED (\S+)'
-src_now = (dec / f'src/{unit}.c').read_text(encoding='utf-8', errors='replace')
-others = sorted(set(re.findall(pat, git('show', f'HEAD:src/{unit}.c'), re.M)) - set(re.findall(pat, src_now, re.M)) - {fn})
+src_now = (dec / f'{_sd(unit)}/{unit}.c').read_text(encoding='utf-8', errors='replace')
+others = sorted(set(re.findall(pat, git('show', f'HEAD:{_sd(unit)}/{unit}.c'), re.M)) - set(re.findall(pat, src_now, re.M)) - {fn})
 if others:
     sys.exit(f'BLOCKED: other functions are also edited ({others[:5]}); finish works on one function at a time')
 changed = [l[3:].strip('"') for l in git('status', '--porcelain', '-uall').splitlines()]

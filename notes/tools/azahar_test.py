@@ -30,6 +30,7 @@ shot = runpy.run_path(str(here / 'dolphin_test.py'), run_name='lib')['screenshot
 out = HOME / 'runs' / (time.strftime('%Y%m%d-%H%M%S') + '-azahar-' + app.stem)
 out.mkdir(parents=True)
 log = COPY / 'user/log/azahar_log.txt'
+runpy.run_path(str(here / 'emu_lock.py'))['acquire']('azahar_test ' + app.name)  # one emulator at a time, released at exit
 proc = subprocess.Popen([str(COPY / 'azahar.exe'), str(app)], cwd=COPY, stdout=subprocess.DEVNULL,
                         stderr=subprocess.DEVNULL)
 try:

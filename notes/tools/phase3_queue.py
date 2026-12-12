@@ -45,7 +45,10 @@ if cmd == 'next':
 if cmd != 'make':
     sys.exit(__doc__)
 lo = hi = cur = None
-for line in open(dec / 'config/EU0/splits.txt', encoding='utf-8'):
+# relF unit: its block is in config/EU0/relF/splits.txt and its source lives in rel/
+relf = any(l.strip() == f + ':' for l in open(dec / 'config/EU0/relF/splits.txt', encoding='utf-8'))
+CFG = 'config/EU0/relF' if relf else 'config/EU0'
+for line in open(dec / CFG / 'splits.txt', encoding='utf-8'):
     if line.rstrip().endswith(':') and not line.startswith('\t'):
         cur = line.strip()[:-1]
     elif cur == f:
@@ -55,13 +58,13 @@ for line in open(dec / 'config/EU0/splits.txt', encoding='utf-8'):
 if lo is None:
     sys.exit(f'{f}: no split')
 fns = []
-for line in open(dec / 'config/EU0/symbols.txt', encoding='utf-8'):
+for line in open(dec / CFG / 'symbols.txt', encoding='utf-8'):
     m = re.match(r'(\S+) = \.text:0x([0-9A-F]+); // type:function size:0x([0-9A-F]+)', line)
     if m and lo <= int(m.group(2), 16) < hi:
         fns.append((int(m.group(2), 16), int(m.group(3), 16), m.group(1)))
 fns.sort()
 
-src = dec / 'src' / f
+src = dec / ('rel' if relf else 'src') / f
 if not src.exists():
     if '--stub' not in sys.argv:
         sys.exit(f'{f} has no source file; run again with --stub')
@@ -73,13 +76,13 @@ if not src.exists():
     old = f'Object(NonStarted, "{f}")'.encode()
     if text.count(old) != 1:
         sys.exit(f'configure.py: expected exactly one NonStarted entry for {f}')
-    header = f'#include <spm/{f[:-2]}.h>\n' if (dec / f'spm-headers/include/spm/{f[:-2]}.h').exists() else ''
+    header = f'#include <spm/{"rel/" if relf else ""}{f[:-2]}.h>\n' if (dec / f'spm-headers/include/spm/{"rel/" if relf else ""}{f[:-2]}.h').exists() else ''
     body = ('/*\n    WARNING: Not fully decompiled\n    This file is currently not linked into the final dol\n*/\n\n'
             f'#include <common.h>\n{header}\nextern "C" {{\n\n'
             + ''.join(f'// NOT_DECOMPILED {n}\n' for _, _, n in fns) + '\n}\n')
     src.write_text(body, encoding='utf-8', newline='\n')
     cfg.write_bytes(text.replace(old, f'Object(NonMatching, "{f}")'.encode()))
-    print(f'stub src/{f} created, configure.py updated')
+    print(f'stub {src.parent.name}/{f} created, configure.py updated')
 
 stubs = set(re.findall(r'^// NOT_DECOMPILED (\S+)', src.read_text(encoding='utf-8', errors='replace'), re.M))
 done = logged()

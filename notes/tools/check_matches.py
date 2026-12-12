@@ -30,7 +30,7 @@ root = Path(a.root)
 rep = json.load(open(root / 'build/EU0/report.json', encoding='utf-8'))
 pct = {}
 only = a.within or a.unit  # two files can have a function of the same name
-only = only and 'main/' + (only[:-2] if only.endswith('.c') else only)
+only = only and ('relF/' if (root / 'rel' / (only if only.endswith('.c') else only + '.c')).exists() else 'main/') + (only[:-2] if only.endswith('.c') else only)
 for u in rep['units']:
     if only and u['name'] != only:
         continue
@@ -53,7 +53,7 @@ if a.ag_results:
             names.append(c[3].strip('`'))
 if a.unit:
     unit = a.unit[:-2] if a.unit.endswith('.c') else a.unit
-    names += [f['name'] for u in rep['units'] if u['name'] == f'main/{unit}' for f in u.get('functions', [])]
+    names += [f['name'] for u in rep['units'] if u['name'] in (f'main/{unit}', f'relF/{unit}') for f in u.get('functions', [])]
 
 names = list(dict.fromkeys(names))
 if not names:
@@ -71,10 +71,13 @@ for n in names:
         print(f'{n}: ' + ', '.join(f'{p:.2f}% ({u})' for u, p in low))
 # "exact" also means the right values: the % compares constant-pool labels only
 units = {}
+relf_unchecked = []
 for n in names:
     for u, p in pct.get(n, []):
         if p == 100.0 and u.startswith('main/'):
             units.setdefault(u[5:], []).append(n)
+        elif p == 100.0 and u.startswith('relF/'):
+            relf_unchecked.append(n)  # check_values does not cover relF yet: the % is label-only
 for unit, fns in units.items():
     r = subprocess.run([sys.executable, '-I', str(Path(__file__).with_name('check_values.py')), '--root',
                         str(root.resolve()), '--unit', unit + '.c', '--funcs', ','.join(fns)],
@@ -83,5 +86,7 @@ for unit, fns in units.items():
         wrong = {ln.split()[2].rstrip(':') for ln in r.stdout.splitlines() if ln.startswith(unit + '.c ')}
         bad += max(1, len(wrong))
         print('\n'.join((r.stdout + r.stderr).strip().splitlines()[:12]))
+if relf_unchecked:
+    print(f'NOTE: {len(relf_unchecked)} relF functions are 100% by label only; their values are not checked yet')
 print(f'checked {len(names)}, not exactly 100%: {bad}')
 sys.exit(1 if bad else 0)

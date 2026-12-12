@@ -267,7 +267,14 @@ def movie_frames(path):
     return struct.unpack_from('<Q', head, 0x0D)[0]
 
 
+def emu_lock():
+    """The shared one-emulator-at-a-time lock (emu_lock.py), loaded by path because python -I has no script folder on sys.path."""
+    import runpy
+    return runpy.run_path(str(Path(__file__).with_name('emu_lock.py')))
+
+
 def play(build, out, movie, targets, limit):
+    emu_lock()['acquire']('dolphin_test play')  # released when this script ends
     table = symbols(build)
     dol = prepare_disc(build)
     user = out / 'user'
@@ -372,7 +379,10 @@ def main():
     u32.SetProcessDPIAware()
     if mode == 'record' and len(builds) == 1:
         dol = prepare_disc(builds[0])
-        subprocess.Popen([str(DOLPHIN / 'Dolphin.exe'), '-u', str(TEMPLATE)])
+        lk = emu_lock()
+        lk['acquire']('dolphin_test record')
+        rec = subprocess.Popen([str(DOLPHIN / 'Dolphin.exe'), '-u', str(TEMPLATE)])
+        lk['set_owner'](rec.pid)  # the Dolphin window outlives this script and keeps the lock until it is closed
         print(f'TEST Dolphin opened (user folder {TEMPLATE}).\nGame to open after "Start Recording Input": {dol}\n'
               f'Export the recording to: {MOVIE}')
         return

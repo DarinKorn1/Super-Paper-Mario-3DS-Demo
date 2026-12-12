@@ -16,6 +16,15 @@ from pathlib import Path
 
 proj = Path(__file__).resolve().parents[2]
 dec = proj / 'spm-decomp'
+
+
+def _sd(unit):
+    """Source folder of a unit: relF units (rel/) or main.dol units (src/)."""
+    return 'rel' if (dec / 'rel' / f'{unit}.c').exists() else 'src'
+
+
+def _mod(unit):
+    return 'relF' if _sd(unit) == 'rel' else 'main'
 tools = proj / 'notes/tools'
 store = proj / 'notes/phase3-queue/attempts.json'
 
@@ -40,7 +49,7 @@ extra = [s for s in subjects if not (s.startswith('Decompile ') and
                                      all(x in on_master for x in re.split(r'[,\s]+', s[10:].strip()) if x))]
 if extra:
     sys.exit(f'REFUSED: unexpected commits on master: {extra[:3]}')
-src = (dec / f'src/{unit}.c').read_text(encoding='utf-8', errors='replace')
+src = (dec / f'{_sd(unit)}/{unit}.c').read_text(encoding='utf-8', errors='replace')
 stubs = set(re.findall(r'^// NOT_DECOMPILED (\S+)', src, re.M))
 not_stub = [n for n in recs if n not in on_master and n not in stubs]
 if not_stub:
@@ -50,7 +59,7 @@ if on_master:
     if b.returncode:
         sys.exit('REFUSED: ninja failed on master')
     rep = json.load(open(dec / 'build/EU0/report.json', encoding='utf-8'))
-    decompiled = [f['name'] for u in rep['units'] if u['name'] == f'main/{unit}' for f in u.get('functions', [])
+    decompiled = [f['name'] for u in rep['units'] if u['name'] == f'{_mod(unit)}/{unit}' for f in u.get('functions', [])
                   if f['name'] not in stubs]
     c = run([sys.executable, '-I', str(tools / 'check_matches.py'), '--in', unit, *dict.fromkeys(on_master + decompiled)])
     if c.returncode:

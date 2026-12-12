@@ -4,12 +4,15 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Phase 3b (started 2026-12-12; plan: `phase3b-plan.md`, counts: `remaining-work.md`)
 Phase 3 ended with `search.c` (#116, last plan row). Two strands, approved by the user 2026-12-12; roughly 75% of each usage window for A, 25% for B.
-Only one emulator at a time across both folders (the replay test uses `spm-decomp-test`; no lock file yet).
+Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`, file `SPM_harness/emulator.lock`; `dolphin_test.py` and `azahar_test.py` take it, waiting up to an hour).
 
 **A. relF (main folder `spm-decomp`, master).** relF is the game's single big module (1,033 functions); Flipside room code is its whole body.
 - 2026-12-12: split into 5 units `relf_00`-`relf_04` (level A, strongest data cuts; asm only), checksums OK, pushed as `c83b739`. Details and the
   weaker levels B and C: `relf-splits-proposal.md`. The middle is two big linked blocks (704 and 219 functions) that data and calls cannot divide.
 - No `he1` (Chapter 1) code block exists in relF: `he1_*` strings are door destinations in Flipside's tables.
+- 2026-12-12 tooling: `phase3_queue.py`, `build.py`, `finish.py`, `land.py`, `to_wip.py`, `check_matches.py` now accept relF units (source in `rel/`, report names `relF/<unit>`).
+  Tested on `dan.c` (queue made: 2 stubs; 16 functions exact by label, not 23). **`check_values.py` does not cover relF yet** (check_matches prints a NOTE): until it does, relF "100%" means labels only.
+- Linked files merged: the four cleanup files are on master (`6c4c4ac`), main.dol OK, relF.rel OK.
 - Next: choose the first relF units to match (small first: `relf_00` 5 functions, `relf_04` 3, `relf_01` 53), queue them with `phase3_queue.py` (check that it accepts `rel/` units),
   add `check_values.py` support for relF, then match; move a boundary if a pool or table does not line up.
 
@@ -21,6 +24,10 @@ Only one emulator at a time across both folders (the replay test uses `spm-decom
   **Done 2026-12-12 on branch `cleanup/work` (commit 259662c, not on master):** `eff_map_water`, `eff_cheri_shell`, `seq_load`, `seq_gameover` now link as Matching, both checksums OK.
   Still failing: `eff_spm_use` (rodata 48 vs 42 B compiled), `mot_crouch`, `mot_slit`, `sptexture` (the C defines different data than the original). Master has not been changed for these yet.
   This probably explains most of the "Not linkable" files, not only these eight.
+  **Merged to master 2026-12-12.** `cleanup_pass.py` (systematic pass; matches the hand-found ranges for 2 files, 2 more have an ambiguous `.data`) tried the four stubborn files: none link.
+  What differs (`cleanup_diffdata.py`): eff_spm_use .rodata 42 vs 48 B and .sdata2 20 vs 24 B (byte-sized variables the C lacks); mot_crouch .sdata2 56 B compiled vs 36 B unique (shared constants);
+  mot_slit .rodata 8 vs 152 B (a 144 B table not defined in C), .sdata2 84 vs 88; sptexture .sdata 0 vs 8 B and .sbss 16 vs 8 B (C has a different variable).
+- Replay 11 (the DUP files offscreen, dispdrv, fadedrv, imgdrv, icondrv, running in the background) result: see `dolphin-test-plan.md` section 26 once written.
 - Next in order: finish that fix and flip what links, then bisect door/object near-misses, `spmario_snd.c`, the DUP pass, `shadowEntry`.
 - Replay 10 (#113-#116) FAILED (`dolphin-test-plan.md` section 25): `acdrv` alone fails with no near-misses in it; `search.c` cannot be hybridised (linker error). Both go on the cleanup list. `ac_target_row` and `ac_scissor` pass.
 

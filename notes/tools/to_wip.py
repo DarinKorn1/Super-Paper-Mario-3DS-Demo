@@ -13,6 +13,15 @@ from pathlib import Path
 dec = Path(__file__).resolve().parents[2] / 'spm-decomp'
 
 
+def _sd(unit):
+    """Source folder of a unit: relF units (rel/) or main.dol units (src/)."""
+    return 'rel' if (dec / 'rel' / f'{unit}.c').exists() else 'src'
+
+
+def _mod(unit):
+    return 'relF' if _sd(unit) == 'rel' else 'main'
+
+
 def git(*c, check=True):
     r = subprocess.run(['git', *c], cwd=dec, capture_output=True, text=True, errors='replace', timeout=300)
     if check and r.returncode:
@@ -59,7 +68,7 @@ for line in open(sys.argv[1], encoding='utf-8'):
         u, f = line.split()[:2]
         todo.setdefault(u, []).append(f)
 for unit, fns in todo.items():
-    path = dec / f'src/{unit}.c'
+    path = dec / f'{_sd(unit)}/{unit}.c'
     lines = path.read_bytes().decode('utf-8').splitlines(keepends=True)
     spans = {}
     for fn in fns:
@@ -81,6 +90,6 @@ for unit, fns in todo.items():
         eol = '\r\n' if lines[s].endswith('\r\n') else '\n'
         lines[s:e + 1] = [f'// NOT_DECOMPILED {fn}{eol}']
     path.write_bytes(''.join(lines).encode('utf-8'))
-    git('add', f'src/{unit}.c')
+    git('add', f'{_sd(unit)}/{unit}.c')
     git('commit', '-q', '-m', f'Move {", ".join(spans)} to wip/ (not exactly 100%)')
     print(f'{unit}: moved {len(spans)} ({", ".join(b for *_, b in spans.values())})')

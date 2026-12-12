@@ -14,6 +14,15 @@ from pathlib import Path
 
 proj = Path(__file__).resolve().parents[2]
 dec = proj / 'spm-decomp'
+
+
+def _sd(unit):
+    """Source folder of a unit: relF units (rel/) or main.dol units (src/)."""
+    return 'rel' if (dec / 'rel' / f'{unit}.c').exists() else 'src'
+
+
+def _mod(unit):
+    return 'relF' if _sd(unit) == 'rel' else 'main'
 store = proj / 'notes/phase3-queue/attempts.json'
 
 
@@ -32,9 +41,9 @@ def cap_of(size):
 def other_open(unit, fn):
     """Stubs removed in the working tree (vs HEAD) for functions other than fn: one function at a time."""
     pat = r'^// NOT_DECOMPILED (\S+)'
-    head = subprocess.run(['git', 'show', f'HEAD:src/{unit}.c'], cwd=dec, capture_output=True, text=True,
+    head = subprocess.run(['git', 'show', f'HEAD:{_sd(unit)}/{unit}.c'], cwd=dec, capture_output=True, text=True,
                           errors='replace').stdout
-    now = (dec / f'src/{unit}.c').read_text(encoding='utf-8', errors='replace')
+    now = (dec / f'{_sd(unit)}/{unit}.c').read_text(encoding='utf-8', errors='replace')
     return sorted(set(re.findall(pat, head, re.M)) - set(re.findall(pat, now, re.M)) - {fn})
 
 
