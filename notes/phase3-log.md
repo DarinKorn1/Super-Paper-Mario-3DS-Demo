@@ -1728,3 +1728,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2574 | search.c | func_80243114 | small | 100 | yes | 100 | 1 | 48d62fc | x < N+1 form |
 | 2575 | search.c | func_802436f4 | small | 96 | yes | 100 | 2 | 65a7d1a | return res==0 form |
 | 2576 | search.c | func_80243754 | small | 88 | yes | 100 | 2 | d79641c | pool const fix |
+| 2577 | search.c | func_80243200 | small | 100 | yes | 100 | 3 | af25ae7 | same shape as func_80243114 |
+| 2578 | search.c | func_802432ec | small | 100 | yes | 100 | 1 | 30a2254 | same shape |
+| 2579 | search.c | func_802433d8 | small | 100 | yes | 100 | 1 | d59e778 | same shape |
+| 2580 | search.c | func_802434c4 | small | 100 | yes | 100 | 1 | a8a7dfc | same shape |
+| 2581 | search.c | func_802435b0 | small | 100 | yes | 100 | 1 | 8d16e6f | same shape |
