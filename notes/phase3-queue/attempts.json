@@ -6938,6 +6938,34 @@
   },
   "size": 4
  },
+ "framedrv:frameReInit": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "needed local static framedrv_wp and msl/string.h",
+   "pct": 100.0,
+   "ref": "9987649",
+   "time": 1797072679
+  },
+  "size": 24
+ },
+ "framedrv:func_80068e34": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "header sig FrameEntry* for func_80068b84",
+   "pct": 100.0,
+   "ref": "16cd240",
+   "time": 1797072727
+  },
+  "size": 44
+ },
  "gxsub:gxsubDrawDottedLine": {
   "builds": 3,
   "cap": 3,

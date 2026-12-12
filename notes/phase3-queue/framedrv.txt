@@ -1,0 +1,24 @@
+1 tiny frameReInit:24 func_80068e34:44
+2 small frameInit:84 func_800682d8:128
+3 medium func_80068254:132
+4 medium func_80069284:176
+5 medium func_8006966c:192
+6 medium func_8006972c:192
+7 medium func_800697ec:192
+8 medium func_800691c0:196
+9 medium func_8006958c:224
+10 medium func_80069334:236
+11 medium func_8006ad9c:300
+12 medium func_80069a48:324
+13 medium func_80069420:364
+14 medium frameMain:368
+15 medium func_80069050:368
+16 medium func_800698ac:412
+17 medium func_800680a4:432
+18 medium func_80068e60:496
+19 medium func_8006a1b0:508
+20 large func_80068b84:688
+21 large func_80068358:944
+22 large func_80067c94:1040
+23 large func_80068708:1148
+24 large func_80069b8c:1572
