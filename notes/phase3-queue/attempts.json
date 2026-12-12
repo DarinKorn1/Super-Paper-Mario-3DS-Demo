@@ -7008,6 +7008,20 @@
   },
   "size": 44
  },
+ "framedrv:func_800691c0": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register numbering and branch shape of inlined name lookup not matched",
+   "pct": 95.918365,
+   "ref": "wip/func_800691c0 dacc438",
+   "time": 1797073764
+  },
+  "size": 196
+ },
  "framedrv:func_80069284": {
   "builds": 6,
   "cap": 6,
