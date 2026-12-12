@@ -2116,6 +2116,20 @@
   },
   "size": 728
  },
+ "eff_sub:func_8005bf88": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "m2c draft overlay struct; char* for cmpwi; only reg numbering left (func_800603b0 arg li r4 vs r3)",
+   "pct": 99.70032,
+   "ref": "wip/func_8005bf88 7e88a7b",
+   "time": 1797078418
+  },
+  "size": 1268
+ },
  "eff_sub:func_8005f82c": {
   "builds": 6,
   "cap": 6,

@@ -1605,3 +1605,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2451 | eff_sub.c | func_800611f8 | large | 744 | yes | 100 | 3 | c212a22 | straight m2c draft, only pool labels differ |
 | 2452 | eff_sub.c | func_8006002c | large | 900 | functionally complete | 99.73 | 8 | wip/func_8006002c 0baa358 | recursive self-inline 3 levels via static inline helper; register order of inner node ptrs swapped |
 | 2453 | eff_sub.c | func_80060cf4 | large | 1240 | incomplete | 92.58 | 8 | wip/func_80060cf4 90812eb | interp block float regs f9/f10 vs f8/f9 and stack slot order of last two color blocks unresolved; other cases match |
+| 2454 | eff_sub.c | func_8005bf88 | large | 1268 | functionally complete | 99.70 | 6 | wip/func_8005bf88 7e88a7b | m2c draft overlay struct; char* for cmpwi; only reg numbering left (func_800603b0 arg li r4 vs r3) |
