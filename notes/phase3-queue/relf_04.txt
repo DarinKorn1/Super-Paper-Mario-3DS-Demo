@@ -1,0 +1,3 @@
+1 medium func_80ca9864:136
+2 medium func_80ca9a20:184
+3 medium func_80ca98ec:308

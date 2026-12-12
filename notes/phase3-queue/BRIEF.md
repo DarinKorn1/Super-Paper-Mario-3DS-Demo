@@ -20,6 +20,7 @@ Tools: `T=/c/Users/ender/SPM_N3DS_XL/notes/tools`, repo `/c/Users/ender/SPM_N3DS
   `lbl_` floats with their values, and expect wrong loop or switch shapes. If it prints `no draft`, write from the asm.
 - Source `src/<file>.c` (stubs are `// NOT_DECOMPILED <name>`), headers `spm-headers/include/spm/`, original asm
   `build/EU0/asm/<file>.s` (Grep `\.fn <name>` and read only those lines). `src/mario*.c` may mix CRLF/LF: verify edits.
+- **relF units** (`relf_NN.c`, `dan.c`): source is `rel/<file>.c`, original asm `build/EU0/relF/asm/<file>.s`; the tools take the same arguments (they find `rel/` themselves). Function names are `func_80cXXXXX`; the module has its own headers in `spm-headers/include/spm/rel/`.
 - A failed compile is not a stop: fix it and build again (it still counts). finish.py is final for that function.
 - Below 100% and not GOOD-ENOUGH: keep trying until `CAP REACHED` (finish.py refuses earlier; `--give-up` only if truly out of ideas, it is logged). If a header signature change breaks other callers,
   keep the header and cast at the definition.

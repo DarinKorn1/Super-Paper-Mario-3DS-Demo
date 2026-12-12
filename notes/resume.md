@@ -12,6 +12,11 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
 - No `he1` (Chapter 1) code block exists in relF: `he1_*` strings are door destinations in Flipside's tables.
 - 2026-12-12 tooling: `phase3_queue.py`, `build.py`, `finish.py`, `land.py`, `to_wip.py`, `check_matches.py` now accept relF units (source in `rel/`, report names `relF/<unit>`).
   Tested on `dan.c` (queue made: 2 stubs; 16 functions exact by label, not 23). **`check_values.py` does not cover relF yet** (check_matches prints a NOTE): until it does, relF "100%" means labels only.
+- 2026-12-12 later: `check_values.py` now covers relF (`hybrid_check.py --rel`: values from `build/EU0/relF/obj`, main.dol targets by name); `dan.c` 16 exact functions, 0 findings (negative test showed it does compare).
+  Stubs `rel/relf_00.c`, `relf_01.c`, `relf_04.c` queued and pushed (5, 53, 3 functions). First batch of relf_00 given to a subagent (tests the relF pipeline end to end).
+- animdrv: upstream/animdrv-test is only a test hack (own heap in `animPoseRefresh`, not original code) plus struct guesses; our header is already richer. Took only the `wp` symbol and `.sdata` split (master, pushed). animdrv.c stays a NonStarted file (76 functions); matching it needs `phase3_queue.py make animdrv.c --stub`, listed in `phase3b-plan.md`.
+- Emulator lock tested 2026-12-12: a second process waits and gets it when the first exits; a lock left by a dead pid is taken over at once (test file via `EMU_LOCK_FILE`).
+- Replay 11: all five DUP files together with `--share-data` still FREEZE (dispdrv 6 and icondrv 2 DUP lines remain). So `--share-data` is NOT shown to fix them; do not make it the default. Single-file runs were disturbed by two loops sharing one worktree; rerun one loop only.
 - Linked files merged: the four cleanup files are on master (`6c4c4ac`), main.dol OK, relF.rel OK.
 - Next: choose the first relF units to match (small first: `relf_00` 5 functions, `relf_04` 3, `relf_01` 53), queue them with `phase3_queue.py` (check that it accepts `rel/` units),
   add `check_values.py` support for relF, then match; move a boundary if a pool or table does not line up.

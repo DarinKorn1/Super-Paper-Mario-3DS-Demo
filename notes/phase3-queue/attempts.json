@@ -16150,6 +16150,48 @@
   },
   "size": 8
  },
+ "relf_00:func_80c458fc": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "float table as static const array",
+   "pct": 100.0,
+   "ref": "5f367f2",
+   "time": 1797117779
+  },
+  "size": 96
+ },
+ "relf_00:func_80c4595c": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "own proto for mapSearchAnmObj",
+   "pct": 100.0,
+   "ref": "80423aa",
+   "time": 1797117871
+  },
+  "size": 80
+ },
+ "relf_00:func_80c45a50": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "signed offset constant",
+   "pct": 100.0,
+   "ref": "841cb76",
+   "time": 1797117971
+  },
+  "size": 124
+ },
  "search:func_80242938": {
   "builds": 2,
   "cap": 2,
