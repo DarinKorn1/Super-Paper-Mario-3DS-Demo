@@ -173,8 +173,36 @@ Disc files (maps, models, messages) are a separate case: they enter at run time,
 | Option | Idea | Pros | Cons | Rough effort (guess) |
 |---|---|---|---|---|
 | A. Convert at load time | Keep the image as is and swap in place once at start-up, using a table of (address, type, count) for each region. Run as a 32-bit build, so the `s32` pointers stay valid if the image is mapped at its original addresses. | Smallest code change; works for scripts and pointer tables; no data in our repository. | Needs a **type description per region** anyway (a word could be an int, float or pointer); wrong descriptions fail silently at run time. 32-bit mapping at fixed addresses is awkward on Windows. Struct arrays read as `u8`/`char` must be skipped. | 10-15 days for the tool and regions covering the title screen; then about 0.5-1 day per further system. |
-| B. Convert at build time with typed descriptions | Describe each data symbol with a type (a small description language or the C struct itself), and a script writes native-endian arrays and relocated pointers from the user's own `main.dol`, producing a `.c`/`.o` that is never committed. | Pointers can be rewritten to real symbols, so 64-bit also works; mistakes appear at build time; the type descriptions are shared with option C. | The descriptions are the hard part: event scripts need an opcode-aware walker (argument counts differ per opcode and `PTR()` words must be told apart from numbers). Struct padding must be reproduced. | 20-35 days for a generator plus descriptions for scripts, pointer tables and the main struct tables; scripts alone are about a third. |
+| B. Convert at build time with typed descriptions | Describe each data symbol with a type (a small description language or the C struct itself), and a script writes native-endian arrays and relocated pointers from the user's own `main.dol`, producing a `.c`/`.o` that is never committed. | Pointers can be rewritten to real symbols, so 64-bit also works; mistakes appear at build time; the type descriptions are shared with option C. | The descriptions are the hard part **for struct tables** (padding and per-field widths must be reproduced). Event scripts do not need an opcode-aware walker (checked, see 8.3). | Revised 2026-12-12: about 12-25 days for the generator, scripts (about 3-5 days, mechanical) and the pointer and struct tables. The previous guess was 20-35 days and assumed a script walker. |
 | C. Write the data as C | Extract each table into source (as upstream does for some scripts; we have 25 `EVT_BEGIN` scripts). | Cleanest end result, fully portable (also for the 3DS), data is reviewable. | The data comes from the user's disc, so **the C source would contain original game data and could not be committed** (`CLAUDE.md` rule 4); it would have to be generated locally anyway, which makes C a sub-case of B. Writing by hand is thousands of scripts. | Hand-written: not realistic (several hundred days). Generated: same as B. |
+
+### 8.3 Event scripts can be converted mechanically (checked 2026-12-12)
+
+Evidence:
+- `spm-headers/decomp/evt_cmd.h`: `EVT_CMD(opcode, ...)` is `(argCount << 16) | opcode` followed by the arguments, and the argument count is computed as
+  `sizeof((EvtScriptCode[]){...}) / sizeof(EvtScriptCode)`. `EVT_CMD_(opcode)` is a command with no arguments. `EvtScriptCode` is `s32` (`spm/evtmgr.h:45`).
+  Every instruction macro I read in the header is built from `EVT_CMD`/`EVT_CMD_`, so **every argument is one 32-bit word**: variables (`UW`, `GSW`, `LW`, ...), integers,
+  `FLOAT(x)` (a scaled integer, not an IEEE float), `PTR(x)`, labels and counts.
+- `src/evtmgr.c:96-99` (`make_jump_table`): `cmd = *p & 0xffff; cmdn = *p >> 16; p++; ... p += cmdn;`. The interpreter itself steps through a script by the count in
+  the first word, so a converter can do the same without knowing any opcode.
+- Strings are not inline: `IF_STR_*` take pointers (`evtmgr_cmd.c:211-212`, `(char *) evtGetValue(...)`), and `evt_debug_name` takes a `char *` (`:2297`).
+- Which words are pointers: the interpreter returns any value at or below `EVTDAT_ADDR_MAX` (-290,000,000, i.e. unsigned `0x80000000`-`0xEECB2D00`) unchanged as a raw
+  address (`evtGetValue`, `evtmgr_cmd.c:2731`). In our own build output dtk already writes the pointer words it found as **symbols**: `build/EU0/asm/auto_07_804E5280_data.s`
+  has 2,084 symbolic `.4byte <symbol>` words and 3 numeric `.4byte 0x8...` words in 6,794 lines (the 3 need a look). So relocations exist; they need not be guessed.
+  (That file is one script data block, not all of them.)
+
+So for scripts: **swap each 32-bit word, and replace each symbolic word by the address of that symbol in the new image.** No opcode table is needed. A converter only needs
+to know where each script starts (the list of `EvtScriptCode` data symbols); `END_SCRIPT` ends it.
+
+Commands whose argument is not a plain value (each is still one word, but what it refers to needs its own conversion or mapping):
+- `evt_set_readf` (`evtmgr_cmd.c:1348`): the word is a pointer to an `f32` table (`readfAddr`); the table's floats are big-endian and must be swapped.
+- `evt_set_ramf` and `evt_get_ramf` (`:1638`, `:1665`), and `evt_set_ram` and `evt_get_ram` (`s32 *`): the second word is a raw pointer to a game variable. Fine natively, but one that points at a global living in the data image must be relocated, and the target must be swapped like any other data.
+- User-function commands (`USER_FUNC`): the first argument is a **function pointer**, which must map to the PC function. A function that is still a stub has no PC counterpart.
+- Script-running commands (run child, exec and similar): the word points to another script: relocation only.
+- The 3 numeric `0x8...` words, and any integer constant that falls in `0x80000000`-`0xEECB2D00` (a mask such as `0x80000000`): the interpreter treats these as addresses too, so a converter cannot tell them apart by value alone. Check each against the symbol list.
+- Not read in full: `evtmgr_cmd.c` is about 2,900 lines and I looked only at the decode loop, `evtGetValue`, `check_float` and the handlers found by grep. A grep for `u8`/`u16`/`s16` casts found no handler that reads the script stream by bytes or halfwords, but I did not read every handler.
+
+Hazard for a **32-bit PC build**: words from -290,000,000 up to about -20,000,000 (unsigned `0xEECB2D00`-`0xFECE0B00`) are decoded as variables or floats, so a host pointer in that range would be misread. Windows 32-bit user space stays below `0xC0000000`, so host pointers are outside it. A 64-bit build cannot store pointers in these words at all.
 
 Recommendation (to be confirmed): start with **B restricted to a few tables plus the title-screen scripts**, using typed descriptions that also
 serve as documentation, and use **A** for disc files. Treat C as the output format of B, never as a committed source.
