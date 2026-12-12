@@ -517,6 +517,48 @@
   },
   "size": 232
  },
+ "acdrv:acDelete": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "direct",
+   "pct": 100.0,
+   "ref": "d1e52e3",
+   "time": 1797089461
+  },
+  "size": 92
+ },
+ "acdrv:acInit": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "u32 cast for memAlloc",
+   "pct": 100.0,
+   "ref": "e2acb38",
+   "time": 1797089425
+  },
+  "size": 84
+ },
+ "acdrv:acIsRunning": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "break-loop shape; reg numbering swap",
+   "pct": 98.0,
+   "ref": "wip/acIsRunning 6c22967",
+   "time": 1797089390
+  },
+  "size": 80
+ },
  "acdrv:acPauseAll": {
   "builds": 2,
   "cap": 2,
@@ -559,6 +601,20 @@
   },
   "size": 64
  },
+ "acdrv:func_8003ebb8": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "header prototype added; unnamed arg",
+   "pct": 100.0,
+   "ref": "1a761e9",
+   "time": 1797089533
+  },
+  "size": 108
+ },
  "acdrv:func_8003f5d8": {
   "builds": 1,
   "cap": 1,
@@ -572,6 +628,20 @@
    "time": 1797089196
   },
   "size": 8
+ },
+ "acdrv:func_8003f6bc": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "decl order n before entry",
+   "pct": 100.0,
+   "ref": "94cfeff",
+   "time": 1797089496
+  },
+  "size": 116
  },
  "bgdrv:bgInit": {
   "builds": 1,

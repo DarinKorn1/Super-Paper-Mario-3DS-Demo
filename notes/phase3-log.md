@@ -1655,3 +1655,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2501 | acdrv.c | acReInit | tiny | 24 | yes | 100 | 3 | 0787141 | symbol name only |
 | 2502 | acdrv.c | acUnpauseAll | tiny | 64 | yes | 100 | 1 | 3fa3d54 | same as pause |
 | 2503 | acdrv.c | func_8003f5d8 | tiny | 8 | yes | 100 | 1 | bdc01bd | trivial |
+| 2504 | acdrv.c | acDelete | small | 92 | yes | 100 | 1 | d1e52e3 | direct |
+| 2505 | acdrv.c | acInit | small | 84 | yes | 100 | 2 | e2acb38 | u32 cast for memAlloc |
+| 2506 | acdrv.c | acIsRunning | small | 80 | functionally complete | 98.00 | 4 | wip/acIsRunning 6c22967 | break-loop shape; reg numbering swap |
+| 2507 | acdrv.c | func_8003ebb8 | small | 108 | yes | 100 | 3 | 1a761e9 | header prototype added; unnamed arg |
+| 2508 | acdrv.c | func_8003f6bc | small | 116 | yes | 100 | 2 | 94cfeff | decl order n before entry |
