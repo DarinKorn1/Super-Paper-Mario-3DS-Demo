@@ -462,3 +462,13 @@ First run (branch `test/dolphin-r72`, all 5 files): FROZEN at frame counter 5885
 - **Pass: NO DIFFERENCES** in memory values, log or freeze detection. hybrid_check clean (0 DUP lines).
 - Not tested: near-misses below 85% and any left out. Whether the recording reaches these functions was not checked,
   so none is labelled "replayed".
+
+## 25. Replay 10 (2026-12-12): ac_target_row, acdrv, ac_scissor, search, FAILED
+
+Files finished since replay 9: `ac_target_row.c`, `acdrv.c`, `ac_scissor.c`, `search.c` (#113-#116).
+- `search.c` cannot be hybridised even without near-misses: `mwldeppc` linker error ("Errors caused tool to abort"). Left out; goes on the cleanup list.
+- The other three built (`hybrid_check` 0 DUP lines each). The replay showed new log lines (10 invalid writes, 43,806 invalid reads in `MMU.cpp`); a rerun gave the same.
+- Isolation (each file alone, same near-misses): `ac_target_row` passes, `ac_scissor` passes, together they pass with 0 differences. **`acdrv` alone FAILS** with the same invalid reads/writes,
+  and its hybrid contains **no near-misses**, so one of its exact functions, or the hybrid's data handling for that file, is wrong.
+- Labels: matched = byte proof only; `ac_target_row`, `ac_scissor` and their near-misses `func_800237b0`, `func_8001e69c`, `func_80021570` = ran in a replay without differences, not checked that the recording reached them (untested for reach).
+- Cleanup list: bisect `acdrv` (exact functions by halves; also check whether the file's data is defined twice), and find the `search.c` hybrid link error.

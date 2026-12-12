@@ -17,10 +17,12 @@ Only one emulator at a time across both folders (the replay test uses `spm-decom
 `cleanup_data.py` (finds a file's data ranges). Worktree has its own build; `orig/EU0/sys`, `files/rel` and `build/{compilers,tools,binutils}` were copied (not the .iso).
 - Linking test (2026-12-12): flipping the six exact files plus `seq_load.c` and `seq_gameover.c` fails both checksums, alone and together; base build of the worktree is OK.
   **Shared cause found:** their `splits.txt` blocks list only `.text`/extab, so the constants and strings they use stay in the unassigned gap and the compiled file adds a second copy.
-  Fix being tried: add the unit's own `.rodata`/`.sdata2` ranges (sizes equal to the compiled object's). Variables the C does not define stay in the gap as original asm.
+  Fix: add the unit's own `.rodata`/`.sdata`/`.sdata2`/`.data` ranges (sizes equal to the compiled object's). Variables the C does not define stay in the gap as original asm.
+  **Done 2026-12-12 on branch `cleanup/work` (commit 259662c, not on master):** `eff_map_water`, `eff_cheri_shell`, `seq_load`, `seq_gameover` now link as Matching, both checksums OK.
+  Still failing: `eff_spm_use` (rodata 48 vs 42 B compiled), `mot_crouch`, `mot_slit`, `sptexture` (the C defines different data than the original). Master has not been changed for these yet.
   This probably explains most of the "Not linkable" files, not only these eight.
 - Next in order: finish that fix and flip what links, then bisect door/object near-misses, `spmario_snd.c`, the DUP pass, `shadowEntry`.
-- Replay 10 (#113-#116) FAILED (see `dolphin-test-plan.md` section 25); the isolation is in progress.
+- Replay 10 (#113-#116) FAILED (`dolphin-test-plan.md` section 25): `acdrv` alone fails with no near-misses in it; `search.c` cannot be hybridised (linker error). Both go on the cleanup list. `ac_target_row` and `ac_scissor` pass.
 
 ## Harness state
 Phase 3 running since 2026-12-08 (harness plan: `dolphin-test-plan.md` sections 14-15).
@@ -39,7 +41,7 @@ now includes it. Not compared: relF, and references the check reports as NOSYM (
 - `search.c` (#116) **finished 2026-12-12** (33 batches): 60 of 76 exactly 100%; 13 near-misses on `wip/` branches
   (lowest `func_80243cac` 79.22, `func_80242d7c` 75.00, `func_80242f3c` 73.20) and 3 huge deferred (`func_802473a8` 8,880 B and 2 more).
   check_values: 0 findings. Not linkable. Plan has no row after #116: check `phase3-plan.md` / remaining-work.md for what comes next.
-  Files finished since the last replay: 4 of 5. Replay 10 is due after 1 more finished file.
+  Files finished since the last replay (10): 0 of 5.
 - `ac_scissor.c` (#115) **finished 2026-12-12** (14 batches): 16 checked, 4 exactly 100%; 12 on `wip/` (best 99.65% `func_80021a30`,
   worst 86.34% `func_800221f8`); 2 huge deferred. check_values: 0 findings. Not linkable. Next: #116 `search.c` (76 functions, huge `func_802473a8`).
 - `acdrv.c` (#114) **finished 2026-12-12** (10 batches): 18 checked, 10 exactly 100%; 8 on `wip/` (best 99.86% `acMsgDisp`,
