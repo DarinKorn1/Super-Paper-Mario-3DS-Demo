@@ -16962,6 +16962,20 @@
   },
   "size": 392
  },
+ "search:func_8024602c": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "extra nonvolatile reg (stmw r14 vs r15) around the 23-u16 local table copy; source ptr in r3 vs r17",
+   "pct": 95.153336,
+   "ref": "wip/func_8024602c 23b627a",
+   "time": 1797103255
+  },
+  "size": 1200
+ },
  "search:func_802464dc": {
   "builds": 3,
   "cap": 3,

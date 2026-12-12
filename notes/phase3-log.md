@@ -1758,3 +1758,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2604 | search.c | func_80247028 | large | 828 | yes | 100 | 7 | b6514be | jump-table switch, loop/case tail order differs, no m2c draft |
 | 2605 | search.c | func_80246cb8 | large | 880 | yes | 100 | 6 | a5b026a | jump table labels only; written from asm mirroring func_80247028 |
 | 2606 | search.c | func_802464dc | large | 1016 | functionally complete | 99.96 | 3 | wip/func_802464dc 9b70e3d | only add operand order r30/r3 differs; tried 3 forms |
+| 2607 | search.c | func_8024602c | large | 1200 | incomplete | 95.15 | 8 | wip/func_8024602c 23b627a | extra nonvolatile reg (stmw r14 vs r15) around the 23-u16 local table copy; source ptr in r3 vs r17 |
