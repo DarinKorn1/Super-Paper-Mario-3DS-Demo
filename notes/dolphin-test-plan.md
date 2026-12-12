@@ -457,7 +457,7 @@ First run (branch `test/dolphin-r72`, all 5 files): FROZEN at frame counter 5885
 
 ## 24. Replay 9 (2026-12-12): evt_search, ac_shake_timing, ac_timing_button, ac_signal_timing, ac_shake
 - Build `test/dolphin-r91` (first attempt) with 6 near-misses: evt_search `func_8024a7c4`; ac_timing_button `func_800244e8`,
-  `func_80024b10`; ac_signal_timing `func_8022b34` is `func_80022b34`; ac_shake `func_80240884`, `func_802412d0`.
+  `func_80024b10`; ac_signal_timing `func_80022b34`; ac_shake `func_80240884`, `func_802412d0`.
   (`ac_shake_timing` has no near-miss of 85% or more.)
 - **Pass: NO DIFFERENCES** in memory values, log or freeze detection. hybrid_check clean (0 DUP lines).
 - Not tested: near-misses below 85% and any left out. Whether the recording reaches these functions was not checked,
