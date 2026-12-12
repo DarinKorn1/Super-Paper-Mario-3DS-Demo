@@ -1543,3 +1543,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2389 | shadowdrv.c | func_800378c8 | medium | 452 | yes | 100 | 6 | f60e669 | mode idiom is unsigned >2; ortho branch leaves [2][2] zero; only pool labels differ |
 | 2390 | shadowdrv.c | shadowCharShadowDisp_Texture | medium | 480 | yes | 100 | 3 | 540a0ca | pool-only diffs; declare z,a,b order |
 | 2391 | shadowdrv.c | depthShadowEnd | medium | 492 | incomplete | 94.60 | 6 | wip/depthShadowEnd 34c4b38 | base reg r30 and addi-hoisted viewport/scissor ptrs not reproduced |
+| 2392 | shadowdrv.c | textureInit | medium | 504 | yes | 100 | 1 | 4d365a2 | copy of polygonInit pattern |
