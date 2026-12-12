@@ -167,6 +167,20 @@
   },
   "size": 976
  },
+ "ac_timing_button:func_800244e8": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "mode const-folded; fixed with opt_propagation off; 52 lines differ at cap",
+   "pct": 97.761536,
+   "ref": "wip/func_800244e8 3730a3a",
+   "time": 1797086210
+  },
+  "size": 1560
+ },
  "ac_timing_button:func_80024b00": {
   "builds": 1,
   "cap": 1,
