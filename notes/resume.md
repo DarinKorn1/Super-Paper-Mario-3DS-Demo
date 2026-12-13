@@ -28,6 +28,9 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
   (Versions using `extern char lbl_...[]` diff clean but `check_values` refuses them as EXTERN.)
 - Test harness fix (`test_build.py`): padding edited objects in place and stayed in the build folder, so even sanity builds differed. It now pads only Equivalent units and recompiles padded ones.
   **All replay results before 2026-12-12 evening from non-matching builds are suspect** (earlier DUP failures may have been this). Control without C: passes (only mario.y jitter). Old build folders kept as `spm-decomp-test/build/EU0.stale*` (can be deleted on request).
+- Replay 11 FINAL (fixed harness, 2026-12-12): with `--share-data` offscreen, dispdrv, imgdrv PASS; fadedrv (freeze at frame 31) and icondrv (freeze) FAIL. Controls without it: offscreen and imgdrv freeze, dispdrv passes.
+  So share-data fixes offscreen and imgdrv; dispdrv was only the harness. `hybrid.py` default not changed (not all five fixed); CLAUDE.md already requires `--share-data`. Next: rerun acdrv and search.c replays on the fixed harness.
+- animdrv.c matching started (queue `animdrv.txt`, 70 functions, 6 huge deferred).
 - Linked files merged: the four cleanup files are on master (`6c4c4ac`), main.dol OK, relF.rel OK.
 - Next: choose the first relF units to match (small first: `relf_00` 5 functions, `relf_04` 3, `relf_01` 53), queue them with `phase3_queue.py` (check that it accepts `rel/` units),
   add `check_values.py` support for relF, then match; move a boundary if a pool or table does not line up.

@@ -1799,3 +1799,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2645 | animdrv.c | animSetPaperTexObj | small | 116 | yes | 100 | 1 | c27aabc | ternaries; added AnimWork fields |
 | 2646 | animdrv.c | func_80042ec8 | medium | 164 | yes | 100 | 2 | 4759259 | negative arg is a name pointer: local copy inside the if; declare i before animCount |
 | 2647 | animdrv.c | func_800451c4 | medium | 196 | yes | 100 | 1 | d9331f9 | straight from asm; only pool labels differ |
+| 2648 | animdrv.c | animPaperPoseGetId | medium | 200 | yes | 100 | 5 | 593c407 | loop compares work_p->poseNum (hoisted), final check reads wp->poseNum |
