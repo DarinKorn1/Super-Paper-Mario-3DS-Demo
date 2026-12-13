@@ -1133,6 +1133,20 @@
   },
   "size": 212
  },
+ "animdrv:animPoseSetDispCallBack2": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "same validity-check pattern as neighbours; stores at 0x108/0x10c; matched first build",
+   "pct": 100.0,
+   "ref": "c817bd9",
+   "time": 1797137543
+  },
+  "size": 236
+ },
  "animdrv:animPoseSetFlagF0Off": {
   "builds": 1,
   "cap": 1,
