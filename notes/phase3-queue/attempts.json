@@ -1805,6 +1805,20 @@
   },
   "size": 880
  },
+ "animdrv:materialProc": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "stmw needed optimize_for_size pragma; by-value Vec3 cast; separate first-slot result and mixed !first / first==0 index",
+   "pct": 100.0,
+   "ref": "77cc830",
+   "time": 1797141309
+  },
+  "size": 1184
+ },
  "animdrv:testAlloc": {
   "builds": 2,
   "cap": 2,
