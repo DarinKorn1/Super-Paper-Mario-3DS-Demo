@@ -993,6 +993,20 @@
   },
   "size": 412
  },
+ "animdrv:animInit": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "table store written as *(f32*)((u32)table + i*sizeof(f32)) keeps the i*4 offset register; AnimWork fields 0xe8-0x100 and 0x10c added",
+   "pct": 100.0,
+   "ref": "3505a74",
+   "time": 1797139853
+  },
+  "size": 564
+ },
  "animdrv:animMain": {
   "builds": 1,
   "cap": 1,
