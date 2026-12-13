@@ -1768,3 +1768,10 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2614 | relf_04.c | func_80ca9864 | medium | 136 | functionally complete | 99.71 | 4 | wip/func_80ca9864 92ea2c5 | only fmuls operand order differs; pool constants referenced as extern lbl_80cf5090 array keeps base register; try swapping multiply operands |
 | 2615 | relf_04.c | func_80ca9a20 | medium | 184 | yes | 100 | 3 | cf114d0 | added MarioWork unk_21c field in mario.h; prototype needed for -W error; only literal label differs |
 | 2616 | relf_04.c | func_80ca98ec | medium | 308 | yes | 100 | 1 | 1a7de37 | m2c draft plus local struct for fairy data; matched first build |
+| 2617 | relf_01.c | func_80c45c6c | tiny | 4 | yes | 100 | 2 | 896a66c | empty function; needs prototype |
+| 2618 | relf_01.c | func_80c45c70 | tiny | 8 | yes | 100 | 1 | 30a8a05 | return 0 |
+| 2619 | relf_01.c | func_80c45e54 | tiny | 60 | yes | 100 | 1 | 16786a4 | evtGetValue bool to call |
+| 2620 | relf_01.c | func_80c46f04 | tiny | 36 | yes | 100 | 1 | 2f61622 | call then return 2 |
+| 2621 | relf_01.c | func_80c47ecc | tiny | 64 | yes | 100 | 1 | 2a3406c | define bss global lbl_80f64340 in unit; memAlloc+memset |
+| 2622 | relf_01.c | func_80c486bc | tiny | 60 | incomplete | 93.33 | 2 | wip/func_80c486bc 4378d06 | gave up at 2/4: pool offset 0x375: literal gives 0 offset, extern base fails value check; exact once preceding rel strings are decompiled |
+| 2623 | relf_01.c | func_80c486f8 | tiny | 60 | incomplete | 93.33 | 1 | wip/func_80c486f8 3902ffa | gave up at 1/4: same as 486bc: pool offset 0x375 not reproducible yet |

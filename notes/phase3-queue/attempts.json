@@ -16220,6 +16220,104 @@
   },
   "size": 272
  },
+ "relf_01:func_80c45c6c": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "empty function; needs prototype",
+   "pct": 100.0,
+   "ref": "896a66c",
+   "time": 1797130521
+  },
+  "size": 4
+ },
+ "relf_01:func_80c45c70": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "return 0",
+   "pct": 100.0,
+   "ref": "30a8a05",
+   "time": 1797130590
+  },
+  "size": 8
+ },
+ "relf_01:func_80c45e54": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "evtGetValue bool to call",
+   "pct": 100.0,
+   "ref": "16786a4",
+   "time": 1797130735
+  },
+  "size": 60
+ },
+ "relf_01:func_80c46f04": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "call then return 2",
+   "pct": 100.0,
+   "ref": "2f61622",
+   "time": 1797130660
+  },
+  "size": 36
+ },
+ "relf_01:func_80c47ecc": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "define bss global lbl_80f64340 in unit; memAlloc+memset",
+   "pct": 100.0,
+   "ref": "2a3406c",
+   "time": 1797131017
+  },
+  "size": 64
+ },
+ "relf_01:func_80c486bc": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 2/4: pool offset 0x375: literal gives 0 offset, extern base fails value check; exact once preceding rel strings are decompiled",
+   "pct": 93.333336,
+   "ref": "wip/func_80c486bc 4378d06",
+   "time": 1797130875
+  },
+  "size": 60
+ },
+ "relf_01:func_80c486f8": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 1/4: same as 486bc: pool offset 0x375 not reproducible yet",
+   "pct": 93.333336,
+   "ref": "wip/func_80c486f8 3902ffa",
+   "time": 1797130949
+  },
+  "size": 60
+ },
  "relf_04:func_80ca9864": {
   "builds": 4,
   "cap": 4,
