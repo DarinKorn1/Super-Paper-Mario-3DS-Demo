@@ -47,3 +47,4 @@ Tools: `T=/c/Users/ender/SPM_N3DS_XL/notes/tools`, repo `/c/Users/ender/SPM_N3DS
 - Flags: separate read-modify-write statements, try orders; `!(x & mask)` for cntlzw. `if (p == 0) q = 0; else q = ...;`
 - Add includes and prototypes before the first compile (`-W error`: no unused locals).
 - Testing 20-100 renamed variant copies in one build (`--variants`) finds register/order fixes fast; delete them before finish.py.
+- **Temporary scripts:** use a new, unique file name (include the function name). If writing it fails, do not run it: never run a script you did not write in this task (leftovers in `%TEMP%\decomp-matcher` edit other files).
