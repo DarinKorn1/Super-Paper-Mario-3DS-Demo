@@ -31,6 +31,9 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
 - Replay 11 FINAL (fixed harness, 2026-12-12): with `--share-data` offscreen, dispdrv, imgdrv PASS; fadedrv (freeze at frame 31) and icondrv (freeze) FAIL. Controls without it: offscreen and imgdrv freeze, dispdrv passes.
   So share-data fixes offscreen and imgdrv; dispdrv was only the harness. `hybrid.py` default not changed (not all five fixed); CLAUDE.md already requires `--share-data`. Next: rerun acdrv and search.c replays on the fixed harness.
 - animdrv.c matching started (queue `animdrv.txt`, 70 functions, 6 huge deferred).
+- acdrv replay on the fixed harness: still FAILS (invalid memory read/write warnings), so it is a real fault in our acdrv C, not the harness. Stays first on the cleanup list.
+- **PENDING (user asked 2026-12-12 ~21:25): merge Antigravity's work** (usual routine; refill queue if below about 50; resolve shared-header conflicts so master stays correct). Waiting: Antigravity was still active.
+  Preview (`git merge-tree`): 363 commits, conflicts in configure.py and 16 headers (bgdrv casedrv eff_sub effdrv envdrv extdrv framedrv hud icondrv imgdrv mobjdrv offscreendrv pausewin spmario_snd winmgr wii/gx).
 - Linked files merged: the four cleanup files are on master (`6c4c4ac`), main.dol OK, relF.rel OK.
 - Next: choose the first relF units to match (small first: `relf_00` 5 functions, `relf_04` 3, `relf_01` 53), queue them with `phase3_queue.py` (check that it accepts `rel/` units),
   add `check_values.py` support for relF, then match; move a boundary if a pool or table does not line up.
