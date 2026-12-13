@@ -1679,6 +1679,20 @@
   },
   "size": 580
  },
+ "animdrv:func_8004cd30": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "same shape as func_8004caec plus a linearMin arg calling GXInitTexObjFilter; added that prototype to gx.h; matched first build",
+   "pct": 100.0,
+   "ref": "3e2db32",
+   "time": 1797140129
+  },
+  "size": 632
+ },
  "animdrv:func_8004cfa8": {
   "builds": 3,
   "cap": 3,
