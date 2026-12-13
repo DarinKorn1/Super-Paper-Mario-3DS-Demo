@@ -1217,6 +1217,20 @@
   },
   "size": 228
  },
+ "animdrv:animPoseSetMaterialLightFlagOn": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "copy of LightFlagOff sibling with |= on +0xf8; matched first build",
+   "pct": 100.0,
+   "ref": "6df9e0c",
+   "time": 1797137353
+  },
+  "size": 228
+ },
  "animdrv:animSetPaperTexMtx": {
   "builds": 1,
   "cap": 1,
