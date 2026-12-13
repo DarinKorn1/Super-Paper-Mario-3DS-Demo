@@ -1810,3 +1810,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2656 | animdrv.c | animPoseSetLocalTimeRate | medium | 220 | yes | 100 | 1 | 223d138 | same shape as animPosePeraOff; added localTimeRate field at 0x4C |
 | 2657 | animdrv.c | animPaperPoseEntry | medium | 224 | yes | 100 | 4 | 8364862 | dont_inline around it to keep the animPaperPoseGetId call; u32 refcount cast to s32 |
 | 2658 | animdrv.c | animPoseSetFlagF0Off | medium | 228 | yes | 100 | 1 | 7870a1c | matched first build from sibling valid-check pattern plus andc on +0xf0 |
+| 2659 | animdrv.c | animPoseSetFlagF0On | medium | 228 | yes | 100 | 1 | c37c82f | copied sibling animPoseSetFlagF0Off with /= instead of &= ~ |
