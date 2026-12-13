@@ -1814,3 +1814,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2660 | animdrv.c | animPoseSetFlagF4Off | medium | 228 | yes | 100 | 1 | 702d6ad | same shape as animPoseSetFlagF0Off with offset 0xf4; matched first build |
 | 2661 | animdrv.c | animPoseSetFlagF4On | medium | 228 | yes | 100 | 1 | 609722f | copy of animPoseSetFlagF4Off with /= flag |
 | 2662 | animdrv.c | animPoseSetMaterialAnmColor | medium | 228 | yes | 100 | 1 | d79904e | Same shape as animPoseSetFlag*; u8* pose pointer local then four byte stores at 0x104; matched first build |
+| 2663 | animdrv.c | animPoseSetMaterialLightFlagOff | medium | 228 | yes | 100 | 1 | 68a1e65 | same pattern as animPoseSetFlagF4Off, field 0xf8; matched first build |
