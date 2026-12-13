@@ -1775,3 +1775,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2621 | relf_01.c | func_80c47ecc | tiny | 64 | yes | 100 | 1 | 2a3406c | define bss global lbl_80f64340 in unit; memAlloc+memset |
 | 2622 | relf_01.c | func_80c486bc | tiny | 60 | incomplete | 93.33 | 2 | wip/func_80c486bc 4378d06 | gave up at 2/4: pool offset 0x375: literal gives 0 offset, extern base fails value check; exact once preceding rel strings are decompiled |
 | 2623 | relf_01.c | func_80c486f8 | tiny | 60 | incomplete | 93.33 | 1 | wip/func_80c486f8 3902ffa | gave up at 1/4: same as 486bc: pool offset 0x375 not reproducible yet |
+| 2624 | relf_01.c | func_80c45cec | small | 80 | yes | 100 | 1 | 3a8b85f | mapAnm name from evt value |
+| 2625 | relf_01.c | func_80c46554 | small | 92 | incomplete | 99.87 | 1 | wip/func_80c46554 b2ec26a | gave up at 1/4: only rodata pool offsets differ (float literals); extern table form would be refused by value check |
+| 2626 | relf_01.c | func_80c474dc | small | 84 | incomplete | 97.10 | 3 | wip/func_80c474dc 59db36d | gave up at 3/4: only string pool offsets differ (literals S_1/S_1B); extern-label form is 100% but refused by value check |
+| 2627 | relf_01.c | func_80c47f0c | small | 68 | yes | 100 | 1 | 236180e | straightforward free and null |
+| 2628 | relf_01.c | func_80c48134 | small | 84 | yes | 100 | 1 | 1d6ff07 | struct flags bit test with stride 0x1c |

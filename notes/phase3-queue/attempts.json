@@ -16248,6 +16248,20 @@
   },
   "size": 8
  },
+ "relf_01:func_80c45cec": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "mapAnm name from evt value",
+   "pct": 100.0,
+   "ref": "3a8b85f",
+   "time": 1797131194
+  },
+  "size": 80
+ },
  "relf_01:func_80c45e54": {
   "builds": 1,
   "cap": 1,
@@ -16261,6 +16275,20 @@
    "time": 1797130735
   },
   "size": 60
+ },
+ "relf_01:func_80c46554": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 1/4: only rodata pool offsets differ (float literals); extern table form would be refused by value check",
+   "pct": 99.86957,
+   "ref": "wip/func_80c46554 b2ec26a",
+   "time": 1797131542
+  },
+  "size": 92
  },
  "relf_01:func_80c46f04": {
   "builds": 1,
@@ -16276,6 +16304,20 @@
   },
   "size": 36
  },
+ "relf_01:func_80c474dc": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "gave up at 3/4: only string pool offsets differ (literals S_1/S_1B); extern-label form is 100% but refused by value check",
+   "pct": 97.09524,
+   "ref": "wip/func_80c474dc 59db36d",
+   "time": 1797131487
+  },
+  "size": 84
+ },
  "relf_01:func_80c47ecc": {
   "builds": 1,
   "cap": 1,
@@ -16289,6 +16331,34 @@
    "time": 1797131017
   },
   "size": 64
+ },
+ "relf_01:func_80c47f0c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "straightforward free and null",
+   "pct": 100.0,
+   "ref": "236180e",
+   "time": 1797131149
+  },
+  "size": 68
+ },
+ "relf_01:func_80c48134": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "struct flags bit test with stride 0x1c",
+   "pct": 100.0,
+   "ref": "1d6ff07",
+   "time": 1797131333
+  },
+  "size": 84
  },
  "relf_01:func_80c486bc": {
   "builds": 2,
