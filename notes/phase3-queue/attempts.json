@@ -993,6 +993,20 @@
   },
   "size": 120
  },
+ "animdrv:animPaperPoseEntry": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "dont_inline around it to keep the animPaperPoseGetId call; u32 refcount cast to s32",
+   "pct": 100.0,
+   "ref": "8364862",
+   "time": 1797136943
+  },
+  "size": 224
+ },
  "animdrv:animPaperPoseGetId": {
   "builds": 5,
   "cap": 5,

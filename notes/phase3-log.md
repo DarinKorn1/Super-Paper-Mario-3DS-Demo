@@ -1808,3 +1808,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2654 | animdrv.c | animPoseGetMaterialEvtColor | medium | 208 | yes | 100 | 1 | 651c734 | same shape as animPoseGetFlagF0; returns GXColor at pose+0xfc |
 | 2655 | animdrv.c | animPosePeraOff | medium | 212 | yes | 100 | 1 | 03c6aa2 | same assert pattern as animPoseGetLoopTimes, clears flag bit 3; matched first build |
 | 2656 | animdrv.c | animPoseSetLocalTimeRate | medium | 220 | yes | 100 | 1 | 223d138 | same shape as animPosePeraOff; added localTimeRate field at 0x4C |
+| 2657 | animdrv.c | animPaperPoseEntry | medium | 224 | yes | 100 | 4 | 8364862 | dont_inline around it to keep the animPaperPoseGetId call; u32 refcount cast to s32 |
