@@ -16220,6 +16220,20 @@
   },
   "size": 272
  },
+ "relf_04:func_80ca9864": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only fmuls operand order differs; pool constants referenced as extern lbl_80cf5090 array keeps base register; try swapping multiply operands",
+   "pct": 99.70588,
+   "ref": "wip/func_80ca9864 92ea2c5",
+   "time": 1797130079
+  },
+  "size": 136
+ },
  "search:func_80242938": {
   "builds": 2,
   "cap": 2,
