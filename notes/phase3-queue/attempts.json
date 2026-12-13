@@ -1511,6 +1511,20 @@
   },
   "size": 48
  },
+ "animdrv:evalProc": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "local overlay structs; worldPositions base in local then indexed store per component via Vec3 temp; 1.0f chain assign",
+   "pct": 100.0,
+   "ref": "6d7c66f",
+   "time": 1797139386
+  },
+  "size": 444
+ },
  "animdrv:func_80042ec8": {
   "builds": 2,
   "cap": 2,
