@@ -1797,3 +1797,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2643 | animdrv.c | animPaperPoseDisp | small | 120 | yes | 100 | 2 | a62de59 | declare counter before pointer |
 | 2644 | animdrv.c | animPoseDraw | small | 108 | yes | 100 | 1 | 30f069a | first draft matched |
 | 2645 | animdrv.c | animSetPaperTexObj | small | 116 | yes | 100 | 1 | c27aabc | ternaries; added AnimWork fields |
+| 2646 | animdrv.c | func_80042ec8 | medium | 164 | yes | 100 | 2 | 4759259 | negative arg is a name pointer: local copy inside the if; declare i before animCount |
