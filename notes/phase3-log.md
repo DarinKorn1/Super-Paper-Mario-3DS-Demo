@@ -1839,3 +1839,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2685 | animdrv.c | animPoseWorldMatrixEvalOn | medium | 340 | yes | 100 | 2 | 97872b1 | uninitialised u8 type for switch (coalesces into animPoseId register); added AnimPose 0x17C/0x180 fields |
 | 2686 | animdrv.c | animPoseWorldPositionEvalOn | medium | 340 | yes | 100 | 1 | 1426e6e | sibling of animPoseWorldMatrixEvalOn; flag 0x40, worldPositions at 0x174, count at 0x178 |
 | 2687 | animdrv.c | animPoseSetAnim | medium | 392 | yes | 100 | 3 | fd79c94 | returns s32 (header changed, curAnimIndex s32); needed dont_inline to keep func_80042ec8 call |
+| 2688 | animdrv.c | animGroupEntry | medium | 412 | yes | 100 | 1 | 3ed358b | matched first build: inline free-slot finder like textureGroupEntry, refCnt++ passed as fileAllocf arg |
