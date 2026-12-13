@@ -1833,6 +1833,20 @@
   },
   "size": 1348
  },
+ "animdrv:pushGXModelMtx_TransformNode__": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "modelled on JointNode; scale/rotate pivot blocks, 8-case flag switch; only jumptable case labels differed in fdiff",
+   "pct": 100.0,
+   "ref": "c198aaf",
+   "time": 1797141553
+  },
+  "size": 1384
+ },
  "animdrv:testAlloc": {
   "builds": 2,
   "cap": 2,
