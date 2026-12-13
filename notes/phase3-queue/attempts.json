@@ -1035,6 +1035,20 @@
   },
   "size": 204
  },
+ "animdrv:animPoseGetFlagF0": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "same body as animPoseGetAnimPosePtr, returns field 0xf0; needed a prototype",
+   "pct": 100.0,
+   "ref": "fb41dbf",
+   "time": 1797136504
+  },
+  "size": 208
+ },
  "animdrv:animSetPaperTexMtx": {
   "builds": 1,
   "cap": 1,
