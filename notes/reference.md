@@ -211,3 +211,9 @@ For a future 3DS build of the game, to test it like the Wii harness:
   play session as the Wii recording. (Azahar also has its own movie record/playback in the GUI.)
 - Compare the printed values with the Wii harness's samples at the same game frame, plus screenshots between 3DS builds.
 - The errors seen today (missing config/mac address files, no title id for a .3dsx) are normal for an empty user folder.
+
+## relF compile flags (2026-12-12)
+relF has no extab/extabindex sections, so it was evidently built with C++ exceptions off. `configure.py` `cflags_rel` has `-Cpp_exceptions off`
+(main.dol flags unchanged; all 124 non-relF objects byte-identical; checksums OK). With it on, linking any compiled relF unit fails for lack of
+`_eti_init_info`. Not yet proven by a linked matching unit: `relf_00` cannot link for another reason (its data is part of a larger pool; the
+auto split is not a real file boundary) and `dan.c` has an unresolved symbol name (`effSmallStarEntry`).

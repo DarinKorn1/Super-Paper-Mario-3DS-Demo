@@ -33,11 +33,24 @@ def run(cmd, timeout=3600):
     return r
 
 
+# padding edits object files in place and ninja does not notice: drop the ones padded by the last run so they are compiled afresh
+padded = t / 'build/padded.txt'
+if padded.exists():
+    for rel in padded.read_text(encoding='utf-8').split():
+        (t / rel).unlink(missing_ok=True)
+    padded.unlink()
 run([sys.executable, 'configure.py'] + (['--non-matching'] if mode == 'nonmatching' else []), timeout=600)
 run(['ninja'])
 if mode == 'nonmatching':  # keep later data 32-byte aligned (graphics data), then link again
-    for h in sorted((t / 'hybrid').rglob('*.s')):
+    # only units this branch really builds as hybrids (Equivalent); hybrid/ also holds leftovers of earlier runs, and padding a
+    # linked Matching unit moves all later data (the game then misbehaves even with no C swapped in)
+    cfg = (t / 'configure.py').read_text(encoding='utf-8')
+    hybrids = [h for h in sorted((t / 'hybrid').rglob('*.s'))
+               if f'Object(Equivalent, "{h.relative_to(t / "hybrid").with_suffix(".c").as_posix()}"' in cfg]
+    for h in hybrids:
         obj = t / 'build/EU0/src' / h.relative_to(t / 'hybrid').with_suffix('.o')
+        with padded.open('a', encoding='utf-8') as fh:
+            fh.write(obj.relative_to(t).as_posix() + '\n')
         print(run([sys.executable, '-I', str(root / 'notes/tools/pad_object.py'), str(obj)]).stdout.strip())
     os.utime(t / 'build/EU0/main.elf', (1, 1))  # older than its inputs: link again
     run(['ninja'])
