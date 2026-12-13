@@ -1217,6 +1217,20 @@
   },
   "size": 212
  },
+ "animdrv:animPoseSetAnim": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "returns s32 (header changed, curAnimIndex s32); needed dont_inline to keep func_80042ec8 call",
+   "pct": 100.0,
+   "ref": "fd79c94",
+   "time": 1797139196
+  },
+  "size": 392
+ },
  "animdrv:animPoseSetDispCallBack2": {
   "builds": 1,
   "cap": 1,
