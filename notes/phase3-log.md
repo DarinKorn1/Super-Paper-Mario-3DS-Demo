@@ -1817,3 +1817,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2663 | animdrv.c | animPoseSetMaterialLightFlagOff | medium | 228 | yes | 100 | 1 | 68a1e65 | same pattern as animPoseSetFlagF4Off, field 0xf8; matched first build |
 | 2664 | animdrv.c | animPoseSetMaterialLightFlagOn | medium | 228 | yes | 100 | 1 | 6df9e0c | copy of LightFlagOff sibling with /= on +0xf8; matched first build |
 | 2665 | animdrv.c | func_8004ca08 | medium | 228 | yes | 100 | 2 | 1f32613 | inlined getter written by hand under dont_inline so func_80042ec8 stays a call |
+| 2666 | animdrv.c | animPoseGetAnimBaseDataPtr | medium | 232 | yes | 100 | 1 | 81b1d1f | inlined pose validity asserts; matched first build |
