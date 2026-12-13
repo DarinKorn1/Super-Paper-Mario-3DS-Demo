@@ -1147,6 +1147,20 @@
   },
   "size": 236
  },
+ "animdrv:animPoseSetDispCallback": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "copy of sibling animPoseSetDispCallBack2 with offsets 0x16c/0x170; matched first build",
+   "pct": 100.0,
+   "ref": "acff08b",
+   "time": 1797137605
+  },
+  "size": 236
+ },
  "animdrv:animPoseSetFlagF0Off": {
   "builds": 1,
   "cap": 1,
