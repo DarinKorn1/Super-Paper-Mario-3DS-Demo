@@ -1287,6 +1287,20 @@
   },
   "size": 236
  },
+ "animdrv:animPoseSetEffectAnim": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "animPoseSetAnim body inlined by hand under dont_inline (keeps func_80042ec8 as call); only register numbering differs for effect id/pose",
+   "pct": 99.14815,
+   "ref": "wip/animPoseSetEffectAnim 654105e",
+   "time": 1797139718
+  },
+  "size": 540
+ },
  "animdrv:animPoseSetFlagF0Off": {
   "builds": 1,
   "cap": 1,
