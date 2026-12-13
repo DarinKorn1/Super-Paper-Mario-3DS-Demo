@@ -1830,3 +1830,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2676 | animdrv.c | func_8004cfa8 | medium | 288 | functionally complete | 99.86 | 3 | wip/func_8004cfa8 f09597b | only diff is fcmpu operand order on the rotY vs 0.0f compare; try zero in a local (z = 0.0f) per BRIEF trick |
 | 2677 | animdrv.c | func_80047170 | medium | 300 | yes | 100 | 1 | 82c19b8 | plain switch with case 1 first then 0/2 then 3; named AnimWork 0xe0 materialBlendType |
 | 2678 | animdrv.c | func_80043ca4 | medium | 308 | yes | 100 | 1 | 8a7e266 | Same shape as func_80043b90; startTime += now - pause time (OSTime 64-bit), matched first build |
+| 2679 | animdrv.c | animPoseGetGroupIdx | medium | 316 | yes | 100 | 3 | e86b3dd | modelled on animPoseGetAnimBaseDataPtr; declaring count before group, assigning after, fixed registers |
