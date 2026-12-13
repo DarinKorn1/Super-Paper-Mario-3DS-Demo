@@ -1849,3 +1849,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2695 | animdrv.c | func_8004cd30 | medium | 632 | yes | 100 | 1 | 3e2db32 | same shape as func_8004caec plus a linearMin arg calling GXInitTexObjFilter; added that prototype to gx.h; matched first build |
 | 2696 | animdrv.c | animPoseSetPaperAnim | medium | 636 | yes | 100 | 5 | 626f619 | inline checked-pointer helper; dont_inline around func_80042ec8; named pose fields 0x90/0x9c |
 | 2697 | animdrv.c | animPoseSetPaperAnimGroup | large | 692 | yes | 100 | 2 | fe95886 | inline checked-pose helper; dont_inline on animPaperPoseGetId kept the call |
+| 2698 | animdrv.c | animPoseDrawShape | large | 852 | functionally complete | 98.80 | 3 | wip/animPoseDrawShape df65536 | functionally complete: register numbering only; inline paper-pose buffer setup around animPoseMain |

@@ -1091,6 +1091,20 @@
   },
   "size": 108
  },
+ "animdrv:animPoseDrawShape": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "functionally complete: register numbering only; inline paper-pose buffer setup around animPoseMain",
+   "pct": 98.80282,
+   "ref": "wip/animPoseDrawShape df65536",
+   "time": 1797140455
+  },
+  "size": 852
+ },
  "animdrv:animPoseGetAnimBaseDataPtr": {
   "builds": 1,
   "cap": 1,
