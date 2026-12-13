@@ -979,6 +979,48 @@
   },
   "size": 28
  },
+ "animdrv:animPaperPoseDisp": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "declare counter before pointer",
+   "pct": 100.0,
+   "ref": "a62de59",
+   "time": 1797135669
+  },
+  "size": 120
+ },
+ "animdrv:animPoseDraw": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "first draft matched",
+   "pct": 100.0,
+   "ref": "30f069a",
+   "time": 1797135466
+  },
+  "size": 108
+ },
+ "animdrv:animSetPaperTexObj": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "ternaries; added AnimWork fields",
+   "pct": 100.0,
+   "ref": "c27aabc",
+   "time": 1797135572
+  },
+  "size": 116
+ },
  "animdrv:animTimeGetTime": {
   "builds": 1,
   "cap": 1,

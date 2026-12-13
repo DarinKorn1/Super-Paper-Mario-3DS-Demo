@@ -1794,3 +1794,6 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2640 | animdrv.c | animGetPtr | tiny | 8 | yes | 100 | 1 | 1eb6b69 | static wp pointing to static work |
 | 2641 | animdrv.c | animMain | tiny | 28 | yes | 100 | 1 | 05237f9 | float 0.0f, callback cast |
 | 2642 | animdrv.c | animTimeGetTime | tiny | 48 | yes | 100 | 1 | 08c9e8a | OSTicksToMilliseconds(gp->time) |
+| 2643 | animdrv.c | animPaperPoseDisp | small | 120 | yes | 100 | 2 | a62de59 | declare counter before pointer |
+| 2644 | animdrv.c | animPoseDraw | small | 108 | yes | 100 | 1 | 30f069a | first draft matched |
+| 2645 | animdrv.c | animSetPaperTexObj | small | 116 | yes | 100 | 1 | c27aabc | ternaries; added AnimWork fields |
