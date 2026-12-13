@@ -1035,6 +1035,20 @@
   },
   "size": 204
  },
+ "animdrv:animSetPaperTexMtx": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "added paperTexMtx[3] and paperTexMtxPtr[3] to AnimWork; three null-or-PSMTXCopy blocks, matched first build",
+   "pct": 100.0,
+   "ref": "30aafbd",
+   "time": 1797136414
+  },
+  "size": 204
+ },
  "animdrv:animSetPaperTexObj": {
   "builds": 1,
   "cap": 1,
