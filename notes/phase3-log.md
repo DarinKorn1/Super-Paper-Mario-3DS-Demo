@@ -1811,3 +1811,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2657 | animdrv.c | animPaperPoseEntry | medium | 224 | yes | 100 | 4 | 8364862 | dont_inline around it to keep the animPaperPoseGetId call; u32 refcount cast to s32 |
 | 2658 | animdrv.c | animPoseSetFlagF0Off | medium | 228 | yes | 100 | 1 | 7870a1c | matched first build from sibling valid-check pattern plus andc on +0xf0 |
 | 2659 | animdrv.c | animPoseSetFlagF0On | medium | 228 | yes | 100 | 1 | c37c82f | copied sibling animPoseSetFlagF0Off with /= instead of &= ~ |
+| 2660 | animdrv.c | animPoseSetFlagF4Off | medium | 228 | yes | 100 | 1 | 702d6ad | same shape as animPoseSetFlagF0Off with offset 0xf4; matched first build |
