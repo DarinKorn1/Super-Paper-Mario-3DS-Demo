@@ -1441,6 +1441,20 @@
   },
   "size": 228
  },
+ "animdrv:func_8004cfa8": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only diff is fcmpu operand order on the rotY vs 0.0f compare; try zero in a local (z = 0.0f) per BRIEF trick",
+   "pct": 99.861115,
+   "ref": "wip/func_8004cfa8 f09597b",
+   "time": 1797138197
+  },
+  "size": 288
+ },
  "animdrv:testAlloc": {
   "builds": 2,
   "cap": 2,
