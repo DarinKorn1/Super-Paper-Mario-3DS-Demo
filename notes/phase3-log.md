@@ -1848,3 +1848,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2694 | animdrv.c | func_8004caec | medium | 580 | yes | 100 | 6 | a18d176 | cap reached; if/else was if-converted, fix is else-if chain (flags&4/&1) and wrapT declared before wrapS (final form not build.py-tested); added GXTlutObj/TLUT prototypes, GXInitTexObjLOD filters u32 |
 | 2695 | animdrv.c | func_8004cd30 | medium | 632 | yes | 100 | 1 | 3e2db32 | same shape as func_8004caec plus a linearMin arg calling GXInitTexObjFilter; added that prototype to gx.h; matched first build |
 | 2696 | animdrv.c | animPoseSetPaperAnim | medium | 636 | yes | 100 | 5 | 626f619 | inline checked-pointer helper; dont_inline around func_80042ec8; named pose fields 0x90/0x9c |
+| 2697 | animdrv.c | animPoseSetPaperAnimGroup | large | 692 | yes | 100 | 2 | fe95886 | inline checked-pose helper; dont_inline on animPaperPoseGetId kept the call |
