@@ -965,6 +965,20 @@
   },
   "size": 8
  },
+ "animdrv:animGroupBaseAsync": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "static inline name lookup; only the two loop increments are swapped: try 'entry += 0x20, i += 0x20' in the for header",
+   "pct": 99.756096,
+   "ref": "wip/animGroupBaseAsync 0222516",
+   "time": 1797138884
+  },
+  "size": 328
+ },
  "animdrv:animMain": {
   "builds": 1,
   "cap": 1,
