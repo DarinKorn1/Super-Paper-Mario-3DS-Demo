@@ -1371,6 +1371,20 @@
   },
   "size": 236
  },
+ "animdrv:animSetMaterial_ChangeTexture": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "enum-like raw int args via function-pointer casts on GXLoadTexObj/GXSetTexCoordGen2; left: reversed index layerIds[count-i-1] codegen (add+lwz -4) and register order; variants hit cap",
+   "pct": 95.987656,
+   "ref": "wip/animSetMaterial_ChangeTexture 6585dcc",
+   "time": 1797138782
+  },
+  "size": 324
+ },
  "animdrv:animSetPaperTexMtx": {
   "builds": 1,
   "cap": 1,
