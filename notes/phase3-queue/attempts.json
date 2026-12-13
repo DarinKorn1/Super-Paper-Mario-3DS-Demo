@@ -1049,6 +1049,20 @@
   },
   "size": 200
  },
+ "animdrv:animPaperPoseRelease": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "inline get-ptr + release helper; texGroup declared before animGroup fixed r29/r30; header return type s32 to void",
+   "pct": 100.0,
+   "ref": "af26b88",
+   "time": 1797139509
+  },
+  "size": 516
+ },
  "animdrv:animPoseDraw": {
   "builds": 1,
   "cap": 1,
