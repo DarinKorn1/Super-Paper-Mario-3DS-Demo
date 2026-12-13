@@ -1049,6 +1049,20 @@
   },
   "size": 208
  },
+ "animdrv:animPoseGetFlagF4": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "same as GetFlagF0 with offset 0xf4; replaced UNKNOWN_FUNCTION in header with real signature",
+   "pct": 100.0,
+   "ref": "3bd6879",
+   "time": 1797136583
+  },
+  "size": 208
+ },
  "animdrv:animSetPaperTexMtx": {
   "builds": 1,
   "cap": 1,

@@ -1803,3 +1803,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2649 | animdrv.c | animPoseGetAnimPosePtr | medium | 204 | yes | 100 | 1 | c618f08 | m2c draft; bool range check plus __assert2 with pool-label offsets; matched first build |
 | 2650 | animdrv.c | animSetPaperTexMtx | medium | 204 | yes | 100 | 1 | 30aafbd | added paperTexMtx[3] and paperTexMtxPtr[3] to AnimWork; three null-or-PSMTXCopy blocks, matched first build |
 | 2651 | animdrv.c | animPoseGetFlagF0 | medium | 208 | yes | 100 | 2 | fb41dbf | same body as animPoseGetAnimPosePtr, returns field 0xf0; needed a prototype |
+| 2652 | animdrv.c | animPoseGetFlagF4 | medium | 208 | yes | 100 | 2 | 3bd6879 | same as GetFlagF0 with offset 0xf4; replaced UNKNOWN_FUNCTION in header with real signature |
