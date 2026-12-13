@@ -1287,6 +1287,20 @@
   },
   "size": 212
  },
+ "animdrv:animPoseRelease": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "Same body as animPoseAutoRelease's inline; header return type s32->void; only group/texGroup register swap (r29/r30) in both release paths left",
+   "pct": 99.74308,
+   "ref": "wip/animPoseRelease 11450c5",
+   "time": 1797141102
+  },
+  "size": 1012
+ },
  "animdrv:animPoseSetAnim": {
   "builds": 3,
   "cap": 3,
