@@ -1785,3 +1785,12 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2631 | relf_01.c | func_80c47808 | small | 104 | incomplete | 92.12 | 4 | wip/func_80c47808 00a744a | literal strings; only relF string pool offsets differ (split boundary) |
 | 2632 | relf_01.c | func_80c48390 | small | 104 | incomplete | 99.99 | 2 | wip/func_80c48390 ea670b3 | gave up at 2/4: 100% by objdiff but wrong value: literal strings; only relF string pool offsets differ (split boundary) |
 | 2633 | relf_01.c | func_80c48654 | small | 104 | incomplete | 99.99 | 1 | wip/func_80c48654 bf25e1b | gave up at 1/4: 100% by objdiff but wrong value: literal strings; only relF string pool offsets differ (split boundary) |
+| 2634 | animdrv.c | animPoseRefresh | huge | 2216 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2635 | animdrv.c | animPoseEntry | huge | 2380 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2636 | animdrv.c | animPoseMain | huge | 5180 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2637 | animdrv.c | renderProc | huge | 3420 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2638 | animdrv.c | animPaperPoseDispSub | huge | 2336 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2639 | animdrv.c | animPoseDisp_MakeExtTexture | huge | 4372 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2640 | animdrv.c | animGetPtr | tiny | 8 | yes | 100 | 1 | 1eb6b69 | static wp pointing to static work |
+| 2641 | animdrv.c | animMain | tiny | 28 | yes | 100 | 1 | 05237f9 | float 0.0f, callback cast |
+| 2642 | animdrv.c | animTimeGetTime | tiny | 48 | yes | 100 | 1 | 08c9e8a | OSTicksToMilliseconds(gp->time) |

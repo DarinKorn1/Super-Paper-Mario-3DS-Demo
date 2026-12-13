@@ -951,6 +951,48 @@
   },
   "size": 1752
  },
+ "animdrv:animGetPtr": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "static wp pointing to static work",
+   "pct": 100.0,
+   "ref": "1eb6b69",
+   "time": 1797135203
+  },
+  "size": 8
+ },
+ "animdrv:animMain": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "float 0.0f, callback cast",
+   "pct": 100.0,
+   "ref": "05237f9",
+   "time": 1797135335
+  },
+  "size": 28
+ },
+ "animdrv:animTimeGetTime": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "OSTicksToMilliseconds(gp->time)",
+   "pct": 100.0,
+   "ref": "08c9e8a",
+   "time": 1797135276
+  },
+  "size": 48
+ },
  "bgdrv:bgInit": {
   "builds": 1,
   "cap": 1,

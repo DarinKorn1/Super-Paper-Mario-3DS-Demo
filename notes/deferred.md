@@ -105,6 +105,12 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | func_80244740 | search.c | 5212 | huge (over 2,044 B): stub left |
 | func_802473a8 | search.c | 8880 | huge (over 2,044 B): stub left |
 | func_80249b28 | search.c | 2752 | huge (over 2,044 B): stub left |
+| animPoseRefresh | animdrv.c | 2216 | huge (over 2,044 B): stub left |
+| animPoseEntry | animdrv.c | 2380 | huge (over 2,044 B): stub left |
+| animPoseMain | animdrv.c | 5180 | huge (over 2,044 B): stub left |
+| renderProc | animdrv.c | 3420 | huge (over 2,044 B): stub left |
+| animPaperPoseDispSub | animdrv.c | 2336 | huge (over 2,044 B): stub left |
+| animPoseDisp_MakeExtTexture | animdrv.c | 4372 | huge (over 2,044 B): stub left |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)
