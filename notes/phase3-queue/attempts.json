@@ -1525,6 +1525,20 @@
   },
   "size": 260
  },
+ "animdrv:textureGroupEntry": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register-only diff: free-slot pointer in r29 vs r27; free-slot search as static inline with out pointer gave the branch shape",
+   "pct": 99.625,
+   "ref": "wip/textureGroupEntry e8919be",
+   "time": 1797138623
+  },
+  "size": 320
+ },
  "bgdrv:bgInit": {
   "builds": 1,
   "cap": 1,

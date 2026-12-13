@@ -1832,3 +1832,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2678 | animdrv.c | func_80043ca4 | medium | 308 | yes | 100 | 1 | 8a7e266 | Same shape as func_80043b90; startTime += now - pause time (OSTime 64-bit), matched first build |
 | 2679 | animdrv.c | animPoseGetGroupIdx | medium | 316 | yes | 100 | 3 | e86b3dd | modelled on animPoseGetAnimBaseDataPtr; declaring count before group, assigning after, fixed registers |
 | 2680 | animdrv.c | animPoseGetShapeIdx | medium | 316 | yes | 100 | 1 | 9fc1312 | same as animPoseGetGroupIdx with shapes/shapeCount, stride 0xa8; matched first build |
+| 2681 | animdrv.c | textureGroupEntry | medium | 320 | incomplete | 99.62 | 6 | wip/textureGroupEntry e8919be | register-only diff: free-slot pointer in r29 vs r27; free-slot search as static inline with out pointer gave the branch shape |
