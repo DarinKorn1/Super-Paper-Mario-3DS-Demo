@@ -1842,3 +1842,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2688 | animdrv.c | animGroupEntry | medium | 412 | yes | 100 | 1 | 3ed358b | matched first build: inline free-slot finder like textureGroupEntry, refCnt++ passed as fileAllocf arg |
 | 2689 | animdrv.c | evalProc | medium | 444 | yes | 100 | 3 | 6d7c66f | local overlay structs; worldPositions base in local then indexed store per component via Vec3 temp; 1.0f chain assign |
 | 2690 | animdrv.c | animPaperPoseRelease | medium | 516 | yes | 100 | 3 | af26b88 | inline get-ptr + release helper; texGroup declared before animGroup fixed r29/r30; header return type s32 to void |
+| 2691 | animdrv.c | animPoseSetLocalTime | medium | 520 | functionally complete | 99.15 | 3 | wip/animPoseSetLocalTime 54d0d16 | register swap only (work ptr r30 / pose r31 swapped); inlined animTimeGetTime, (u64)(16.666666f*time), added OSTime unknown_0x90 to AnimPose |

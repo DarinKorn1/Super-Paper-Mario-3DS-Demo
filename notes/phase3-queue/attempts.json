@@ -1357,6 +1357,20 @@
   },
   "size": 236
  },
+ "animdrv:animPoseSetLocalTime": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register swap only (work ptr r30 / pose r31 swapped); inlined animTimeGetTime, (u64)(16.666666f*time), added OSTime unknown_0x90 to AnimPose",
+   "pct": 99.15385,
+   "ref": "wip/animPoseSetLocalTime 54d0d16",
+   "time": 1797139620
+  },
+  "size": 520
+ },
  "animdrv:animPoseSetLocalTimeRate": {
   "builds": 1,
   "cap": 1,
