@@ -1780,3 +1780,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2626 | relf_01.c | func_80c474dc | small | 84 | incomplete | 97.10 | 3 | wip/func_80c474dc 59db36d | gave up at 3/4: only string pool offsets differ (literals S_1/S_1B); extern-label form is 100% but refused by value check |
 | 2627 | relf_01.c | func_80c47f0c | small | 68 | yes | 100 | 1 | 236180e | straightforward free and null |
 | 2628 | relf_01.c | func_80c48134 | small | 84 | yes | 100 | 1 | 1d6ff07 | struct flags bit test with stride 0x1c |
+| 2629 | relf_01.c | func_80c46fc4 | small | 112 | yes | 100 | 1 | 4987bab | NPCEntry fields m_Anim.m_nPoseId, flag8, flagC |
+| 2630 | relf_01.c | func_80c47034 | small | 100 | yes | 100 | 1 | 806e5f8 | m2c draft, typed MobjEntry |
+| 2631 | relf_01.c | func_80c47808 | small | 104 | incomplete | 92.12 | 4 | wip/func_80c47808 00a744a | literal strings; only relF string pool offsets differ (split boundary) |
+| 2632 | relf_01.c | func_80c48390 | small | 104 | incomplete | 99.99 | 2 | wip/func_80c48390 ea670b3 | gave up at 2/4: 100% by objdiff but wrong value: literal strings; only relF string pool offsets differ (split boundary) |
+| 2633 | relf_01.c | func_80c48654 | small | 104 | incomplete | 99.99 | 1 | wip/func_80c48654 bf25e1b | gave up at 1/4: 100% by objdiff but wrong value: literal strings; only relF string pool offsets differ (split boundary) |

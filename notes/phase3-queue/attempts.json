@@ -16304,6 +16304,34 @@
   },
   "size": 36
  },
+ "relf_01:func_80c46fc4": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "NPCEntry fields m_Anim.m_nPoseId, flag8, flagC",
+   "pct": 100.0,
+   "ref": "4987bab",
+   "time": 1797132291
+  },
+  "size": 112
+ },
+ "relf_01:func_80c47034": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "m2c draft, typed MobjEntry",
+   "pct": 100.0,
+   "ref": "806e5f8",
+   "time": 1797131756
+  },
+  "size": 100
+ },
  "relf_01:func_80c474dc": {
   "builds": 3,
   "cap": 3,
@@ -16317,6 +16345,20 @@
    "time": 1797131487
   },
   "size": 84
+ },
+ "relf_01:func_80c47808": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "literal strings; only relF string pool offsets differ (split boundary)",
+   "pct": 92.11539,
+   "ref": "wip/func_80c47808 00a744a",
+   "time": 1797131925
+  },
+  "size": 104
  },
  "relf_01:func_80c47ecc": {
   "builds": 1,
@@ -16359,6 +16401,34 @@
    "time": 1797131333
   },
   "size": 84
+ },
+ "relf_01:func_80c48390": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "gave up at 2/4: 100% by objdiff but wrong value: literal strings; only relF string pool offsets differ (split boundary)",
+   "pct": 99.99,
+   "ref": "wip/func_80c48390 ea670b3",
+   "time": 1797132111
+  },
+  "size": 104
+ },
+ "relf_01:func_80c48654": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "gave up at 1/4: 100% by objdiff but wrong value: literal strings; only relF string pool offsets differ (split boundary)",
+   "pct": 99.99,
+   "ref": "wip/func_80c48654 bf25e1b",
+   "time": 1797132204
+  },
+  "size": 104
  },
  "relf_01:func_80c486bc": {
   "builds": 2,
