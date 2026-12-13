@@ -1609,6 +1609,20 @@
   },
   "size": 48
  },
+ "animdrv:dispProc": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "registers fixed by local decl order mtx, smooth, ofs; left: 0.04 lerp constant goes to f0 instead of f2 in the 3x3 smoothing block (try other lerp form)",
+   "pct": 98.12236,
+   "ref": "wip/dispProc 3aa904d",
+   "time": 1797140799
+  },
+  "size": 948
+ },
  "animdrv:evalProc": {
   "builds": 3,
   "cap": 3,

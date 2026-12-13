@@ -1851,3 +1851,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2697 | animdrv.c | animPoseSetPaperAnimGroup | large | 692 | yes | 100 | 2 | fe95886 | inline checked-pose helper; dont_inline on animPaperPoseGetId kept the call |
 | 2698 | animdrv.c | animPoseDrawShape | large | 852 | functionally complete | 98.80 | 3 | wip/animPoseDrawShape df65536 | functionally complete: register numbering only; inline paper-pose buffer setup around animPoseMain |
 | 2699 | animdrv.c | func_8004d96c | large | 880 | yes | 100 | 8 | 174063a | pose = &wp->poses[id] after checked call; paper-pose update as inline taking pose, buffer setup as nested inline taking AnimPoseData |
+| 2700 | animdrv.c | dispProc | large | 948 | functionally complete | 98.12 | 3 | wip/dispProc 3aa904d | registers fixed by local decl order mtx, smooth, ofs; left: 0.04 lerp constant goes to f0 instead of f2 in the 3x3 smoothing block (try other lerp form) |
