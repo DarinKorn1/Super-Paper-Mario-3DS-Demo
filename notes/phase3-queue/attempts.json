@@ -1413,6 +1413,20 @@
   },
   "size": 276
  },
+ "animdrv:func_80043ca4": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "Same shape as func_80043b90; startTime += now - pause time (OSTime 64-bit), matched first build",
+   "pct": 100.0,
+   "ref": "8a7e266",
+   "time": 1797138324
+  },
+  "size": 308
+ },
  "animdrv:func_800451c4": {
   "builds": 1,
   "cap": 1,
