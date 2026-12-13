@@ -1824,3 +1824,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2670 | animdrv.c | animPoseSetStartTime | medium | 236 | yes | 100 | 1 | fbbbccf | 64-bit OSTime argument (r5:r6) stored to AnimPose.startTime at 0x18; matched first build |
 | 2671 | animdrv.c | animPoseGetCurrentAnim | medium | 248 | yes | 100 | 1 | 3e077c9 | matched first build; m2c draft plus existing animPoseGetAnimBaseDataPtr pattern, data->anims[curAnimIndex].name |
 | 2672 | animdrv.c | animPoseSetMaterialEvtColor | medium | 248 | yes | 100 | 1 | d6ab9e4 | byte-wise GXColor stores through u8 pose pointer; matched first build |
+| 2673 | animdrv.c | animPoseGetAnimDataPtr | medium | 252 | yes | 100 | 1 | 83c07e8 | matched first build, modelled on animPoseGetAnimBaseDataPtr with a local AnimPose pointer |

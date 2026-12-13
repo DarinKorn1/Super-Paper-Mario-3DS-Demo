@@ -1049,6 +1049,20 @@
   },
   "size": 232
  },
+ "animdrv:animPoseGetAnimDataPtr": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "matched first build, modelled on animPoseGetAnimBaseDataPtr with a local AnimPose pointer",
+   "pct": 100.0,
+   "ref": "83c07e8",
+   "time": 1797137927
+  },
+  "size": 252
+ },
  "animdrv:animPoseGetAnimPosePtr": {
   "builds": 1,
   "cap": 1,
