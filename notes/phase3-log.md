@@ -1766,3 +1766,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2612 | relf_00.c | func_80c459ac | medium | 164 | yes | 100 | 1 | 607158a | effect ctor call, extern decls local |
 | 2613 | relf_00.c | func_80c45acc | medium | 272 | yes | 100 | 3 | b09410a | i before p order; local rodata string and data script defs |
 | 2614 | relf_04.c | func_80ca9864 | medium | 136 | functionally complete | 99.71 | 4 | wip/func_80ca9864 92ea2c5 | only fmuls operand order differs; pool constants referenced as extern lbl_80cf5090 array keeps base register; try swapping multiply operands |
+| 2615 | relf_04.c | func_80ca9a20 | medium | 184 | yes | 100 | 3 | cf114d0 | added MarioWork unk_21c field in mario.h; prototype needed for -W error; only literal label differs |

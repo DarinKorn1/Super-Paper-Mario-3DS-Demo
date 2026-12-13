@@ -16234,6 +16234,20 @@
   },
   "size": 136
  },
+ "relf_04:func_80ca9a20": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "added MarioWork unk_21c field in mario.h; prototype needed for -W error; only literal label differs",
+   "pct": 100.0,
+   "ref": "cf114d0",
+   "time": 1797130226
+  },
+  "size": 184
+ },
  "search:func_80242938": {
   "builds": 2,
   "cap": 2,
