@@ -1821,3 +1821,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2667 | animdrv.c | animPoseSetDispCallBack2 | medium | 236 | yes | 100 | 1 | c817bd9 | same validity-check pattern as neighbours; stores at 0x108/0x10c; matched first build |
 | 2668 | animdrv.c | animPoseSetDispCallback | medium | 236 | yes | 100 | 1 | acff08b | copy of sibling animPoseSetDispCallBack2 with offsets 0x16c/0x170; matched first build |
 | 2669 | animdrv.c | animPoseSetGXFunc | medium | 236 | yes | 100 | 2 | 80910ae | pose pointer local after asserts for the two stores; gave prototype in animdrv.h |
+| 2670 | animdrv.c | animPoseSetStartTime | medium | 236 | yes | 100 | 1 | fbbbccf | 64-bit OSTime argument (r5:r6) stored to AnimPose.startTime at 0x18; matched first build |
