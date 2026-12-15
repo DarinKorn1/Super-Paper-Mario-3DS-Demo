@@ -1880,3 +1880,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2726 | relf_01.c | func_80c46a70 | medium | 184 | yes | 100 | 1 | 541fd5a | straight match, same pattern as func_80c46970 |
 | 2727 | relf_01.c | func_80c46b28 | medium | 344 | yes | 100 | 1 | c82e809 | switch on 7 cases, matched first build |
 | 2728 | relf_01.c | func_80c46c80 | medium | 276 | yes | 100 | 2 | e74702a | jumptable label only; plain switch with string offsets |
+| 2729 | relf_01.c | func_80c46e14 | medium | 240 | yes | 100 | 5 | 242c896 | switch with cases 0,1 gave the bge/b shape |

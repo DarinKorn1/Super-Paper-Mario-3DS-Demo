@@ -17522,6 +17522,20 @@
   },
   "size": 128
  },
+ "relf_01:func_80c46e14": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "switch with cases 0,1 gave the bge/b shape",
+   "pct": 100.0,
+   "ref": "242c896",
+   "time": 1797367356
+  },
+  "size": 240
+ },
  "relf_01:func_80c46f04": {
   "builds": 1,
   "cap": 1,
