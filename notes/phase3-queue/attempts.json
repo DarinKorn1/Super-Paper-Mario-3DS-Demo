@@ -17326,6 +17326,20 @@
   },
   "size": 296
  },
+ "relf_01:func_80c45fb8": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "switch(a) gave beq/b layout; only magic double pool label differs",
+   "pct": 100.0,
+   "ref": "4ef201c",
+   "time": 1797366267
+  },
+  "size": 400
+ },
  "relf_01:func_80c46554": {
   "builds": 1,
   "cap": 1,
