@@ -951,6 +951,20 @@
   },
   "size": 1752
  },
+ "animdrv:_animPoseDrawMtx": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "reused animDrawPoseMain inline (moved earlier); locals declared data,animData,param3,param4 then assigned; separate stage copy of xluStage; header prototype added",
+   "pct": 99.97881,
+   "ref": "wip/_animPoseDrawMtx 8d311e2",
+   "time": 1797314468
+  },
+  "size": 1888
+ },
  "animdrv:animGetPtr": {
   "builds": 1,
   "cap": 1,
