@@ -111,6 +111,22 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | renderProc | animdrv.c | 3420 | huge (over 2,044 B): stub left |
 | animPaperPoseDispSub | animdrv.c | 2336 | huge (over 2,044 B): stub left |
 | animPoseDisp_MakeExtTexture | animdrv.c | 4372 | huge (over 2,044 B): stub left |
+| func_800533cc | cam_road.c | 2300 | huge, left out of the Antigravity queue 2026-12-15 |
+| func_80052734 | cam_road.c | 2660 | huge, left out of the Antigravity queue 2026-12-15 |
+| func_8004fa9c | cam_road.c | 3048 | huge, left out of the Antigravity queue 2026-12-15 |
+| func_80050684 | cam_road.c | 3172 | huge, left out of the Antigravity queue 2026-12-15 |
+| func_800513d0 | cam_road.c | 3464 | huge, left out of the Antigravity queue 2026-12-15 |
+| evt_mobj_blk | evt_mobj.c | 2072 | huge, left out of the Antigravity queue 2026-12-15 |
+| mobj_blk | evt_mobj.c | 2384 | huge, left out of the Antigravity queue 2026-12-15 |
+| wpadMain | wpadmgr.c | 2848 | huge, left out of the Antigravity queue 2026-12-15 |
+| seq_mapChangeMain | seq_mapchange.c | 2868 | huge, left out of the Antigravity queue 2026-12-15 |
+| seq_logoDisp | seq_logo.c | 3136 | huge, left out of the Antigravity queue 2026-12-15 |
+| homebuttonMain | homebuttondrv.c | 2180 | huge, left out of the Antigravity queue 2026-12-15 |
+| loadMain | seq_load_sub.c | 4468 | huge, left out of the Antigravity queue 2026-12-15 |
+| func_8017e880 | seq_load_sub.c | 9296 | huge, left out of the Antigravity queue 2026-12-15 |
+| spsndBGMMain | spmario_snd.c | 2052 | huge, left out of the Antigravity queue 2026-12-15 |
+| __spsndSFXOn | spmario_snd.c | 2264 | huge, left out of the Antigravity queue 2026-12-15 |
+| spsndSFXMain | spmario_snd.c | 5960 | huge, left out of the Antigravity queue 2026-12-15 |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)

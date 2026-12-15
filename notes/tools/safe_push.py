@@ -22,6 +22,9 @@ if run(['git', 'status', '--porcelain']).stdout.strip():
     sys.exit('REFUSED: spm-decomp has uncommitted changes')
 b = run(['ninja'])
 if b.returncode:
+    import os
+    if os.environ.get('SAFE_PUSH_LOG'):  # debugging aid: keep the whole failed build output
+        Path(os.environ['SAFE_PUSH_LOG']).write_text(b.stdout + b.stderr, encoding='utf-8', errors='replace')
     tail = [l for l in (b.stdout + b.stderr).splitlines() if l.strip() and not re.match(r'\[\d+/\d+\]', l)]
     print('\n'.join(tail[-15:]))
     sys.exit('REFUSED: ninja failed')

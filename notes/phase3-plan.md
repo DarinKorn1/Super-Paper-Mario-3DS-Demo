@@ -106,24 +106,24 @@ Check also each file's header under `spm-headers/include/spm/`.
 | 65 | `evt_cam.c` | NonStarted | 21 | 4,132 | Map and file adjacent | create stub source + `configure.py` entry check first |
 | 66 | `evt_hit.c` | NonStarted | 16 | 6,060 | Map and file adjacent | largest `func_800ebd74` 1,364 B; create stub source + `configure.py` entry check first |
 | 67 | `evt_door.c` | NonStarted | 55 | 18,444 | Map and file adjacent | huge fn `func_800e47a8` 3,852 B; create stub source + `configure.py` entry check first |
-| 68 | `cam_road.c` | NonStarted | 19 | 18,888 | Map and file adjacent | huge fn `func_800513d0` 3,464 B; create stub source + `configure.py` entry check first |
-| 69 | `evt_mobj.c` | NonStarted | 68 | 31,984 | Map and file adjacent | huge fn `mobj_blk` 2,384 B; create stub source + `configure.py` entry check first |
+| 68 | `cam_road.c` | ANTIGRAVITY (2026-12-15) | 19 | 18,888 | Map and file adjacent | huge fn `func_800513d0` 3,464 B; create stub source + `configure.py` entry check first |
+| 69 | `evt_mobj.c` | ANTIGRAVITY (2026-12-15) | 68 | 31,984 | Map and file adjacent | huge fn `mobj_blk` 2,384 B; create stub source + `configure.py` entry check first |
 | | **Area 7 Core loop, sequences, OS wrappers**: boot, scene sequencing, input, sound, GX helpers | | | | | |
-| 70 | `seq_game.c` | NonMatching | 6 | 2,288 | Core loop, sequences, OS wrappers |  |
-| 71 | `wpadmgr.c` | NonMatching | 1 | 2,848 | Core loop, sequences, OS wrappers | huge fn `wpadMain` 2,848 B; upstream/wpadmgr has nothing beyond master |
-| 72 | `seq_mapchange.c` | NonMatching | 3 | 3,280 | Core loop, sequences, OS wrappers | huge fn `seq_mapChangeMain` 2,868 B |
-| 73 | `seq_logo.c` | NonMatching | 3 | 3,504 | Core loop, sequences, OS wrappers | huge fn `seq_logoDisp` 3,136 B |
-| 74 | `spmario.c` | NonMatching | 5 | 4,576 | Core loop, sequences, OS wrappers | largest `spmarioInit` 1,788 B |
-| 75 | `evt_nand.c` | NonStarted | 12 | 1,024 | Core loop, sequences, OS wrappers | create stub source + `configure.py` entry check first |
-| 76 | `seq_load.c` | NonStarted | 4 | 1,404 | Core loop, sequences, OS wrappers | largest `seq_loadMain` 1,248 B; create stub source + `configure.py` entry check first |
-| 77 | `seq_gameover.c` | NonStarted | 3 | 1,500 | Core loop, sequences, OS wrappers | largest `seq_gameOverMain` 1,128 B; create stub source + `configure.py` entry check first |
-| 78 | `homebuttondrv.c` | NonStarted | 10 | 4,400 | Core loop, sequences, OS wrappers | huge fn `homebuttonMain` 2,180 B; create stub source + `configure.py` entry check first |
-| 79 | `evt_snd.c` | NonStarted | 54 | 5,700 | Core loop, sequences, OS wrappers | create stub source + `configure.py` entry check first |
-| 80 | `gxsub.c` | NonStarted | 17 | 7,268 | Core loop, sequences, OS wrappers | largest `gxsubDrawDottedLine` 1,168 B; create stub source + `configure.py` entry check first |
-| 81 | `seq_load_sub.c` | NonStarted | 6 | 15,560 | Core loop, sequences, OS wrappers | huge fn `func_8017e880` 9,296 B; create stub source + `configure.py` entry check first |
-| 82 | `spmario_snd.c` | NonStarted | 86 | 27,172 | Core loop, sequences, OS wrappers | huge fn `spsndSFXMain` 5,960 B; create stub source + `configure.py` entry check first |
+| 70 | `seq_game.c` | ANTIGRAVITY (2026-12-15) | 6 | 2,288 | Core loop, sequences, OS wrappers |  |
+| 71 | `wpadmgr.c` | ANTIGRAVITY (2026-12-15) | 1 | 2,848 | Core loop, sequences, OS wrappers | huge fn `wpadMain` 2,848 B; upstream/wpadmgr has nothing beyond master |
+| 72 | `seq_mapchange.c` | ANTIGRAVITY (2026-12-15) | 3 | 3,280 | Core loop, sequences, OS wrappers | huge fn `seq_mapChangeMain` 2,868 B |
+| 73 | `seq_logo.c` | ANTIGRAVITY (2026-12-15) | 3 | 3,504 | Core loop, sequences, OS wrappers | huge fn `seq_logoDisp` 3,136 B |
+| 74 | `spmario.c` | ANTIGRAVITY (2026-12-15) | 5 | 4,576 | Core loop, sequences, OS wrappers | largest `spmarioInit` 1,788 B |
+| 75 | `evt_nand.c` | ANTIGRAVITY (2026-12-15) | 12 | 1,024 | Core loop, sequences, OS wrappers | create stub source + `configure.py` entry check first |
+| 76 | `seq_load.c` | ANTIGRAVITY (2026-12-15) | 4 | 1,404 | Core loop, sequences, OS wrappers | largest `seq_loadMain` 1,248 B; create stub source + `configure.py` entry check first |
+| 77 | `seq_gameover.c` | ANTIGRAVITY (2026-12-15) | 3 | 1,500 | Core loop, sequences, OS wrappers | largest `seq_gameOverMain` 1,128 B; create stub source + `configure.py` entry check first |
+| 78 | `homebuttondrv.c` | ANTIGRAVITY (2026-12-15) | 10 | 4,400 | Core loop, sequences, OS wrappers | huge fn `homebuttonMain` 2,180 B; create stub source + `configure.py` entry check first |
+| 79 | `evt_snd.c` | ANTIGRAVITY (2026-12-15) | 54 | 5,700 | Core loop, sequences, OS wrappers | create stub source + `configure.py` entry check first |
+| 80 | `gxsub.c` | ANTIGRAVITY (2026-12-15) | 17 | 7,268 | Core loop, sequences, OS wrappers | largest `gxsubDrawDottedLine` 1,168 B; create stub source + `configure.py` entry check first |
+| 81 | `seq_load_sub.c` | ANTIGRAVITY (2026-12-15) | 6 | 15,560 | Core loop, sequences, OS wrappers | huge fn `func_8017e880` 9,296 B; create stub source + `configure.py` entry check first |
+| 82 | `spmario_snd.c` | ANTIGRAVITY (2026-12-15) | 86 | 27,172 | Core loop, sequences, OS wrappers | huge fn `spsndSFXMain` 5,960 B; create stub source + `configure.py` entry check first |
 | | **Area 8 Rendering and effects**: display, lights, shadows, particle effects | | | | | |
-| 83 | `lightdrv.c` | NonMatching | 10 | 2,396 | Rendering and effects |  |
+| 83 | `lightdrv.c` | ANTIGRAVITY (2026-12-15) | 10 | 2,396 | Rendering and effects |  |
 | 84 | `offscreen.c` | NonMatching | 14 | 2,636 | Rendering and effects |  |
 | 85 | `dispdrv.c` | NonMatching | 15 | 3,520 | Rendering and effects | largest `func_8005b60c` 1,784 B |
 | 86 | `envdrv.c` | NonMatching | 15 | 5,880 | Rendering and effects | largest `func_80064014` 1,700 B |

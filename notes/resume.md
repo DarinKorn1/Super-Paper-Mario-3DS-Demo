@@ -43,10 +43,11 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
   `mot_crouch.c` tried 2026-12-15: its 14 float constants (0x805B2224-0x805B2268) are SHARED with other units' files (the original linker kept one copy each), so splitting only the 36 unique bytes (0x805B2240-0x805B2264) fails: the text then loads its own copies at other offsets (diffs in the lfs offsets).
   A fix needs the shared constants at their original addresses (one big sdata2 range for the whole group of files that share them, or those files linked first). Left on the cleanup list.
   Tool: `notes/tools/dol_diff.py built.dol orig.dol` lists the differing byte ranges. Check with `doldiff.py`-style compare of main.dol vs orig (scratchpad) to find the differing bytes quickly.
-- **PENDING: merge Antigravity's work** (user confirmed it stopped; 2026-12-15). Done: its WIP for `func_80028774` committed on `ag/work` (508c373, note in ag-results.md, not counted);
-  `getItemUseEvt` row is labelled 'Incomplete' (96%, scheduling). `check_matches --root spm-decomp-ag --commits master..ag/work`: 156 checked, 0 not 100% BUT the ag build report is stale (2026-12-12 20:21).
-  **BLOCKED:** a fresh build of spm-decomp-ag is needed first (`ninja` there is denied; no sanctioned script builds it; I wrote `notes/tools/ag_build.py` and the auto-mode classifier refused to run it). Needs the user's OK for that build.
-  Then: rerun both check_matches forms, merge into master (conflicts in configure.py and ~16 headers), safe_push, `git merge master` on ag/work, refill queue to ~150, write ANTIGRAVITY READY + time here.
+- **ANTIGRAVITY READY (2026-12-15 01:55:10 -0700)**: merge done. 156 new claims all exactly 100% (check_matches --commits + values); master built and pushed (main.dol OK, relF.rel OK);
+  exact functions 2,742 -> 2,902 (160 new, none lost). 18 header conflicts resolved (typed signatures kept from master, AG's new declarations added, casts/definitions adjusted so both sides compile;
+  e.g. func_800611d8 and func_80064a5c, func_8004e710/e77c/e790, GX tev stage args, gp->unknown_0xc4 is a u32 not a pointer). ag/work = master + queue refill (150 unfinished, plan rows 68+), pushed.
+  AG's unfinished func_80028774 WIP (508c373) is in ag-results.md as NOT counted. The 9 evt_npc rows in ag-results are old (already reverted to stubs by merge #3).
+  Tools added: ag_build.py (builds spm-decomp-ag only; the user allowed one run), SAFE_PUSH_LOG and HYBRID_LOG debug env vars.
 - Linked files merged: the four cleanup files are on master (`6c4c4ac`), main.dol OK, relF.rel OK.
 - Next: choose the first relF units to match (small first: `relf_00` 5 functions, `relf_04` 3, `relf_01` 53), queue them with `phase3_queue.py` (check that it accepts `rel/` units),
   add `check_values.py` support for relF, then match; move a boundary if a pool or table does not line up.
