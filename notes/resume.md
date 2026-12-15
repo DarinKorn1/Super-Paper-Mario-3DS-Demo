@@ -67,6 +67,16 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
   **Merged to master 2026-12-12.** `cleanup_pass.py` (systematic pass; matches the hand-found ranges for 2 files, 2 more have an ambiguous `.data`) tried the four stubborn files: none link.
   What differs (`cleanup_diffdata.py`): eff_spm_use .rodata 42 vs 48 B and .sdata2 20 vs 24 B (byte-sized variables the C lacks); mot_crouch .sdata2 56 B compiled vs 36 B unique (shared constants);
   mot_slit .rodata 8 vs 152 B (a 144 B table not defined in C), .sdata2 84 vs 88; sptexture .sdata 0 vs 8 B and .sbss 16 vs 8 B (C has a different variable).
+- **Cleanup retries 2026-12-15 (strongest model, in `spm-decomp-cleanup` only, built with `fdiff.py --root`, builds counted by hand):** on `cleanup/work`, not on master;
+  **for the main session: merge `cleanup/work` into master through `safe_push.py` when no subagent is building.**
+  - Exact and value-clean (`check_values.py --root spm-decomp-cleanup`): `func_8016ccec` (`19c0467`, 3 builds), `func_8015d424` (`2f5f38c`, 3 builds;
+    drops a later `void *` prototype of it from master and casts at its caller). Both were on `wip/` branches; those branches can go after the merge.
+  - `func_8015778c`: 6 builds, 14 source shapes, no gain (one f1/f2 colouring swap in the timer maths). Stays 99.85% on `wip/func_8015778c`.
+  - The five evt_npc.c label-only functions cannot reach 100% by code: the string's offset in the file's pool (0x37 vs 0x17c) comes from the
+    other functions still stubbed. They need the whole pool (as done for mot_slit) or the rest of the file first. 1 build spent (`evt_npc_check_3d`).
+  - Trick that worked twice: put several renamed copies (`<fn>_vX`) in one build with `fdiff.py --variants <fn>_v` to rank shapes for 1 build.
+- **To do later, when no other session is running:** give `build.py` and `finish.py` an optional folder setting (default `spm-decomp`; `finish.py`
+  then commits to the current branch instead of requiring master), so cleanup can use the normal scripts and their build counts.
 - Replay 11 (the DUP files offscreen, dispdrv, fadedrv, imgdrv, icondrv, running in the background) result: see `dolphin-test-plan.md` section 26 once written.
 - Next in order: finish that fix and flip what links, then bisect door/object near-misses, `spmario_snd.c`, the DUP pass, `shadowEntry`.
 - Replay 10 (#113-#116) FAILED (`dolphin-test-plan.md` section 25): `acdrv` alone fails with no near-misses in it; `search.c` cannot be hybridised (linker error). Both go on the cleanup list. `ac_target_row` and `ac_scissor` pass.
