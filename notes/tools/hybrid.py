@@ -249,6 +249,9 @@ def main():
         und = re.findall(r'Undefined\s*:\s*"([^"]+)"\s*(?:#|>>>)?\s*Referenced from "([^"]+)" in "?([^"\s]+?)"?\s', log)
         dup = re.findall(r'"([^"]+)"[^\n]*(?:multiply|already)[- ]defined', log)
         if not und and not dup:
+            import os
+            if os.environ.get('HYBRID_LOG'):                 # debugging aid: keep the whole build output
+                Path(os.environ['HYBRID_LOG']).write_text(log, encoding='utf-8', errors='replace')
             print('\n'.join([x for x in log.splitlines() if 'rror' in x or 'FAILED' in x][-15:]))
             sys.exit(f'round {rnd}: build failed for a reason this script does not handle (see lines above)')
         changed = False

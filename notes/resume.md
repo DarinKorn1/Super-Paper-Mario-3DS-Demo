@@ -35,7 +35,10 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
 - acdrv FIXED 2026-12-14 (master, pushed): the original `wp` is a .sdata pointer initialised to a .bss work area (`wp = &work`); our C had a NULL static, so `acInit` wrote to address 0 (bytes still matched, so no check saw it).
   Now `static AcWork work; static AcWork * wp = &work;`: still 10 exact, 0 value findings. Replay 17 (acdrv alone, share-data): PASS (mario.x/y jitter only, 0 new log lines, rerun once). acdrv is 'replayed'.
   **Same pattern in `hud.c`: fixed and pushed 2026-12-14** (17 exact, 0 findings, unchanged). `pausewin.c` and `windowdrv.c` checked: no such bug (pausewin allocates `wp` itself, windowdrv assigns it). Other files not scanned by name may still have it.
-  Cleanup list left: `search.c` link error, then mot_slit, eff_spm_use, sptexture, mot_crouch.
+- search.c RESOLVED 2026-12-14: the 'link error' (multiply-defined `lbl_805ae1c0`, also the NULL-pointer pattern: original starts as `lbl_80535208`, C as 0) was caused by running `hybrid.py --share-data` BEFORE `hybrid_check.py` (it reads `hybrid/<file>.dups.txt`, written by the check).
+  Always run `hybrid_check.py <file>.c` first. With that order search.c hybridises (60 functions from C, 0 kept as asm) and replay 18 PASSES (mario jitter only, no new log lines; not shown that the replay reaches search code, so 'replayed' only).
+  The earlier replay scripts (r16/r17) ran the check after the build; acdrv still passed because its names did not collide. `hybrid.py` now writes the whole build output to `$HYBRID_LOG` on an unhandled failure.
+  Cleanup list left: mot_slit, eff_spm_use, sptexture, mot_crouch (the four stubborn files).
 - **PENDING (user asked 2026-12-12 ~21:25): merge Antigravity's work** (usual routine; refill queue if below about 50; resolve shared-header conflicts so master stays correct). Waiting: Antigravity was still active.
   Preview (`git merge-tree`): 363 commits, conflicts in configure.py and 16 headers (bgdrv casedrv eff_sub effdrv envdrv extdrv framedrv hud icondrv imgdrv mobjdrv offscreendrv pausewin spmario_snd winmgr wii/gx).
 - Linked files merged: the four cleanup files are on master (`6c4c4ac`), main.dol OK, relF.rel OK.
