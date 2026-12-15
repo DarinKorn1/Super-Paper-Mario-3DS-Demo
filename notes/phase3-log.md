@@ -1867,3 +1867,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2713 | relf_01.c | func_80c47530 | medium | 132 | incomplete | 90.55 | 4 | wip/func_80c47530 f2372ee | gave up at 4/6: split cuts string pool; literals only differ by pool base |
 | 2714 | relf_01.c | func_80c45bdc | medium | 144 | incomplete | 99.99 | 4 | wip/func_80c45bdc 8c0024a | gave up at 4/6: 100% by objdiff but wrong value: code 100% but data lbl_80cf9268 (0x160, ~60 relocs) and lbl_80cacbe0 must be defined in unit for value check; needs data work |
 | 2715 | relf_01.c | func_80c45d3c | medium | 152 | yes | 100 | 1 | 84b05cd | plain loop over name table |
+| 2716 | relf_01.c | func_80c45e90 | medium | 296 | yes | 100 | 1 | 18cbeee | m2c draft matched first build |
