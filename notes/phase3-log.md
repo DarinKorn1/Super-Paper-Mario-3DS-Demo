@@ -1889,3 +1889,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2735 | relf_01.c | func_80c47684 | medium | 208 | yes | 100 | 3 | 45525b3 | if-chain on character instead of switch |
 | 2736 | relf_01.c | func_80c47754 | medium | 180 | yes | 100 | 2 | 23da21d | matched on attempt 2; earlier finish timed out |
 | 2737 | relf_01.c | func_80c47870 | large | 680 | yes | 100 | 7 | 3289236 | by-value GXColor temps; cast GXSetChanMatColor to by-value signature |
+| 2738 | relf_01.c | func_80c47b18 | large | 948 | yes | 100 | 8 | d5d8c30 | s32 locals with u8 casts avoid extsb; only pool label name differs |

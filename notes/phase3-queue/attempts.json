@@ -17732,6 +17732,20 @@
   },
   "size": 680
  },
+ "relf_01:func_80c47b18": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "s32 locals with u8 casts avoid extsb; only pool label name differs",
+   "pct": 100.0,
+   "ref": "d5d8c30",
+   "time": 1797372612
+  },
+  "size": 948
+ },
  "relf_01:func_80c47ecc": {
   "builds": 1,
   "cap": 1,
