@@ -1882,3 +1882,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2728 | relf_01.c | func_80c46c80 | medium | 276 | yes | 100 | 2 | e74702a | jumptable label only; plain switch with string offsets |
 | 2729 | relf_01.c | func_80c46e14 | medium | 240 | yes | 100 | 5 | 242c896 | switch with cases 0,1 gave the bge/b shape |
 | 2730 | relf_01.c | func_80c46f28 | medium | 156 | yes | 100 | 1 | 7ab457b | straightforward 4 evtGetFloat |
+| 2731 | relf_01.c | func_80c47098 | medium | 632 | functionally complete | 99.94 | 3 | wip/func_80c47098 60bc7b6 | m2c draft; add operand order r3,r30 left, pool label only |
