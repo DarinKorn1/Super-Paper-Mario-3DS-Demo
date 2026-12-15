@@ -1861,3 +1861,6 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2707 | animdrv.c | animSetMaterial_Texture | large | 1644 | incomplete | 98.80 | 8 | wip/animSetMaterial_Texture 40f8768 | jump table so no m2c draft; variants fixed switch and index forms; first-loop register order and one lwzx/add order remain |
 | 2708 | animdrv.c | _animPoseDrawMtx | large | 1888 | functionally complete | 99.98 | 7 | wip/_animPoseDrawMtx 8d311e2 | reused animDrawPoseMain inline (moved earlier); locals declared data,animData,param3,param4 then assigned; separate stage copy of xluStage; header prototype added |
 | 2709 | animdrv.c | animPoseDrawMtx | large | 1928 | yes | 100 | 8 | 01d6da2 | inlines: alloc helper must recompute pose data per field (gives addi/lwzx); animSetPaperTexObj auto-inlined by ipa; only pool labels left |
+| 2710 | relf_01.c | func_80c45c78 | small | 116 | incomplete | 96.38 | 4 | wip/func_80c45c78 a41aa7a | string pool base only |
+| 2711 | relf_01.c | func_80c45dd4 | small | 128 | incomplete | 98.12 | 4 | wip/func_80c45dd4 d103e9a | float pool only |
+| 2712 | relf_01.c | func_80c46d94 | small | 128 | incomplete | 81.66 | 4 | wip/func_80c46d94 5e15aa8 | pool only |
