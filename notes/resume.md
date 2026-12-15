@@ -71,8 +71,10 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
   **for the main session: merge `cleanup/work` into master through `safe_push.py` when no subagent is building.**
   - Exact and value-clean (`check_values.py --root spm-decomp-cleanup`): `func_8016ccec` (`19c0467`, 3 builds), `func_8015d424` (`2f5f38c`, 3 builds;
     drops a later `void *` prototype of it from master and casts at its caller), `func_801bcc8c` npcdrv.c (`640a3df`, 2 builds).
-    Round 2: `func_801b2460` npcdrv.c (`b9abae6`, 2 builds), `func_80079814` itemdrv.c (`3774fb1`, 3 builds).
-    All five were on `wip/` branches; those branches can go after the merge.
+    Round 2: `func_801b2460` npcdrv.c (`b9abae6`, 2 builds), `func_80079814` itemdrv.c (`3774fb1`, 3 builds),
+    `mobj_sui_15` evt_mobj.c (`b066fa4`, 4 builds; resolve: keep both includes and master's declarations),
+    `wiiDvdCheckThread` spmario.c (`d090d14`, 2 builds).
+    All seven were on `wip/` branches; those branches can go after the merge.
   - Improved, not exact (own branches, from `cleanup/work`): `func_801b19e4` 99.17 -> 99.72% on `wip/func_801b19e4-cleanup` (`419165e`, 8 builds,
     cap; left: first loop's i1/e1 in r21/r20 vs r25/r24); `func_8007a2e0` 98.32 -> 98.59% on `wip/func_8007a2e0-cleanup` (`26a7546`, 6 builds;
     left: dz multiply operand order and the final store registers).

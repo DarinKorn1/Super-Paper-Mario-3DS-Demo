@@ -17774,6 +17774,20 @@
   },
   "size": 68
  },
+ "relf_01:func_80c47f50": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "addi r4 scheduling differs after flags store; needed 3-arg spsndSFXOn_3D with f32",
+   "pct": 98.34711,
+   "ref": "wip/func_80c47f50 d18aa34",
+   "time": 1797372829
+  },
+  "size": 484
+ },
  "relf_01:func_80c48134": {
   "builds": 1,
   "cap": 1,
