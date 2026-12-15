@@ -17928,6 +17928,20 @@
   },
   "size": 60
  },
+ "relf_01:func_80c48734": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering only; pane boundary indexing needed MarioPaneBoundary .min plus raw float index",
+   "pct": 98.690475,
+   "ref": "wip/func_80c48734 cfe4ee9",
+   "time": 1797374180
+  },
+  "size": 168
+ },
  "relf_04:func_80ca9864": {
   "builds": 4,
   "cap": 4,
