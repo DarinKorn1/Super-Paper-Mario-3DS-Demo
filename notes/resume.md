@@ -99,6 +99,10 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
     shapes did not move it. Unchanged on its wip branch.
   - `spsndInit`: 4 builds (1 lost to a signed/unsigned warning in a test helper), 12 shapes of the `spsndInitAx` call; the r0/r4 swap
     between 0x8000 and 3 never moved. Unchanged on its wip branch.
+  - `fadeEntry`: 2 builds; structural (ours 572 vs 539 instructions: the original keeps `entries` = wp+8 as a base and adds 0x90,
+    ours folds the offsets; 3 ways of computing `entries` had no effect). Unchanged on its wip branch.
+  - `func_80077240` imgdrv.c: 3 builds (1 lost: the flags are `bool`); the two `tlut != -1` arguments are read in the other order and
+    3 helper shapes did not change it. Unchanged on its wip branch.
   - Order for the rest (all 99%+, no strings): evt_door_set_dokan_descs, func_800f9b14, mobj_sui_15, wiiDvdCheckThread, spsndInit,
     func_8005b60c, func_80063aa4, fadeEntry, func_80077240, func_80075554, func_80092674, cylinder. Ones with strings are likely pool-blocked.
   - `func_8015778c`: 6 builds, 14 source shapes, no gain (one f1/f2 colouring swap in the timer maths). Stays 99.85% on `wip/func_8015778c`.
