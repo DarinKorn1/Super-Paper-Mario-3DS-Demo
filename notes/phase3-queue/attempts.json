@@ -17270,6 +17270,20 @@
   },
   "size": 80
  },
+ "relf_01:func_80c45d3c": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "plain loop over name table",
+   "pct": 100.0,
+   "ref": "84b05cd",
+   "time": 1797366091
+  },
+  "size": 152
+ },
  "relf_01:func_80c45dd4": {
   "builds": 4,
   "cap": 4,
