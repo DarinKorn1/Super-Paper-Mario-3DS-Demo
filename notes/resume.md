@@ -80,6 +80,12 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
     (2 builds, 1 wasted on an unresolved include conflict), `func_80079468` (2 builds), and probably `func_8007de50` (uses strings; not tried).
   - Merge notes for these wip code paths: itemdrv.c wip branches conflict on includes (keep master's); `func_80079468` needs the call
     `spsndSFX_vol((u32) id, (u8) vol)` with master's header.
+  - `winMgrSeq`: 3 builds, 11 shapes of the early `goto end`, no change (orig `beq`+`b`, ours `bne`); unchanged on its wip branch.
+  - `msgWindow_Entry`: 2 builds (1 compile + 1 score). Instruction-identical after normalizing labels but still 99.97%: the jump table
+    reference (`jumptable_80405EF0` vs our own `@1089`) is the difference, a data-placement issue, not code. Unchanged on its wip branch.
+  - Note: a score build here took 45 min when the main session's `report generate` ran at the same time (both finished normally).
+  - Order for the rest (all 99%+, no strings): evt_door_set_dokan_descs, func_800f9b14, mobj_sui_15, wiiDvdCheckThread, spsndInit,
+    func_8005b60c, func_80063aa4, fadeEntry, func_80077240, func_80075554, func_80092674, cylinder. Ones with strings are likely pool-blocked.
   - `func_8015778c`: 6 builds, 14 source shapes, no gain (one f1/f2 colouring swap in the timer maths). Stays 99.85% on `wip/func_8015778c`.
   - The five evt_npc.c label-only functions cannot reach 100% by code: the string's offset in the file's pool (0x37 vs 0x17c) comes from the
     other functions still stubbed. They need the whole pool (as done for mot_slit) or the rest of the file first. 1 build spent (`evt_npc_check_3d`).
