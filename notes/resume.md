@@ -84,6 +84,14 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
   - `msgWindow_Entry`: 2 builds (1 compile + 1 score). Instruction-identical after normalizing labels but still 99.97%: the jump table
     reference (`jumptable_80405EF0` vs our own `@1089`) is the difference, a data-placement issue, not code. Unchanged on its wip branch.
   - Note: a score build here took 45 min when the main session's `report generate` ran at the same time (both finished normally).
+  - `evt_door_set_dokan_descs`: 6 builds (cap; 3 lost to compile errors: master now has `func_800e0d78` and `__assert2` declared, so the
+    wip's own copies at line 42 must go, and the 4 calls need `(u32)` / `(const char *)` casts). Only real difference: the original has
+    0x30 bytes of unused stack (frame 0x70 vs 0x40); the wip's `char pad[0x30]` is dropped by the compiler. `volatile u8 pad[0x30]` +
+    `(void) pad[0];` gives the right frame but adds one load. Unchanged on its wip branch.
+  - `func_800f9b14` evt_mobj.c: 7 builds (3 lost to merge fallout: the wip's `FireBarWork` struct, `#include <wii/gx.h>` and the prototypes
+    of `func_8005f82c`/`func_8005fab0` must be carried over; header keeps both real prototypes of `func_800f97f0`/`func_800f9b14`).
+    Only real difference: the inner `GXColor color` and the compiler's by-value argument copy swap stack slots (0xc/0x10); 10 declaration
+    shapes did not move it. Unchanged on its wip branch.
   - Order for the rest (all 99%+, no strings): evt_door_set_dokan_descs, func_800f9b14, mobj_sui_15, wiiDvdCheckThread, spsndInit,
     func_8005b60c, func_80063aa4, fadeEntry, func_80077240, func_80075554, func_80092674, cylinder. Ones with strings are likely pool-blocked.
   - `func_8015778c`: 6 builds, 14 source shapes, no gain (one f1/f2 colouring swap in the timer maths). Stays 99.85% on `wip/func_8015778c`.
