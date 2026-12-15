@@ -1875,3 +1875,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2721 | relf_01.c | func_80c46430 | medium | 148 | yes | 100 | 1 | 643db1f | m2c draft, overlay struct for npc+0x44 |
 | 2722 | relf_01.c | func_80c464c4 | medium | 144 | yes | 100 | 1 | 3256134 | straight match from m2c draft |
 | 2723 | relf_01.c | func_80c465b0 | medium | 152 | yes | 100 | 1 | 9b392cc | struct loop, matched first build |
+| 2724 | relf_01.c | func_80c46648 | large | 808 | yes | 100 | 1 | 2de357a | m2c draft matched first build |
