@@ -1892,3 +1892,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2738 | relf_01.c | func_80c47b18 | large | 948 | yes | 100 | 8 | d5d8c30 | s32 locals with u8 casts avoid extsb; only pool label name differs |
 | 2739 | relf_01.c | func_80c47f50 | medium | 484 | incomplete | 98.35 | 6 | wip/func_80c47f50 d18aa34 | addi r4 scheduling differs after flags store; needed 3-arg spsndSFXOn_3D with f32 |
 | 2740 | relf_01.c | func_80c48188 | medium | 388 | incomplete | 98.97 | 6 | wip/func_80c48188 9f6f8e0 | only diff is one extra dead b in switch dispatch |
+| 2741 | relf_01.c | func_80c4830c | medium | 132 | yes | 100 | 2 | 0a7284d | string pool offsets, needed prototype |
