@@ -32,7 +32,9 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
   So share-data fixes offscreen and imgdrv; dispdrv was only the harness. `hybrid.py` default not changed (not all five fixed); CLAUDE.md already requires `--share-data`. Next: rerun acdrv and search.c replays on the fixed harness.
 - animdrv.c matching FINISHED 2026-12-14: all 66 batches logged; 58 of 76 functions exact (measured; check_values 0 findings),
   the rest near-misses on wip/ or huge (deferred). Stays NonMatching. Next: cleanup list (acdrv fault first).
-- acdrv replay on the fixed harness: still FAILS (invalid memory read/write warnings), so it is a real fault in our acdrv C, not the harness. Stays first on the cleanup list.
+- acdrv FIXED 2026-12-14 (master, pushed): the original `wp` is a .sdata pointer initialised to a .bss work area (`wp = &work`); our C had a NULL static, so `acInit` wrote to address 0 (bytes still matched, so no check saw it).
+  Now `static AcWork work; static AcWork * wp = &work;`: still 10 exact, 0 value findings. Replay 17 (acdrv alone, share-data): PASS (mario.x/y jitter only, 0 new log lines, rerun once). acdrv is 'replayed'.
+  **Same pattern probably in `hud.c`, `pausewin.c`, `windowdrv.c`** (original wp/pluswinWp are initialised .sdata pointers, ours are NULL statics; found by scanning asm). Matters when their C is linked or hybridised without share-data. Cleanup list: check and fix these three; search.c link error and the four stubborn files remain.
 - **PENDING (user asked 2026-12-12 ~21:25): merge Antigravity's work** (usual routine; refill queue if below about 50; resolve shared-header conflicts so master stays correct). Waiting: Antigravity was still active.
   Preview (`git merge-tree`): 363 commits, conflicts in configure.py and 16 headers (bgdrv casedrv eff_sub effdrv envdrv extdrv framedrv hud icondrv imgdrv mobjdrv offscreendrv pausewin spmario_snd winmgr wii/gx).
 - Linked files merged: the four cleanup files are on master (`6c4c4ac`), main.dol OK, relF.rel OK.
