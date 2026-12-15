@@ -1119,6 +1119,20 @@
   },
   "size": 108
  },
+ "animdrv:animPoseDrawMtx": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "inlines: alloc helper must recompute pose data per field (gives addi/lwzx); animSetPaperTexObj auto-inlined by ipa; only pool labels left",
+   "pct": 100.0,
+   "ref": "01d6da2",
+   "time": 1797314752
+  },
+  "size": 1928
+ },
  "animdrv:animPoseDrawShape": {
   "builds": 3,
   "cap": 3,
