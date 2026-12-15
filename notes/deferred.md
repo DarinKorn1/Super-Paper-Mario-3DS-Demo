@@ -509,6 +509,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | textureGroupEntry | animdrv.c | 320 | 99.62%, wip/textureGroupEntry e8919be |
 | animSetMaterial_ChangeTexture | animdrv.c | 324 | 95.99%, wip/animSetMaterial_ChangeTexture 6585dcc |
 | animPoseSetEffect | animdrv.c | 1412 | 99.58%, wip/animPoseSetEffect de4ea6c |
+| animSetMaterial_Texture | animdrv.c | 1644 | 98.80%, wip/animSetMaterial_Texture 40f8768 |
 <!-- retry-end -->
 
 - `seq_game.c`: `loadMapdataBin` is exact only with a made-up helper `seqGameStringPoolPad()` (holds the string "p_wii_" in place). Remove it once the earlier function using that string is decompiled, and before linking the file.
