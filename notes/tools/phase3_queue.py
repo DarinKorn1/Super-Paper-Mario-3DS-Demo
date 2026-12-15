@@ -86,6 +86,10 @@ if not src.exists():
 
 stubs = set(re.findall(r'^// NOT_DECOMPILED (\S+)', src.read_text(encoding='utf-8', errors='replace'), re.M))
 done = logged()
+# functions still waiting in Antigravity's queue stay with Antigravity
+_agq = proj / 'spm-decomp-ag/notes/ag-queue.md'
+if _agq.exists():
+    done |= set(re.findall(r'^\| \[ \] \| \d+ \| `(\w+)`', _agq.read_text(encoding='utf-8'), re.M))
 todo = [(size, n) for _, size, n in fns if n in stubs and n not in done]
 huge = [(s, n) for s, n in todo if s > 2044]
 todo = sorted((s, n) for s, n in todo if s <= 2044)

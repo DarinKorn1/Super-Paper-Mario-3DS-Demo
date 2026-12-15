@@ -1,37 +1,49 @@
-1 tiny func_80c45c6c:4 func_80c45c70:8 func_80c46f04:36 func_80c45e54:60 func_80c486bc:60 func_80c486f8:60 func_80c47ecc:64
-2 small func_80c47f0c:68 func_80c45cec:80 func_80c474dc:84 func_80c48134:84 func_80c46554:92
-3 small func_80c47034:100 func_80c47808:104 func_80c48390:104 func_80c48654:104 func_80c46fc4:112
-4 small func_80c45c78:116 func_80c45dd4:128 func_80c46d94:128
-5 medium func_80c47530:132
-6 medium func_80c4830c:132
-7 medium func_80c45bdc:144
-8 medium func_80c464c4:144
-9 medium func_80c46430:148
-10 medium func_80c45d3c:152
-11 medium func_80c465b0:152
-12 medium func_80c46f28:156
-13 medium func_80c46148:164
-14 medium func_80c48734:168
-15 medium func_80c461ec:172
-16 medium func_80c47754:180
-17 medium func_80c46a70:184
-18 medium func_80c483f8:188
-19 medium func_80c4741c:192
-20 medium func_80c475b4:208
-21 medium func_80c47684:208
-22 medium func_80c484b4:208
-23 medium func_80c48584:208
-24 medium func_80c46e14:240
-25 medium func_80c46970:256
-26 medium func_80c47310:268
-27 medium func_80c46c80:276
-28 medium func_80c45e90:296
-29 medium func_80c46b28:344
-30 medium func_80c48188:388
-31 medium func_80c45fb8:400
-32 medium func_80c46298:408
-33 medium func_80c47f50:484
-34 medium func_80c47098:632
+1 medium func_80c45bdc:144
+2 tiny func_80c45c6c:4 func_80c45c70:8
+3 small func_80c45c78:116 func_80c45cec:80
+4 medium func_80c45d3c:152
+5 small func_80c45dd4:128
+6 tiny func_80c45e54:60
+7 medium func_80c45e90:296
+8 medium func_80c45fb8:400
+9 medium func_80c46148:164
+10 medium func_80c461ec:172
+11 medium func_80c46298:408
+12 medium func_80c46430:148
+13 medium func_80c464c4:144
+14 small func_80c46554:92
+15 medium func_80c465b0:152
+16 large func_80c46648:808
+17 medium func_80c46970:256
+18 medium func_80c46a70:184
+19 medium func_80c46b28:344
+20 medium func_80c46c80:276
+21 small func_80c46d94:128
+22 medium func_80c46e14:240
+23 tiny func_80c46f04:36
+24 medium func_80c46f28:156
+25 small func_80c46fc4:112 func_80c47034:100
+26 medium func_80c47098:632
+27 medium func_80c47310:268
+28 medium func_80c4741c:192
+29 small func_80c474dc:84
+30 medium func_80c47530:132
+31 medium func_80c475b4:208
+32 medium func_80c47684:208
+33 medium func_80c47754:180
+34 small func_80c47808:104
 35 large func_80c47870:680
-36 large func_80c46648:808
-37 large func_80c47b18:948
+36 large func_80c47b18:948
+37 tiny func_80c47ecc:64
+38 small func_80c47f0c:68
+39 medium func_80c47f50:484
+40 small func_80c48134:84
+41 medium func_80c48188:388
+42 medium func_80c4830c:132
+43 small func_80c48390:104
+44 medium func_80c483f8:188
+45 medium func_80c484b4:208
+46 medium func_80c48584:208
+47 small func_80c48654:104
+48 tiny func_80c486bc:60 func_80c486f8:60
+49 medium func_80c48734:168

@@ -1,6 +1,0 @@
-1 large evt_door_cmd:748
-2 large evt_door_set_door_descs:760
-3 large func_800e1934:824
-4 large func_800e120c:884
-5 large func_800e3b60:916
-6 large func_800e2b78:1240
