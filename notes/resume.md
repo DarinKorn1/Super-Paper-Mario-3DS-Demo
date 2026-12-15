@@ -39,8 +39,10 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
   Always run `hybrid_check.py <file>.c` first. With that order search.c hybridises (60 functions from C, 0 kept as asm) and replay 18 PASSES (mario jitter only, no new log lines; not shown that the replay reaches search code, so 'replayed' only).
   The earlier replay scripts (r16/r17) ran the check after the build; acdrv still passed because its names did not collide. `hybrid.py` now writes the whole build output to `$HYBRID_LOG` on an unhandled failure.
   Cleanup list left: mot_slit, eff_spm_use, sptexture, mot_crouch (the four stubborn files).
-- **PENDING (user asked 2026-12-12 ~21:25): merge Antigravity's work** (usual routine; refill queue if below about 50; resolve shared-header conflicts so master stays correct). Waiting: Antigravity was still active.
-  Preview (`git merge-tree`): 363 commits, conflicts in configure.py and 16 headers (bgdrv casedrv eff_sub effdrv envdrv extdrv framedrv hud icondrv imgdrv mobjdrv offscreendrv pausewin spmario_snd winmgr wii/gx).
+- **PENDING: merge Antigravity's work** (user confirmed it stopped; 2026-12-15). Done: its WIP for `func_80028774` committed on `ag/work` (508c373, note in ag-results.md, not counted);
+  `getItemUseEvt` row is labelled 'Incomplete' (96%, scheduling). `check_matches --root spm-decomp-ag --commits master..ag/work`: 156 checked, 0 not 100% BUT the ag build report is stale (2026-12-12 20:21).
+  **BLOCKED:** a fresh build of spm-decomp-ag is needed first (`ninja` there is denied; no sanctioned script builds it; I wrote `notes/tools/ag_build.py` and the auto-mode classifier refused to run it). Needs the user's OK for that build.
+  Then: rerun both check_matches forms, merge into master (conflicts in configure.py and ~16 headers), safe_push, `git merge master` on ag/work, refill queue to ~150, write ANTIGRAVITY READY + time here.
 - Linked files merged: the four cleanup files are on master (`6c4c4ac`), main.dol OK, relF.rel OK.
 - Next: choose the first relF units to match (small first: `relf_00` 5 functions, `relf_04` 3, `relf_01` 53), queue them with `phase3_queue.py` (check that it accepts `rel/` units),
   add `check_values.py` support for relF, then match; move a boundary if a pool or table does not line up.
