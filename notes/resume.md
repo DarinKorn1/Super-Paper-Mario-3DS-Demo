@@ -71,9 +71,15 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
   **for the main session: merge `cleanup/work` into master through `safe_push.py` when no subagent is building.**
   - Exact and value-clean (`check_values.py --root spm-decomp-cleanup`): `func_8016ccec` (`19c0467`, 3 builds), `func_8015d424` (`2f5f38c`, 3 builds;
     drops a later `void *` prototype of it from master and casts at its caller), `func_801bcc8c` npcdrv.c (`640a3df`, 2 builds).
-    All three were on `wip/` branches; those branches can go after the merge.
-  - Next in order (not started): the rest of npcdrv.c (`func_801b2460` 99.38%, `func_801b19e4` 99.17%), then itemdrv.c (`func_80079814` 99.92%,
-    `itemCollect` 99.63%), then the 98% ones.
+    Round 2: `func_801b2460` npcdrv.c (`b9abae6`, 2 builds), `func_80079814` itemdrv.c (`3774fb1`, 3 builds).
+    All five were on `wip/` branches; those branches can go after the merge.
+  - Improved, not exact (own branches, from `cleanup/work`): `func_801b19e4` 99.17 -> 99.72% on `wip/func_801b19e4-cleanup` (`419165e`, 8 builds,
+    cap; left: first loop's i1/e1 in r21/r20 vs r25/r24); `func_8007a2e0` 98.32 -> 98.59% on `wip/func_8007a2e0-cleanup` (`26a7546`, 6 builds;
+    left: dz multiply operand order and the final store registers).
+  - String-pool blocked like evt_npc.c (offset depends on stubbed functions earlier in itemdrv.c): `itemCollect` (1 build), `itemTypeNameToId`
+    (2 builds, 1 wasted on an unresolved include conflict), `func_80079468` (2 builds), and probably `func_8007de50` (uses strings; not tried).
+  - Merge notes for these wip code paths: itemdrv.c wip branches conflict on includes (keep master's); `func_80079468` needs the call
+    `spsndSFX_vol((u32) id, (u8) vol)` with master's header.
   - `func_8015778c`: 6 builds, 14 source shapes, no gain (one f1/f2 colouring swap in the timer maths). Stays 99.85% on `wip/func_8015778c`.
   - The five evt_npc.c label-only functions cannot reach 100% by code: the string's offset in the file's pool (0x37 vs 0x17c) comes from the
     other functions still stubbed. They need the whole pool (as done for mot_slit) or the rest of the file first. 1 build spent (`evt_npc_check_3d`).

@@ -1886,3 +1886,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2732 | relf_01.c | func_80c47310 | medium | 268 | functionally complete | 99.85 | 3 | wip/func_80c47310 2e905cc | only f29/f30 numbering of fmadds result differs |
 | 2733 | relf_01.c | func_80c4741c | medium | 192 | yes | 100 | 2 | 29127f7 | effSetName takes func_800acc54 result as first arg |
 | 2734 | relf_01.c | func_80c475b4 | medium | 208 | incomplete | 88.00 | 5 | wip/func_80c475b4 cc9807f | gave up at 5/6: if-chain beat switch; only string-pool base addressing differs |
+| 2735 | relf_01.c | func_80c47684 | medium | 208 | yes | 100 | 3 | 45525b3 | if-chain on character instead of switch |
