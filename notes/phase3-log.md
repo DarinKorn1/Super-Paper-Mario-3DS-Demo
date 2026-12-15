@@ -1864,3 +1864,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2710 | relf_01.c | func_80c45c78 | small | 116 | incomplete | 96.38 | 4 | wip/func_80c45c78 a41aa7a | string pool base only |
 | 2711 | relf_01.c | func_80c45dd4 | small | 128 | incomplete | 98.12 | 4 | wip/func_80c45dd4 d103e9a | float pool only |
 | 2712 | relf_01.c | func_80c46d94 | small | 128 | incomplete | 81.66 | 4 | wip/func_80c46d94 5e15aa8 | pool only |
+| 2713 | relf_01.c | func_80c47530 | medium | 132 | incomplete | 90.55 | 4 | wip/func_80c47530 f2372ee | gave up at 4/6: split cuts string pool; literals only differ by pool base |
