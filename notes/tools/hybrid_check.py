@@ -176,6 +176,8 @@ def compare(fn, cr, orr, text):
         if osn not in ('.rodata', '.sdata2', '.data', '.sdata') or oname.startswith('jumptable_'):
             return
         if cs['shndx'] == 0:
+            if cname == oname and oname:  # same label: the unit's own split data is linked from the original bytes, so it is the same data
+                return
             note('EXTERN', fn, f'C uses {cname}+{ca:#x}, original uses its own {oname or osn}+{oa:#x}')
             return
         base = osym['value'] + oa
