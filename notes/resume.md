@@ -341,6 +341,8 @@ Older near-misses: rows below 100% in `archive/phase3-results.md` and `phase2-re
 - `CLAUDE.md` and `.claude/agents/decomp-matcher.md` (restructured 2026-11-25) are uncommitted until the user has seen them.
 
 ## Blockers
+**relF blocker (2026-12-15):** the first `relf_01` function in address order, `func_80c45bdc`, is a code-identical 99.99% (wip/func_80c45bdc 8c0024a) but `check_values` refuses it: its tables `lbl_80cf9268` and `lbl_80cacbe0` sit in relf_01's own `.data` (0x2de0-0x18ca0, about 60 relocations) and must be defined in the C unit, not extern. Address order does not help while the unit's data is undefined. Needs a decision: define relf_01's `.data` tables in C (large job), or link them as a data range in `splits.txt` the way `cleanup_link.py` does for main.dol, or accept extern tables for relF. relF matching stopped here; `Agent(decomp-matcher)` allow rule still not applied.
+
 None. (2026-12-08: `shadowCharShadowInit` got inlined into the matched `shadowInit`; three ways of stopping it failed, so it moved to `wip/shadowCharShadowInit` and `shadowInit` is exact again.)
 
 Earlier, resolved: (2026-12-08: five `fadedrv.c` stubs used old names, which `land.py` took for 0% functions; renamed.) (2026-12-08: `python` hit the Microsoft Store placeholder; the user turned the app execution aliases off.)
