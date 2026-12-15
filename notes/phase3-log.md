@@ -1878,3 +1878,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2724 | relf_01.c | func_80c46648 | large | 808 | yes | 100 | 1 | 2de357a | m2c draft matched first build |
 | 2725 | relf_01.c | func_80c46970 | medium | 256 | yes | 100 | 3 | 11a6b43 | needed ok flag var for range assert |
 | 2726 | relf_01.c | func_80c46a70 | medium | 184 | yes | 100 | 1 | 541fd5a | straight match, same pattern as func_80c46970 |
+| 2727 | relf_01.c | func_80c46b28 | medium | 344 | yes | 100 | 1 | c82e809 | switch on 7 cases, matched first build |
