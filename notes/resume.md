@@ -94,6 +94,8 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
     of `func_8005f82c`/`func_8005fab0` must be carried over; header keeps both real prototypes of `func_800f97f0`/`func_800f9b14`).
     Only real difference: the inner `GXColor color` and the compiler's by-value argument copy swap stack slots (0xc/0x10); 10 declaration
     shapes did not move it. Unchanged on its wip branch.
+  - `spsndInit`: 4 builds (1 lost to a signed/unsigned warning in a test helper), 12 shapes of the `spsndInitAx` call; the r0/r4 swap
+    between 0x8000 and 3 never moved. Unchanged on its wip branch.
   - Order for the rest (all 99%+, no strings): evt_door_set_dokan_descs, func_800f9b14, mobj_sui_15, wiiDvdCheckThread, spsndInit,
     func_8005b60c, func_80063aa4, fadeEntry, func_80077240, func_80075554, func_80092674, cylinder. Ones with strings are likely pool-blocked.
   - `func_8015778c`: 6 builds, 14 source shapes, no gain (one f1/f2 colouring swap in the timer maths). Stays 99.85% on `wip/func_8015778c`.

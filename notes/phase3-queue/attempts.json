@@ -17802,6 +17802,20 @@
   },
   "size": 84
  },
+ "relf_01:func_80c48188": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "only diff is one extra dead b in switch dispatch",
+   "pct": 98.96907,
+   "ref": "wip/func_80c48188 9f6f8e0",
+   "time": 1797373032
+  },
+  "size": 388
+ },
  "relf_01:func_80c48390": {
   "builds": 2,
   "cap": 2,
