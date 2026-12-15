@@ -30,7 +30,8 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
   **All replay results before 2026-12-12 evening from non-matching builds are suspect** (earlier DUP failures may have been this). Control without C: passes (only mario.y jitter). Old build folders kept as `spm-decomp-test/build/EU0.stale*` (can be deleted on request).
 - Replay 11 FINAL (fixed harness, 2026-12-12): with `--share-data` offscreen, dispdrv, imgdrv PASS; fadedrv (freeze at frame 31) and icondrv (freeze) FAIL. Controls without it: offscreen and imgdrv freeze, dispdrv passes.
   So share-data fixes offscreen and imgdrv; dispdrv was only the harness. `hybrid.py` default not changed (not all five fixed); CLAUDE.md already requires `--share-data`. Next: rerun acdrv and search.c replays on the fixed harness.
-- animdrv.c matching in progress (queue `animdrv.txt`, 70 queued, 6 huge deferred): at batch 46 of 66, 46 of 76 functions exact (near-misses on wip/).
+- animdrv.c matching FINISHED 2026-12-14: all 66 batches logged; 58 of 76 functions exact (measured; check_values 0 findings),
+  the rest near-misses on wip/ or huge (deferred). Stays NonMatching. Next: cleanup list (acdrv fault first).
 - acdrv replay on the fixed harness: still FAILS (invalid memory read/write warnings), so it is a real fault in our acdrv C, not the harness. Stays first on the cleanup list.
 - **PENDING (user asked 2026-12-12 ~21:25): merge Antigravity's work** (usual routine; refill queue if below about 50; resolve shared-header conflicts so master stays correct). Waiting: Antigravity was still active.
   Preview (`git merge-tree`): 363 commits, conflicts in configure.py and 16 headers (bgdrv casedrv eff_sub effdrv envdrv extdrv framedrv hud icondrv imgdrv mobjdrv offscreendrv pausewin spmario_snd winmgr wii/gx).
