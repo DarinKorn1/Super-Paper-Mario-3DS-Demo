@@ -103,6 +103,15 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
     ours folds the offsets; 3 ways of computing `entries` had no effect). Unchanged on its wip branch.
   - `func_80077240` imgdrv.c: 3 builds (1 lost: the flags are `bool`); the two `tlut != -1` arguments are read in the other order and
     3 helper shapes did not change it. Unchanged on its wip branch.
+  - `func_80075554` imgdrv.c: 1 build; same tlut argument-order swap as `func_80077240` plus another register swap. Unchanged.
+  - `cylinder` shadowdrv.c: 2 builds; the float-to-int temp sits at 0x8 instead of 0x10 (the original seems to keep 8 bytes of a
+    removed local, like evt_door's pad); inline helpers made it worse. Resolve: header keeps both real prototypes. Unchanged.
+  - `func_80092674` eff_spm_recovery.c: 2 builds; the unrolled 5-digit loop switches to a base pointer (work+0x18) in the original;
+    4 loop shapes gave no change. Unchanged on its wip branch.
+  - `func_80240884` ac_shake.c: 2 builds; not string-blocked (first stub in its file). Float register order in the averaging loop
+    `acc = (acc + accel) * 0.5f` plus two later swaps; 4 forms (incl. `/ 2`) gave no change. Unchanged on its wip branch.
+  - Not tried (use strings, with stubs before them, so probably pool-blocked): func_801984f4, pluswinChapterLevelDisp, func_801936b8,
+    mobjCalcMtx, iconEntry, iconEntry2D, bgMain. Next: the 98% rows, in list order.
   - Order for the rest (all 99%+, no strings): evt_door_set_dokan_descs, func_800f9b14, mobj_sui_15, wiiDvdCheckThread, spsndInit,
     func_8005b60c, func_80063aa4, fadeEntry, func_80077240, func_80075554, func_80092674, cylinder. Ones with strings are likely pool-blocked.
   - `func_8015778c`: 6 builds, 14 source shapes, no gain (one f1/f2 colouring swap in the timer maths). Stays 99.85% on `wip/func_8015778c`.
