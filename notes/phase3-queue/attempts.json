@@ -17844,6 +17844,20 @@
   },
   "size": 104
  },
+ "relf_01:func_80c483f8": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "u8 local with (s32) compare, (s8) cast",
+   "pct": 100.0,
+   "ref": "89270c4",
+   "time": 1797373342
+  },
+  "size": 188
+ },
  "relf_01:func_80c48654": {
   "builds": 1,
   "cap": 1,
