@@ -1343,6 +1343,20 @@
   },
   "size": 236
  },
+ "animdrv:animPoseSetEffect": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "register-only diff left (pose r31 vs effect id r30); helpers: animPaperPoseRelease and animPoseSetMaterialLightFlagOn/Off inlined, new inline for the paper pose entry",
+   "pct": 99.57507,
+   "ref": "wip/animPoseSetEffect de4ea6c",
+   "time": 1797313979
+  },
+  "size": 1412
+ },
  "animdrv:animPoseSetEffectAnim": {
   "builds": 3,
   "cap": 3,
