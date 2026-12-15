@@ -1871,3 +1871,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2717 | relf_01.c | func_80c45fb8 | medium | 400 | yes | 100 | 5 | 4ef201c | switch(a) gave beq/b layout; only magic double pool label differs |
 | 2718 | relf_01.c | func_80c46148 | medium | 164 | incomplete | 89.88 | 6 | wip/func_80c46148 1523c7b | single-case switch fixed branch shape; f0/f1 scheduling and store order differ |
 | 2719 | relf_01.c | func_80c461ec | medium | 172 | incomplete | 87.67 | 6 | wip/func_80c461ec 8481699 | register numbering f0/f1 swap, early-return shape |
+| 2720 | relf_01.c | func_80c46298 | medium | 408 | functionally complete | 99.61 | 3 | wip/func_80c46298 f584f95 | register numbering only; p stride via s32* cast |

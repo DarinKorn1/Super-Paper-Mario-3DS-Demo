@@ -70,7 +70,10 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
 - **Cleanup retries 2026-12-15 (strongest model, in `spm-decomp-cleanup` only, built with `fdiff.py --root`, builds counted by hand):** on `cleanup/work`, not on master;
   **for the main session: merge `cleanup/work` into master through `safe_push.py` when no subagent is building.**
   - Exact and value-clean (`check_values.py --root spm-decomp-cleanup`): `func_8016ccec` (`19c0467`, 3 builds), `func_8015d424` (`2f5f38c`, 3 builds;
-    drops a later `void *` prototype of it from master and casts at its caller). Both were on `wip/` branches; those branches can go after the merge.
+    drops a later `void *` prototype of it from master and casts at its caller), `func_801bcc8c` npcdrv.c (`640a3df`, 2 builds).
+    All three were on `wip/` branches; those branches can go after the merge.
+  - Next in order (not started): the rest of npcdrv.c (`func_801b2460` 99.38%, `func_801b19e4` 99.17%), then itemdrv.c (`func_80079814` 99.92%,
+    `itemCollect` 99.63%), then the 98% ones.
   - `func_8015778c`: 6 builds, 14 source shapes, no gain (one f1/f2 colouring swap in the timer maths). Stays 99.85% on `wip/func_8015778c`.
   - The five evt_npc.c label-only functions cannot reach 100% by code: the string's offset in the file's pool (0x37 vs 0x17c) comes from the
     other functions still stubbed. They need the whole pool (as done for mot_slit) or the rest of the file first. 1 build spent (`evt_npc_check_3d`).

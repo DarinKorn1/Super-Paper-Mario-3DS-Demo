@@ -17368,6 +17368,20 @@
   },
   "size": 172
  },
+ "relf_01:func_80c46298": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "register numbering only; p stride via s32* cast",
+   "pct": 99.60784,
+   "ref": "wip/func_80c46298 f584f95",
+   "time": 1797366558
+  },
+  "size": 408
+ },
  "relf_01:func_80c46554": {
   "builds": 1,
   "cap": 1,
