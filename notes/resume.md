@@ -74,8 +74,12 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
     Round 2: `func_801b2460` npcdrv.c (`b9abae6`, 2 builds), `func_80079814` itemdrv.c (`3774fb1`, 3 builds),
     `mobj_sui_15` evt_mobj.c (`b066fa4`, 4 builds; resolve: keep both includes and master's declarations),
     `wiiDvdCheckThread` spmario.c (`d090d14`, 2 builds), `func_80063aa4` envdrv.c (`869fc6c`, 3 builds; also fixes a wrong value
-    the wip had: the else branch alpha is 0xa0, not 0xff, found by check_values).
-    All eight were on `wip/` branches; those branches can go after the merge.
+    the wip had: the else branch alpha is 0xa0, not 0xff, found by check_values), `func_8015ce30` mario_status.c (`c1b9af2`, 2 builds;
+    from a 98% row), `func_8016456c` mario_status.c (`b943bb8`, 1 build: the wip code unchanged is now 100% on today's base).
+    `func_80157cdc` mario_status.c (`d20fa71`, 2 builds: `if (!(cond)) func_801586dc(status); return 0;` shares the return).
+    All eleven were on `wip/` branches; those branches can go after the merge.
+  - Lesson: some old "98%" wip rows are already exact on today's base (newer headers/neighbours). A 1-build re-measure of every
+    remaining wip row would find these cheaply.
   - `func_8005b60c` dispdrv.c: 1 build; data-layout blocked (our .rodata has 8 extra bytes first and the three Vec3 initialisers in a
     different order, so the offsets the code uses differ). Unchanged on its wip branch.
   - Improved, not exact (own branches, from `cleanup/work`): `func_801b19e4` 99.17 -> 99.72% on `wip/func_801b19e4-cleanup` (`419165e`, 8 builds,
@@ -112,6 +116,12 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
     `acc = (acc + accel) * 0.5f` plus two later swaps; 4 forms (incl. `/ 2`) gave no change. Unchanged on its wip branch.
   - Not tried (use strings, with stubs before them, so probably pool-blocked): func_801984f4, pluswinChapterLevelDisp, func_801936b8,
     mobjCalcMtx, iconEntry, iconEntry2D, bgMain. Next: the 98% rows, in list order.
+  - `func_80159a14` mario_status.c: 2 builds; f28-f31 assigned in another order; 6 declaration orders of the 5 floats changed
+    nothing. Unchanged on its wip branch.
+  - `func_8016bbf4` mario_status.c: 1 build when the usage limit hit (3 spots: miscFlags/character load order near `|= 0x20100000`,
+    fmadds order in `func_801318bc() * 0.5f + y` (try `0.5f * ...`), an extra `bne`+`beq` on the `0x1c4 != 0` test). Unchanged.
+  - Stopped here (usage limit). Next 98% rows: func_801cce10, npcTimerMain, func_80195e64, minuswinMain, func_80180e2c, ...
+    Re-measure each wip once first (func_8016456c was already 100%).
   - Order for the rest (all 99%+, no strings): evt_door_set_dokan_descs, func_800f9b14, mobj_sui_15, wiiDvdCheckThread, spsndInit,
     func_8005b60c, func_80063aa4, fadeEntry, func_80077240, func_80075554, func_80092674, cylinder. Ones with strings are likely pool-blocked.
   - `func_8015778c`: 6 builds, 14 source shapes, no gain (one f1/f2 colouring swap in the timer maths). Stays 99.85% on `wip/func_8015778c`.

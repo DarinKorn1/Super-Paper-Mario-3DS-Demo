@@ -17837,10 +17837,10 @@
   "last": "no differing lines",
   "result": {
    "logged": true,
-   "note": "gave up at 2/4: 100% by objdiff but wrong value: literal strings; only relF string pool offsets differ (split boundary)",
-   "pct": 99.99,
-   "ref": "wip/func_80c48390 ea670b3",
-   "time": 1797132111
+   "note": "retry after pool filled",
+   "pct": 100.0,
+   "ref": "722d63f",
+   "time": 1797375563
   },
   "size": 104
  },
@@ -17893,10 +17893,10 @@
   "last": "no differing lines",
   "result": {
    "logged": true,
-   "note": "gave up at 1/4: 100% by objdiff but wrong value: literal strings; only relF string pool offsets differ (split boundary)",
-   "pct": 99.99,
-   "ref": "wip/func_80c48654 bf25e1b",
-   "time": 1797132204
+   "note": "retry after pool filled",
+   "pct": 100.0,
+   "ref": "a511c7a",
+   "time": 1797375648
   },
   "size": 104
  },

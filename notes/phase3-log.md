@@ -1897,3 +1897,5 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2743 | relf_01.c | func_80c484b4 | medium | 208 | yes | 100 | 2 | bfe70d6 | if-chain on s8 instead of switch |
 | 2744 | relf_01.c | func_80c48584 | medium | 208 | yes | 100 | 1 | 3874707 | same shape as func_80c484b4 |
 | 2745 | relf_01.c | func_80c48734 | medium | 168 | functionally complete | 98.69 | 4 | wip/func_80c48734 cfe4ee9 | register numbering only; pane boundary indexing needed MarioPaneBoundary .min plus raw float index |
+| 2746 | relf_01.c | func_80c48390 | small | 104 | yes | 100 | 2 | 722d63f | retry after pool filled |
+| 2747 | relf_01.c | func_80c48654 | small | 104 | yes | 100 | 1 | a511c7a | retry after pool filled |
