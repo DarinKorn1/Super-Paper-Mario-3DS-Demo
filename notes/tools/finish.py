@@ -50,6 +50,11 @@ def official(unit, fn):
 give_up = '--give-up' in sys.argv
 if give_up:
     sys.argv.remove('--give-up')
+# --retry: re-measure a function that already has a wip branch (e.g. after earlier code filled the string pool). No attempt is
+# used. Exact -> committed on master; anything else -> the edit is thrown away and the record is left as it was.
+retry = '--retry' in sys.argv
+if retry:
+    sys.argv.remove('--retry')
 if len(sys.argv) != 4:
     sys.exit(__doc__)
 unit, fn, note = sys.argv[1][:-2] if sys.argv[1].endswith('.c') else sys.argv[1], sys.argv[2], sys.argv[3]
@@ -59,7 +64,7 @@ data = json.loads(store.read_text(encoding='utf-8')) if store.exists() else {}
 rec = data.get(f'{unit}:{fn}')
 if rec is None:
     sys.exit(f'BLOCKED: no builds recorded for {fn}; build only with build.py')
-if rec.get('result'):
+if rec.get('result') and not retry:
     sys.exit(f'BLOCKED: {fn} is already finished ({rec["result"]["ref"]})')
 if rec.get('last') == 'build failed' and rec['builds'] < rec['cap']:
     sys.exit(f'REFUSED: the last build of {fn} failed to compile and {rec["cap"] - rec["builds"]} builds are left: '
@@ -69,7 +74,7 @@ src_now = (dec / f'{_sd(unit)}/{unit}.c').read_text(encoding='utf-8', errors='re
 others = sorted(set(re.findall(pat, git('show', f'HEAD:{_sd(unit)}/{unit}.c'), re.M)) - set(re.findall(pat, src_now, re.M)) - {fn})
 if others:
     sys.exit(f'BLOCKED: other functions are also edited ({others[:5]}); finish works on one function at a time')
-changed = [l[3:].strip('"') for l in git('status', '--porcelain', '-uall').splitlines()]
+changed = [l.split(None, 1)[1].strip('"') for l in git('status', '--porcelain', '-uall').splitlines()]
 bad = [p for p in changed if BAD.search(p)]
 if bad:
     sys.exit(f'BLOCKED: refusing to commit {bad[:3]}')
@@ -79,6 +84,9 @@ if changed:
     r = subprocess.run(['ninja'], cwd=dec, capture_output=True, text=True, errors='replace', timeout=3600)
     if r.returncode == 0:
         pct = official(unit, fn)
+    if pct != 100.0 and retry:
+        git('checkout', '--', *changed)
+        sys.exit(f'{fn}: retry {"does not build" if pct is None else f"{pct:.2f}%"}: not exact, edit removed, record unchanged')
     if pct != 100.0 and not rec.get('good_enough') and rec['builds'] < rec['cap'] and not give_up:
         what = 'the full build failed' if pct is None else f'official {pct:.2f}%'
         sys.exit(f'REFUSED: {fn} is not exactly 100% ({what}) and {rec["cap"] - rec["builds"]} builds are left: '
@@ -88,6 +96,9 @@ if changed:
                             '--funcs', fn], capture_output=True, text=True, errors='replace', timeout=600)
         if v.returncode:
             found = (v.stdout + v.stderr).strip()[:900]
+            if retry:
+                git('checkout', '--', *changed)
+                sys.exit(f'{fn}: retry 100% but a value differs: edit removed, record unchanged')
             if rec['builds'] < rec['cap'] and not give_up and not rec.get('good_enough'):
                 sys.exit(f'REFUSED: {fn} scores 100% but a value differs (fix it, build with build.py):\n{found}')
             pct, note = 99.99, f'100% by objdiff but wrong value: {note}'
