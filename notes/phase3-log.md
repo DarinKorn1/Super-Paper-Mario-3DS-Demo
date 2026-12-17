@@ -1926,3 +1926,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2772 | relf_02.c | func_80c487dc | medium | 356 | incomplete | 86.57 | 6 | wip/func_80c487dc c4891ec | local const array copy from rodata, order of evtGetValue vs copy and branch layout unresolved |
 | 2773 | relf_02.c | func_80c48940 | small | 80 | yes | 100 | 4 | 84e8d16 | position.z, rodata table extern |
 | 2774 | relf_02.c | func_80c48990 | large | 668 | functionally complete | 99.94 | 3 | wip/func_80c48990 2525619 | fabsf fixes frsp; one fnmsubs operand order left |
+| 2775 | relf_02.c | func_80c48c2c | small | 92 | yes | 100 | 1 | 0275426 | matched first try |
