@@ -1923,3 +1923,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2769 | relf_02.c | func_80c78fe8 | huge | 3152 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
 | 2770 | relf_02.c | func_80c7caec | huge | 3632 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
 | 2771 | relf_02.c | func_80c7ed74 | huge | 3136 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2772 | relf_02.c | func_80c487dc | medium | 356 | incomplete | 86.57 | 6 | wip/func_80c487dc c4891ec | local const array copy from rodata, order of evtGetValue vs copy and branch layout unresolved |

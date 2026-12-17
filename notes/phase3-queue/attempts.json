@@ -17942,6 +17942,20 @@
   },
   "size": 168
  },
+ "relf_02:func_80c487dc": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "local const array copy from rodata, order of evtGetValue vs copy and branch layout unresolved",
+   "pct": 86.57304,
+   "ref": "wip/func_80c487dc c4891ec",
+   "time": 1797540526
+  },
+  "size": 356
+ },
  "relf_04:func_80ca9864": {
   "builds": 4,
   "cap": 4,
