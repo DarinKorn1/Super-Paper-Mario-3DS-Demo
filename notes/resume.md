@@ -81,7 +81,9 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
     prototypes), `func_800524d0` cam_road.c (`cfdac2a`, 2 builds: `scale * (...)` as its own statement, atan2 x read into a
     local), `func_80022590` ac_crane_timing.c (`f7f1a30`, 3 builds: `inZone` read before the fabsf test;
     `if (target < 5.0f) off = 5.0f; else if ...`).
-    All fourteen were on `wip/` branches; those branches can go after the merge.
+    `func_80c48188` relf_01.c (`18b845f`, 4 builds: `case 2: break;`), `func_80c45dd4` relf_01.c (`b4d28f3`, 3 builds: limits from
+    `lbl_80cacf60[0]`/`[1]`), `func_8016bbf4` mario_status.c (`eaa6e50`, 5+1 builds).
+    All seventeen were on `wip/` branches; those branches can go after the merge.
   - Lesson: some old "98%" wip rows are already exact on today's base (newer headers/neighbours). A 1-build re-measure of every
     remaining wip row would find these cheaply.
   - `func_8005b60c` dispdrv.c: 1 build; data-layout blocked (our .rodata has 8 extra bytes first and the three Vec3 initialisers in a
@@ -122,8 +124,7 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
     mobjCalcMtx, iconEntry, iconEntry2D, bgMain. Next: the 98% rows, in list order.
   - `func_80159a14` mario_status.c: 2 builds; f28-f31 assigned in another order; 6 declaration orders of the 5 floats changed
     nothing. Unchanged on its wip branch.
-  - `func_8016bbf4` mario_status.c: 1 build when the usage limit hit (3 spots: miscFlags/character load order near `|= 0x20100000`,
-    fmadds order in `func_801318bc() * 0.5f + y` (try `0.5f * ...`), an extra `bne`+`beq` on the `0x1c4 != 0` test). Unchanged.
+  - `func_8016bbf4` mario_status.c: committed (see list above; 6 builds in all: 1 on 2026-12-15, 5 on 2026-12-17).
   - 98% round 2026-12-17 (each wip built once unchanged first):
     - `npcTimerMain` npcdrv.c: 4 builds; register rotation of off/t/g in the loop (i fixed by declaring off and i last);
       declaration permutations and g/gp forms no further. Unchanged.
@@ -136,8 +137,16 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
       float-constant/loop register allocation in the 32x32 loop. Unchanged.
     - `func_80024e00` ac_timing_hold.c: 6 builds (cap; 3 failed compiles) -> 99.94% on new `wip/func_80024e00-cleanup`
       (b45d87b). Left: the spsndSFX_pit argument loads into r0 instead of r4.
-    - Not tried yet: func_801822c8 (big conflict, 3 stubs before), spmarioInit, pluswinMain (pool), and the rows after
-      line 496 of deferred.md (acMain, func_800209e0, func_80021570, animSetMaterial_Texture, relf_01 ones).
+    - `func_800209e0` ac_scissor.c: 5 builds -> 99.87% on new `wip/func_800209e0-cleanup` (1553062): tan block fixed by
+      declaring `s` first. Left: pos2.x/pos2.z colouring in the last three stores.
+    - `func_80c47f50` relf_01.c: 6 builds (cap; 2 failed compiles); one stfs scheduled after `addi r4` instead of before.
+      Unchanged (98.35%). Merge note: take the wip's Relf01Entry (pos Vec3, unk_14, unk_18) and write master's
+      `(Vec3 *)&e->unk_4` as `&e->pos`; func_80c48188 stays 100% with that.
+    - `animSetMaterial_Texture` animdrv.c: 2 builds; whole-function register colouring plus two swaps. Unchanged.
+    - Not tried yet: func_801822c8 (big conflict, 3 stubs before), spmarioInit, pluswinMain (pool), acMain, func_80021570.
+    - Tricks that worked this round: `/ 2` for `* 0.5f` (fixes fmadds/fmuls operand order), splitting a statement into its own
+      line to stop fusing, `case N: break;` for a dead `b`, a doubled `x != 0 || x != 0` for a `bne`+`beq` pair, a relF float
+      table entry instead of a literal (check the original's `@ha` symbol), reading a field before an `if`.
   - Order for the rest (all 99%+, no strings): evt_door_set_dokan_descs, func_800f9b14, mobj_sui_15, wiiDvdCheckThread, spsndInit,
     func_8005b60c, func_80063aa4, fadeEntry, func_80077240, func_80075554, func_80092674, cylinder. Ones with strings are likely pool-blocked.
   - `func_8015778c`: 6 builds, 14 source shapes, no gain (one f1/f2 colouring swap in the timer maths). Stays 99.85% on `wip/func_8015778c`.
