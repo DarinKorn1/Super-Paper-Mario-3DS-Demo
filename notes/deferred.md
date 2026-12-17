@@ -127,6 +127,30 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | spsndBGMMain | spmario_snd.c | 2052 | huge, left out of the Antigravity queue 2026-12-15 |
 | __spsndSFXOn | spmario_snd.c | 2264 | huge, left out of the Antigravity queue 2026-12-15 |
 | spsndSFXMain | spmario_snd.c | 5960 | huge, left out of the Antigravity queue 2026-12-15 |
+| _prolog | relf_03.c | 16916 | huge (over 2,044 B): stub left |
+| func_80c89074 | relf_03.c | 8856 | huge (over 2,044 B): stub left |
+| func_80c8fae8 | relf_03.c | 6588 | huge (over 2,044 B): stub left |
+| func_80c91964 | relf_03.c | 4564 | huge (over 2,044 B): stub left |
+| func_80c94268 | relf_03.c | 3144 | huge (over 2,044 B): stub left |
+| func_80c965a4 | relf_03.c | 20476 | huge (over 2,044 B): stub left |
+| func_80c9b8b8 | relf_03.c | 3356 | huge (over 2,044 B): stub left |
+| func_80c9e0a0 | relf_03.c | 2420 | huge (over 2,044 B): stub left |
+| func_80c9f470 | relf_03.c | 2952 | huge (over 2,044 B): stub left |
+| func_80ca151c | relf_03.c | 3196 | huge (over 2,044 B): stub left |
+| func_80ca4720 | relf_03.c | 2740 | huge (over 2,044 B): stub left |
+| func_80ca53a0 | relf_03.c | 2508 | huge (over 2,044 B): stub left |
+| func_80ca70ac | relf_03.c | 3988 | huge (over 2,044 B): stub left |
+| func_80c4e900 | relf_02.c | 2304 | huge (over 2,044 B): stub left |
+| func_80c57980 | relf_02.c | 2396 | huge (over 2,044 B): stub left |
+| func_80c5f7fc | relf_02.c | 2428 | huge (over 2,044 B): stub left |
+| func_80c61614 | relf_02.c | 6148 | huge (over 2,044 B): stub left |
+| func_80c64400 | relf_02.c | 5488 | huge (over 2,044 B): stub left |
+| func_80c68240 | relf_02.c | 6160 | huge (over 2,044 B): stub left |
+| func_80c6d894 | relf_02.c | 6472 | huge (over 2,044 B): stub left |
+| func_80c6f2a8 | relf_02.c | 12528 | huge (over 2,044 B): stub left |
+| func_80c78fe8 | relf_02.c | 3152 | huge (over 2,044 B): stub left |
+| func_80c7caec | relf_02.c | 3632 | huge (over 2,044 B): stub left |
+| func_80c7ed74 | relf_02.c | 3136 | huge (over 2,044 B): stub left |
 <!-- huge-end -->
 
 ## Cleanup retries (candidates for a strongest-model retry later)

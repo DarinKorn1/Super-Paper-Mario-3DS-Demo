@@ -77,7 +77,11 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
     the wip had: the else branch alpha is 0xa0, not 0xff, found by check_values), `func_8015ce30` mario_status.c (`c1b9af2`, 2 builds;
     from a 98% row), `func_8016456c` mario_status.c (`b943bb8`, 1 build: the wip code unchanged is now 100% on today's base).
     `func_80157cdc` mario_status.c (`d20fa71`, 2 builds: `if (!(cond)) func_801586dc(status); return 0;` shares the return).
-    All eleven were on `wip/` branches; those branches can go after the merge.
+    `func_801cce10` npcdrv.c (`1918773`, 4 builds: no x/y/z temps, `w = v`, averages as `/ 2`; header keeps both real
+    prototypes), `func_800524d0` cam_road.c (`cfdac2a`, 2 builds: `scale * (...)` as its own statement, atan2 x read into a
+    local), `func_80022590` ac_crane_timing.c (`f7f1a30`, 3 builds: `inZone` read before the fabsf test;
+    `if (target < 5.0f) off = 5.0f; else if ...`).
+    All fourteen were on `wip/` branches; those branches can go after the merge.
   - Lesson: some old "98%" wip rows are already exact on today's base (newer headers/neighbours). A 1-build re-measure of every
     remaining wip row would find these cheaply.
   - `func_8005b60c` dispdrv.c: 1 build; data-layout blocked (our .rodata has 8 extra bytes first and the three Vec3 initialisers in a
@@ -120,8 +124,20 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
     nothing. Unchanged on its wip branch.
   - `func_8016bbf4` mario_status.c: 1 build when the usage limit hit (3 spots: miscFlags/character load order near `|= 0x20100000`,
     fmadds order in `func_801318bc() * 0.5f + y` (try `0.5f * ...`), an extra `bne`+`beq` on the `0x1c4 != 0` test). Unchanged.
-  - Stopped here (usage limit). Next 98% rows: func_801cce10, npcTimerMain, func_80195e64, minuswinMain, func_80180e2c, ...
-    Re-measure each wip once first (func_8016456c was already 100%).
+  - 98% round 2026-12-17 (each wip built once unchanged first):
+    - `npcTimerMain` npcdrv.c: 4 builds; register rotation of off/t/g in the loop (i fixed by declaring off and i last);
+      declaration permutations and g/gp forms no further. Unchanged.
+    - Pool/rodata blocked (1 build each, code otherwise close): `func_80195e64` (string at pool 0x22), `minuswinMain`
+      (pool 0x370; besides that only `!(x < 1.0f)` / `!(x > 0.0f)` forms needed), `func_80180e2c` (2 builds; pool 0xc, plus one
+      fmadds order; the wip's old `void func_80180e2c(void);` prototype must go), `func_8002eb60` (pool 0x6c),
+      `func_800241d4` (rodata table at 0x18).
+    - `evt_mobj_kaze` evt_mobj.c: 4 builds; one int store of the zero `delta` scheduled one slot later; 13 forms no change.
+    - `func_80064014` envdrv.c: 3 builds (1 lost to a duplicate GXPosition3f32/GXTexCoord2f32 the wip re-adds: delete it);
+      float-constant/loop register allocation in the 32x32 loop. Unchanged.
+    - `func_80024e00` ac_timing_hold.c: 6 builds (cap; 3 failed compiles) -> 99.94% on new `wip/func_80024e00-cleanup`
+      (b45d87b). Left: the spsndSFX_pit argument loads into r0 instead of r4.
+    - Not tried yet: func_801822c8 (big conflict, 3 stubs before), spmarioInit, pluswinMain (pool), and the rows after
+      line 496 of deferred.md (acMain, func_800209e0, func_80021570, animSetMaterial_Texture, relf_01 ones).
   - Order for the rest (all 99%+, no strings): evt_door_set_dokan_descs, func_800f9b14, mobj_sui_15, wiiDvdCheckThread, spsndInit,
     func_8005b60c, func_80063aa4, fadeEntry, func_80077240, func_80075554, func_80092674, cylinder. Ones with strings are likely pool-blocked.
   - `func_8015778c`: 6 builds, 14 source shapes, no gain (one f1/f2 colouring swap in the timer maths). Stays 99.85% on `wip/func_8015778c`.
@@ -404,6 +420,8 @@ Older near-misses: rows below 100% in `archive/phase3-results.md` and `phase2-re
 - `CLAUDE.md` and `.claude/agents/decomp-matcher.md` (restructured 2026-11-25) are uncommitted until the user has seen them.
 
 ## Blockers
+**2026-12-17:** (1) `cleanup/work` merged into master via safe_push (12 exact functions, check_matches 12/12 exact, both checksums OK; cleanup/work then updated from master). (2) `func_80c46d94`/`func_80c48734` did not compile because master's relf_01.c declared `effSetName`, `effNameToPtr`, `spsndSFXOn` locally with other types than the real headers; fixed by including `spm/effdrv.h` and `spm/spmario_snd.h` (all 35 exact still exact). (3) **`notes/tools/remeasure.py`** (no AI): re-measures every `wip/` branch on today's master in a scratch worktree `C:\Users\ender\SPM_remeasure\wt` (own build, nobody else uses it); resumable (`notes/remeasure.json`), table in `notes/remeasure.md`; `--land` lands exact+value-clean ones with `finish.py --retry` (note 'exact on re-measure'). Running in the background (log `C:\Users\ender\SPM_remeasure\run1.log`). (4) relF: stubs `relf_02.c` (704 functions) and `relf_03.c` (217) created and pushed; queues of relf_01/02/03 reordered by symbol ADDRESS. relf_00 5/5 exact, relf_04 2/3. (5) `notes/large-plan.md`, a Tier 0 variant search and the harness coverage check did NOT exist in the repo (no notes, no scripts); started after the re-measure table is ready.
+
 **relf_01 (2026-12-16): all 49 batches done, 35 of 53 exact (measured, check_values 0 findings), pushed.** Matched in address order with subagents. The 19 earlier near-misses were re-measured with the new `finish.py --retry` (no attempt used; exact -> master, else edit removed): only func_80c48390 and func_80c48654 became exact, so the misses are real code differences, not pool order. 18 left, all on wip/ branches: func_80c45c78 96.38, c45dd4 98.12, c46148 89.88, c461ec 87.67, c46298 99.61, c46554 99.87, c46d94 (does not build when retried), c47098 99.94, c47310 99.85, c474dc 97.10, c47530 90.55, c475b4 88.00, c47808 92.12, c47f50 98.35, c48188 98.97, c486bc 93.33, c486f8 93.33, c48734 (does not build when retried). Link relf_01 only when all 53 are exact. Next: cleanup retries (at most a quarter of each window) on these, then relf_04 (1 near-miss), then relf_00/02/03 data and queues.
 
 **relF data blocker RESOLVED (2026-12-15):** relf_01's `.data`/`.rodata` were already split ranges; the value check just refused an extern label that names the same label as the original. `hybrid_check.py` now accepts a same-label extern into a unit's own split data (the original bytes are linked, so same label = same data). `func_80c45bdc` (cherry-picked from wip 8c0024a) is exact on master; relf_01 now 11 of 53 exact, check_values 0 findings, both checksums OK, pushed. Applies to every relF unit. `Agent(decomp-matcher)` allow rule added to `.claude/settings.local.json`. relf_01 continues in address order (next batch 4/49: func_80c45d3c). After each batch, rebuild the earlier wip near-misses and log any that became exact.

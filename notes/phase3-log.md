@@ -1899,3 +1899,27 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2745 | relf_01.c | func_80c48734 | medium | 168 | functionally complete | 98.69 | 4 | wip/func_80c48734 cfe4ee9 | register numbering only; pane boundary indexing needed MarioPaneBoundary .min plus raw float index |
 | 2746 | relf_01.c | func_80c48390 | small | 104 | yes | 100 | 2 | 722d63f | retry after pool filled |
 | 2747 | relf_01.c | func_80c48654 | small | 104 | yes | 100 | 1 | a511c7a | retry after pool filled |
+| 2748 | relf_03.c | _prolog | huge | 16916 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2749 | relf_03.c | func_80c89074 | huge | 8856 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2750 | relf_03.c | func_80c8fae8 | huge | 6588 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2751 | relf_03.c | func_80c91964 | huge | 4564 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2752 | relf_03.c | func_80c94268 | huge | 3144 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2753 | relf_03.c | func_80c965a4 | huge | 20476 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2754 | relf_03.c | func_80c9b8b8 | huge | 3356 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2755 | relf_03.c | func_80c9e0a0 | huge | 2420 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2756 | relf_03.c | func_80c9f470 | huge | 2952 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2757 | relf_03.c | func_80ca151c | huge | 3196 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2758 | relf_03.c | func_80ca4720 | huge | 2740 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2759 | relf_03.c | func_80ca53a0 | huge | 2508 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2760 | relf_03.c | func_80ca70ac | huge | 3988 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2761 | relf_02.c | func_80c4e900 | huge | 2304 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2762 | relf_02.c | func_80c57980 | huge | 2396 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2763 | relf_02.c | func_80c5f7fc | huge | 2428 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2764 | relf_02.c | func_80c61614 | huge | 6148 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2765 | relf_02.c | func_80c64400 | huge | 5488 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2766 | relf_02.c | func_80c68240 | huge | 6160 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2767 | relf_02.c | func_80c6d894 | huge | 6472 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2768 | relf_02.c | func_80c6f2a8 | huge | 12528 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2769 | relf_02.c | func_80c78fe8 | huge | 3152 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2770 | relf_02.c | func_80c7caec | huge | 3632 | deferred | - | 0 | - | huge (over 2,044 B): stub left |
+| 2771 | relf_02.c | func_80c7ed74 | huge | 3136 | deferred | - | 0 | - | huge (over 2,044 B): stub left |

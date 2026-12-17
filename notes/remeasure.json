@@ -1,0 +1,627 @@
+{
+ "wip/FontDrawCode": {
+  "master": "9f2244f",
+  "note": "File: src\\fontmgr.c | 104:         _JUTFont_DrawPos(code, -2, 0); | (10248) function call '_JUTFont_DrawPos({lval} unsigned short, int, int)'",
+  "parked": "84.70",
+  "status": "does not build",
+  "tip": "c37fee6",
+  "unit": "fontmgr"
+ },
+ "wip/FontDrawCodeMtx": {
+  "master": "9f2244f",
+  "note": "File: src\\fontmgr.c | 101:         _JUTFont_DrawPos(code, -2, 0); | (10248) function call '_JUTFont_DrawPos({lval} unsigned short, int, int)'",
+  "parked": "79.55",
+  "status": "does not build",
+  "tip": "72a1156",
+  "unit": "fontmgr"
+ },
+ "wip/FontDrawColor": {
+  "kinds": [
+   1,
+   1,
+   34
+  ],
+  "linepct": -17.95,
+  "lines": 46,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "38.15",
+  "status": "far",
+  "tip": "e119d0f",
+  "unit": "fontmgr"
+ },
+ "wip/FontDrawColorIDX": {
+  "kinds": [
+   8,
+   0,
+   0
+  ],
+  "linepct": 78.95,
+  "lines": 8,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "99.21",
+  "status": "far",
+  "tip": "67814b3",
+  "unit": "fontmgr"
+ },
+ "wip/FontDrawColor_": {
+  "kinds": [
+   4,
+   0,
+   15
+  ],
+  "linepct": 17.65,
+  "lines": 28,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "79.29",
+  "status": "far",
+  "tip": "a070ed6",
+  "unit": "fontmgr"
+ },
+ "wip/FontDrawMessageMtx": {
+  "linepct": 38.92,
+  "lines": 306,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "79.92",
+  "status": "far",
+  "tip": "c2523bc",
+  "unit": "fontmgr"
+ },
+ "wip/FontDrawStart": {
+  "linepct": 25.42,
+  "lines": 44,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "72.55",
+  "status": "far",
+  "tip": "4c29cd1",
+  "unit": "fontmgr"
+ },
+ "wip/FontDrawStart_alpha": {
+  "master": "9f2244f",
+  "note": "File: src\\fontmgr.c | 68:     JUTFont_DrawStart(&col2); | (10248) function call 'JUTFont_DrawStart(GXColor *)' does not match",
+  "parked": "57.83",
+  "status": "does not build",
+  "tip": "3008e64",
+  "unit": "fontmgr"
+ },
+ "wip/FontDrawStringCenterMtx": {
+  "linepct": 33.64,
+  "lines": 144,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "81.91",
+  "status": "far",
+  "tip": "2aaa708",
+  "unit": "fontmgr"
+ },
+ "wip/FontDrawStringMtx": {
+  "linepct": 45.19,
+  "lines": 148,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "92.30",
+  "status": "far",
+  "tip": "9caa5c0",
+  "unit": "fontmgr"
+ },
+ "wip/FontDrawStringVecPitch": {
+  "linepct": 35.02,
+  "lines": 167,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "84.12",
+  "status": "far",
+  "tip": "d6fd154",
+  "unit": "fontmgr"
+ },
+ "wip/FontGetMessageWidthLine": {
+  "linepct": 75.86,
+  "lines": 56,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "93.29",
+  "status": "far",
+  "tip": "1adebeb",
+  "unit": "fontmgr"
+ },
+ "wip/HSV2RGB": {
+  "linepct": 60.15,
+  "lines": 53,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "65.36",
+  "status": "far",
+  "tip": "468ab99",
+  "unit": "fontmgr"
+ },
+ "wip/JUTFont_CodeToGlyph": {
+  "master": "9f2244f",
+  "note": "File: src\\fontmgr.c | 183:    for (; n != 0; n--, blk = (FontMapBlock *)((u8 *) blk + blk->size)) | (10140) undefined identifier 'size'",
+  "parked": "96.01",
+  "status": "does not build",
+  "tip": "29f1d6b",
+  "unit": "fontmgr"
+ },
+ "wip/Locate": {
+  "kinds": [
+   6,
+   0,
+   0
+  ],
+  "linepct": 93.88,
+  "lines": 6,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "4334b5c",
+  "unit": "mapdrv"
+ },
+ "wip/_JUTFont_DrawPos": {
+  "linepct": -9.57,
+  "lines": 332,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "51.50",
+  "status": "far",
+  "tip": "86501a7",
+  "unit": "fontmgr"
+ },
+ "wip/_animPoseDrawMtx": {
+  "master": "9f2244f",
+  "note": "File: src\\animdrv.c | 1200: } AnimDrawMtxPose; | (10140) undefined identifier 'AnimDrawMtxPose'",
+  "parked": "99.98",
+  "status": "does not build",
+  "tip": "8d311e2",
+  "unit": "animdrv"
+ },
+ "wip/_evt_msg_print": {
+  "linepct": 89.62,
+  "lines": 57,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "97.41",
+  "status": "far",
+  "tip": "efbc0d9",
+  "unit": "evt_msg"
+ },
+ "wip/_fairyReInit": {
+  "kinds": [
+   34,
+   0,
+   6
+  ],
+  "linepct": 81.17,
+  "lines": 42,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "44695e5",
+  "unit": "fairy"
+ },
+ "wip/_mapDispMapObj": {
+  "master": "9f2244f",
+  "note": "File: src\\mapdrv.c | 640:     if ((flag0 & 0x2000) && colour1.a != 0xff) | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "0fb9791",
+  "unit": "mapdrv"
+ },
+ "wip/_mapEnt": {
+  "linepct": 50.36,
+  "lines": 209,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "6aa6c4b",
+  "unit": "mapdrv"
+ },
+ "wip/_marioChangeCharacter": {
+  "linepct": 93.02,
+  "lines": 6,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "eb06a4a",
+  "unit": "mario_motion"
+ },
+ "wip/_npcSetAnim": {
+  "kinds": [
+   5,
+   0,
+   79
+  ],
+  "linepct": 57.59,
+  "lines": 67,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "90.48",
+  "status": "far",
+  "tip": "ad47794",
+  "unit": "npcdrv"
+ },
+ "wip/_unload": {
+  "kinds": [
+   2,
+   2,
+   0
+  ],
+  "linepct": 96.19,
+  "lines": 4,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "99.98",
+  "status": "near",
+  "tip": "4fa68bf",
+  "unit": "seq_mapchange"
+ },
+ "wip/acEntry": {
+  "master": "9f2244f",
+  "note": "File: src\\acdrv.c | 69:     entry = acdrv_wp->entries; | (10140) undefined identifier 'acdrv_wp'",
+  "parked": "86.41",
+  "status": "does not build",
+  "tip": "20c8fda",
+  "unit": "acdrv"
+ },
+ "wip/acIsRunning": {
+  "master": "9f2244f",
+  "note": "File: src\\acdrv.c | 99:     entry = acdrv_wp->entries; | (10140) undefined identifier 'acdrv_wp'",
+  "parked": "98.00",
+  "status": "does not build",
+  "tip": "6c22967",
+  "unit": "acdrv"
+ },
+ "wip/acMain": {
+  "master": "9f2244f",
+  "note": "File: src\\acdrv.c | 66:     entry = acdrv_wp->entries; | (10140) undefined identifier 'acdrv_wp'",
+  "parked": "98.00",
+  "status": "does not build",
+  "tip": "6f4a51b",
+  "unit": "acdrv"
+ },
+ "wip/acMsgDisp": {
+  "kinds": [
+   9,
+   0,
+   0
+  ],
+  "linepct": 87.84,
+  "lines": 9,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "99.86",
+  "status": "far",
+  "tip": "6311249",
+  "unit": "acdrv"
+ },
+ "wip/ag-labelonly-20261125": {
+  "master": "9f2244f",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "3427722"
+ },
+ "wip/animGroupBaseAsync": {
+  "master": "9f2244f",
+  "note": "File: src\\animdrv.c | 1573:     char entryName[0x40]; | (10123) ';' expected",
+  "parked": "99.76",
+  "status": "does not build",
+  "tip": "0222516",
+  "unit": "animdrv"
+ },
+ "wip/animPoseDrawShape": {
+  "master": "9f2244f",
+  "note": "File: src\\animdrv.c | 1996:     s32 id = (s32) (((u32) pose - (u32) wp->poses) / sizeof(AnimPose)); | (10123) ';' expected",
+  "parked": "98.80",
+  "status": "does not build",
+  "tip": "df65536",
+  "unit": "animdrv"
+ },
+ "wip/animPoseRelease": {
+  "kinds": [
+   13,
+   0,
+   0
+  ],
+  "linepct": 95.27,
+  "lines": 13,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "99.74",
+  "status": "far",
+  "tip": "11450c5",
+  "unit": "animdrv"
+ },
+ "wip/animPoseSetEffect": {
+  "master": "9f2244f",
+  "note": "File: src\\animdrv.c | 403:     s32 id = animPoseEntry(name, releaseType); | (10123) ';' expected",
+  "parked": "99.58",
+  "status": "does not build",
+  "tip": "de4ea6c",
+  "unit": "animdrv"
+ },
+ "wip/animPoseSetEffectAnim": {
+  "kinds": [
+   22,
+   0,
+   0
+  ],
+  "linepct": 84.72,
+  "lines": 22,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "99.15",
+  "status": "far",
+  "tip": "654105e",
+  "unit": "animdrv"
+ },
+ "wip/animPoseSetLocalTime": {
+  "master": "9f2244f",
+  "note": "File: src\\animdrv.c | 252:     pose->startTime = animTimeGetTime() - (OSTime) (u64) (16.666666f * time); | (10248) function call 'animTimeGetTime()' does not match",
+  "parked": "99.15",
+  "status": "does not build",
+  "tip": "54d0d16",
+  "unit": "animdrv"
+ },
+ "wip/animSetMaterial_ChangeTexture": {
+  "master": "9f2244f",
+  "note": "File: src\\animdrv.c | 1009: } AnimMaterialLayer; | (10140) undefined identifier 'AnimMaterialLayer'",
+  "parked": "95.99",
+  "status": "does not build",
+  "tip": "6585dcc",
+  "unit": "animdrv"
+ },
+ "wip/animSetMaterial_Texture": {
+  "linepct": 82.18,
+  "lines": 80,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "98.80",
+  "status": "far",
+  "tip": "40f8768",
+  "unit": "animdrv"
+ },
+ "wip/bgMain": {
+  "kinds": [
+   63,
+   1,
+   1
+  ],
+  "linepct": 78.48,
+  "lines": 65,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "99.19",
+  "status": "far",
+  "tip": "c916243",
+  "unit": "bgdrv"
+ },
+ "wip/cam2d": {
+  "master": "9f2244f",
+  "note": "function body not found in the wip file",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "64bc56c"
+ },
+ "wip/cam3dMain": {
+  "master": "9f2244f",
+  "note": "File: src\\camdrv.c | 343:     u8 unknown_0x0[0xf8]; | (10132) struct/union/enum/class tag 'u8' redefined",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "c16b441",
+  "unit": "camdrv"
+ },
+ "wip/camInit": {
+  "kinds": [
+   133,
+   0,
+   0
+  ],
+  "linepct": 47.84,
+  "lines": 133,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "aab4cf8",
+  "unit": "camdrv"
+ },
+ "wip/camMain": {
+  "master": "9f2244f",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "aa218c4"
+ },
+ "wip/camMain-master": {
+  "master": "9f2244f",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "4c72cf7"
+ },
+ "wip/caseDelete": {
+  "kinds": [
+   16,
+   0,
+   0
+  ],
+  "linepct": 83.67,
+  "lines": 16,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "98.92",
+  "status": "far",
+  "tip": "e098b78",
+  "unit": "casedrv"
+ },
+ "wip/cylinder": {
+  "master": "9f2244f",
+  "note": "File: src\\shadowdrv.c | 310: { | (10197) illegal function overloading",
+  "parked": "99.98",
+  "status": "does not build",
+  "tip": "4eba399",
+  "unit": "shadowdrv"
+ },
+ "wip/cylinderShadowDraw": {
+  "linepct": 75.88,
+  "lines": 55,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "95.47",
+  "status": "far",
+  "tip": "76b66d4",
+  "unit": "shadowdrv"
+ },
+ "wip/depthShadowEnd": {
+  "linepct": 88.98,
+  "lines": 14,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "94.60",
+  "status": "far",
+  "tip": "34c4b38",
+  "unit": "shadowdrv"
+ },
+ "wip/dispProc": {
+  "master": "9f2244f",
+  "note": "File: src\\animdrv.c | 1170: } AnimDispNode; | (10140) undefined identifier 'AnimDispNode'",
+  "parked": "98.12",
+  "status": "does not build",
+  "tip": "3aa904d",
+  "unit": "animdrv"
+ },
+ "wip/dispTab": {
+  "linepct": 69.08,
+  "lines": 81,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "85.90",
+  "status": "far",
+  "tip": "d57ad08",
+  "unit": "charpixlitemwin"
+ },
+ "wip/effEntryType": {
+  "linepct": 73.08,
+  "lines": 21,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "98.43",
+  "status": "far",
+  "tip": "2c64e11",
+  "unit": "effdrv"
+ },
+ "wip/envMain": {
+  "kinds": [
+   51,
+   0,
+   0
+  ],
+  "linepct": 73.98,
+  "lines": 51,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "98.61",
+  "status": "far",
+  "tip": "44c74f3",
+  "unit": "envdrv"
+ },
+ "wip/evtDoorCheckMapDoorDescExists": {
+  "kinds": [
+   6,
+   0,
+   0
+  ],
+  "linepct": 86.05,
+  "lines": 6,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "99.08",
+  "status": "near",
+  "tip": "f53d9f3",
+  "unit": "evt_door"
+ },
+ "wip/evtDoorCheckMapDoorDescInUnkMask": {
+  "kinds": [
+   6,
+   0,
+   0
+  ],
+  "linepct": 86.05,
+  "lines": 6,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "99.08",
+  "status": "near",
+  "tip": "251f9b6",
+  "unit": "evt_door"
+ },
+ "wip/evt_cam3d_evt_zoom_in": {
+  "kinds": [
+   7,
+   0,
+   0
+  ],
+  "linepct": 96.34,
+  "lines": 7,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "99.84",
+  "status": "far",
+  "tip": "732ee39",
+  "unit": "evt_cam"
+ },
+ "wip/evt_door_add_map_door_desc_to_unk_mask": {
+  "kinds": [
+   19,
+   0,
+   0
+  ],
+  "linepct": 68.33,
+  "lines": 19,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "97.92",
+  "status": "far",
+  "tip": "d507c0b",
+  "unit": "evt_door"
+ },
+ "wip/evt_door_enable_disable_dokan_desc": {
+  "master": "9f2244f",
+  "parked": "96.67",
+  "status": "interrupted",
+  "tip": "c01adfb"
+ },
+ "wip/func_80c46d94": {
+  "linepct": 62.5,
+  "lines": 12,
+  "master": "9f2244f",
+  "note": "",
+  "parked": "81.66",
+  "status": "far",
+  "tip": "5e15aa8",
+  "unit": "relf_01"
+ },
+ "wip/func_80c48734": {
+  "kinds": [
+   10,
+   0,
+   0
+  ],
+  "linepct": 78.26,
+  "lines": 10,
+  "master": "49c7ee0",
+  "note": "",
+  "parked": "98.69",
+  "status": "far",
+  "tip": "cfe4ee9",
+  "unit": "relf_01"
+ }
+}
