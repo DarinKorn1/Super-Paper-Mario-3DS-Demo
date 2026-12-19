@@ -1,6 +1,6 @@
 {
  "wip/FontDrawCode": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "File: src\\fontmgr.c | 104:         _JUTFont_DrawPos(code, -2, 0); | (10248) function call '_JUTFont_DrawPos({lval} unsigned short, int, int)'",
   "parked": "84.70",
   "status": "does not build",
@@ -8,7 +8,7 @@
   "unit": "fontmgr"
  },
  "wip/FontDrawCodeMtx": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "File: src\\fontmgr.c | 101:         _JUTFont_DrawPos(code, -2, 0); | (10248) function call '_JUTFont_DrawPos({lval} unsigned short, int, int)'",
   "parked": "79.55",
   "status": "does not build",
@@ -23,7 +23,7 @@
   ],
   "linepct": -17.95,
   "lines": 46,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "38.15",
   "status": "far",
@@ -38,7 +38,7 @@
   ],
   "linepct": 78.95,
   "lines": 8,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "99.21",
   "status": "far",
@@ -53,7 +53,7 @@
   ],
   "linepct": 17.65,
   "lines": 28,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "79.29",
   "status": "far",
@@ -63,7 +63,7 @@
  "wip/FontDrawMessageMtx": {
   "linepct": 38.92,
   "lines": 306,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "79.92",
   "status": "far",
@@ -73,7 +73,7 @@
  "wip/FontDrawStart": {
   "linepct": 25.42,
   "lines": 44,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "72.55",
   "status": "far",
@@ -81,7 +81,7 @@
   "unit": "fontmgr"
  },
  "wip/FontDrawStart_alpha": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "File: src\\fontmgr.c | 68:     JUTFont_DrawStart(&col2); | (10248) function call 'JUTFont_DrawStart(GXColor *)' does not match",
   "parked": "57.83",
   "status": "does not build",
@@ -91,7 +91,7 @@
  "wip/FontDrawStringCenterMtx": {
   "linepct": 33.64,
   "lines": 144,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "81.91",
   "status": "far",
@@ -101,7 +101,7 @@
  "wip/FontDrawStringMtx": {
   "linepct": 45.19,
   "lines": 148,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "92.30",
   "status": "far",
@@ -111,7 +111,7 @@
  "wip/FontDrawStringVecPitch": {
   "linepct": 35.02,
   "lines": 167,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "84.12",
   "status": "far",
@@ -121,7 +121,7 @@
  "wip/FontGetMessageWidthLine": {
   "linepct": 75.86,
   "lines": 56,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "93.29",
   "status": "far",
@@ -131,7 +131,7 @@
  "wip/HSV2RGB": {
   "linepct": 60.15,
   "lines": 53,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "65.36",
   "status": "far",
@@ -139,7 +139,7 @@
   "unit": "fontmgr"
  },
  "wip/JUTFont_CodeToGlyph": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "File: src\\fontmgr.c | 183:    for (; n != 0; n--, blk = (FontMapBlock *)((u8 *) blk + blk->size)) | (10140) undefined identifier 'size'",
   "parked": "96.01",
   "status": "does not build",
@@ -154,7 +154,7 @@
   ],
   "linepct": 93.88,
   "lines": 6,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "-",
   "status": "near",
@@ -164,7 +164,7 @@
  "wip/_JUTFont_DrawPos": {
   "linepct": -9.57,
   "lines": 332,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "51.50",
   "status": "far",
@@ -172,7 +172,7 @@
   "unit": "fontmgr"
  },
  "wip/_animPoseDrawMtx": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "File: src\\animdrv.c | 1200: } AnimDrawMtxPose; | (10140) undefined identifier 'AnimDrawMtxPose'",
   "parked": "99.98",
   "status": "does not build",
@@ -182,7 +182,7 @@
  "wip/_evt_msg_print": {
   "linepct": 89.62,
   "lines": 57,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "97.41",
   "status": "far",
@@ -197,7 +197,7 @@
   ],
   "linepct": 81.17,
   "lines": 42,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "-",
   "status": "far",
@@ -205,7 +205,7 @@
   "unit": "fairy"
  },
  "wip/_mapDispMapObj": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "File: src\\mapdrv.c | 640:     if ((flag0 & 0x2000) && colour1.a != 0xff) | (10197) illegal function overloading",
   "parked": "-",
   "status": "does not build",
@@ -215,7 +215,7 @@
  "wip/_mapEnt": {
   "linepct": 50.36,
   "lines": 209,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "-",
   "status": "far",
@@ -225,7 +225,7 @@
  "wip/_marioChangeCharacter": {
   "linepct": 93.02,
   "lines": 6,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "-",
   "status": "near",
@@ -240,7 +240,7 @@
   ],
   "linepct": 57.59,
   "lines": 67,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "90.48",
   "status": "far",
@@ -255,7 +255,7 @@
   ],
   "linepct": 96.19,
   "lines": 4,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "99.98",
   "status": "near",
@@ -263,7 +263,7 @@
   "unit": "seq_mapchange"
  },
  "wip/acEntry": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "File: src\\acdrv.c | 69:     entry = acdrv_wp->entries; | (10140) undefined identifier 'acdrv_wp'",
   "parked": "86.41",
   "status": "does not build",
@@ -271,7 +271,7 @@
   "unit": "acdrv"
  },
  "wip/acIsRunning": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "File: src\\acdrv.c | 99:     entry = acdrv_wp->entries; | (10140) undefined identifier 'acdrv_wp'",
   "parked": "98.00",
   "status": "does not build",
@@ -279,7 +279,7 @@
   "unit": "acdrv"
  },
  "wip/acMain": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "File: src\\acdrv.c | 66:     entry = acdrv_wp->entries; | (10140) undefined identifier 'acdrv_wp'",
   "parked": "98.00",
   "status": "does not build",
@@ -294,7 +294,7 @@
   ],
   "linepct": 87.84,
   "lines": 9,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "99.86",
   "status": "far",
@@ -302,14 +302,14 @@
   "unit": "acdrv"
  },
  "wip/ag-labelonly-20261125": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "expected one source file, found []",
   "parked": "-",
   "status": "not applied",
   "tip": "3427722"
  },
  "wip/animGroupBaseAsync": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "File: src\\animdrv.c | 1573:     char entryName[0x40]; | (10123) ';' expected",
   "parked": "99.76",
   "status": "does not build",
@@ -317,7 +317,7 @@
   "unit": "animdrv"
  },
  "wip/animPoseDrawShape": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "File: src\\animdrv.c | 1996:     s32 id = (s32) (((u32) pose - (u32) wp->poses) / sizeof(AnimPose)); | (10123) ';' expected",
   "parked": "98.80",
   "status": "does not build",
@@ -332,7 +332,7 @@
   ],
   "linepct": 95.27,
   "lines": 13,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "99.74",
   "status": "far",
@@ -340,7 +340,7 @@
   "unit": "animdrv"
  },
  "wip/animPoseSetEffect": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "File: src\\animdrv.c | 403:     s32 id = animPoseEntry(name, releaseType); | (10123) ';' expected",
   "parked": "99.58",
   "status": "does not build",
@@ -355,7 +355,7 @@
   ],
   "linepct": 84.72,
   "lines": 22,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "99.15",
   "status": "far",
@@ -363,7 +363,7 @@
   "unit": "animdrv"
  },
  "wip/animPoseSetLocalTime": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "File: src\\animdrv.c | 252:     pose->startTime = animTimeGetTime() - (OSTime) (u64) (16.666666f * time); | (10248) function call 'animTimeGetTime()' does not match",
   "parked": "99.15",
   "status": "does not build",
@@ -371,7 +371,7 @@
   "unit": "animdrv"
  },
  "wip/animSetMaterial_ChangeTexture": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "File: src\\animdrv.c | 1009: } AnimMaterialLayer; | (10140) undefined identifier 'AnimMaterialLayer'",
   "parked": "95.99",
   "status": "does not build",
@@ -381,7 +381,7 @@
  "wip/animSetMaterial_Texture": {
   "linepct": 82.18,
   "lines": 80,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "98.80",
   "status": "far",
@@ -396,7 +396,7 @@
   ],
   "linepct": 78.48,
   "lines": 65,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "99.19",
   "status": "far",
@@ -404,14 +404,14 @@
   "unit": "bgdrv"
  },
  "wip/cam2d": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "function body not found in the wip file",
   "parked": "-",
   "status": "not applied",
   "tip": "64bc56c"
  },
  "wip/cam3dMain": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "File: src\\camdrv.c | 343:     u8 unknown_0x0[0xf8]; | (10132) struct/union/enum/class tag 'u8' redefined",
   "parked": "-",
   "status": "does not build",
@@ -426,7 +426,7 @@
   ],
   "linepct": 47.84,
   "lines": 133,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "-",
   "status": "far",
@@ -434,14 +434,14 @@
   "unit": "camdrv"
  },
  "wip/camMain": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "expected one source file, found []",
   "parked": "-",
   "status": "not applied",
   "tip": "aa218c4"
  },
  "wip/camMain-master": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "expected one source file, found []",
   "parked": "-",
   "status": "not applied",
@@ -455,7 +455,7 @@
   ],
   "linepct": 83.67,
   "lines": 16,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "98.92",
   "status": "far",
@@ -463,7 +463,7 @@
   "unit": "casedrv"
  },
  "wip/cylinder": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "File: src\\shadowdrv.c | 310: { | (10197) illegal function overloading",
   "parked": "99.98",
   "status": "does not build",
@@ -473,7 +473,7 @@
  "wip/cylinderShadowDraw": {
   "linepct": 75.88,
   "lines": 55,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "95.47",
   "status": "far",
@@ -483,7 +483,7 @@
  "wip/depthShadowEnd": {
   "linepct": 88.98,
   "lines": 14,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "94.60",
   "status": "far",
@@ -491,7 +491,7 @@
   "unit": "shadowdrv"
  },
  "wip/dispProc": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "File: src\\animdrv.c | 1170: } AnimDispNode; | (10140) undefined identifier 'AnimDispNode'",
   "parked": "98.12",
   "status": "does not build",
@@ -501,7 +501,7 @@
  "wip/dispTab": {
   "linepct": 69.08,
   "lines": 81,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "85.90",
   "status": "far",
@@ -511,7 +511,7 @@
  "wip/effEntryType": {
   "linepct": 73.08,
   "lines": 21,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "98.43",
   "status": "far",
@@ -526,7 +526,7 @@
   ],
   "linepct": 73.98,
   "lines": 51,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "98.61",
   "status": "far",
@@ -541,7 +541,7 @@
   ],
   "linepct": 86.05,
   "lines": 6,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "99.08",
   "status": "near",
@@ -556,7 +556,7 @@
   ],
   "linepct": 86.05,
   "lines": 6,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "99.08",
   "status": "near",
@@ -571,7 +571,7 @@
   ],
   "linepct": 96.34,
   "lines": 7,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "99.84",
   "status": "far",
@@ -586,7 +586,7 @@
   ],
   "linepct": 68.33,
   "lines": 19,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "97.92",
   "status": "far",
@@ -594,19 +594,6281 @@
   "unit": "evt_door"
  },
  "wip/evt_door_enable_disable_dokan_desc": {
-  "master": "9f2244f",
+  "master": "9ff31b2",
+  "note": "File: src\\evt_door.c | 43: gs, s32 b, const char * name, s32 c, void * script, void * args); | (10197) illegal function overloading",
   "parked": "96.67",
-  "status": "interrupted",
-  "tip": "c01adfb"
+  "status": "does not build",
+  "tip": "c01adfb",
+  "unit": "evt_door"
+ },
+ "wip/evt_door_enable_disable_door_desc": {
+  "master": "9ff31b2",
+  "note": "function body not found in the wip file",
+  "parked": "97.85",
+  "status": "not applied",
+  "tip": "70fe94e"
+ },
+ "wip/evt_door_enable_disable_map_door_desc": {
+  "master": "9ff31b2",
+  "note": "File: src\\evt_door.c | 43: gs, s32 b, const char * name, s32 c, void * script, void * args); | (10197) illegal function overloading",
+  "parked": "94.42",
+  "status": "does not build",
+  "tip": "eb1bd80",
+  "unit": "evt_door"
+ },
+ "wip/evt_door_flag_onoff": {
+  "master": "9ff31b2",
+  "note": "function body not found in the wip file",
+  "parked": "97.03",
+  "status": "not applied",
+  "tip": "646fb8e"
+ },
+ "wip/evt_door_get_desc": {
+  "master": "9ff31b2",
+  "note": "function body not found in the wip file",
+  "parked": "99.32",
+  "status": "not applied",
+  "tip": "5ec40a4"
+ },
+ "wip/evt_door_get_map_door_desc": {
+  "master": "9ff31b2",
+  "note": "File: src\\evt_door.c | 41: ile, s32 line, const char * assertion, const char * format, ...); | (10505) illegal overloading '__assert2(const char *, long, const char *,",
+  "parked": "99.96",
+  "status": "does not build",
+  "tip": "d117ac2",
+  "unit": "evt_door"
+ },
+ "wip/evt_door_set_dokan_descs": {
+  "master": "9ff31b2",
+  "note": "File: src\\evt_door.c | 42: gs, s32 b, const char * name, s32 c, void * script, void * args); | (10197) illegal function overloading",
+  "parked": "99.96",
+  "status": "does not build",
+  "tip": "8c43b5b",
+  "unit": "evt_door"
+ },
+ "wip/evt_door_set_map_door_descs": {
+  "master": "9ff31b2",
+  "note": "File: src\\evt_door.c | 43: gs, s32 b, const char * name, s32 c, void * script, void * args); | (10197) illegal function overloading",
+  "parked": "96.77",
+  "status": "does not build",
+  "tip": "347743d",
+  "unit": "evt_door"
+ },
+ "wip/evt_guide_set_pos": {
+  "master": "9ff31b2",
+  "note": "function body not found in the wip file",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "3e19a7e"
+ },
+ "wip/evt_mapobj_color": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "1f0cd73"
+ },
+ "wip/evt_mario_key_off": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "f5de224"
+ },
+ "wip/evt_mario_tamara_chg_mode": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "f5de224"
+ },
+ "wip/evt_mario_walk_back_from_pos": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "f28b987"
+ },
+ "wip/evt_mobj_kaze": {
+  "kinds": [
+   2,
+   0,
+   3
+  ],
+  "linepct": 97.87,
+  "lines": 4,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.89",
+  "status": "near",
+  "tip": "2e3e033",
+  "unit": "evt_mobj"
+ },
+ "wip/evt_mobj_thako": {
+  "kinds": [
+   11,
+   0,
+   2
+  ],
+  "linepct": 88.1,
+  "lines": 15,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "96.24",
+  "status": "far",
+  "tip": "edaa2b3",
+  "unit": "evt_mobj"
+ },
+ "wip/evt_msg_print_add_insert": {
+  "linepct": 54.72,
+  "lines": 48,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "85.62",
+  "status": "far",
+  "tip": "d9079ed",
+  "unit": "evt_msg"
+ },
+ "wip/evt_msg_print_insert": {
+  "linepct": 56.88,
+  "lines": 47,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "95.68",
+  "status": "far",
+  "tip": "2fc869e",
+  "unit": "evt_msg"
+ },
+ "wip/evt_npc_get_hp": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "49149ca"
+ },
+ "wip/evt_npc_get_max_hp": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "49149ca"
+ },
+ "wip/evt_npc_get_partswork": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "49149ca"
+ },
+ "wip/evt_npc_get_timer_start": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "49149ca"
+ },
+ "wip/evt_npc_get_unitwork": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "49149ca"
+ },
+ "wip/evt_npc_set_partswork": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "49149ca"
+ },
+ "wip/evt_npc_set_unitwork": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "49149ca"
+ },
+ "wip/evt_pluswin_get_return_pipe_msg": {
+  "kinds": [
+   2,
+   6,
+   0
+  ],
+  "linepct": 88.06,
+  "lines": 8,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.90",
+  "status": "far",
+  "tip": "56fb121",
+  "unit": "pausewin"
+ },
+ "wip/evt_snd_get_bgm_wait_time": {
+  "kinds": [
+   70,
+   0,
+   0
+  ],
+  "linepct": 64.65,
+  "lines": 70,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.44",
+  "status": "far",
+  "tip": "930aa1c",
+  "unit": "evt_snd"
+ },
+ "wip/extLoadTexture": {
+  "linepct": 91.03,
+  "lines": 7,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "93.22",
+  "status": "far",
+  "tip": "2042906",
+  "unit": "extdrv"
+ },
+ "wip/fadeEntry": {
+  "linepct": 68.36,
+  "lines": 181,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.58",
+  "status": "far",
+  "tip": "6c33d01",
+  "unit": "fadedrv"
+ },
+ "wip/fairyEntry": {
+  "master": "9ff31b2",
+  "note": "File: src\\fairy.c | 386:         *(s32 *)&entry->unknown_0x8[0] = 5; | (10377) illegal operands 'long' [ 'int'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "f2da945",
+  "unit": "fairy"
+ },
+ "wip/fairyExtraEntry": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "e173bd0"
+ },
+ "wip/fairyIdEnterRunMode0": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "64b1fe4"
+ },
+ "wip/fairyIdEnterRunMode1": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "e016abd"
+ },
+ "wip/fairyInit": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "2a1619f"
+ },
+ "wip/fairyMain": {
+  "linepct": 78.43,
+  "lines": 11,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "0c00fd3",
+  "unit": "fairy"
+ },
+ "wip/fairyUpdateAnimPose": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "59d0f37"
+ },
+ "wip/func_8001da88": {
+  "kinds": [
+   13,
+   0,
+   7
+  ],
+  "linepct": 42.11,
+  "lines": 22,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "68.26",
+  "status": "far",
+  "tip": "93a7937",
+  "unit": "ac_shake_timing"
+ },
+ "wip/func_8001db20": {
+  "linepct": 16.72,
+  "lines": 284,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "69.16",
+  "status": "far",
+  "tip": "c5460bb",
+  "unit": "ac_shake_timing"
+ },
+ "wip/func_8001df38": {
+  "linepct": 27.56,
+  "lines": 184,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "82.15",
+  "status": "far",
+  "tip": "4b4835c",
+  "unit": "ac_shake_timing"
+ },
+ "wip/func_8001e308": {
+  "kinds": [
+   6,
+   0,
+   2
+  ],
+  "linepct": 68.0,
+  "lines": 8,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "82.60",
+  "status": "far",
+  "tip": "111ff90",
+  "unit": "ac_pendulum_crane_timing"
+ },
+ "wip/func_8001e5f0": {
+  "kinds": [
+   8,
+   0,
+   2
+  ],
+  "linepct": 77.27,
+  "lines": 10,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "96.98",
+  "status": "far",
+  "tip": "5487bc0",
+  "unit": "ac_pendulum_crane_timing"
+ },
+ "wip/func_8001e69c": {
+  "kinds": [
+   22,
+   0,
+   4
+  ],
+  "linepct": 65.79,
+  "lines": 26,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "95.42",
+  "status": "far",
+  "tip": "e346a50",
+  "unit": "ac_scissor"
+ },
+ "wip/func_8001f014": {
+  "linepct": 64.54,
+  "lines": 50,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "90.39",
+  "status": "far",
+  "tip": "cead51f",
+  "unit": "ac_scissor"
+ },
+ "wip/func_8001f238": {
+  "kinds": [
+   18,
+   1,
+   12
+  ],
+  "linepct": 55.71,
+  "lines": 31,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "95.54",
+  "status": "far",
+  "tip": "c2eb17f",
+  "unit": "ac_scissor"
+ },
+ "wip/func_800208a0": {
+  "kinds": [
+   22,
+   0,
+   0
+  ],
+  "linepct": 74.42,
+  "lines": 22,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.38",
+  "status": "far",
+  "tip": "0f82538",
+  "unit": "ac_scissor"
+ },
+ "wip/func_800209e0": {
+  "kinds": [
+   19,
+   0,
+   2
+  ],
+  "linepct": 86.27,
+  "lines": 21,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.74",
+  "status": "far",
+  "tip": "ccf1e4c",
+  "unit": "ac_scissor"
+ },
+ "wip/func_80020c3c": {
+  "linepct": 87.64,
+  "lines": 64,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "95.78",
+  "status": "far",
+  "tip": "6e1815f",
+  "unit": "ac_scissor"
+ },
+ "wip/func_80021570": {
+  "kinds": [
+   52,
+   17,
+   2
+  ],
+  "linepct": 76.99,
+  "lines": 78,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.05",
+  "status": "far",
+  "tip": "ec34dc5",
+  "unit": "ac_scissor"
+ },
+ "wip/func_80021a30": {
+  "kinds": [
+   23,
+   0,
+   0
+  ],
+  "linepct": 94.1,
+  "lines": 23,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.65",
+  "status": "far",
+  "tip": "98c0fe1",
+  "unit": "ac_scissor"
+ },
+ "wip/func_800221f8": {
+  "linepct": 68.15,
+  "lines": 43,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "86.34",
+  "status": "far",
+  "tip": "d432f2f",
+  "unit": "ac_scissor"
+ },
+ "wip/func_80022408": {
+  "kinds": [
+   12,
+   0,
+   0
+  ],
+  "linepct": 83.56,
+  "lines": 12,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.86",
+  "status": "far",
+  "tip": "2a3f212",
+  "unit": "ac_scissor"
+ },
+ "wip/func_80022510": {
+  "linepct": 63.64,
+  "lines": 12,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "70.62",
+  "status": "far",
+  "tip": "1918291",
+  "unit": "ac_crane_timing"
+ },
+ "wip/func_80022590": {
+  "linepct": 59.23,
+  "lines": 117,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.77",
+  "status": "far",
+  "tip": "cfc1fa6",
+  "unit": "ac_crane_timing"
+ },
+ "wip/func_80022994": {
+  "linepct": 54.21,
+  "lines": 49,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "88.38",
+  "status": "far",
+  "tip": "97c48e8",
+  "unit": "ac_crane_timing"
+ },
+ "wip/func_80022b34": {
+  "linepct": 47.23,
+  "lines": 124,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "85.61",
+  "status": "far",
+  "tip": "f06226d",
+  "unit": "ac_signal_timing"
+ },
+ "wip/func_800230ac": {
+  "kinds": [
+   38,
+   8,
+   243
+  ],
+  "linepct": 47.14,
+  "lines": 222,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "82.72",
+  "status": "far",
+  "tip": "8794624",
+  "unit": "ac_signal_timing"
+ },
+ "wip/func_800236ac": {
+  "linepct": 33.85,
+  "lines": 43,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "84.15",
+  "status": "far",
+  "tip": "57e43ab",
+  "unit": "ac_target_row"
+ },
+ "wip/func_800237b0": {
+  "kinds": [
+   11,
+   0,
+   0
+  ],
+  "linepct": 92.2,
+  "lines": 11,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.84",
+  "status": "far",
+  "tip": "c16fdf7",
+  "unit": "ac_target_row"
+ },
+ "wip/func_800239a8": {
+  "kinds": [
+   17,
+   0,
+   0
+  ],
+  "linepct": 92.77,
+  "lines": 17,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.86",
+  "status": "far",
+  "tip": "0c5effd",
+  "unit": "ac_target_row"
+ },
+ "wip/func_80023d04": {
+  "linepct": 86.11,
+  "lines": 40,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.96",
+  "status": "far",
+  "tip": "c502184",
+  "unit": "ac_target_row"
+ },
+ "wip/func_8002412c": {
+  "linepct": 36.96,
+  "lines": 29,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "55.57",
+  "status": "far",
+  "tip": "68b2b03",
+  "unit": "ac_target_row"
+ },
+ "wip/func_800241d4": {
+  "kinds": [
+   24,
+   17,
+   25
+  ],
+  "linepct": 57.23,
+  "lines": 68,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.67",
+  "status": "far",
+  "tip": "5419bba",
+  "unit": "ac_target_row"
+ },
+ "wip/func_800244e8": {
+  "linepct": 88.13,
+  "lines": 52,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.76",
+  "status": "far",
+  "tip": "3730a3a",
+  "unit": "ac_timing_button"
+ },
+ "wip/func_80024b10": {
+  "linepct": 22.73,
+  "lines": 136,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "92.18",
+  "status": "far",
+  "tip": "322f1b2",
+  "unit": "ac_timing_button"
+ },
+ "wip/func_80024da4": {
+  "kinds": [
+   4,
+   0,
+   2
+  ],
+  "linepct": 73.91,
+  "lines": 6,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "81.30",
+  "status": "near",
+  "tip": "4ac0352",
+  "unit": "ac_timing_hold"
+ },
+ "wip/func_80024e00": {
+  "linepct": 48.3,
+  "lines": 91,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.03",
+  "status": "far",
+  "tip": "7dac019",
+  "unit": "ac_timing_hold"
+ },
+ "wip/func_80024e00-cleanup": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found ['src/ac_crane_timing.c', 'src/ac_timing_hold.c', 'src/cam_road.c']",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "b45d87b"
+ },
+ "wip/func_8002507c": {
+  "kinds": [
+   12,
+   0,
+   2
+  ],
+  "linepct": 76.27,
+  "lines": 14,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "94.31",
+  "status": "far",
+  "tip": "4df54ae",
+  "unit": "ac_timing_hold"
+ },
+ "wip/func_800297c0": {
+  "kinds": [
+   76,
+   0,
+   0
+  ],
+  "linepct": 66.43,
+  "lines": 96,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.70",
+  "status": "far",
+  "tip": "8f42eb8",
+  "unit": "mobjdrv"
+ },
+ "wip/func_80029e50": {
+  "linepct": 78.95,
+  "lines": 28,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "90.15",
+  "status": "far",
+  "tip": "de523d7",
+  "unit": "mobjdrv"
+ },
+ "wip/func_8002a03c": {
+  "master": "9ff31b2",
+  "note": "File: src\\mobjdrv.c | 86:     tmp.a = entry->unknown_0x4c[0]; | (10377) illegal operands 'unsigned char' [ 'int'",
+  "parked": "63.28",
+  "status": "does not build",
+  "tip": "93344c2",
+  "unit": "mobjdrv"
+ },
+ "wip/func_8002a0bc": {
+  "master": "9ff31b2",
+  "note": "File: src\\mobjdrv.c | 82: { | (10197) illegal function overloading",
+  "parked": "95.54",
+  "status": "does not build",
+  "tip": "7d8cc46",
+  "unit": "mobjdrv"
+ },
+ "wip/func_8002a258": {
+  "master": "9ff31b2",
+  "note": "File: src\\mobjdrv.c | 123:         color.a = entry->unknown_0x4c[0]; | (10377) illegal operands 'unsigned char' [ 'int'",
+  "parked": "76.06",
+  "status": "does not build",
+  "tip": "45696a5",
+  "unit": "mobjdrv"
+ },
+ "wip/func_8002a31c": {
+  "master": "9ff31b2",
+  "note": "File: src\\mobjdrv.c | 116: { | (10197) illegal function overloading",
+  "parked": "84.83",
+  "status": "does not build",
+  "tip": "8ef6db6",
+  "unit": "mobjdrv"
+ },
+ "wip/func_8002cfcc": {
+  "kinds": [
+   18,
+   2,
+   67
+  ],
+  "linepct": 71.07,
+  "lines": 57,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "84.14",
+  "status": "far",
+  "tip": "0b75e04",
+  "unit": "mobjdrv"
+ },
+ "wip/func_8002d2c0": {
+  "kinds": [
+   46,
+   6,
+   10
+  ],
+  "linepct": 64.57,
+  "lines": 62,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "96.85",
+  "status": "far",
+  "tip": "889f1a6",
+  "unit": "mobjdrv"
+ },
+ "wip/func_8002d720": {
+  "master": "9ff31b2",
+  "note": "File: src\\mobjdrv.c | 280: { | (10197) illegal function overloading",
+  "parked": "99.57",
+  "status": "does not build",
+  "tip": "e583955",
+  "unit": "mobjdrv"
+ },
+ "wip/func_8002d7d8": {
+  "master": "9ff31b2",
+  "note": "File: src\\mobjdrv.c | 282: { | (10197) illegal function overloading",
+  "parked": "99.57",
+  "status": "does not build",
+  "tip": "f290d6c",
+  "unit": "mobjdrv"
+ },
+ "wip/func_8002d914": {
+  "linepct": 78.26,
+  "lines": 10,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "84.98",
+  "status": "far",
+  "tip": "0b6edd7",
+  "unit": "mobjdrv"
+ },
+ "wip/func_8002d9bc": {
+  "master": "9ff31b2",
+  "note": "File: src\\mobjdrv.c | 313: { | (10197) illegal function overloading",
+  "parked": "92.97",
+  "status": "does not build",
+  "tip": "bec709d",
+  "unit": "mobjdrv"
+ },
+ "wip/func_8002dfc4": {
+  "linepct": 74.24,
+  "lines": 51,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "94.90",
+  "status": "far",
+  "tip": "b02af28",
+  "unit": "mobjdrv"
+ },
+ "wip/func_8002e278": {
+  "linepct": 26.42,
+  "lines": 117,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "80.94",
+  "status": "far",
+  "tip": "8af3eb2",
+  "unit": "mobjdrv"
+ },
+ "wip/func_8002e4c8": {
+  "kinds": [
+   7,
+   0,
+   0
+  ],
+  "linepct": 97.55,
+  "lines": 7,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.90",
+  "status": "far",
+  "tip": "9d0a78c",
+  "unit": "mobjdrv"
+ },
+ "wip/func_8002ea54": {
+  "kinds": [
+   15,
+   3,
+   5
+  ],
+  "linepct": 54.0,
+  "lines": 23,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "93.04",
+  "status": "far",
+  "tip": "d25654e",
+  "unit": "mobjdrv"
+ },
+ "wip/func_8002eb60": {
+  "linepct": 88.82,
+  "lines": 17,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.59",
+  "status": "far",
+  "tip": "ffe6c52",
+  "unit": "mobjdrv"
+ },
+ "wip/func_80039d40": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "3f21d93"
+ },
+ "wip/func_8003e5e0": {
+  "linepct": 69.07,
+  "lines": 73,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "93.46",
+  "status": "far",
+  "tip": "dd7167f",
+  "unit": "winmgr"
+ },
+ "wip/func_8003e954": {
+  "linepct": 59.69,
+  "lines": 52,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "78.82",
+  "status": "far",
+  "tip": "0df809a",
+  "unit": "winmgr"
+ },
+ "wip/func_8003ec24": {
+  "kinds": [
+   20,
+   4,
+   3
+  ],
+  "linepct": 80.58,
+  "lines": 27,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.64",
+  "status": "far",
+  "tip": "b5912dd",
+  "unit": "acdrv"
+ },
+ "wip/func_8004077c": {
+  "kinds": [
+   103,
+   13,
+   87
+  ],
+  "linepct": 39.36,
+  "lines": 245,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "92.59",
+  "status": "far",
+  "tip": "3490a83",
+  "unit": "acdrv"
+ },
+ "wip/func_80040eb4": {
+  "kinds": [
+   55,
+   0,
+   14
+  ],
+  "linepct": 83.74,
+  "lines": 73,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.32",
+  "status": "far",
+  "tip": "94795e9",
+  "unit": "acdrv"
+ },
+ "wip/func_8004cfa8": {
+  "master": "9ff31b2",
+  "note": "File: src\\animdrv.c | 1796: extern Mtx34 * lbl_805ae7a8; | (10563) identifier 'lbl_805ae7a8' redeclared as 'float (*)[3][4]'",
+  "parked": "99.86",
+  "status": "does not build",
+  "tip": "f09597b",
+  "unit": "animdrv"
+ },
+ "wip/func_8004e10c": {
+  "master": "9ff31b2",
+  "note": "File: src\\bgdrv.c | 109:             func_8004e710((const u8 *) &color); | (10248) function call 'func_8004e710(const unsigned char *)' does not",
+  "parked": "97.34",
+  "status": "does not build",
+  "tip": "c5d485c",
+  "unit": "bgdrv"
+ },
+ "wip/func_8004e4b0": {
+  "kinds": [
+   20,
+   0,
+   8
+  ],
+  "linepct": 67.44,
+  "lines": 28,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "96.16",
+  "status": "far",
+  "tip": "9df894e",
+  "unit": "bgdrv"
+ },
+ "wip/func_8004e608": {
+  "master": "9ff31b2",
+  "note": "File: src\\bgdrv.c | 61: } BgImage; | (10140) undefined identifier 'BgImage'",
+  "parked": "99.02",
+  "status": "does not build",
+  "tip": "6f61c2f",
+  "unit": "bgdrv"
+ },
+ "wip/func_8004f5f0": {
+  "linepct": 81.48,
+  "lines": 5,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "94.52",
+  "status": "near",
+  "tip": "408d668",
+  "unit": "bgdrv"
+ },
+ "wip/func_80052158": {
+  "kinds": [
+   45,
+   0,
+   0
+  ],
+  "linepct": 81.71,
+  "lines": 45,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.05",
+  "status": "far",
+  "tip": "00eac66",
+  "unit": "cam_road"
+ },
+ "wip/func_800524d0": {
+  "linepct": 88.12,
+  "lines": 19,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.80",
+  "status": "far",
+  "tip": "324d390",
+  "unit": "cam_road"
+ },
+ "wip/func_80053d1c": {
+  "kinds": [
+   55,
+   0,
+   0
+  ],
+  "linepct": 73.71,
+  "lines": 56,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.26",
+  "status": "far",
+  "tip": "7667a9d",
+  "unit": "cam_road"
+ },
+ "wip/func_80054080": {
+  "linepct": 42.27,
+  "lines": 280,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "84.23",
+  "status": "far",
+  "tip": "c4d0217",
+  "unit": "cam_shift"
+ },
+ "wip/func_80054784": {
+  "master": "9ff31b2",
+  "note": "File: src\\cam_shift.c | 51: extern CamShiftDst * lbl_805adf70; | (10563) identifier 'lbl_805adf70' redeclared as 'CamShiftDst *'",
+  "parked": "92.86",
+  "status": "does not build",
+  "tip": "f108925",
+  "unit": "cam_shift"
+ },
+ "wip/func_80055c10": {
+  "master": "9ff31b2",
+  "note": "File: src\\camdrv.c | 335: truct { u8 unknown_0x0[0x34]; s32 unknown_0x34; } * lbl_805adf78; | (10563) identifier 'lbl_805adf78' redeclared as '@class$2285camdrv_c *'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "dfb33a8",
+  "unit": "camdrv"
+ },
+ "wip/func_80055ce0": {
+  "master": "9ff31b2",
+  "note": "File: src\\camdrv.c | 337: 0x3c - 0x38]; f32 followStart; f32 followExtra; } * lbl_805adf78; | (10563) identifier 'lbl_805adf78' redeclared as '@class$2285camdrv_c *'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "b0090b7",
+  "unit": "camdrv"
+ },
+ "wip/func_80056948": {
+  "master": "9ff31b2",
+  "note": "File: src\\camdrv.c | 343: } lbl_80407dc8[14]; | (10140) undefined identifier 'lbl_80407dc8'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "2045817",
+  "unit": "camdrv"
+ },
+ "wip/func_80057da0": {
+  "master": "9ff31b2",
+  "note": "File: src\\camdrv.c | 367:         __assert2(__FILE__, 0x378, \"!flag(cp->flag, CAMFLAG_LoadBin)\", \"&#227;&#65533;&#8482;&#227;&#65533; &#227;& | (10140) undefined identifier '__assert2'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "32a8a9d",
+  "unit": "camdrv"
+ },
+ "wip/func_80058404": {
+  "master": "9ff31b2",
+  "note": "File: src\\camdrv.c | 501:         cam->isOrthoToggle = lbl_80407d88.unknown_0x20; | (10209) illegal implicit conversion from 'unsigned char[20]' to",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "254a956",
+  "unit": "camdrv"
+ },
+ "wip/func_8005885c": {
+  "master": "9ff31b2",
+  "note": "File: src\\camdrv.c | 584:         GXSetFog(0, 0.0f, 0.0f, 0.0f, 0.0f, &fogColor); | (10248) function call 'GXSetFog(int, float, float, float, float, GXColor",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "f764b9b",
+  "unit": "camdrv"
+ },
+ "wip/func_8005b60c": {
+  "kinds": [
+   43,
+   4,
+   10
+  ],
+  "linepct": 86.87,
+  "lines": 60,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.22",
+  "status": "far",
+  "tip": "b2d1a1d",
+  "unit": "dispdrv"
+ },
+ "wip/func_8005bd04": {
+  "linepct": 71.79,
+  "lines": 33,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "89.87",
+  "status": "far",
+  "tip": "296b698",
+  "unit": "dispdrv"
+ },
+ "wip/func_8005bf08": {
+  "master": "9ff31b2",
+  "note": "File: src\\dispdrv.c | 303:     if (lbl_805ae7e4->unknown_0xa8 != 0) | (10140) undefined identifier 'unknown_0xa8'",
+  "parked": "89.29",
+  "status": "does not build",
+  "tip": "c92715a",
+  "unit": "dispdrv"
+ },
+ "wip/func_8005bf88": {
+  "kinds": [
+   47,
+   0,
+   0
+  ],
+  "linepct": 85.97,
+  "lines": 47,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.70",
+  "status": "far",
+  "tip": "7e88a7b",
+  "unit": "eff_sub"
+ },
+ "wip/func_8005f1a8": {
+  "linepct": -21.62,
+  "lines": 557,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "62.41",
+  "status": "far",
+  "tip": "148d4d9",
+  "unit": "eff_sub"
+ },
+ "wip/func_8005f82c": {
+  "linepct": 86.96,
+  "lines": 15,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "89.58",
+  "status": "far",
+  "tip": "1354038",
+  "unit": "eff_sub"
+ },
+ "wip/func_8005f9e8": {
+  "master": "9ff31b2",
+  "note": "File: src\\eff_sub.c | 22: void func_8005f9e8(s32 a, u8 * b, u8 * c, f32 d) | (10178) function has no prototype",
+  "parked": "69.35",
+  "status": "does not build",
+  "tip": "f6ad709",
+  "unit": "eff_sub"
+ },
+ "wip/func_8005fab0": {
+  "kinds": [
+   3,
+   0,
+   6
+  ],
+  "linepct": 20.0,
+  "lines": 8,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "76.30",
+  "status": "far",
+  "tip": "4319521",
+  "unit": "eff_sub"
+ },
+ "wip/func_8005fad8": {
+  "kinds": [
+   3,
+   0,
+   6
+  ],
+  "linepct": 20.0,
+  "lines": 8,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "76.30",
+  "status": "far",
+  "tip": "75b82dc",
+  "unit": "eff_sub"
+ },
+ "wip/func_8005fb00": {
+  "master": "9ff31b2",
+  "note": "File: src\\eff_sub.c | 47: void func_8005fb00(s32 a, u8 * b, u8 * c) | (10178) function has no prototype",
+  "parked": "78.70",
+  "status": "does not build",
+  "tip": "2c913e2",
+  "unit": "eff_sub"
+ },
+ "wip/func_8005fc64": {
+  "kinds": [
+   50,
+   4,
+   2
+  ],
+  "linepct": 64.33,
+  "lines": 56,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.42",
+  "status": "far",
+  "tip": "d55beee",
+  "unit": "eff_sub"
+ },
+ "wip/func_8005fe84": {
+  "linepct": 26.76,
+  "lines": 52,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "95.41",
+  "status": "far",
+  "tip": "9fae37a",
+  "unit": "eff_sub"
+ },
+ "wip/func_8005ff78": {
+  "kinds": [
+   9,
+   0,
+   2
+  ],
+  "linepct": 78.0,
+  "lines": 11,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "94.11",
+  "status": "far",
+  "tip": "47beef2",
+  "unit": "eff_sub"
+ },
+ "wip/func_8006002c": {
+  "kinds": [
+   20,
+   0,
+   0
+  ],
+  "linepct": 92.09,
+  "lines": 20,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.73",
+  "status": "far",
+  "tip": "0baa358",
+  "unit": "eff_sub"
+ },
+ "wip/func_80060bc8": {
+  "master": "9ff31b2",
+  "note": "File: src\\eff_sub.c | 170: extern char lbl_8032756c[]; | (10177) illegal storage class",
+  "parked": "90.00",
+  "status": "does not build",
+  "tip": "5476f2a",
+  "unit": "eff_sub"
+ },
+ "wip/func_80060cf4": {
+  "kinds": [
+   29,
+   0,
+   92
+  ],
+  "linepct": 64.8,
+  "lines": 113,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "92.58",
+  "status": "far",
+  "tip": "90812eb",
+  "unit": "eff_sub"
+ },
+ "wip/func_80061a34": {
+  "master": "9ff31b2",
+  "note": "File: src\\effdrv.c | 148: { | (10197) illegal function overloading",
+  "parked": "97.50",
+  "status": "does not build",
+  "tip": "fedac2d",
+  "unit": "effdrv"
+ },
+ "wip/func_80061eb8": {
+  "linepct": 89.95,
+  "lines": 37,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "94.68",
+  "status": "far",
+  "tip": "3786ae1",
+  "unit": "effdrv"
+ },
+ "wip/func_80063aa4": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "99.98",
+  "status": "not applied",
+  "tip": "b6a5c39"
+ },
+ "wip/func_80064014": {
+  "master": "9ff31b2",
+  "note": "File: src\\envdrv.c | 269: { | (10333) object 'GXPosition3f32(float, float, float)' redefined",
+  "parked": "98.24",
+  "status": "does not build",
+  "tip": "b670850",
+  "unit": "envdrv"
+ },
+ "wip/func_800646d8": {
+  "master": "9ff31b2",
+  "note": "File: src\\envdrv.c | 282: } EnvIndirectParam; | (10140) undefined identifier 'EnvIndirectParam'",
+  "parked": "99.87",
+  "status": "does not build",
+  "tip": "52a9ee9",
+  "unit": "envdrv"
+ },
+ "wip/func_80064a68": {
+  "checksums": "OK",
+  "kinds": [
+   0,
+   0,
+   0
+  ],
+  "land": "func_80064a68: 100.00%, 3 builds, 6433a2e",
+  "landed": true,
+  "linepct": 100.0,
+  "lines": 0,
+  "master": "9ff31b2",
+  "note": "",
+  "official": 100.0,
+  "parked": "99.44",
+  "status": "exact candidate",
+  "tip": "678631f",
+  "unit": "envdrv"
+ },
+ "wip/func_80067c94": {
+  "linepct": 49.46,
+  "lines": 141,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "83.83",
+  "status": "far",
+  "tip": "3708191",
+  "unit": "framedrv"
+ },
+ "wip/func_800680a4": {
+  "master": "9ff31b2",
+  "note": "File: src\\framedrv.c | 80:     s32 max = (s32) ((f32) n / frame->unk0E8); | (10140) undefined identifier 'unk0E8'",
+  "parked": "99.12",
+  "status": "does not build",
+  "tip": "3db9bbd",
+  "unit": "framedrv"
+ },
+ "wip/func_80068254": {
+  "kinds": [
+   5,
+   0,
+   0
+  ],
+  "linepct": 87.18,
+  "lines": 5,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.09",
+  "status": "near",
+  "tip": "00651aa",
+  "unit": "framedrv"
+ },
+ "wip/func_80068358": {
+  "master": "9ff31b2",
+  "note": "File: src\\framedrv.c | 91: { | (10197) illegal function overloading",
+  "parked": "97.64",
+  "status": "does not build",
+  "tip": "8760929",
+  "unit": "framedrv"
+ },
+ "wip/func_80068708": {
+  "master": "9ff31b2",
+  "note": "File: src\\framedrv.c | 91: /* 0x00 */ u16 flags; | (10132) struct/union/enum/class tag 'u16' redefined",
+  "parked": "89.78",
+  "status": "does not build",
+  "tip": "30313e5",
+  "unit": "framedrv"
+ },
+ "wip/func_80068b84": {
+  "master": "9ff31b2",
+  "note": "File: src\\framedrv.c | 93: { | (10197) illegal function overloading",
+  "parked": "97.93",
+  "status": "does not build",
+  "tip": "6d19b64",
+  "unit": "framedrv"
+ },
+ "wip/func_80068e60": {
+  "master": "9ff31b2",
+  "note": "File: src\\framedrv.c | 103: { | (10197) illegal function overloading",
+  "parked": "87.40",
+  "status": "does not build",
+  "tip": "f1b2e10",
+  "unit": "framedrv"
+ },
+ "wip/func_80069050": {
+  "master": "9ff31b2",
+  "note": "File: src\\framedrv.c | 100: { | (10197) illegal function overloading",
+  "parked": "98.58",
+  "status": "does not build",
+  "tip": "e68a169",
+  "unit": "framedrv"
+ },
+ "wip/func_800691c0": {
+  "linepct": 60.71,
+  "lines": 22,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "95.92",
+  "status": "far",
+  "tip": "dacc438",
+  "unit": "framedrv"
+ },
+ "wip/func_80069284": {
+  "master": "9ff31b2",
+  "note": "File: src\\framedrv.c | 101: { | (10197) illegal function overloading",
+  "parked": "95.34",
+  "status": "does not build",
+  "tip": "f2d5756",
+  "unit": "framedrv"
+ },
+ "wip/func_80069334": {
+  "master": "9ff31b2",
+  "note": "File: src\\framedrv.c | 121:     *(OSTime *)((u8 *) img + 0x110) = animTimeGetTime(); | (10248) function call 'animTimeGetTime()' does not match",
+  "parked": "89.66",
+  "status": "does not build",
+  "tip": "ffa81c6",
+  "unit": "framedrv"
+ },
+ "wip/func_80069420": {
+  "master": "9ff31b2",
+  "note": "File: src\\framedrv.c | 106: { | (10197) illegal function overloading",
+  "parked": "46.42",
+  "status": "does not build",
+  "tip": "572aa96",
+  "unit": "framedrv"
+ },
+ "wip/func_8006958c": {
+  "linepct": 80.0,
+  "lines": 13,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "93.00",
+  "status": "far",
+  "tip": "56ce554",
+  "unit": "framedrv"
+ },
+ "wip/func_8006966c": {
+  "master": "9ff31b2",
+  "note": "File: src\\framedrv.c | 105: { | (10197) illegal function overloading",
+  "parked": "81.23",
+  "status": "does not build",
+  "tip": "d90b2f2",
+  "unit": "framedrv"
+ },
+ "wip/func_8006972c": {
+  "master": "9ff31b2",
+  "note": "File: src\\framedrv.c | 109: { | (10505) illegal overloading 'func_8006972c(const char *)'",
+  "parked": "85.21",
+  "status": "does not build",
+  "tip": "7e4ec61",
+  "unit": "framedrv"
+ },
+ "wip/func_800697ec": {
+  "master": "9ff31b2",
+  "note": "File: src\\framedrv.c | 108: { | (10505) illegal overloading 'func_800697ec(const char *)'",
+  "parked": "98.23",
+  "status": "does not build",
+  "tip": "17e2c8a",
+  "unit": "framedrv"
+ },
+ "wip/func_800698ac": {
+  "master": "9ff31b2",
+  "note": "File: src\\framedrv.c | 146:         func_80077188(0); | (10248) function call 'func_80077188(int)' does not match",
+  "parked": "96.85",
+  "status": "does not build",
+  "tip": "c8349dc",
+  "unit": "framedrv"
+ },
+ "wip/func_80069a48": {
+  "master": "9ff31b2",
+  "note": "File: src\\framedrv.c | 109: { | (10197) illegal function overloading",
+  "parked": "79.48",
+  "status": "does not build",
+  "tip": "854860f",
+  "unit": "framedrv"
+ },
+ "wip/func_80069b8c": {
+  "master": "9ff31b2",
+  "note": "File: src\\framedrv.c | 110: void func_80069b8c(s32 camId, FrameEntry * frame); | (10197) illegal function overloading",
+  "parked": "81.69",
+  "status": "does not build",
+  "tip": "03b6c6b",
+  "unit": "framedrv"
+ },
+ "wip/func_8006a1b0": {
+  "master": "9ff31b2",
+  "note": "File: src\\framedrv.c | 112: { | (10197) illegal function overloading",
+  "parked": "83.13",
+  "status": "does not build",
+  "tip": "ba8b523",
+  "unit": "framedrv"
+ },
+ "wip/func_8006ad9c": {
+  "master": "9ff31b2",
+  "note": "File: src\\framedrv.c | 114:     FrameWork * wp = framedrv_wp; | (10123) ';' expected",
+  "parked": "99.01",
+  "status": "does not build",
+  "tip": "4826dbb",
+  "unit": "framedrv"
+ },
+ "wip/func_8006debc": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "49f415d"
+ },
+ "wip/func_8006e160": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "49f415d"
+ },
+ "wip/func_8006e400": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "49f415d"
+ },
+ "wip/func_8006f128": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "49f415d"
+ },
+ "wip/func_8006f710": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "327b7f1"
+ },
+ "wip/func_8006f7cc": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "327b7f1"
+ },
+ "wip/func_8006f884": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "327b7f1"
+ },
+ "wip/func_800710b4": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "a0e21fe"
+ },
+ "wip/func_800717d8": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "a0e21fe"
+ },
+ "wip/func_80074fe8": {
+  "kinds": [
+   4,
+   2,
+   0
+  ],
+  "linepct": 86.67,
+  "lines": 6,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.95",
+  "status": "near",
+  "tip": "b08b433",
+  "unit": "icondrv"
+ },
+ "wip/func_80075554": {
+  "kinds": [
+   38,
+   0,
+   2
+  ],
+  "linepct": 89.87,
+  "lines": 40,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.88",
+  "status": "far",
+  "tip": "eea0966",
+  "unit": "imgdrv"
+ },
+ "wip/func_80077240": {
+  "master": "9ff31b2",
+  "note": "File: src\\imgdrv.c | 764: } ImgDrawEntry; | (10140) undefined identifier 'ImgDrawEntry'",
+  "parked": "99.95",
+  "status": "does not build",
+  "tip": "7088803",
+  "unit": "imgdrv"
+ },
+ "wip/func_80079468": {
+  "master": "9ff31b2",
+  "note": "File: src\\itemdrv.c | 283:         spsndSFX_vol(id, (s8) vol); | (10317) implicit arithmetic conversion from 'long' to 'unsigned long'",
+  "parked": "98.76",
+  "status": "does not build",
+  "tip": "eea03a8",
+  "unit": "itemdrv"
+ },
+ "wip/func_800795b8": {
+  "master": "9ff31b2",
+  "note": "File: src\\itemdrv.c | 234: } ItemFall; | (10140) undefined identifier 'ItemFall'",
+  "parked": "97.25",
+  "status": "does not build",
+  "tip": "b2dcdcc",
+  "unit": "itemdrv"
+ },
+ "wip/func_80079814": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "99.92",
+  "status": "not applied",
+  "tip": "56a6831"
+ },
+ "wip/func_80079df4": {
+  "master": "9ff31b2",
+  "note": "File: src\\itemdrv.c | 372: } ItemFn; | (10140) undefined identifier 'ItemFn'",
+  "parked": "93.89",
+  "status": "does not build",
+  "tip": "d5d96c1",
+  "unit": "itemdrv"
+ },
+ "wip/func_8007a2e0": {
+  "kinds": [
+   25,
+   0,
+   4
+  ],
+  "linepct": 84.07,
+  "lines": 29,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.32",
+  "status": "far",
+  "tip": "93d44ad",
+  "unit": "itemdrv"
+ },
+ "wip/func_8007a2e0-cleanup": {
+  "kinds": [
+   20,
+   0,
+   2
+  ],
+  "linepct": 87.91,
+  "lines": 22,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "26a7546",
+  "unit": "itemdrv"
+ },
+ "wip/func_8007a598": {
+  "master": "9ff31b2",
+  "note": "File: src\\itemdrv.c | 364: } ItemWinParam; | (10140) undefined identifier 'ItemWinParam'",
+  "parked": "97.37",
+  "status": "does not build",
+  "tip": "87bf0f8",
+  "unit": "itemdrv"
+ },
+ "wip/func_8007bc2c": {
+  "master": "9ff31b2",
+  "note": "File: src\\itemdrv.c | 379:     return *(u16 *) &entry->unknown_0x34[0] == 8; | (10140) undefined identifier 'unknown_0x34'",
+  "parked": "97.62",
+  "status": "does not build",
+  "tip": "a541a42",
+  "unit": "itemdrv"
+ },
+ "wip/func_8007bee4": {
+  "master": "9ff31b2",
+  "note": "File: src\\itemdrv.c | 412: { | (10505) illegal overloading 'func_8007bee4(ItemEntry *, float, float,",
+  "parked": "91.98",
+  "status": "does not build",
+  "tip": "5c54ca3",
+  "unit": "itemdrv"
+ },
+ "wip/func_8007c3b8": {
+  "master": "9ff31b2",
+  "note": "File: src\\itemdrv.c | 425: } C3b8Entry; | (10140) undefined identifier 'C3b8Entry'",
+  "parked": "81.46",
+  "status": "does not build",
+  "tip": "54c16ca",
+  "unit": "itemdrv"
+ },
+ "wip/func_8007c8ec": {
+  "master": "9ff31b2",
+  "note": "File: src\\itemdrv.c | 417: } C8Entry; | (10140) undefined identifier 'C8Entry'",
+  "parked": "78.03",
+  "status": "does not build",
+  "tip": "4d3be2a",
+  "unit": "itemdrv"
+ },
+ "wip/func_8007d1f4": {
+  "kinds": [
+   7,
+   0,
+   0
+  ],
+  "linepct": 95.73,
+  "lines": 7,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.93",
+  "status": "far",
+  "tip": "69995e6",
+  "unit": "itemdrv"
+ },
+ "wip/func_8007d454": {
+  "kinds": [
+   7,
+   0,
+   7
+  ],
+  "linepct": 81.08,
+  "lines": 14,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "93.49",
+  "status": "far",
+  "tip": "a760634",
+  "unit": "itemdrv"
+ },
+ "wip/func_8007d568": {
+  "master": "9ff31b2",
+  "note": "File: src\\itemdrv.c | 543: { | (10197) illegal function overloading",
+  "parked": "98.45",
+  "status": "does not build",
+  "tip": "02ed156",
+  "unit": "itemdrv"
+ },
+ "wip/func_8007d684": {
+  "kinds": [
+   12,
+   0,
+   0
+  ],
+  "linepct": 86.21,
+  "lines": 12,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.31",
+  "status": "far",
+  "tip": "96445f6",
+  "unit": "itemdrv"
+ },
+ "wip/func_8007d8fc": {
+  "linepct": 84.83,
+  "lines": 32,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "96.62",
+  "status": "far",
+  "tip": "fe798ee",
+  "unit": "itemdrv"
+ },
+ "wip/func_8007de50": {
+  "kinds": [
+   21,
+   3,
+   0
+  ],
+  "linepct": 86.44,
+  "lines": 24,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.15",
+  "status": "far",
+  "tip": "e40a4d8",
+  "unit": "itemdrv"
+ },
+ "wip/func_8007ee24": {
+  "kinds": [
+   16,
+   0,
+   0
+  ],
+  "linepct": 86.89,
+  "lines": 16,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "cf7160b",
+  "unit": "mapdrv"
+ },
+ "wip/func_8007eff0": {
+  "kinds": [
+   16,
+   0,
+   0
+  ],
+  "linepct": 86.89,
+  "lines": 16,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "bd91456",
+  "unit": "mapdrv"
+ },
+ "wip/func_800808f0": {
+  "kinds": [
+   2,
+   0,
+   0
+  ],
+  "linepct": 96.23,
+  "lines": 2,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "59ed2b8",
+  "unit": "mapdrv"
+ },
+ "wip/func_80083eb4": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "588f1c2"
+ },
+ "wip/func_80084098": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 544:     return p0 * (1.0f + (2.0f * u3 - 3.0f * u2)) + m0 * (dt * (u + (u3 - 2.0f * u2))) + p1 * (-2.0f * u3 + 3.0f * u | (10121) declaration syntax error",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "c7ddd81",
+  "unit": "mapdrv"
+ },
+ "wip/func_80084274": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "c35da7d"
+ },
+ "wip/func_8008f2a4": {
+  "kinds": [
+   6,
+   2,
+   0
+  ],
+  "linepct": 78.38,
+  "lines": 8,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "736ff22",
+  "unit": "mapdrv"
+ },
+ "wip/func_8008f324": {
+  "kinds": [
+   7,
+   0,
+   0
+  ],
+  "linepct": 81.58,
+  "lines": 7,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "52b1445",
+  "unit": "mapdrv"
+ },
+ "wip/func_8009192c": {
+  "kinds": [
+   16,
+   1,
+   0
+  ],
+  "linepct": 90.66,
+  "lines": 17,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.99",
+  "status": "far",
+  "tip": "0e2dc62",
+  "unit": "eff_spm_recovery"
+ },
+ "wip/func_80091be0": {
+  "master": "9ff31b2",
+  "note": "File: src\\eff_spm_recovery.c | 556: } SpmRecoveryStar; | (10249) identifier 'SpmRecoveryStar' redeclared",
+  "parked": "99.98",
+  "status": "does not build",
+  "tip": "3bb2735",
+  "unit": "eff_spm_recovery"
+ },
+ "wip/func_80091dc4": {
+  "kinds": [
+   23,
+   7,
+   12
+  ],
+  "linepct": 85.05,
+  "lines": 42,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "94.95",
+  "status": "far",
+  "tip": "4c15c1f",
+  "unit": "eff_spm_recovery"
+ },
+ "wip/func_80092674": {
+  "linepct": 91.43,
+  "lines": 15,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.08",
+  "status": "far",
+  "tip": "d47b4b8",
+  "unit": "eff_spm_recovery"
+ },
+ "wip/func_800930d4": {
+  "master": "9ff31b2",
+  "note": "File: src\\eff_zunbaba.c | 55:     work->length = func_8005fe84(work->id); | (10140) undefined identifier 'length'",
+  "parked": "94.40",
+  "status": "does not build",
+  "tip": "66d4832",
+  "unit": "eff_zunbaba"
+ },
+ "wip/func_80093c34": {
+  "kinds": [
+   14,
+   17,
+   167
+  ],
+  "linepct": 19.22,
+  "lines": 206,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "84.60",
+  "status": "far",
+  "tip": "72c1ed3",
+  "unit": "eff_spm_get"
+ },
+ "wip/func_80094020": {
+  "kinds": [
+   43,
+   0,
+   0
+  ],
+  "linepct": 58.25,
+  "lines": 43,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.16",
+  "status": "far",
+  "tip": "ec7c420",
+  "unit": "eff_spm_get"
+ },
+ "wip/func_80094274": {
+  "linepct": 73.03,
+  "lines": 65,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "92.45",
+  "status": "far",
+  "tip": "eb9fcc3",
+  "unit": "eff_spm_get"
+ },
+ "wip/func_80094e44": {
+  "master": "9ff31b2",
+  "note": "File: src\\eff_pure_heart.c | 123: } PureHeartPart; | (10140) undefined identifier 'PureHeartPart'",
+  "parked": "99.80",
+  "status": "does not build",
+  "tip": "1ab0ac9",
+  "unit": "eff_pure_heart"
+ },
+ "wip/func_80096714": {
+  "master": "9ff31b2",
+  "note": "File: src\\eff_map_bubble.c | 73: u32 func_80096714(HitObj * hitObj, HitObj * other); | (10197) illegal function overloading",
+  "parked": "98.33",
+  "status": "does not build",
+  "tip": "ad55a7b",
+  "unit": "eff_map_bubble"
+ },
+ "wip/func_80096948": {
+  "master": "9ff31b2",
+  "note": "File: src\\eff_map_bubble.c | 147:     if (work->frame > work->limit) | (10140) undefined identifier 'limit'",
+  "parked": "99.63",
+  "status": "does not build",
+  "tip": "ef7e749",
+  "unit": "eff_map_bubble"
+ },
+ "wip/func_800d17c8": {
+  "kinds": [
+   30,
+   0,
+   0
+  ],
+  "linepct": 83.24,
+  "lines": 30,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.14",
+  "status": "far",
+  "tip": "772a343",
+  "unit": "eff_score"
+ },
+ "wip/func_800e07bc": {
+  "linepct": 46.43,
+  "lines": 30,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "82.55",
+  "status": "far",
+  "tip": "0518e3d",
+  "unit": "evt_cam"
+ },
+ "wip/func_800e0a84": {
+  "kinds": [
+   2,
+   0,
+   0
+  ],
+  "linepct": 96.43,
+  "lines": 2,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.42",
+  "status": "near",
+  "tip": "61bc79d",
+  "unit": "evt_cam"
+ },
+ "wip/func_800e1d34": {
+  "kinds": [
+   7,
+   0,
+   0
+  ],
+  "linepct": 90.28,
+  "lines": 7,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.54",
+  "status": "far",
+  "tip": "801a83e",
+  "unit": "evt_door"
+ },
+ "wip/func_800e1e38": {
+  "linepct": 75.36,
+  "lines": 17,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "82.52",
+  "status": "far",
+  "tip": "23ffbe7",
+  "unit": "evt_door"
+ },
+ "wip/func_800e2500": {
+  "master": "9ff31b2",
+  "note": "File: src\\evt_door.c | 729: { | (10197) illegal function overloading",
+  "parked": "93.54",
+  "status": "does not build",
+  "tip": "ea865f5",
+  "unit": "evt_door"
+ },
+ "wip/func_800e32a0": {
+  "master": "9ff31b2",
+  "note": "function body not found in the wip file",
+  "parked": "97.18",
+  "status": "not applied",
+  "tip": "43b6118"
+ },
+ "wip/func_800e3b60": {
+  "linepct": 80.16,
+  "lines": 49,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "96.72",
+  "status": "far",
+  "tip": "1ef4f07",
+  "unit": "evt_door"
+ },
+ "wip/func_800e3f74": {
+  "linepct": 60.47,
+  "lines": 17,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "79.75",
+  "status": "far",
+  "tip": "5dffc1a",
+  "unit": "evt_door"
+ },
+ "wip/func_800e4014": {
+  "linepct": 31.48,
+  "lines": 37,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "34.67",
+  "status": "far",
+  "tip": "4767534",
+  "unit": "evt_door"
+ },
+ "wip/func_800e45c8": {
+  "kinds": [
+   14,
+   2,
+   2
+  ],
+  "linepct": 66.67,
+  "lines": 18,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "93.73",
+  "status": "far",
+  "tip": "84524c3",
+  "unit": "evt_door"
+ },
+ "wip/func_800e747c": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "55ef7c9"
+ },
+ "wip/func_800e7bdc": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "55ef7c9"
+ },
+ "wip/func_800e7d88": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "55ef7c9"
+ },
+ "wip/func_800e7f3c": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "55ef7c9"
+ },
+ "wip/func_800e8518": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "55ef7c9"
+ },
+ "wip/func_800e9ce8": {
+  "master": "9ff31b2",
+  "note": "function body not found in the wip file",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "fcddf92"
+ },
+ "wip/func_800eadec": {
+  "master": "9ff31b2",
+  "note": "File: src\\evt_hit.c | 85: { | (10197) illegal function overloading",
+  "parked": "98.74",
+  "status": "does not build",
+  "tip": "1845704",
+  "unit": "evt_hit"
+ },
+ "wip/func_800eb15c": {
+  "linepct": 2.4,
+  "lines": 203,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "91.75",
+  "status": "far",
+  "tip": "f51729a",
+  "unit": "evt_hit"
+ },
+ "wip/func_800ed9b0": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "1f0cd73"
+ },
+ "wip/func_800ef198": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "1f0cd73"
+ },
+ "wip/func_800f046c": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "f28b987"
+ },
+ "wip/func_800f05b0": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "f28b987"
+ },
+ "wip/func_800f074c": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "f28b987"
+ },
+ "wip/func_800f0d58": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "f5de224"
+ },
+ "wip/func_800f119c": {
+  "kinds": [
+   92,
+   0,
+   6
+  ],
+  "linepct": 70.57,
+  "lines": 98,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "253b555",
+  "unit": "evt_mario"
+ },
+ "wip/func_800f1684": {
+  "kinds": [
+   0,
+   0,
+   4
+  ],
+  "linepct": 94.2,
+  "lines": 4,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "66cffb9",
+  "unit": "evt_mario"
+ },
+ "wip/func_800f26c0": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "f28b987"
+ },
+ "wip/func_800f33b0": {
+  "kinds": [
+   11,
+   0,
+   0
+  ],
+  "linepct": 88.42,
+  "lines": 11,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "bcffbf5",
+  "unit": "evt_mario"
+ },
+ "wip/func_800f5a48": {
+  "master": "9ff31b2",
+  "note": "File: src\\evt_mobj.c | 867: s32 func_800f5a48(EvtEntry * entry, bool isFirstCall) { | (10197) illegal function overloading",
+  "parked": "99.97",
+  "status": "does not build",
+  "tip": "75f9cce",
+  "unit": "evt_mobj"
+ },
+ "wip/func_800f7ac0": {
+  "kinds": [
+   5,
+   3,
+   0
+  ],
+  "linepct": 87.3,
+  "lines": 8,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.95",
+  "status": "far",
+  "tip": "e51279a",
+  "unit": "evt_mobj"
+ },
+ "wip/func_800f7d7c": {
+  "kinds": [
+   12,
+   0,
+   0
+  ],
+  "linepct": 93.78,
+  "lines": 12,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.74",
+  "status": "far",
+  "tip": "a1f689f",
+  "unit": "evt_mobj"
+ },
+ "wip/func_800f9b14": {
+  "master": "9ff31b2",
+  "note": "File: src\\evt_mobj.c | 1894: } FireBarWork; | (10140) undefined identifier 'FireBarWork'",
+  "parked": "99.96",
+  "status": "does not build",
+  "tip": "581b320",
+  "unit": "evt_mobj"
+ },
+ "wip/func_80100df8": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "49149ca"
+ },
+ "wip/func_80106300": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "49149ca"
+ },
+ "wip/func_80107648": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "49149ca"
+ },
+ "wip/func_8010781c": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "49149ca"
+ },
+ "wip/func_80107910": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "49149ca"
+ },
+ "wip/func_80108bd4": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "49149ca"
+ },
+ "wip/func_8010a1e8": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "49149ca"
+ },
+ "wip/func_80111fe8": {
+  "kinds": [
+   196,
+   0,
+   2
+  ],
+  "linepct": 71.3,
+  "lines": 198,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "2f5d5b0",
+  "unit": "mot_stay"
+ },
+ "wip/func_80112bc4": {
+  "linepct": 87.6,
+  "lines": 74,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "898fe2d",
+  "unit": "mot_swim"
+ },
+ "wip/func_8011346c": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "07fa241"
+ },
+ "wip/func_80113524": {
+  "linepct": 63.5,
+  "lines": 50,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "9942267",
+  "unit": "mot_swim"
+ },
+ "wip/func_8011372c": {
+  "kinds": [
+   10,
+   0,
+   10
+  ],
+  "linepct": 89.29,
+  "lines": 21,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "13a679c",
+  "unit": "mot_swim"
+ },
+ "wip/func_80113a10": {
+  "linepct": 92.78,
+  "lines": 13,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "2212b9a",
+  "unit": "mot_swim"
+ },
+ "wip/func_80113f34": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "a388572"
+ },
+ "wip/func_8011400c": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "0b625ac"
+ },
+ "wip/func_801143c8": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "683d733"
+ },
+ "wip/func_80114968": {
+  "master": "9ff31b2",
+  "note": "File: src\\mot_swim.c | 449: s32 func_801143c8(void * p, s32 a, s32 b, s32 c, s32 d); | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "2ef6834",
+  "unit": "mot_swim"
+ },
+ "wip/func_80114b24": {
+  "kinds": [
+   20,
+   0,
+   30
+  ],
+  "linepct": 89.84,
+  "lines": 32,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "c382a2b",
+  "unit": "mot_swim"
+ },
+ "wip/func_80114fa4": {
+  "linepct": 74.5,
+  "lines": 139,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "fee94f1",
+  "unit": "mot_swim"
+ },
+ "wip/func_801161b0": {
+  "kinds": [
+   0,
+   0,
+   1
+  ],
+  "linepct": 97.22,
+  "lines": 1,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "8324a81",
+  "unit": "mot_swim"
+ },
+ "wip/func_801163c8": {
+  "kinds": [
+   21,
+   0,
+   80
+  ],
+  "linepct": 83.54,
+  "lines": 53,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "4fa34b7",
+  "unit": "mot_swim"
+ },
+ "wip/func_8011730c": {
+  "master": "9ff31b2",
+  "note": "File: src\\mot_swim.c | 1154: s32 func_80113f34(void * p); | (10505) illegal overloading 'func_80113f34(void *)'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "99f663e",
+  "unit": "mot_swim"
+ },
+ "wip/func_801173b4": {
+  "linepct": 75.0,
+  "lines": 24,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "8ffe5bf",
+  "unit": "mot_swim"
+ },
+ "wip/func_8011759c": {
+  "linepct": 80.25,
+  "lines": 31,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "620fe6e",
+  "unit": "mot_swim"
+ },
+ "wip/func_80117e88": {
+  "kinds": [
+   0,
+   0,
+   6
+  ],
+  "linepct": 93.55,
+  "lines": 6,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "ce87f3f",
+  "unit": "mot_mega_star"
+ },
+ "wip/func_80117fec": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found ['src/mario.c', 'src/mot_mega_star.c']",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "f64fe06"
+ },
+ "wip/func_80118bbc": {
+  "linepct": 86.08,
+  "lines": 27,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "9284787",
+  "unit": "mot_mega_star"
+ },
+ "wip/func_80119040": {
+  "linepct": 74.46,
+  "lines": 95,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "f03c30d",
+  "unit": "mot_walk"
+ },
+ "wip/func_80119040-master": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "1ae6d5c"
+ },
+ "wip/func_80119584": {
+  "kinds": [
+   7,
+   0,
+   327
+  ],
+  "linepct": 65.5,
+  "lines": 128,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "f8a8d6e",
+  "unit": "mot_walk"
+ },
+ "wip/func_80119584-master": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "1ae6d5c"
+ },
+ "wip/func_8011a2fc": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "8ca884b"
+ },
+ "wip/func_8011a7b4": {
+  "linepct": 85.0,
+  "lines": 15,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "03644fd",
+  "unit": "mot_spring"
+ },
+ "wip/func_8011a92c": {
+  "linepct": 87.35,
+  "lines": 42,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "f7a1c02",
+  "unit": "mot_spring"
+ },
+ "wip/func_8011afd0": {
+  "linepct": 72.08,
+  "lines": 43,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "469661f",
+  "unit": "mot_ladder"
+ },
+ "wip/func_8011b208": {
+  "linepct": 88.17,
+  "lines": 20,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "371f025",
+  "unit": "mot_ladder"
+ },
+ "wip/func_8011b67c": {
+  "linepct": 74.55,
+  "lines": 99,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "3978f0d",
+  "unit": "mot_ladder"
+ },
+ "wip/func_8011bc08": {
+  "linepct": 86.12,
+  "lines": 87,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "21e54b4",
+  "unit": "fairy"
+ },
+ "wip/func_8011ceb4": {
+  "linepct": 63.52,
+  "lines": 112,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "0857e6b",
+  "unit": "fairy"
+ },
+ "wip/func_8011d440": {
+  "kinds": [
+   12,
+   0,
+   0
+  ],
+  "linepct": 86.96,
+  "lines": 12,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "cf6ad9e",
+  "unit": "fairy"
+ },
+ "wip/func_8011f2d4_f320": {
+  "master": "9ff31b2",
+  "note": "function body not found in the wip file",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "53a93af"
+ },
+ "wip/func_801215f0": {
+  "kinds": [
+   4,
+   0,
+   0
+  ],
+  "linepct": 89.47,
+  "lines": 4,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "014775e",
+  "unit": "guide"
+ },
+ "wip/func_8012167c": {
+  "kinds": [
+   25,
+   2,
+   7
+  ],
+  "linepct": 80.79,
+  "lines": 34,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "eebae93",
+  "unit": "guide"
+ },
+ "wip/func_80121d84": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "289f23d"
+ },
+ "wip/func_80121e58": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "65fd385"
+ },
+ "wip/func_8012244c": {
+  "kinds": [
+   17,
+   0,
+   0
+  ],
+  "linepct": 90.66,
+  "lines": 17,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "01904bd",
+  "unit": "mario"
+ },
+ "wip/func_80123f0c": {
+  "linepct": 54.43,
+  "lines": 36,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "009fbad",
+  "unit": "mario"
+ },
+ "wip/func_80125998": {
+  "kinds": [
+   81,
+   0,
+   3
+  ],
+  "linepct": 77.47,
+  "lines": 105,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "c5b1702",
+  "unit": "mario"
+ },
+ "wip/func_80126034": {
+  "linepct": 56.58,
+  "lines": 165,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "7f66489",
+  "unit": "mario"
+ },
+ "wip/func_80126e6c": {
+  "kinds": [
+   20,
+   0,
+   15
+  ],
+  "linepct": 78.5,
+  "lines": 43,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "520f516",
+  "unit": "mario"
+ },
+ "wip/func_80127f5c": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario.c | 1048:  shadow = shadowEntryMode(2, pos->x + off, groundY, pos->z + off); | (10248) function call 'shadowEntryMode(int, float, {lval} float, float)'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "258b1b6",
+  "unit": "mario"
+ },
+ "wip/func_801280f8": {
+  "kinds": [
+   13,
+   0,
+   0
+  ],
+  "linepct": 85.06,
+  "lines": 13,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "0ec448d",
+  "unit": "mario"
+ },
+ "wip/func_801289bc": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario.c | 1263:  ((void (*)(s32, Vec3 *)) func_801b4fcc)(work->unknown_0x3b0, &v); | (10209) illegal implicit conversion from '_NPCPart *' to",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "662e6e2",
+  "unit": "mario"
+ },
+ "wip/func_80128fd4": {
+  "kinds": [
+   22,
+   0,
+   6
+  ],
+  "linepct": 80.69,
+  "lines": 28,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "cdb9504",
+  "unit": "mario"
+ },
+ "wip/func_801291f8": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario.c | 1304: void func_80128fd4(Vec3 * pos, Mtx34 mtx, u8 alpha); | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "9bf8356",
+  "unit": "mario"
+ },
+ "wip/func_8012a064": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "65fd385"
+ },
+ "wip/func_8012a168": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "65fd385"
+ },
+ "wip/func_8012b218": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "65fd385"
+ },
+ "wip/func_8012b2c4": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "65fd385"
+ },
+ "wip/func_8012c218": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario.c | 2040: void func_8012c218(s32 * p); | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "b720aba",
+  "unit": "mario"
+ },
+ "wip/func_8012c948": {
+  "kinds": [
+   5,
+   0,
+   0
+  ],
+  "linepct": 93.42,
+  "lines": 5,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "acf0319",
+  "unit": "mario"
+ },
+ "wip/func_8012cb6c": {
+  "kinds": [
+   4,
+   0,
+   4
+  ],
+  "linepct": 69.23,
+  "lines": 8,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "a207a9e",
+  "unit": "mario"
+ },
+ "wip/func_8012d230": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario.c | 2293: } CatchTbl; | (10140) undefined identifier 'CatchTbl'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "a2460f4",
+  "unit": "mario"
+ },
+ "wip/func_8012d494": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "65fd385"
+ },
+ "wip/func_8012d9fc": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "65fd385"
+ },
+ "wip/func_8012db74": {
+  "linepct": 55.57,
+  "lines": 259,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "40d491a",
+  "unit": "mario_acrobat"
+ },
+ "wip/func_8012e3c0": {
+  "kinds": [
+   230,
+   0,
+   4
+  ],
+  "linepct": 77.64,
+  "lines": 256,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "319a92f",
+  "unit": "mario_acrobat"
+ },
+ "wip/func_8013046c": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "9d489c5"
+ },
+ "wip/func_80130884": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "9d489c5"
+ },
+ "wip/func_80130f2c": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "07b9c17"
+ },
+ "wip/func_80131124": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "07b9c17"
+ },
+ "wip/func_801311bc": {
+  "kinds": [
+   29,
+   4,
+   4
+  ],
+  "linepct": 82.78,
+  "lines": 36,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "af73c97",
+  "unit": "mario_fairy"
+ },
+ "wip/func_80131ee8": {
+  "kinds": [
+   64,
+   6,
+   0
+  ],
+  "linepct": 85.89,
+  "lines": 70,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "5e4464b",
+  "unit": "mario_hit"
+ },
+ "wip/func_80133ca0": {
+  "kinds": [
+   0,
+   2,
+   21
+  ],
+  "linepct": 72.6,
+  "lines": 20,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "65b1052",
+  "unit": "mario_hit"
+ },
+ "wip/func_80134ba8": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_hit.c | 1574: void func_80134ba8(HitCopy48 * dst, HitCopy48 * src); | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "be37b3f",
+  "unit": "mario_hit"
+ },
+ "wip/func_80134dd8": {
+  "linepct": 87.5,
+  "lines": 77,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "fe1af51",
+  "unit": "mario_hit"
+ },
+ "wip/func_80135708": {
+  "kinds": [
+   4,
+   2,
+   0
+  ],
+  "linepct": 98.3,
+  "lines": 6,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "0f1507a",
+  "unit": "mario_hit"
+ },
+ "wip/func_80135708-master": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "961d726"
+ },
+ "wip/func_80135c50": {
+  "linepct": 85.52,
+  "lines": 43,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "db86cb6",
+  "unit": "mario_hit"
+ },
+ "wip/func_80137180": {
+  "kinds": [
+   6,
+   0,
+   2
+  ],
+  "linepct": 98.46,
+  "lines": 8,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "299fa72",
+  "unit": "mario_hit"
+ },
+ "wip/func_80137974": {
+  "kinds": [
+   22,
+   5,
+   4
+  ],
+  "linepct": 94.17,
+  "lines": 31,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "aed77ed",
+  "unit": "mario_hit"
+ },
+ "wip/func_80138260": {
+  "kinds": [
+   1,
+   0,
+   16
+  ],
+  "linepct": 90.11,
+  "lines": 18,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "bd88f9b",
+  "unit": "mario_hit"
+ },
+ "wip/func_801386d4": {
+  "kinds": [
+   14,
+   2,
+   27
+  ],
+  "linepct": 65.25,
+  "lines": 41,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "6ca8464",
+  "unit": "mario_hit"
+ },
+ "wip/func_80138b38": {
+  "kinds": [
+   208,
+   6,
+   2
+  ],
+  "linepct": 82.58,
+  "lines": 227,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "4e08070",
+  "unit": "mario_hit"
+ },
+ "wip/func_80139dd4": {
+  "kinds": [
+   11,
+   2,
+   0
+  ],
+  "linepct": 93.64,
+  "lines": 15,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "103b08f",
+  "unit": "mario_hit"
+ },
+ "wip/func_8013a464": {
+  "linepct": 80.71,
+  "lines": 71,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "c049d22",
+  "unit": "mario_hit"
+ },
+ "wip/func_8013a9ac": {
+  "kinds": [
+   3,
+   0,
+   29
+  ],
+  "linepct": 96.49,
+  "lines": 21,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "fa16779",
+  "unit": "mario_hit"
+ },
+ "wip/func_8013b218": {
+  "linepct": 67.56,
+  "lines": 97,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "1be6716",
+  "unit": "mario_hit"
+ },
+ "wip/func_8013b668": {
+  "linepct": 94.12,
+  "lines": 36,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "6390e26",
+  "unit": "mario_hit"
+ },
+ "wip/func_8013bf1c": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "961d726"
+ },
+ "wip/func_8013c084": {
+  "kinds": [
+   0,
+   2,
+   21
+  ],
+  "linepct": 94.98,
+  "lines": 23,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "35f8661",
+  "unit": "mario_hit"
+ },
+ "wip/func_8013c6f0": {
+  "linepct": 19.72,
+  "lines": 460,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "6667f50",
+  "unit": "mario_hit"
+ },
+ "wip/func_8013cf9c": {
+  "linepct": 83.82,
+  "lines": 11,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "33b92f3",
+  "unit": "mario_hit"
+ },
+ "wip/func_8013d408": {
+  "kinds": [
+   33,
+   0,
+   0
+  ],
+  "linepct": 90.96,
+  "lines": 33,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "66c0ed7",
+  "unit": "mario_hit"
+ },
+ "wip/func_8013dc60": {
+  "kinds": [
+   28,
+   2,
+   0
+  ],
+  "linepct": 90.94,
+  "lines": 30,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "3fe3d59",
+  "unit": "mario_hit"
+ },
+ "wip/func_8013e498": {
+  "linepct": 86.67,
+  "lines": 6,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "2cce58d",
+  "unit": "mario_hit"
+ },
+ "wip/func_8013e68c": {
+  "linepct": 71.98,
+  "lines": 58,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "c6676ed",
+  "unit": "mario_hit"
+ },
+ "wip/func_8013e98c": {
+  "linepct": 86.36,
+  "lines": 24,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "d5e872a",
+  "unit": "mario_hit"
+ },
+ "wip/func_8013ec8c": {
+  "kinds": [
+   11,
+   4,
+   142
+  ],
+  "linepct": 63.67,
+  "lines": 89,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "406274f",
+  "unit": "mario_hit"
+ },
+ "wip/func_8013f020": {
+  "kinds": [
+   9,
+   7,
+   54
+  ],
+  "linepct": 66.36,
+  "lines": 72,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "b9eb0e5",
+  "unit": "mario_hit"
+ },
+ "wip/func_8013f420": {
+  "kinds": [
+   32,
+   2,
+   0
+  ],
+  "linepct": 86.77,
+  "lines": 34,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "9e1da43",
+  "unit": "mario_hit"
+ },
+ "wip/func_8013f7e8": {
+  "linepct": 97.42,
+  "lines": 6,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "448c7f0",
+  "unit": "mario_hit"
+ },
+ "wip/func_8014093c": {
+  "linepct": 88.55,
+  "lines": 41,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "d3c7707",
+  "unit": "mario_hit"
+ },
+ "wip/func_80140fa8": {
+  "linepct": 78.85,
+  "lines": 48,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "aa24ae7",
+  "unit": "mario_hit"
+ },
+ "wip/func_801412f8": {
+  "kinds": [
+   25,
+   2,
+   0
+  ],
+  "linepct": 89.29,
+  "lines": 27,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "ea3fa39",
+  "unit": "mario_hit"
+ },
+ "wip/func_8014209c": {
+  "kinds": [
+   3,
+   0,
+   2
+  ],
+  "linepct": 97.08,
+  "lines": 5,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "f724686",
+  "unit": "mario_hit"
+ },
+ "wip/func_80142560": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_hit.c | 3637: void func_800a8a80(s32 a, f32 x, f32 y, f32 z, f32 w); | (10505) illegal overloading 'func_800a8a80(long, float, float, float,",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "f916aa2",
+  "unit": "mario_hit"
+ },
+ "wip/func_8014263c": {
+  "kinds": [
+   8,
+   0,
+   2
+  ],
+  "linepct": 90.91,
+  "lines": 10,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "224af14",
+  "unit": "mario_hit"
+ },
+ "wip/func_801427d0": {
+  "kinds": [
+   8,
+   0,
+   2
+  ],
+  "linepct": 93.33,
+  "lines": 10,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "860cff5",
+  "unit": "mario_hit"
+ },
+ "wip/func_801429fc": {
+  "kinds": [
+   7,
+   0,
+   6
+  ],
+  "linepct": 86.96,
+  "lines": 15,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "55c2926",
+  "unit": "mario_hit"
+ },
+ "wip/func_80142ba4": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "961d726"
+ },
+ "wip/func_80142ccc": {
+  "kinds": [
+   2,
+   0,
+   3
+  ],
+  "linepct": 95.51,
+  "lines": 4,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "d5ea5f3",
+  "unit": "mario_hit"
+ },
+ "wip/func_801442b4": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "5a0a2c3"
+ },
+ "wip/func_8014465c": {
+  "linepct": 79.1,
+  "lines": 37,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "fbbb9f5",
+  "unit": "mario_motion"
+ },
+ "wip/func_80144908": {
+  "linepct": 81.56,
+  "lines": 33,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "f465165",
+  "unit": "mario_motion"
+ },
+ "wip/func_80144ebc": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "1cbe52c"
+ },
+ "wip/func_80144f44": {
+  "kinds": [
+   15,
+   0,
+   0
+  ],
+  "linepct": 77.27,
+  "lines": 15,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "7fcedf9",
+  "unit": "mario_motion"
+ },
+ "wip/func_8014503c": {
+  "kinds": [
+   11,
+   0,
+   3
+  ],
+  "linepct": 71.43,
+  "lines": 14,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "84e0b44",
+  "unit": "mario_motion"
+ },
+ "wip/func_80145108": {
+  "kinds": [
+   15,
+   0,
+   0
+  ],
+  "linepct": 44.44,
+  "lines": 15,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "98e517e",
+  "unit": "mario_motion"
+ },
+ "wip/func_8014744c": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_motion.c | 1316:             func_8016ccc0(); | (10140) undefined identifier 'func_8016ccc0'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "f3abc0c",
+  "unit": "mario_motion"
+ },
+ "wip/func_80147f14": {
+  "kinds": [
+   14,
+   0,
+   0
+  ],
+  "linepct": 90.91,
+  "lines": 14,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "410cf8c",
+  "unit": "mario_motion"
+ },
+ "wip/func_80148c28": {
+  "kinds": [
+   103,
+   0,
+   13
+  ],
+  "linepct": 83.73,
+  "lines": 116,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "0edf1ed",
+  "unit": "mario_motion"
+ },
+ "wip/func_80149680": {
+  "kinds": [
+   1,
+   0,
+   2
+  ],
+  "linepct": 85.71,
+  "lines": 3,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "1321c79",
+  "unit": "mario_motion"
+ },
+ "wip/func_801496cc": {
+  "kinds": [
+   30,
+   2,
+   17
+  ],
+  "linepct": 78.22,
+  "lines": 49,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "a7aeb41",
+  "unit": "mario_motion"
+ },
+ "wip/func_80149f90": {
+  "linepct": 89.01,
+  "lines": 10,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "2392c4d",
+  "unit": "mario_motion"
+ },
+ "wip/func_8014a0f0": {
+  "kinds": [
+   2,
+   0,
+   5
+  ],
+  "linepct": 93.75,
+  "lines": 8,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "3e732bb",
+  "unit": "mario_motion"
+ },
+ "wip/func_8014a2bc": {
+  "kinds": [
+   2,
+   0,
+   0
+  ],
+  "linepct": 98.01,
+  "lines": 4,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "864056d",
+  "unit": "mario_motion"
+ },
+ "wip/func_8014ab68": {
+  "linepct": 90.0,
+  "lines": 4,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "38099d4",
+  "unit": "mario_motion"
+ },
+ "wip/func_8014abf8": {
+  "linepct": 91.07,
+  "lines": 5,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "fc67b84",
+  "unit": "mario_motion"
+ },
+ "wip/func_80152cac": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_sbr.c | 1243:     f32 k = lbl_805b28d4; | (10140) undefined identifier 'lbl_805b28d4'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "ccc4612",
+  "unit": "mario_sbr"
+ },
+ "wip/func_80152cac-master": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "8f1ebcf"
+ },
+ "wip/func_80152fec": {
+  "kinds": [
+   17,
+   0,
+   0
+  ],
+  "linepct": 83.0,
+  "lines": 17,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "d543973",
+  "unit": "mario_sbr"
+ },
+ "wip/func_80153628": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "8f1ebcf"
+ },
+ "wip/func_80153854": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "8f1ebcf"
+ },
+ "wip/func_80153978": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_sbr.c | 1434:             d = lbl_805b2914; | (10140) undefined identifier 'lbl_805b2914'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "6713700",
+  "unit": "mario_sbr"
+ },
+ "wip/func_80153f4c": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "4198877"
+ },
+ "wip/func_80154694": {
+  "linepct": 46.45,
+  "lines": 196,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "636eba3",
+  "unit": "mario_sbr"
+ },
+ "wip/func_80154694-master": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "8f1ebcf"
+ },
+ "wip/func_80154ce8": {
+  "linepct": 76.16,
+  "lines": 41,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "3a1ff54",
+  "unit": "mario_status"
+ },
+ "wip/func_8015778c": {
+  "kinds": [
+   18,
+   0,
+   0
+  ],
+  "linepct": 90.67,
+  "lines": 18,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "4d8faf2",
+  "unit": "mario_status"
+ },
+ "wip/func_80157cdc": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "9c87040"
+ },
+ "wip/func_8015801c": {
+  "linepct": 12.24,
+  "lines": 86,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "4db5999",
+  "unit": "mario_status"
+ },
+ "wip/func_801581a4": {
+  "kinds": [
+   0,
+   0,
+   1
+  ],
+  "linepct": 99.67,
+  "lines": 1,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "c80acad",
+  "unit": "mario_status"
+ },
+ "wip/func_80159070": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_status.c | 1536: void func_800afad4(void); | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "5d6e1a8",
+  "unit": "mario_status"
+ },
+ "wip/func_8015948c": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_status.c | 1633: } StatusObj8015948c; | (10140) undefined identifier 'StatusObj8015948c'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "ca0ee49",
+  "unit": "mario_status"
+ },
+ "wip/func_8015980c": {
+  "kinds": [
+   7,
+   0,
+   0
+  ],
+  "linepct": 90.91,
+  "lines": 7,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "08a3211",
+  "unit": "mario_status"
+ },
+ "wip/func_80159a14": {
+  "kinds": [
+   15,
+   0,
+   0
+  ],
+  "linepct": 90.07,
+  "lines": 15,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "7589791",
+  "unit": "mario_status"
+ },
+ "wip/func_80159c44": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_status.c | 1709: /* 0x14 */ f32 x; | (10249) identifier 'f32' redeclared",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "05762d2",
+  "unit": "mario_status"
+ },
+ "wip/func_8015a2f4": {
+  "kinds": [
+   118,
+   7,
+   195
+  ],
+  "linepct": 50.75,
+  "lines": 262,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "9c78f18",
+  "unit": "mario_status"
+ },
+ "wip/func_8015b264": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_status.c | 3332:             func_8015b264((StatusObj8015b878 *) work, (s32) &out); | (10248) function call 'func_8015b264(StatusObj8015b878 *, long)' does not",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "6be821f",
+  "unit": "mario_status"
+ },
+ "wip/func_8015bd8c": {
+  "kinds": [
+   14,
+   0,
+   2
+  ],
+  "linepct": 91.16,
+  "lines": 16,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "93c5d9f",
+  "unit": "mario_status"
+ },
+ "wip/func_8015c018": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_status.c | 2346: } StatusOwner8015c018; | (10140) undefined identifier 'StatusOwner8015c018'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "74538b2",
+  "unit": "mario_status"
+ },
+ "wip/func_8015cc50": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_status.c | 2399: } StatusWork8015cc50; | (10140) undefined identifier 'StatusWork8015cc50'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "41b6166",
+  "unit": "mario_status"
+ },
+ "wip/func_8015ce30": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "790ee52"
+ },
+ "wip/func_8015cff4": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "74d5bc3"
+ },
+ "wip/func_8015d424": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "7a08ed3"
+ },
+ "wip/func_8015eb48": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "74d5bc3"
+ },
+ "wip/func_80160048": {
+  "linepct": 76.24,
+  "lines": 48,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "3ac3d4c",
+  "unit": "mario_status"
+ },
+ "wip/func_80160350": {
+  "kinds": [
+   53,
+   0,
+   2
+  ],
+  "linepct": 70.9,
+  "lines": 55,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "4d15f75",
+  "unit": "mario_status"
+ },
+ "wip/func_8016060c": {
+  "kinds": [
+   18,
+   0,
+   23
+  ],
+  "linepct": 80.38,
+  "lines": 41,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "d3612f0",
+  "unit": "mario_status"
+ },
+ "wip/func_80160944": {
+  "linepct": 46.21,
+  "lines": 227,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "8eacf68",
+  "unit": "mario_status"
+ },
+ "wip/func_80161028": {
+  "linepct": 83.15,
+  "lines": 78,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "e449180",
+  "unit": "mario_status"
+ },
+ "wip/func_801617b8": {
+  "kinds": [
+   12,
+   0,
+   0
+  ],
+  "linepct": 95.4,
+  "lines": 12,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "c1d4ff5",
+  "unit": "mario_status"
+ },
+ "wip/func_80161dc4": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_status.c | 3764: void func_800c015c(s32 a); | (10505) illegal overloading 'func_800c015c(long)'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "2e31d2e",
+  "unit": "mario_status"
+ },
+ "wip/func_801620f8": {
+  "linepct": 77.63,
+  "lines": 34,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "890dd36",
+  "unit": "mario_status"
+ },
+ "wip/func_80162328": {
+  "kinds": [
+   11,
+   0,
+   3
+  ],
+  "linepct": 85.98,
+  "lines": 15,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "b4edb57",
+  "unit": "mario_status"
+ },
+ "wip/func_80163a74": {
+  "linepct": 68.53,
+  "lines": 73,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "a6a7f2f",
+  "unit": "mario_status"
+ },
+ "wip/func_80164048": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "74d5bc3"
+ },
+ "wip/func_801641e4": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "74d5bc3"
+ },
+ "wip/func_8016436c": {
+  "kinds": [
+   10,
+   0,
+   0
+  ],
+  "linepct": 89.9,
+  "lines": 10,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "67ca97e",
+  "unit": "mario_status"
+ },
+ "wip/func_8016456c": {
+  "kinds": [
+   10,
+   0,
+   0
+  ],
+  "linepct": 91.45,
+  "lines": 10,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "eee2c16",
+  "unit": "mario_status"
+ },
+ "wip/func_80164730": {
+  "linepct": 95.5,
+  "lines": 10,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "950ce2c",
+  "unit": "mario_status"
+ },
+ "wip/func_80164a74": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_status.c | 4320: Target80164a74 * func_8016456c(FairyEntry * fairy); | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "58ec20d",
+  "unit": "mario_status"
+ },
+ "wip/func_8016547c": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "74d5bc3"
+ },
+ "wip/func_80166618": {
+  "kinds": [
+   21,
+   0,
+   1
+  ],
+  "linepct": 88.94,
+  "lines": 22,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "3bcc8c6",
+  "unit": "mario_status"
+ },
+ "wip/func_80166c54": {
+  "kinds": [
+   0,
+   0,
+   6
+  ],
+  "linepct": 98.34,
+  "lines": 6,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "6a683da",
+  "unit": "mario_status"
+ },
+ "wip/func_80167ca0": {
+  "linepct": 40.27,
+  "lines": 89,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "1fcfcce",
+  "unit": "mario_status"
+ },
+ "wip/func_8016a198": {
+  "kinds": [
+   6,
+   0,
+   0
+  ],
+  "linepct": 95.95,
+  "lines": 6,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "6106475",
+  "unit": "mario_status"
+ },
+ "wip/func_8016a5c8": {
+  "kinds": [
+   10,
+   0,
+   0
+  ],
+  "linepct": 91.38,
+  "lines": 10,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "14c7372",
+  "unit": "mario_status"
+ },
+ "wip/func_8016a8f8": {
+  "linepct": 80.87,
+  "lines": 84,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "29b5422",
+  "unit": "mario_status"
+ },
+ "wip/func_8016af90": {
+  "kinds": [
+   27,
+   0,
+   6
+  ],
+  "linepct": 65.26,
+  "lines": 33,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "a5bfb5a",
+  "unit": "mario_status"
+ },
+ "wip/func_8016b0f4": {
+  "linepct": 82.36,
+  "lines": 94,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "63770fd",
+  "unit": "mario_status"
+ },
+ "wip/func_8016b8e0": {
+  "kinds": [
+   7,
+   0,
+   0
+  ],
+  "linepct": 95.48,
+  "lines": 7,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "b42ba26",
+  "unit": "mario_status"
+ },
+ "wip/func_8016bbf4": {
+  "linepct": 85.61,
+  "lines": 39,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "27372ed",
+  "unit": "mario_status"
+ },
+ "wip/func_8016c0b4": {
+  "linepct": 77.3,
+  "lines": 74,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "25e36c3",
+  "unit": "mario_status"
+ },
+ "wip/func_8016c944": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_status.c | 5431: void func_8016c944(void * data, void * param); | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "2ee7a95",
+  "unit": "mario_status"
+ },
+ "wip/func_8016ccec": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "4316e72"
+ },
+ "wip/func_8016d338": {
+  "kinds": [
+   18,
+   0,
+   0
+  ],
+  "linepct": 94.19,
+  "lines": 18,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "915d48b",
+  "unit": "mario_status"
+ },
+ "wip/func_8016e520": {
+  "linepct": 87.17,
+  "lines": 59,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "97da328",
+  "unit": "mot_fairy_other"
+ },
+ "wip/func_8016ece4": {
+  "kinds": [
+   147,
+   2,
+   7
+  ],
+  "linepct": 87.91,
+  "lines": 160,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "346dd74",
+  "unit": "mot_fairy_other"
+ },
+ "wip/func_80170384": {
+  "master": "9ff31b2",
+  "note": "File: src\\mot_fairy_other.c | 510: void func_80170070(MarioWork * wp, u8 * tbl, s32 n, void * out); | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "e90e9e6",
+  "unit": "mot_fairy_other"
+ },
+ "wip/func_801704bc": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "fe4a83e"
+ },
+ "wip/func_801707d8": {
+  "linepct": 59.07,
+  "lines": 548,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "4e4b30f",
+  "unit": "mot_fairy_other"
+ },
+ "wip/func_80171f34": {
+  "linepct": 64.88,
+  "lines": 596,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "83f637a",
+  "unit": "mot_jabara"
+ },
+ "wip/func_80173888": {
+  "kinds": [
+   1,
+   0,
+   6
+  ],
+  "linepct": 95.54,
+  "lines": 5,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "dc0a099",
+  "unit": "mot_jabara"
+ },
+ "wip/func_80173a30": {
+  "linepct": 96.39,
+  "lines": 6,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "40dbe9d",
+  "unit": "mot_jabara"
+ },
+ "wip/func_80173d30": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "aed9c1e"
+ },
+ "wip/func_801748d4": {
+  "kinds": [
+   45,
+   0,
+   0
+  ],
+  "linepct": 90.76,
+  "lines": 45,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "79aeab4",
+  "unit": "mot_jump"
+ },
+ "wip/func_801751ac": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "e2f760c"
+ },
+ "wip/func_801758dc": {
+  "linepct": 85.55,
+  "lines": 25,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "b2f7caf",
+  "unit": "mot_jump"
+ },
+ "wip/func_80175b50": {
+  "master": "9ff31b2",
+  "note": "File: src\\mot_jump.c | 644:         if (spsndSFX_chk(*id)) | (10317) implicit arithmetic conversion from 'long' to 'unsigned long'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "dadbb94",
+  "unit": "mot_jump"
+ },
+ "wip/func_80175bcc": {
+  "linepct": 80.0,
+  "lines": 44,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "fc9f30a",
+  "unit": "mot_hit"
+ },
+ "wip/func_80176008": {
+  "kinds": [
+   23,
+   0,
+   7
+  ],
+  "linepct": 89.8,
+  "lines": 25,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "a56c541",
+  "unit": "mot_peach_float"
+ },
+ "wip/func_8017723c": {
+  "checksums": "OK",
+  "kinds": [
+   0,
+   0,
+   0
+  ],
+  "land": "BLOCKED: no builds recorded for func_8017723c; build only with build.py",
+  "linepct": 100.0,
+  "lines": 0,
+  "master": "9ff31b2",
+  "note": "",
+  "official": 100.0,
+  "parked": "-",
+  "status": "exact candidate",
+  "tip": "b90fee5",
+  "unit": "mot_slit"
+ },
+ "wip/func_80177330": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "a862f6e"
+ },
+ "wip/func_8017e320": {
+  "kinds": [
+   28,
+   0,
+   0
+  ],
+  "linepct": 84.78,
+  "lines": 28,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.78",
+  "status": "far",
+  "tip": "0498a08",
+  "unit": "seq_load_sub"
+ },
+ "wip/func_80180cf0": {
+  "master": "9ff31b2",
+  "note": "File: src\\levelupwindow.c | 69:     u8 pad0[4]; | (10249) identifier 'u8' redeclared",
+  "parked": "99.87",
+  "status": "does not build",
+  "tip": "a4ea65c",
+  "unit": "levelupwindow"
+ },
+ "wip/func_80180e2c": {
+  "master": "9ff31b2",
+  "note": "File: src\\levelupwindow.c | 71:     u8 pad0[4]; | (10249) identifier 'u8' redeclared",
+  "parked": "98.62",
+  "status": "does not build",
+  "tip": "4984105",
+  "unit": "levelupwindow"
+ },
+ "wip/func_80180f6c": {
+  "master": "9ff31b2",
+  "note": "File: src\\levelupwindow.c | 72:     u8 pad0[8]; | (10249) identifier 'u8' redeclared",
+  "parked": "96.11",
+  "status": "does not build",
+  "tip": "3f26488",
+  "unit": "levelupwindow"
+ },
+ "wip/func_801817b8": {
+  "linepct": 88.76,
+  "lines": 10,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.37",
+  "status": "far",
+  "tip": "f2fd2e1",
+  "unit": "levelupwindow"
+ },
+ "wip/func_80181934": {
+  "master": "9ff31b2",
+  "note": "File: src\\charmwindow.c | 141: void func_80181934(s32 camId); | (10197) illegal function overloading",
+  "parked": "92.12",
+  "status": "does not build",
+  "tip": "f37b522",
+  "unit": "charmwindow"
+ },
+ "wip/func_80181c00": {
+  "master": "9ff31b2",
+  "note": "File: src\\charmwindow.c | 121: } CharmMsgWin; | (10140) undefined identifier 'CharmMsgWin'",
+  "parked": "99.73",
+  "status": "does not build",
+  "tip": "b8f60b0",
+  "unit": "charmwindow"
+ },
+ "wip/func_80181d28": {
+  "linepct": 59.57,
+  "lines": 152,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "95.22",
+  "status": "far",
+  "tip": "f33fbd7",
+  "unit": "charmwindow"
+ },
+ "wip/func_801822c8": {
+  "master": "9ff31b2",
+  "note": "167: tryType(EvtScriptCode * script, u32 priority, u8 flags, u8 type); | (10197) illegal function overloading",
+  "parked": "98.76",
+  "status": "does not build",
+  "tip": "8feb6c9",
+  "unit": "charmwindow"
+ },
+ "wip/func_8018261c": {
+  "kinds": [
+   5,
+   0,
+   0
+  ],
+  "linepct": 50.0,
+  "lines": 5,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.00",
+  "status": "near",
+  "tip": "e667872",
+  "unit": "charmwindow"
+ },
+ "wip/func_8018385c": {
+  "kinds": [
+   100,
+   3,
+   119
+  ],
+  "linepct": 66.32,
+  "lines": 163,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.48",
+  "status": "far",
+  "tip": "4e69e33",
+  "unit": "nameent"
+ },
+ "wip/func_8018c7dc": {
+  "kinds": [
+   5,
+   0,
+   2
+  ],
+  "linepct": 80.0,
+  "lines": 7,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "86.25",
+  "status": "far",
+  "tip": "f308d89",
+  "unit": "pausewin"
+ },
+ "wip/func_8018c85c": {
+  "kinds": [
+   5,
+   0,
+   2
+  ],
+  "linepct": 80.0,
+  "lines": 7,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "86.25",
+  "status": "far",
+  "tip": "a5fee44",
+  "unit": "pausewin"
+ },
+ "wip/func_8018c8dc": {
+  "kinds": [
+   5,
+   0,
+   2
+  ],
+  "linepct": 80.0,
+  "lines": 7,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "86.25",
+  "status": "far",
+  "tip": "53806b6",
+  "unit": "pausewin"
+ },
+ "wip/func_8018c95c": {
+  "kinds": [
+   5,
+   0,
+   2
+  ],
+  "linepct": 80.0,
+  "lines": 7,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "86.25",
+  "status": "far",
+  "tip": "586daa7",
+  "unit": "pausewin"
+ },
+ "wip/func_8018cf18": {
+  "kinds": [
+   23,
+   1,
+   0
+  ],
+  "linepct": 86.13,
+  "lines": 24,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.99",
+  "status": "far",
+  "tip": "cc633dd",
+  "unit": "pausewin"
+ },
+ "wip/func_8018ea4c": {
+  "master": "9ff31b2",
+  "note": "File: src\\pausewin.c | 1069: } CardOfs; | (10140) undefined identifier 'CardOfs'",
+  "parked": "94.10",
+  "status": "does not build",
+  "tip": "4aefa5e",
+  "unit": "pausewin"
+ },
+ "wip/func_801901b0": {
+  "kinds": [
+   23,
+   1,
+   0
+  ],
+  "linepct": 86.13,
+  "lines": 24,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.99",
+  "status": "far",
+  "tip": "cca54ad",
+  "unit": "pausewin"
+ },
+ "wip/func_80190eb8": {
+  "linepct": 78.88,
+  "lines": 34,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "96.32",
+  "status": "far",
+  "tip": "d63f18b",
+  "unit": "pausewin"
+ },
+ "wip/func_80191128": {
+  "master": "9ff31b2",
+  "note": "File: src\\pausewin.c | 1091: void func_80191128(PausewinEntry * entry); | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "04f7a30",
+  "unit": "pausewin"
+ },
+ "wip/func_80191350": {
+  "master": "9ff31b2",
+  "note": "File: src\\pausewin.c | 1093: } RecipeCountWin; | (10140) undefined identifier 'RecipeCountWin'",
+  "parked": "99.47",
+  "status": "does not build",
+  "tip": "079b057",
+  "unit": "pausewin"
+ },
+ "wip/func_80191ac0": {
+  "kinds": [
+   23,
+   1,
+   0
+  ],
+  "linepct": 86.13,
+  "lines": 24,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.99",
+  "status": "far",
+  "tip": "0df1707",
+  "unit": "pausewin"
+ },
+ "wip/func_80192a98": {
+  "master": "9ff31b2",
+  "note": "File: src\\pausewin.c | 1096: { | (10197) illegal function overloading",
+  "parked": "88.98",
+  "status": "does not build",
+  "tip": "59b3766",
+  "unit": "pausewin"
+ },
+ "wip/func_80192d78": {
+  "linepct": 81.35,
+  "lines": 83,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "96.23",
+  "status": "far",
+  "tip": "22d50c8",
+  "unit": "pausewin"
+ },
+ "wip/func_80193498": {
+  "linepct": 35.46,
+  "lines": 91,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "64.61",
+  "status": "far",
+  "tip": "4d6f161",
+  "unit": "pausewin"
+ },
+ "wip/func_801936b8": {
+  "kinds": [
+   19,
+   2,
+   2
+  ],
+  "linepct": 79.09,
+  "lines": 23,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.54",
+  "status": "far",
+  "tip": "f44358d",
+  "unit": "pausewin"
+ },
+ "wip/func_80193a04": {
+  "kinds": [
+   27,
+   11,
+   0
+  ],
+  "linepct": 72.86,
+  "lines": 38,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.51",
+  "status": "far",
+  "tip": "008bdd7",
+  "unit": "pausewin"
+ },
+ "wip/func_80195e64": {
+  "master": "9ff31b2",
+  "note": "File: src\\charpixlitemwin.c | 32: { | (10197) illegal function overloading",
+  "parked": "98.70",
+  "status": "does not build",
+  "tip": "c50434b",
+  "unit": "charpixlitemwin"
+ },
+ "wip/func_80196004": {
+  "kinds": [
+   8,
+   0,
+   0
+  ],
+  "linepct": 68.0,
+  "lines": 8,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.95",
+  "status": "far",
+  "tip": "93b8a0d",
+  "unit": "charpixlitemwin"
+ },
+ "wip/func_80198294": {
+  "kinds": [
+   2,
+   0,
+   0
+  ],
+  "linepct": 66.67,
+  "lines": 2,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.33",
+  "status": "near",
+  "tip": "0d6bef5",
+  "unit": "charpixlitemwin"
+ },
+ "wip/func_801982c4": {
+  "linepct": 65.97,
+  "lines": 49,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "93.27",
+  "status": "far",
+  "tip": "381b98d",
+  "unit": "charpixlitemwin"
+ },
+ "wip/func_801984f4": {
+  "master": "9ff31b2",
+  "note": "File: src\\charpixlitemwin.c | 184: { | (10197) illegal function overloading",
+  "parked": "99.55",
+  "status": "does not build",
+  "tip": "1ed39c9",
+  "unit": "charpixlitemwin"
+ },
+ "wip/func_80198874": {
+  "master": "9ff31b2",
+  "note": "File: src\\charpixlitemwin.c | 187:     u8 pad0[4]; | (10132) struct/union/enum/class tag 'u8' redefined",
+  "parked": "74.54",
+  "status": "does not build",
+  "tip": "d4f21de",
+  "unit": "charpixlitemwin"
+ },
+ "wip/func_8019af88": {
+  "kinds": [
+   57,
+   2,
+   3
+  ],
+  "linepct": 18.42,
+  "lines": 62,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "89.36",
+  "status": "far",
+  "tip": "4a02280",
+  "unit": "hud"
+ },
+ "wip/func_8019beb4": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "cfda7f5"
+ },
+ "wip/func_8019c01c": {
+  "linepct": 88.11,
+  "lines": 17,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "95.85",
+  "status": "far",
+  "tip": "c467864",
+  "unit": "treasuremap"
+ },
+ "wip/func_8019c234": {
+  "master": "9ff31b2",
+  "note": "File: src\\treasuremap.c | 28: } TmSlot; | (10140) undefined identifier 'TmSlot'",
+  "parked": "94.23",
+  "status": "does not build",
+  "tip": "ff44a0b",
+  "unit": "treasuremap"
+ },
+ "wip/func_801a2ec4": {
+  "master": "9ff31b2",
+  "note": "File: src\\fontmgr.c | 166: { | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "ea58669",
+  "unit": "fontmgr"
+ },
+ "wip/func_801a5418": {
+  "linepct": 48.33,
+  "lines": 139,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "85.49",
+  "status": "far",
+  "tip": "a6c8c54",
+  "unit": "himo"
+ },
+ "wip/func_801a5834": {
+  "kinds": [
+   83,
+   1,
+   97
+  ],
+  "linepct": 56.27,
+  "lines": 157,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "94.06",
+  "status": "far",
+  "tip": "8eb4ff1",
+  "unit": "himo"
+ },
+ "wip/func_801a96a4": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 39: { | (10505) illegal overloading 'func_801a96a4()'",
+  "parked": "81.36",
+  "status": "does not build",
+  "tip": "f3e22c1",
+  "unit": "npcdrv"
+ },
+ "wip/func_801aabe4": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 68: { | (10197) illegal function overloading",
+  "parked": "97.92",
+  "status": "does not build",
+  "tip": "e3794d7",
+  "unit": "npcdrv"
+ },
+ "wip/func_801aada8": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 115: { | (10197) illegal function overloading",
+  "parked": "97.62",
+  "status": "does not build",
+  "tip": "8224840",
+  "unit": "npcdrv"
+ },
+ "wip/func_801adda4": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "4d710b4"
+ },
+ "wip/func_801afefc": {
+  "linepct": 88.16,
+  "lines": 9,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "96.60",
+  "status": "far",
+  "tip": "cec00bf",
+  "unit": "npcdrv"
+ },
+ "wip/func_801b000c": {
+  "kinds": [
+   31,
+   0,
+   0
+  ],
+  "linepct": 63.95,
+  "lines": 31,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.74",
+  "status": "far",
+  "tip": "2e8bb57",
+  "unit": "npcdrv"
+ },
+ "wip/func_801b0264": {
+  "kinds": [
+   33,
+   0,
+   0
+  ],
+  "linepct": 77.7,
+  "lines": 33,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.07",
+  "status": "far",
+  "tip": "98001fd",
+  "unit": "npcdrv"
+ },
+ "wip/func_801b19e4": {
+  "linepct": 34.87,
+  "lines": 325,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.17",
+  "status": "far",
+  "tip": "26de28b",
+  "unit": "npcdrv"
+ },
+ "wip/func_801b19e4-cleanup": {
+  "kinds": [
+   20,
+   4,
+   0
+  ],
+  "linepct": 95.19,
+  "lines": 24,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "419165e",
+  "unit": "npcdrv"
+ },
+ "wip/func_801b20dc": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 321: { | (10197) illegal function overloading",
+  "parked": "94.69",
+  "status": "does not build",
+  "tip": "8b7ab0c",
+  "unit": "npcdrv"
+ },
+ "wip/func_801b2460": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "99.38",
+  "status": "not applied",
+  "tip": "9a3baac"
+ },
+ "wip/func_801b2640": {
+  "linepct": 75.47,
+  "lines": 39,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "92.13",
+  "status": "far",
+  "tip": "49b2faa",
+  "unit": "npcdrv"
+ },
+ "wip/func_801b33a0": {
+  "linepct": 57.89,
+  "lines": 56,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "86.78",
+  "status": "far",
+  "tip": "f066fb4",
+  "unit": "npcdrv"
+ },
+ "wip/func_801b4fcc": {
+  "kinds": [
+   6,
+   0,
+   0
+  ],
+  "linepct": 89.47,
+  "lines": 6,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.43",
+  "status": "near",
+  "tip": "84ee4b1",
+  "unit": "npcdrv"
+ },
+ "wip/func_801b5214": {
+  "linepct": 47.24,
+  "lines": 153,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "87.53",
+  "status": "far",
+  "tip": "f75fc5f",
+  "unit": "npcdrv"
+ },
+ "wip/func_801b73cc": {
+  "linepct": 27.05,
+  "lines": 329,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "87.94",
+  "status": "far",
+  "tip": "52f0c1f",
+  "unit": "npcdrv"
+ },
+ "wip/func_801b7a20": {
+  "linepct": 45.43,
+  "lines": 245,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "91.58",
+  "status": "far",
+  "tip": "6cdc63f",
+  "unit": "npcdrv"
+ },
+ "wip/func_801b8064": {
+  "kinds": [
+   11,
+   7,
+   154
+  ],
+  "linepct": 75.16,
+  "lines": 80,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "92.99",
+  "status": "far",
+  "tip": "11850b7",
+  "unit": "npcdrv"
+ },
+ "wip/func_801bb6fc": {
+  "linepct": 73.19,
+  "lines": 63,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "92.65",
+  "status": "far",
+  "tip": "f98be2e",
+  "unit": "npcdrv"
+ },
+ "wip/func_801bcc8c": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "99.93",
+  "status": "not applied",
+  "tip": "786d9ee"
+ },
+ "wip/func_801bce2c": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 743:     if (c == NULL) return 0; | (10123) ';' expected",
+  "parked": "74.85",
+  "status": "does not build",
+  "tip": "76156fd",
+  "unit": "npcdrv"
+ },
+ "wip/func_801bd584": {
+  "linepct": 30.32,
+  "lines": 108,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "72.30",
+  "status": "far",
+  "tip": "3169589",
+  "unit": "npcdrv"
+ },
+ "wip/func_801bd86c": {
+  "linepct": 54.66,
+  "lines": 180,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "77.39",
+  "status": "far",
+  "tip": "760876b",
+  "unit": "npcdrv"
+ },
+ "wip/func_801bde20": {
+  "linepct": 66.67,
+  "lines": 71,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "74.82",
+  "status": "far",
+  "tip": "8428ca3",
+  "unit": "npcdrv"
+ },
+ "wip/func_801be7c8": {
+  "linepct": 61.54,
+  "lines": 55,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "92.40",
+  "status": "far",
+  "tip": "7a1067f",
+  "unit": "npcdrv"
+ },
+ "wip/func_801be9c4": {
+  "linepct": 71.05,
+  "lines": 99,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.04",
+  "status": "far",
+  "tip": "53eabb8",
+  "unit": "npcdrv"
+ },
+ "wip/func_801beed4": {
+  "linepct": 4.89,
+  "lines": 428,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "60.22",
+  "status": "far",
+  "tip": "99e0dc3",
+  "unit": "npcdrv"
+ },
+ "wip/func_801bf6a4": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 877: { | (10197) illegal function overloading",
+  "parked": "99.44",
+  "status": "does not build",
+  "tip": "0f794d9",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c018c": {
+  "checksums": "char *)' #   Too many errors printed, aborting program User break, cancelled... ninja: build stopped: subcommand failed.",
+  "kinds": [
+   0,
+   0,
+   0
+  ],
+  "linepct": 100.0,
+  "lines": 0,
+  "master": "9ff31b2",
+  "note": "",
+  "official": 0.0,
+  "parked": "-",
+  "status": "zero lines, % unclear",
+  "tip": "ff41d6a",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c01c0": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 968: 1c0(NPCEntry * npc, u32 partId, const char * animName, s32 arg) { return npcSetAnimSub(npc, 0, partId, animName, ar | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "7948787",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c0284": {
+  "linepct": 52.63,
+  "lines": 27,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "83.41",
+  "status": "far",
+  "tip": "6278f35",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c2480": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 1049: { | (10197) illegal function overloading",
+  "parked": "98.16",
+  "status": "does not build",
+  "tip": "1b32fdb",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c2558": {
+  "kinds": [
+   7,
+   0,
+   0
+  ],
+  "linepct": 78.79,
+  "lines": 7,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.22",
+  "status": "far",
+  "tip": "1d6bc1e",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c3050": {
+  "linepct": 77.06,
+  "lines": 92,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "91.35",
+  "status": "far",
+  "tip": "cf7b8fc",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c360c": {
+  "linepct": 87.18,
+  "lines": 5,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "95.97",
+  "status": "near",
+  "tip": "4e7450d",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c3694": {
+  "kinds": [
+   5,
+   0,
+   0
+  ],
+  "linepct": 87.5,
+  "lines": 5,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.14",
+  "status": "near",
+  "tip": "172d71c",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c3720": {
+  "linepct": 85.45,
+  "lines": 8,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "94.96",
+  "status": "far",
+  "tip": "6cf1a18",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c3968": {
+  "linepct": 88.31,
+  "lines": 9,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.96",
+  "status": "far",
+  "tip": "bd3ab44",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c3a84": {
+  "linepct": 85.94,
+  "lines": 9,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.64",
+  "status": "far",
+  "tip": "2ad19be",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c3bc4": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 1122: { | (10197) illegal function overloading",
+  "parked": "94.25",
+  "status": "does not build",
+  "tip": "a4c166d",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c45a4": {
+  "linepct": 66.06,
+  "lines": 93,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "96.12",
+  "status": "far",
+  "tip": "db46028",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c4afc": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 1264:         case 0xb0: case 0xb1: case 0xb2: case 0xb3: case 0xbf: case 0xc0: case 0xc1: | (10172) case constant defined more than once",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "d2abafd",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c8000": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 1211: { | (10197) illegal function overloading",
+  "parked": "98.80",
+  "status": "does not build",
+  "tip": "dc5e762",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c8760": {
+  "linepct": 54.18,
+  "lines": 126,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "96.02",
+  "status": "far",
+  "tip": "d8657f0",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c8b98": {
+  "kinds": [
+   12,
+   0,
+   9
+  ],
+  "linepct": 81.58,
+  "lines": 21,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "96.12",
+  "status": "far",
+  "tip": "f344388",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c8d54": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 1265: void func_801c8d54(NPCEntry * entry) { s32 lo; s32 hi; f32 f; hi = ((s32 *)&entry->unknown_0x430)[0]; lo = ((s32 * | (10197) illegal function overloading",
+  "parked": "70.43",
+  "status": "does not build",
+  "tip": "2d8596d",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c99b0": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 1351: } | (10184) return value expected",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "fc58a1e",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c9a24": {
+  "linepct": 73.91,
+  "lines": 12,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "85.00",
+  "status": "far",
+  "tip": "deeea99",
+  "unit": "npcdrv"
+ },
+ "wip/func_801c9ae4": {
+  "linepct": 50.11,
+  "lines": 228,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "88.71",
+  "status": "far",
+  "tip": "b8baafa",
+  "unit": "npcdrv"
+ },
+ "wip/func_801ca198": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 1353: void func_801ca198(NPCEntry * npc) { *(s32 *)((u8 *)npc + 0x59c) = 0; } | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "d66d467",
+  "unit": "npcdrv"
+ },
+ "wip/func_801ca310": {
+  "kinds": [
+   4,
+   0,
+   9
+  ],
+  "linepct": 75.0,
+  "lines": 11,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "64.14",
+  "status": "far",
+  "tip": "518fe45",
+  "unit": "npcdrv"
+ },
+ "wip/func_801cab2c": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 1841:  (F4514)(NPCEntry *, NPCPart *, s32 *, s32, Vec3 *, Vec3 *, s32); | (10126) illegal use of type 'extern \"C\" void (_NPCEntry *, _NPCPart *,",
+  "parked": "95.11",
+  "status": "does not build",
+  "tip": "3675592",
+  "unit": "npcdrv"
+ },
+ "wip/func_801cb274": {
+  "linepct": 33.54,
+  "lines": 216,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "79.31",
+  "status": "far",
+  "tip": "b6128dc",
+  "unit": "npcdrv"
+ },
+ "wip/func_801cc0cc": {
+  "linepct": 68.42,
+  "lines": 6,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "87.58",
+  "status": "near",
+  "tip": "a90e05d",
+  "unit": "npcdrv"
+ },
+ "wip/func_801cc150": {
+  "linepct": 38.0,
+  "lines": 217,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "92.59",
+  "status": "far",
+  "tip": "d5b29d4",
+  "unit": "npcdrv"
+ },
+ "wip/func_801cc644": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 1747: void func_800c9f60(f32, f32, f32, s32, s32, s32); | (10197) illegal function overloading",
+  "parked": "97.29",
+  "status": "does not build",
+  "tip": "41c1c7d",
+  "unit": "npcdrv"
+ },
+ "wip/func_801cc9dc": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 1734: void func_800c9f60(f32, f32, f32, s32, s32, s32); | (10197) illegal function overloading",
+  "parked": "99.65",
+  "status": "does not build",
+  "tip": "34dc964",
+  "unit": "npcdrv"
+ },
+ "wip/func_801ccb68": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 1694: { | (10197) illegal function overloading",
+  "parked": "90.97",
+  "status": "does not build",
+  "tip": "4233528",
+  "unit": "npcdrv"
+ },
+ "wip/func_801cccdc": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "b4b89e9"
+ },
+ "wip/func_801ccce0": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 1696: { | (10197) illegal function overloading",
+  "parked": "81.50",
+  "status": "does not build",
+  "tip": "4057d0b",
+  "unit": "npcdrv"
+ },
+ "wip/func_801cce10": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "98.72",
+  "status": "not applied",
+  "tip": "35368fb"
+ },
+ "wip/func_801cd124": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 1763: { | (10197) illegal function overloading",
+  "parked": "79.19",
+  "status": "does not build",
+  "tip": "8ba0695",
+  "unit": "npcdrv"
+ },
+ "wip/func_801cd210": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 1765: void func_800c9f60(s32, s32, s32, f32, f32, f32); | (10197) illegal function overloading",
+  "parked": "93.75",
+  "status": "does not build",
+  "tip": "7d9831f",
+  "unit": "npcdrv"
+ },
+ "wip/func_801cd404": {
+  "linepct": 40.62,
+  "lines": 76,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "80.53",
+  "status": "far",
+  "tip": "5e02d2f",
+  "unit": "npcdrv"
+ },
+ "wip/func_801cd5e8": {
+  "kinds": [
+   18,
+   0,
+   0
+  ],
+  "linepct": 70.0,
+  "lines": 18,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "96.86",
+  "status": "far",
+  "tip": "4fddd86",
+  "unit": "npcdrv"
+ },
+ "wip/func_801cd6d4": {
+  "kinds": [
+   11,
+   2,
+   33
+  ],
+  "linepct": 53.09,
+  "lines": 38,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "96.11",
+  "status": "far",
+  "tip": "7ce0660",
+  "unit": "npcdrv"
+ },
+ "wip/func_801ceb08": {
+  "linepct": 61.07,
+  "lines": 95,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "75.23",
+  "status": "far",
+  "tip": "c1c76ea",
+  "unit": "npcdrv"
+ },
+ "wip/func_801ceeac": {
+  "linepct": 19.86,
+  "lines": 113,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "89.24",
+  "status": "far",
+  "tip": "ad3998e",
+  "unit": "npcdrv"
+ },
+ "wip/func_801d10cc": {
+  "linepct": 63.21,
+  "lines": 39,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "94.52",
+  "status": "far",
+  "tip": "86b7a44",
+  "unit": "npcdrv"
+ },
+ "wip/func_801d1240": {
+  "linepct": 75.0,
+  "lines": 35,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.73",
+  "status": "far",
+  "tip": "6f72a0c",
+  "unit": "npcdrv"
+ },
+ "wip/func_801d1424": {
+  "linepct": 70.71,
+  "lines": 29,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.99",
+  "status": "far",
+  "tip": "d2fef37",
+  "unit": "npcdrv"
+ },
+ "wip/func_801d1580": {
+  "linepct": 67.75,
+  "lines": 129,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "90.07",
+  "status": "far",
+  "tip": "363bd2e",
+  "unit": "npcdrv"
+ },
+ "wip/func_801d25b8": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 2198: { | (10197) illegal function overloading",
+  "parked": "92.67",
+  "status": "does not build",
+  "tip": "3a80850",
+  "unit": "npcdrv"
+ },
+ "wip/func_80237a10": {
+  "master": "9ff31b2",
+  "note": "File: src\\spmario_snd.c | 77: s32 func_80237a10(const char * key, const char ** entry); | (10197) illegal function overloading",
+  "parked": "85.71",
+  "status": "does not build",
+  "tip": "6100d01",
+  "unit": "spmario_snd"
+ },
+ "wip/func_80237bd0": {
+  "kinds": [
+   14,
+   0,
+   36
+  ],
+  "linepct": 91.45,
+  "lines": 29,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.72",
+  "status": "far",
+  "tip": "2938148",
+  "unit": "spmario_snd"
+ },
+ "wip/func_802380b8": {
+  "kinds": [
+   42,
+   1,
+   6
+  ],
+  "linepct": 46.53,
+  "lines": 54,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.57",
+  "status": "far",
+  "tip": "1344b58",
+  "unit": "spmario_snd"
+ },
+ "wip/func_802388f4": {
+  "kinds": [
+   6,
+   0,
+   0
+  ],
+  "linepct": 95.77,
+  "lines": 6,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.73",
+  "status": "near",
+  "tip": "254017c",
+  "unit": "spmario_snd"
+ },
+ "wip/func_80238b04": {
+  "kinds": [
+   74,
+   0,
+   19
+  ],
+  "linepct": 75.69,
+  "lines": 97,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "95.83",
+  "status": "far",
+  "tip": "9d8bb8e",
+  "unit": "spmario_snd"
+ },
+ "wip/func_8023ce20": {
+  "kinds": [
+   18,
+   0,
+   0
+  ],
+  "linepct": 71.88,
+  "lines": 18,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.61",
+  "status": "far",
+  "tip": "d06a303",
+  "unit": "spmario_snd"
+ },
+ "wip/func_8023cfe8": {
+  "kinds": [
+   18,
+   0,
+   0
+  ],
+  "linepct": 71.88,
+  "lines": 18,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.61",
+  "status": "far",
+  "tip": "73966bd",
+  "unit": "spmario_snd"
+ },
+ "wip/func_80240884": {
+  "kinds": [
+   53,
+   0,
+   2
+  ],
+  "linepct": 87.78,
+  "lines": 55,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.28",
+  "status": "far",
+  "tip": "82ffc4d",
+  "unit": "ac_shake"
+ },
+ "wip/func_80240f3c": {
+  "linepct": 59.26,
+  "lines": 99,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "79.46",
+  "status": "far",
+  "tip": "4a95221",
+  "unit": "ac_shake"
+ },
+ "wip/func_802412d0": {
+  "master": "9ff31b2",
+  "note": "File: src\\ac_shake.c | 109: { | (10133) struct/union/class member 'AcShakeArg2::func_802412d0(AcShakeArg2",
+  "parked": "92.19",
+  "status": "does not build",
+  "tip": "5c130f5",
+  "unit": "ac_shake"
+ },
+ "wip/func_80242d7c": {
+  "linepct": 61.11,
+  "lines": 7,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "75.00",
+  "status": "far",
+  "tip": "2e0a583",
+  "unit": "search"
+ },
+ "wip/func_80242f3c": {
+  "master": "9ff31b2",
+  "note": "File: src\\search.c | 164: s32 func_80242f3c(void) | (10178) function has no prototype",
+  "parked": "73.20",
+  "status": "does not build",
+  "tip": "f8949f4",
+  "unit": "search"
+ },
+ "wip/func_80242fa0": {
+  "master": "9ff31b2",
+  "note": "File: src\\search.c | 165: s32 func_80242fa0(void) | (10178) function has no prototype",
+  "parked": "98.97",
+  "status": "does not build",
+  "tip": "29eb853",
+  "unit": "search"
+ },
+ "wip/func_80243ae4": {
+  "master": "9ff31b2",
+  "note": "File: src\\search.c | 375:     if (SWP->unk30 != 0) | (10140) undefined identifier 'unk30'",
+  "parked": "90.82",
+  "status": "does not build",
+  "tip": "68d82f8",
+  "unit": "search"
+ },
+ "wip/func_80243cac": {
+  "master": "9ff31b2",
+  "note": "File: src\\search.c | 370:     f32 unk8; | (10322) illegal name overloading",
+  "parked": "79.22",
+  "status": "does not build",
+  "tip": "7a820ef",
+  "unit": "search"
+ },
+ "wip/func_80243f64": {
+  "kinds": [
+   28,
+   0,
+   361
+  ],
+  "linepct": 49.43,
+  "lines": 264,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "94.35",
+  "status": "far",
+  "tip": "9293788",
+  "unit": "search"
+ },
+ "wip/func_80245b9c": {
+  "kinds": [
+   8,
+   2,
+   0
+  ],
+  "linepct": 91.3,
+  "lines": 10,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.41",
+  "status": "far",
+  "tip": "8fe5c22",
+  "unit": "search"
+ },
+ "wip/func_8024602c": {
+  "linepct": 69.59,
+  "lines": 97,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "95.15",
+  "status": "far",
+  "tip": "23b627a",
+  "unit": "search"
+ },
+ "wip/func_802464dc": {
+  "kinds": [
+   1,
+   0,
+   0
+  ],
+  "linepct": 99.64,
+  "lines": 1,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.96",
+  "status": "near",
+  "tip": "9b70e3d",
+  "unit": "search"
+ },
+ "wip/func_80247364": {
+  "master": "9ff31b2",
+  "note": "File: src\\search.c | 885: } SearchCmp; | (10140) undefined identifier 'SearchCmp'",
+  "parked": "98.82",
+  "status": "does not build",
+  "tip": "0a16193",
+  "unit": "search"
+ },
+ "wip/func_80249658": {
+  "master": "9ff31b2",
+  "note": "File: src\\search.c | 898: } SearchOv3; | (10140) undefined identifier 'SearchOv3'",
+  "parked": "99.60",
+  "status": "does not build",
+  "tip": "7bf18e0",
+  "unit": "search"
+ },
+ "wip/func_802497e8": {
+  "linepct": 90.74,
+  "lines": 5,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.26",
+  "status": "near",
+  "tip": "b5523c0",
+  "unit": "search"
+ },
+ "wip/func_802498f4": {
+  "master": "9ff31b2",
+  "note": "File: src\\search.c | 897: void func_802498f4(s32 *p) | (10178) function has no prototype",
+  "parked": "90.70",
+  "status": "does not build",
+  "tip": "b3ab211",
+  "unit": "search"
+ },
+ "wip/func_8024a6a8": {
+  "kinds": [
+   1,
+   0,
+   4
+  ],
+  "linepct": 61.54,
+  "lines": 5,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "78.08",
+  "status": "near",
+  "tip": "f403141",
+  "unit": "evt_search"
+ },
+ "wip/func_8024a7c4": {
+  "linepct": 52.62,
+  "lines": 163,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "86.12",
+  "status": "far",
+  "tip": "9ff5757",
+  "unit": "evt_search"
+ },
+ "wip/func_80c45bdc": {
+  "checksums": "OK",
+  "kinds": [
+   0,
+   0,
+   0
+  ],
+  "land": "func_80c45bdc: no edits, 4 builds, -",
+  "linepct": 100.0,
+  "lines": 0,
+  "master": "9ff31b2",
+  "note": "",
+  "official": 100.0,
+  "parked": "99.99",
+  "status": "exact candidate",
+  "tip": "8c0024a",
+  "unit": "relf_01"
+ },
+ "wip/func_80c45c78": {
+  "linepct": 90.32,
+  "lines": 3,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "96.38",
+  "status": "near",
+  "tip": "a41aa7a",
+  "unit": "relf_01"
+ },
+ "wip/func_80c45dd4": {
+  "kinds": [
+   2,
+   0,
+   2
+  ],
+  "linepct": 88.57,
+  "lines": 4,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.12",
+  "status": "near",
+  "tip": "d103e9a",
+  "unit": "relf_01"
+ },
+ "wip/func_80c46148": {
+  "kinds": [
+   3,
+   0,
+   4
+  ],
+  "linepct": 84.44,
+  "lines": 7,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "89.88",
+  "status": "far",
+  "tip": "1523c7b",
+  "unit": "relf_01"
+ },
+ "wip/func_80c461ec": {
+  "linepct": 68.09,
+  "lines": 15,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "87.67",
+  "status": "far",
+  "tip": "8481699",
+  "unit": "relf_01"
+ },
+ "wip/func_80c46298": {
+  "kinds": [
+   6,
+   0,
+   0
+  ],
+  "linepct": 94.74,
+  "lines": 6,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.61",
+  "status": "near",
+  "tip": "f584f95",
+  "unit": "relf_01"
+ },
+ "wip/func_80c46554": {
+  "master": "9ff31b2",
+  "note": "File: rel\\relf_01.c | 210: } Relf01Obj; | (10140) undefined identifier 'Relf01Obj'",
+  "parked": "99.87",
+  "status": "does not build",
+  "tip": "b2ec26a",
+  "unit": "relf_01"
  },
  "wip/func_80c46d94": {
   "linepct": 62.5,
   "lines": 12,
-  "master": "9f2244f",
+  "master": "9ff31b2",
   "note": "",
   "parked": "81.66",
   "status": "far",
   "tip": "5e15aa8",
+  "unit": "relf_01"
+ },
+ "wip/func_80c47098": {
+  "master": "9ff31b2",
+  "note": "File: rel\\relf_01.c | 496: } Relf01State; | (10140) undefined identifier 'Relf01State'",
+  "parked": "99.94",
+  "status": "does not build",
+  "tip": "60bc7b6",
+  "unit": "relf_01"
+ },
+ "wip/func_80c47310": {
+  "kinds": [
+   2,
+   0,
+   0
+  ],
+  "linepct": 97.01,
+  "lines": 2,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.85",
+  "status": "near",
+  "tip": "2e905cc",
+  "unit": "relf_01"
+ },
+ "wip/func_80c474dc": {
+  "kinds": [
+   2,
+   1,
+   1
+  ],
+  "linepct": 82.61,
+  "lines": 4,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.10",
+  "status": "near",
+  "tip": "59db36d",
+  "unit": "relf_01"
+ },
+ "wip/func_80c47530": {
+  "linepct": 78.38,
+  "lines": 8,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "90.55",
+  "status": "far",
+  "tip": "f2372ee",
+  "unit": "relf_01"
+ },
+ "wip/func_80c475b4": {
+  "linepct": 72.88,
+  "lines": 16,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "88.00",
+  "status": "far",
+  "tip": "cc9807f",
+  "unit": "relf_01"
+ },
+ "wip/func_80c47808": {
+  "kinds": [
+   2,
+   1,
+   4
+  ],
+  "linepct": 82.14,
+  "lines": 5,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "92.12",
+  "status": "near",
+  "tip": "00a744a",
+  "unit": "relf_01"
+ },
+ "wip/func_80c47f50": {
+  "master": "9ff31b2",
+  "note": "File: rel\\relf_01.c | 707: rn void spsndSFXOn_3D(const char * name, Vec3 * position, f32 x); | (10197) illegal function overloading",
+  "parked": "98.35",
+  "status": "does not build",
+  "tip": "d18aa34",
+  "unit": "relf_01"
+ },
+ "wip/func_80c48188": {
+  "master": "9ff31b2",
+  "note": "File: rel\\relf_01.c | 739:                 e->unk_10 = intplGetValue(0xb, lbl_80cacf60[3], lbl_80cacf60[2], t, 1000); | (10140) undefined identifier 'unk_10'",
+  "parked": "98.97",
+  "status": "does not build",
+  "tip": "9f6f8e0",
+  "unit": "relf_01"
+ },
+ "wip/func_80c48390": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "99.99",
+  "status": "not applied",
+  "tip": "ea670b3"
+ },
+ "wip/func_80c48654": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "99.99",
+  "status": "not applied",
+  "tip": "bf25e1b"
+ },
+ "wip/func_80c486bc": {
+  "linepct": 80.0,
+  "lines": 3,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "93.33",
+  "status": "near",
+  "tip": "4378d06",
+  "unit": "relf_01"
+ },
+ "wip/func_80c486f8": {
+  "linepct": 80.0,
+  "lines": 3,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "93.33",
+  "status": "near",
+  "tip": "3902ffa",
   "unit": "relf_01"
  },
  "wip/func_80c48734": {
@@ -617,11 +6879,2519 @@
   ],
   "linepct": 78.26,
   "lines": 10,
-  "master": "49c7ee0",
+  "master": "9ff31b2",
   "note": "",
   "parked": "98.69",
   "status": "far",
   "tip": "cfe4ee9",
   "unit": "relf_01"
+ },
+ "wip/func_80ca9864": {
+  "kinds": [
+   1,
+   0,
+   0
+  ],
+  "linepct": 97.06,
+  "lines": 1,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.71",
+  "status": "near",
+  "tip": "92ea2c5",
+  "unit": "relf_04"
+ },
+ "wip/getTag": {
+  "kinds": [
+   7,
+   0,
+   0
+  ],
+  "linepct": 80.56,
+  "lines": 7,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.55",
+  "status": "far",
+  "tip": "de92a81",
+  "unit": "parse"
+ },
+ "wip/guideDispMain": {
+  "master": "9ff31b2",
+  "note": "File: src\\guide.c | 128:         dispEntry((s8) wp->unknown_0x10, 7, z * 1000.0f, (DispCallback *) guideDisp, wp); | (10382) integral type is not large enough to hold pointer",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "7983fc6",
+  "unit": "guide"
+ },
+ "wip/guideEnterRunMode": {
+  "linepct": 85.71,
+  "lines": 6,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "fe9eb6b",
+  "unit": "guide"
+ },
+ "wip/guideReInit": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "8ec833f"
+ },
+ "wip/gxsubDrawQuadGradient": {
+  "kinds": [
+   28,
+   0,
+   14
+  ],
+  "linepct": 68.35,
+  "lines": 44,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "89.03",
+  "status": "far",
+  "tip": "31cc864",
+  "unit": "gxsub"
+ },
+ "wip/hitCalcVtxPosition": {
+  "kinds": [
+   175,
+   0,
+   8
+  ],
+  "linepct": 39.47,
+  "lines": 204,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "7f1ddcc",
+  "unit": "hitdrv"
+ },
+ "wip/hitCalcVtxPosition-master": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "a22e6be"
+ },
+ "wip/hitCheckVecFilter": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "1332372"
+ },
+ "wip/hitCheckVecFilter2": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "1939343"
+ },
+ "wip/hitEntryMOBJ": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "9507cac"
+ },
+ "wip/hitGetName": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "131c09f"
+ },
+ "wip/homebuttonDumpEfb": {
+  "kinds": [
+   6,
+   0,
+   0
+  ],
+  "linepct": 80.0,
+  "lines": 6,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.00",
+  "status": "near",
+  "tip": "ef69bad",
+  "unit": "homebuttondrv"
+ },
+ "wip/hudMain": {
+  "master": "9ff31b2",
+  "note": "File: src\\hud.c | 108:         wp->unknown_0x14 = wp->unknown_0x10; | (10140) undefined identifier 'unknown_0x14'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "a3162e2",
+  "unit": "hud"
+ },
+ "wip/hudMain-2": {
+  "kinds": [
+   70,
+   0,
+   0
+  ],
+  "linepct": 81.77,
+  "lines": 70,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.83",
+  "status": "far",
+  "tip": "f92526b",
+  "unit": "hud"
+ },
+ "wip/hudReInit": {
+  "kinds": [
+   32,
+   0,
+   0
+  ],
+  "linepct": 71.17,
+  "lines": 32,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.49",
+  "status": "far",
+  "tip": "f681123",
+  "unit": "hud"
+ },
+ "wip/hudUpdateStats": {
+  "linepct": 83.91,
+  "lines": 42,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "94.87",
+  "status": "far",
+  "tip": "cf2eebc",
+  "unit": "hud"
+ },
+ "wip/iconEntry": {
+  "master": "9ff31b2",
+  "note": "File: src\\icondrv.c | 195:     IconEntry * found; | (10123) ';' expected",
+  "parked": "99.58",
+  "status": "does not build",
+  "tip": "f01db2e",
+  "unit": "icondrv"
+ },
+ "wip/iconEntry2D": {
+  "master": "9ff31b2",
+  "note": "File: src\\icondrv.c | 225:         __assert2(\"icondrv.c\", 0x179, \"i < wp->num\", \"&#227;&#65533;\\u201C&#227;&#8218;&#338;&#228;&#187;\\&#228;&#1 | (10432) unknown escape sequence '\\&'",
+  "parked": "99.82",
+  "status": "does not build",
+  "tip": "00ce4f8",
+  "unit": "icondrv"
+ },
+ "wip/iconGetTexObj": {
+  "master": "9ff31b2",
+  "note": "File: src\\icondrv.c | 467:     base = (u8 *) (*(IconWork * volatile *) &wp)->wiconBin->sp->data; | (10123) ';' expected",
+  "parked": "88.23",
+  "status": "does not build",
+  "tip": "8f2567c",
+  "unit": "icondrv"
+ },
+ "wip/iconNumberDispGx": {
+  "kinds": [
+   91,
+   0,
+   26
+  ],
+  "linepct": 65.82,
+  "lines": 121,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "92.48",
+  "status": "far",
+  "tip": "c0690d5",
+  "unit": "icondrv"
+ },
+ "wip/initItemTab": {
+  "kinds": [
+   20,
+   0,
+   0
+  ],
+  "linepct": 76.14,
+  "lines": 21,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.80",
+  "status": "far",
+  "tip": "ad1ad88",
+  "unit": "charpixlitemwin"
+ },
+ "wip/initPixlTab": {
+  "linepct": 56.9,
+  "lines": 75,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "78.37",
+  "status": "far",
+  "tip": "51481a1",
+  "unit": "charpixlitemwin"
+ },
+ "wip/itemCollect": {
+  "linepct": 58.09,
+  "lines": 184,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.63",
+  "status": "far",
+  "tip": "d6a952a",
+  "unit": "itemdrv"
+ },
+ "wip/itemEntry": {
+  "master": "9ff31b2",
+  "note": "File: src\\itemdrv.c | 245:         sprintf(buf, \"_i%04X\", ++itemEntryCounter); | (10140) undefined identifier 'itemEntryCounter'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "1cdb47a",
+  "unit": "itemdrv"
+ },
+ "wip/itemEntry-2": {
+  "master": "9ff31b2",
+  "note": "File: src\\itemdrv.c | 280:     entry->position2 = 1.0f; | (10140) undefined identifier 'position2'",
+  "parked": "92.13",
+  "status": "does not build",
+  "tip": "3d6ad6f",
+  "unit": "itemdrv"
+ },
+ "wip/itemNameToPtr": {
+  "kinds": [
+   5,
+   0,
+   0
+  ],
+  "linepct": 87.18,
+  "lines": 5,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.09",
+  "status": "near",
+  "tip": "34b2a0b",
+  "unit": "itemdrv"
+ },
+ "wip/itemSetAnim": {
+  "kinds": [
+   14,
+   0,
+   0
+  ],
+  "linepct": 70.83,
+  "lines": 14,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.68",
+  "status": "far",
+  "tip": "b6c56ed",
+  "unit": "itemdrv"
+ },
+ "wip/itemTypeNameToId": {
+  "kinds": [
+   6,
+   3,
+   0
+  ],
+  "linepct": 90.32,
+  "lines": 9,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.81",
+  "status": "far",
+  "tip": "08d07a3",
+  "unit": "itemdrv"
+ },
+ "wip/kanjiGetWidth": {
+  "linepct": -11.43,
+  "lines": 39,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "75.83",
+  "status": "far",
+  "tip": "d2fb001",
+  "unit": "fontmgr"
+ },
+ "wip/leftover-2026-12-12": {
+  "master": "9ff31b2",
+  "note": "leftover-2026-12 not found in C:\\Users\\ender\\SPM_remeasure\\wt\\build\\EU0\\asm\\shadowdrv.s ",
+  "parked": "-",
+  "status": "unreadable",
+  "tip": "08ce20c",
+  "unit": "shadowdrv"
+ },
+ "wip/leftover-20261125": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found ['src/mario_hit.c', 'src/mario_motion.c']",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "6abe4c2"
+ },
+ "wip/leftover-20261203-func_80192a98": {
+  "master": "9ff31b2",
+  "note": "function body not found in the wip file",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "0e1614b"
+ },
+ "wip/leftover-20261208": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found ['src/evt_snd.c', 'src/gxsub.c']",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "b3b04c8"
+ },
+ "wip/lightEntry": {
+  "master": "9ff31b2",
+  "note": "File: src\\lightdrv.c | 126:         __assert2(__FILE__, 0xbe, \"i < MAX_LIGHTOBJ\", \"&#227;&#65533;\\u201C&#227;&#8218;&#338;&#228;&#187;\\&#228;&# | (10432) unknown escape sequence '\\&'",
+  "parked": "90.45",
+  "status": "does not build",
+  "tip": "d6afeeb",
+  "unit": "lightdrv"
+ },
+ "wip/lightGetNearObj": {
+  "kinds": [
+   22,
+   0,
+   0
+  ],
+  "linepct": 88.6,
+  "lines": 22,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.08",
+  "status": "far",
+  "tip": "40795f3",
+  "unit": "lightdrv"
+ },
+ "wip/lightInit": {
+  "kinds": [
+   10,
+   0,
+   9
+  ],
+  "linepct": 81.65,
+  "lines": 20,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.94",
+  "status": "far",
+  "tip": "2f2f4a8",
+  "unit": "lightdrv"
+ },
+ "wip/makeDisplayList": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 343:                 mapSetMaterial(mp, material); | (10248) function call 'mapSetMaterial({lval} _MapObj *, {lval}",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "34e9033",
+  "unit": "mapdrv"
+ },
+ "wip/mapCalcAnimMatrix": {
+  "linepct": 27.8,
+  "lines": 200,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "68fd8eb",
+  "unit": "mapdrv"
+ },
+ "wip/mapDataEvtPtr": {
+  "kinds": [
+   10,
+   0,
+   0
+  ],
+  "linepct": 83.87,
+  "lines": 10,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.17",
+  "status": "far",
+  "tip": "78d3cb8",
+  "unit": "map_data"
+ },
+ "wip/mapDataPtr": {
+  "kinds": [
+   9,
+   0,
+   0
+  ],
+  "linepct": 83.93,
+  "lines": 9,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.00",
+  "status": "far",
+  "tip": "2b57a5e",
+  "unit": "map_data"
+ },
+ "wip/mapDisp": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 765:     if ((flag0 & 0x2000) && colour1.a != 0xff) | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "86cacab",
+  "unit": "mapdrv"
+ },
+ "wip/mapEntryAnimation": {
+  "linepct": 83.7,
+  "lines": 37,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "574fd56",
+  "unit": "mapdrv"
+ },
+ "wip/mapEntrySub": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 290: MapObj * mapEntrySub(MapFileJoint * joint, MapObj * parent, Mtx34 mtx, bool isRoot, | (10114) '(' expected",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "7075859",
+  "unit": "mapdrv"
+ },
+ "wip/mapGetPlayDuration": {
+  "kinds": [
+   9,
+   0,
+   0
+  ],
+  "linepct": 82.0,
+  "lines": 9,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "a414220",
+  "unit": "mapdrv"
+ },
+ "wip/mapGrpClearOffScreen": {
+  "kinds": [
+   10,
+   2,
+   0
+  ],
+  "linepct": 93.97,
+  "lines": 12,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "ce7b401",
+  "unit": "mapdrv"
+ },
+ "wip/mapGrpFlag4Off": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 1350: { | (10121) declaration syntax error",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "24b0c8d",
+  "unit": "mapdrv"
+ },
+ "wip/mapGrpFlag4On": {
+  "kinds": [
+   16,
+   0,
+   0
+  ],
+  "linepct": 94.33,
+  "lines": 16,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "6245626",
+  "unit": "mapdrv"
+ },
+ "wip/mapGrpFlagOff": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 1350: { | (10121) declaration syntax error",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "24b0c8d",
+  "unit": "mapdrv"
+ },
+ "wip/mapGrpFlagOn": {
+  "kinds": [
+   16,
+   0,
+   0
+  ],
+  "linepct": 94.33,
+  "lines": 16,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "efeebd2",
+  "unit": "mapdrv"
+ },
+ "wip/mapInit": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 215: { | (10121) declaration syntax error",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "15e3d02",
+  "unit": "mapdrv"
+ },
+ "wip/mapLoad": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 1554:     return NULL; | (10121) declaration syntax error",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "11f7d44",
+  "unit": "mapdrv"
+ },
+ "wip/mapMain": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 641:     MapFileMaterialTracks * materialTracks; | (10140) undefined identifier 'MapFileMaterialTracks'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "c7fd552",
+  "unit": "mapdrv"
+ },
+ "wip/mapObjClearOffScreen": {
+  "kinds": [
+   10,
+   2,
+   0
+  ],
+  "linepct": 88.68,
+  "lines": 12,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "0df85a0",
+  "unit": "mapdrv"
+ },
+ "wip/mapObjFlag4Off": {
+  "kinds": [
+   16,
+   0,
+   0
+  ],
+  "linepct": 87.6,
+  "lines": 16,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "6eecfc2",
+  "unit": "mapdrv"
+ },
+ "wip/mapObjFlag4On": {
+  "kinds": [
+   16,
+   0,
+   0
+  ],
+  "linepct": 88.15,
+  "lines": 16,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "94f2cb5",
+  "unit": "mapdrv"
+ },
+ "wip/mapObjFlagOff": {
+  "kinds": [
+   16,
+   0,
+   0
+  ],
+  "linepct": 87.6,
+  "lines": 16,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "a326892",
+  "unit": "mapdrv"
+ },
+ "wip/mapObjFlagOn": {
+  "kinds": [
+   16,
+   0,
+   0
+  ],
+  "linepct": 88.15,
+  "lines": 16,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "389a5ec",
+  "unit": "mapdrv"
+ },
+ "wip/mapObjSetColor": {
+  "kinds": [
+   2,
+   0,
+   6
+  ],
+  "linepct": 87.3,
+  "lines": 8,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "453efec",
+  "unit": "mapdrv"
+ },
+ "wip/mapPauseAnimationAll": {
+  "kinds": [
+   6,
+   2,
+   0
+  ],
+  "linepct": 71.43,
+  "lines": 8,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "3765cae",
+  "unit": "mapdrv"
+ },
+ "wip/mapReStartAnimationAll": {
+  "kinds": [
+   6,
+   2,
+   0
+  ],
+  "linepct": 71.43,
+  "lines": 8,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "df2ac38",
+  "unit": "mapdrv"
+ },
+ "wip/mapReset": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 193:     wp->unknown_0x6a4 = 0; | (10377) illegal operands 'unsigned char[4]' = 'int'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "2175ad3",
+  "unit": "mapdrv"
+ },
+ "wip/mapSearchAnmObj": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 318: MapAnimObj * mapSearchAnmObj(const char * animName) | (10178) function has no prototype",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "9f599b9",
+  "unit": "mapdrv"
+ },
+ "wip/mapSearchDmdJointSub": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "d388c90"
+ },
+ "wip/mapSearchDmdJointSub2": {
+  "linepct": 94.79,
+  "lines": 15,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "0e80364",
+  "unit": "mapdrv"
+ },
+ "wip/mapSearchDmdMaterial": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 1238:     MapFileMaterialNameTable * table; | (10140) undefined identifier 'MapFileMaterialNameTable'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "e85eb72",
+  "unit": "mapdrv"
+ },
+ "wip/mapSetBlend": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 1554:     MapFileFog * fog = &mapGetWork()->entries[0].fogDefs[fogId]; | (10123) ';' expected",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "2dfe909",
+  "unit": "mapdrv"
+ },
+ "wip/mapSetBlend2": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 1556:     MapFileFog * fog = &mapGetWork()->entries[0].fogDefs[fogId]; | (10123) ';' expected",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "2dfe909",
+  "unit": "mapdrv"
+ },
+ "wip/mapSetColor": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 1608:     MapFileFog * fog = &mapGetWork()->entries[0].fogDefs[fogId]; | (10123) ';' expected",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "2dfe909",
+  "unit": "mapdrv"
+ },
+ "wip/mapSetFog": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 1542:     entry->blend1.r = r; | (10123) ';' expected",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "2dfe909",
+  "unit": "mapdrv"
+ },
+ "wip/mapSetMaterial": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 932: { | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "e9ae88c",
+  "unit": "mapdrv"
+ },
+ "wip/mapSetMaterialFog": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "8fb3363"
+ },
+ "wip/mapSetMaterialFogMapObj": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 926: static const u32 fogTypeTable[2][5] = { | (10563) identifier 'fogTypeTable' redeclared as 'const unsigned",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "5064368",
+  "unit": "mapdrv"
+ },
+ "wip/mapSetMaterialTev": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 838: } TevCallbackCtx; | (10140) undefined identifier 'TevCallbackCtx'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "292ab4c",
+  "unit": "mapdrv"
+ },
+ "wip/mapSetPaperAmbColor": {
+  "kinds": [
+   7,
+   0,
+   2
+  ],
+  "linepct": 10.0,
+  "lines": 9,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "de1ba9e",
+  "unit": "mapdrv"
+ },
+ "wip/mapSetPolygon": {
+  "kinds": [
+   133,
+   1,
+   6
+  ],
+  "linepct": 31.96,
+  "lines": 281,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "231edef",
+  "unit": "mapdrv"
+ },
+ "wip/mapSetTextureMatrix": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 936: } MapTexLayerXform; | (10140) undefined identifier 'MapTexLayerXform'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "9191682",
+  "unit": "mapdrv"
+ },
+ "wip/mapUnLoad": {
+  "linepct": 93.28,
+  "lines": 9,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "8377b0e",
+  "unit": "mapdrv"
+ },
+ "wip/marioAddTamara": {
+  "kinds": [
+   0,
+   0,
+   13
+  ],
+  "linepct": 63.33,
+  "lines": 11,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "b7a6a20",
+  "unit": "mario"
+ },
+ "wip/marioCalcCatchPos": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "65fd385"
+ },
+ "wip/marioChangeCharacter": {
+  "linepct": 87.5,
+  "lines": 5,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "904f959",
+  "unit": "mario_motion"
+ },
+ "wip/marioDropCatch": {
+  "kinds": [
+   4,
+   0,
+   0
+  ],
+  "linepct": 91.49,
+  "lines": 4,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "0e73d20",
+  "unit": "mario"
+ },
+ "wip/marioFall": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_motion.c | 577:     MarioWork * w2 = marioGetPtr(); | (10123) ';' expected",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "aa23fc4",
+  "unit": "mario_motion"
+ },
+ "wip/marioFall-master": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "d1f854b"
+ },
+ "wip/marioGetJumpParaDef": {
+  "linepct": 88.57,
+  "lines": 4,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "34f37de",
+  "unit": "mario_motion"
+ },
+ "wip/marioHandleSqaush": {
+  "kinds": [
+   18,
+   0,
+   0
+  ],
+  "linepct": 92.74,
+  "lines": 18,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "49f26e2",
+  "unit": "mario"
+ },
+ "wip/marioInit": {
+  "kinds": [
+   28,
+   4,
+   6
+  ],
+  "linepct": 81.19,
+  "lines": 38,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "edfb300",
+  "unit": "mario"
+ },
+ "wip/marioIsAnimFinished": {
+  "linepct": 68.97,
+  "lines": 9,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "a862d90",
+  "unit": "mario"
+ },
+ "wip/marioLandCamShake": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_motion.c | 582: void marioLandCamShake(HitObj * hit) | (10178) function has no prototype",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "99e0b36",
+  "unit": "mario_motion"
+ },
+ "wip/marioLockRespawnPos": {
+  "kinds": [
+   2,
+   0,
+   2
+  ],
+  "linepct": 75.0,
+  "lines": 4,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "c68ea70",
+  "unit": "mario"
+ },
+ "wip/marioMain": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario.c | 660: } MarioObj8; | (10140) undefined identifier 'MarioObj8'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "0ef099f",
+  "unit": "mario"
+ },
+ "wip/marioMakeDispDir": {
+  "kinds": [
+   75,
+   0,
+   4
+  ],
+  "linepct": 75.47,
+  "lines": 79,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "652a072",
+  "unit": "mario"
+ },
+ "wip/marioPaperOn": {
+  "kinds": [
+   6,
+   0,
+   0
+  ],
+  "linepct": 89.47,
+  "lines": 6,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "b4e28dc",
+  "unit": "mario"
+ },
+ "wip/marioPreDisp": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario.c | 1010:     if (marioWork.flags & 0x40000000) | (10123) ';' expected",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "4ccf9ab",
+  "unit": "mario"
+ },
+ "wip/marioReInit": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario.c | 646:     MarioEffectEntry * entry; | (10140) undefined identifier 'MarioEffectEntry'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "73f4f40",
+  "unit": "mario"
+ },
+ "wip/marioReset": {
+  "linepct": 79.86,
+  "lines": 28,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "6563007",
+  "unit": "mario"
+ },
+ "wip/marioSetFallPara": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_motion.c | 109: void marioSetFallPara(void) | (10178) function has no prototype",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "c4baa85",
+  "unit": "mario_motion"
+ },
+ "wip/marioSetGravity": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "65fd385"
+ },
+ "wip/marioSetJumpPara": {
+  "linepct": 36.62,
+  "lines": 379,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "78dbeea",
+  "unit": "mario_motion"
+ },
+ "wip/marioSetPaneBoundaries": {
+  "kinds": [
+   21,
+   0,
+   3
+  ],
+  "linepct": 68.35,
+  "lines": 25,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "39bcc23",
+  "unit": "mario"
+ },
+ "wip/marioTakeDamage": {
+  "kinds": [
+   32,
+   0,
+   0
+  ],
+  "linepct": 92.16,
+  "lines": 32,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "16b6cd3",
+  "unit": "mario"
+ },
+ "wip/marioUpdateCatch": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "65fd385"
+ },
+ "wip/marioUpdateRespawnPos": {
+  "linepct": 68.3,
+  "lines": 71,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "01cdf0c",
+  "unit": "mario"
+ },
+ "wip/minuswinMain": {
+  "linepct": 79.57,
+  "lines": 47,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.96",
+  "status": "far",
+  "tip": "a70f39a",
+  "unit": "pausewin"
+ },
+ "wip/minuswinOpen": {
+  "master": "9ff31b2",
+  "note": "File: src\\pausewin.c | 1156:         s32 id; | (10132) struct/union/enum/class tag 's32' redefined",
+  "parked": "98.55",
+  "status": "does not build",
+  "tip": "878a383",
+  "unit": "pausewin"
+ },
+ "wip/mobjCalcMtx": {
+  "kinds": [
+   20,
+   4,
+   6
+  ],
+  "linepct": 88.59,
+  "lines": 30,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.97",
+  "status": "far",
+  "tip": "27f5d3e",
+  "unit": "mobjdrv"
+ },
+ "wip/mobjDelete": {
+  "kinds": [
+   3,
+   0,
+   0
+  ],
+  "linepct": 91.07,
+  "lines": 5,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.60",
+  "status": "near",
+  "tip": "bae1896",
+  "unit": "mobjdrv"
+ },
+ "wip/mobjEntry": {
+  "master": "9ff31b2",
+  "note": "File: src\\mobjdrv.c | 181:     animPosePeraOff(); | (10248) function call 'animPosePeraOff()' does not match",
+  "parked": "84.39",
+  "status": "does not build",
+  "tip": "835135e",
+  "unit": "mobjdrv"
+ },
+ "wip/mobjNameToPtr": {
+  "linepct": 88.0,
+  "lines": 6,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "96.96",
+  "status": "near",
+  "tip": "c766d11",
+  "unit": "mobjdrv"
+ },
+ "wip/mobjSetPosition": {
+  "linepct": 89.86,
+  "lines": 7,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.86",
+  "status": "far",
+  "tip": "b115921",
+  "unit": "mobjdrv"
+ },
+ "wip/mobj_big_jump_kumo": {
+  "kinds": [
+   7,
+   3,
+   0
+  ],
+  "linepct": 87.34,
+  "lines": 10,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.96",
+  "status": "far",
+  "tip": "cace080",
+  "unit": "evt_mobj"
+ },
+ "wip/mobj_blk_decideItem": {
+  "master": "9ff31b2",
+  "note": "File: src\\evt_mobj.c | 1119: s32 mobj_blk_decideItem(MobjEntry * mobj) { | (10197) illegal function overloading",
+  "parked": "84.34",
+  "status": "does not build",
+  "tip": "de9d148",
+  "unit": "evt_mobj"
+ },
+ "wip/mobj_fire_block": {
+  "master": "9ff31b2",
+  "note": "File: src\\evt_mobj.c | 1902: s32 mobj_fire_block(MobjEntry * mobj) { | (10133) struct/union/class member",
+  "parked": "99.93",
+  "status": "does not build",
+  "tip": "04515c1",
+  "unit": "evt_mobj"
+ },
+ "wip/mobj_jump_kumo": {
+  "kinds": [
+   5,
+   4,
+   0
+  ],
+  "linepct": 83.93,
+  "lines": 9,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.92",
+  "status": "far",
+  "tip": "1b006e1",
+  "unit": "evt_mobj"
+ },
+ "wip/mobj_sui_15": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "99.57",
+  "status": "not applied",
+  "tip": "4c2bad9"
+ },
+ "wip/mot_22": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_motion.c | 1675: void func_801442b4(MarioJumpFallPara * p); | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "eead774",
+  "unit": "mario_motion"
+ },
+ "wip/mot_28": {
+  "linepct": 74.62,
+  "lines": 50,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "fbb7be3",
+  "unit": "mario_motion"
+ },
+ "wip/mot_29": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_motion.c | 1759: s32 func_801361ac(Vec3 * v, f32 f); | (10505) illegal overloading 'func_801361ac(Vec3 *, float)'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "73efb6d",
+  "unit": "mario_motion"
+ },
+ "wip/mot_31": {
+  "kinds": [
+   0,
+   0,
+   4
+  ],
+  "linepct": 93.1,
+  "lines": 4,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "12181d2",
+  "unit": "mario_motion"
+ },
+ "wip/mot_32": {
+  "master": "9ff31b2",
+  "note": "117: s32 func_8003f5d8(AcEntry * entry); | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "7e6ec61",
+  "unit": "mario_motion"
+ },
+ "wip/mot_33": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_motion.c | 1853: s32 func_8003f5d8(s32 a); | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "45bf624",
+  "unit": "mario_motion"
+ },
+ "wip/mot_34": {
+  "kinds": [
+   0,
+   0,
+   6
+  ],
+  "linepct": 91.43,
+  "lines": 6,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "6dbfb95",
+  "unit": "mario_motion"
+ },
+ "wip/mot_character_change": {
+  "master": "9ff31b2",
+  "note": "File: src\\mario_motion.c | 1357: s32 func_801361ac(f32 * out, f32 z); | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "52f25f0",
+  "unit": "mario_motion"
+ },
+ "wip/mot_fire": {
+  "linepct": 73.35,
+  "lines": 93,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "c8575fa",
+  "unit": "mario_motion"
+ },
+ "wip/mot_fire_post": {
+  "kinds": [
+   3,
+   0,
+   5
+  ],
+  "linepct": 87.1,
+  "lines": 8,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "7cd3a41",
+  "unit": "mario_motion"
+ },
+ "wip/mot_jabara-partial": {
+  "master": "9ff31b2",
+  "note": "File: src\\mot_jabara.c | 84: s32 func_80121e18(HitObj * obj); | (10197) illegal function overloading",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "b4f4dc2",
+  "unit": "mot_jabara"
+ },
+ "wip/mot_parasol_guard": {
+  "linepct": 85.35,
+  "lines": 52,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "c75d60e",
+  "unit": "mario_motion"
+ },
+ "wip/mot_talk": {
+  "linepct": 86.92,
+  "lines": 17,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "e3ee50f",
+  "unit": "mario_motion"
+ },
+ "wip/msgDispKeyWait": {
+  "master": "9ff31b2",
+  "note": "File: src\\msgdrv.c | 85: { | (10197) illegal function overloading",
+  "parked": "92.44",
+  "status": "does not build",
+  "tip": "24f2294",
+  "unit": "msgdrv"
+ },
+ "wip/msgGetCommand": {
+  "kinds": [
+   10,
+   0,
+   0
+  ],
+  "linepct": 79.59,
+  "lines": 10,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.75",
+  "status": "far",
+  "tip": "e215247",
+  "unit": "msgdrv"
+ },
+ "wip/msgInit": {
+  "kinds": [
+   23,
+   1,
+   47
+  ],
+  "linepct": 52.13,
+  "lines": 45,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "88.66",
+  "status": "far",
+  "tip": "c843233",
+  "unit": "msgdrv"
+ },
+ "wip/msgLoad": {
+  "linepct": 88.16,
+  "lines": 18,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.19",
+  "status": "far",
+  "tip": "e923191",
+  "unit": "msgdrv"
+ },
+ "wip/msgMain": {
+  "linepct": 69.08,
+  "lines": 162,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "93.86",
+  "status": "far",
+  "tip": "ae39eb1",
+  "unit": "msgdrv"
+ },
+ "wip/msgPreLoad": {
+  "linepct": 66.67,
+  "lines": 10,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "88.00",
+  "status": "far",
+  "tip": "5642298",
+  "unit": "msgdrv"
+ },
+ "wip/msgSearch": {
+  "master": "9ff31b2",
+  "note": "File: src\\msgdrv.c | 97: } MsgIndexEntry; | (10140) undefined identifier 'MsgIndexEntry'",
+  "parked": "97.13",
+  "status": "does not build",
+  "tip": "dcbc194",
+  "unit": "msgdrv"
+ },
+ "wip/msgSearchNoFallback": {
+  "kinds": [
+   10,
+   0,
+   0
+  ],
+  "linepct": 82.76,
+  "lines": 10,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.92",
+  "status": "far",
+  "tip": "c8e41d2",
+  "unit": "msgdrv"
+ },
+ "wip/msgSetStayPose": {
+  "linepct": 81.33,
+  "lines": 14,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "95.10",
+  "status": "far",
+  "tip": "f4bcfe9",
+  "unit": "msgdrv"
+ },
+ "wip/msgSetTalkPose": {
+  "linepct": 81.33,
+  "lines": 14,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "95.10",
+  "status": "far",
+  "tip": "c1af45b",
+  "unit": "msgdrv"
+ },
+ "wip/msgWindow_Clear_Main": {
+  "linepct": 84.06,
+  "lines": 33,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.49",
+  "status": "far",
+  "tip": "eaca260",
+  "unit": "msgdrv"
+ },
+ "wip/msgWindow_Continue": {
+  "linepct": 81.08,
+  "lines": 7,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "95.92",
+  "status": "far",
+  "tip": "f294912",
+  "unit": "msgdrv"
+ },
+ "wip/msgWindow_Entry": {
+  "linepct": 85.35,
+  "lines": 29,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.97",
+  "status": "far",
+  "tip": "9cd4cd2",
+  "unit": "msgdrv"
+ },
+ "wip/msgWindow_disp": {
+  "linepct": 11.54,
+  "lines": 460,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "81.73",
+  "status": "far",
+  "tip": "569a0aa",
+  "unit": "msgdrv"
+ },
+ "wip/msg_compare": {
+  "kinds": [
+   1,
+   0,
+   3
+  ],
+  "linepct": 80.0,
+  "lines": 4,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "82.22",
+  "status": "near",
+  "tip": "101c05d",
+  "unit": "msgdrv"
+ },
+ "wip/msgdrvMain": {
+  "master": "9ff31b2",
+  "note": "File: src\\msgdrv.c | 31: } MsgIndexEntry; | (10140) undefined identifier 'MsgIndexEntry'",
+  "parked": "96.64",
+  "status": "does not build",
+  "tip": "36532cb",
+  "unit": "msgdrv"
+ },
+ "wip/npcAddPart": {
+  "linepct": 62.11,
+  "lines": 61,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "79.75",
+  "status": "far",
+  "tip": "0a52a80",
+  "unit": "npcdrv"
+ },
+ "wip/npcDelete": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 515:     NPCUnkDefFunc * func; | (10140) undefined identifier 'NPCUnkDefFunc'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "fd39526",
+  "unit": "npcdrv"
+ },
+ "wip/npcDelete-2": {
+  "linepct": 93.17,
+  "lines": 17,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "2c22e48",
+  "unit": "npcdrv"
+ },
+ "wip/npcDisp": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 385: void npcDisp(s32 a, NPCEntry * npc) { npcDispSub(a, npc, 0, (u8 *)npc + 0x44, npc->axisMovementUnit, (u8 *)npc + 0x | (10197) illegal function overloading",
+  "parked": "34.29",
+  "status": "does not build",
+  "tip": "3b3118f",
+  "unit": "npcdrv"
+ },
+ "wip/npcDispSub": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 402:     GXColor amb; | (10333) object 'amb' redefined",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "44c07bb",
+  "unit": "npcdrv"
+ },
+ "wip/npcDisp_general": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 431: { | (10197) illegal function overloading",
+  "parked": "89.76",
+  "status": "does not build",
+  "tip": "85e1669",
+  "unit": "npcdrv"
+ },
+ "wip/npcDisp_xlu": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 391: void npcDisp_xlu(s32 a, NPCEntry * npc) { npcDispSub(a, npc, 0, (u8 *)npc + 0x44, npc->axisMovementUnit, (u8 *)npc  | (10197) illegal function overloading",
+  "parked": "34.29",
+  "status": "does not build",
+  "tip": "601b425",
+  "unit": "npcdrv"
+ },
+ "wip/npcEntryFromSetupEnemy": {
+  "linepct": 36.39,
+  "lines": 222,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "72.60",
+  "status": "far",
+  "tip": "2350b07",
+  "unit": "npcdrv"
+ },
+ "wip/npcEntryFromTemplate": {
+  "linepct": 76.58,
+  "lines": 74,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.81",
+  "status": "far",
+  "tip": "85f53a8",
+  "unit": "npcdrv"
+ },
+ "wip/npcGetDefense": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 983: } NPCDefenseDef; | (10140) undefined identifier 'NPCDefenseDef'",
+  "parked": "31.07",
+  "status": "does not build",
+  "tip": "4fcc8f1",
+  "unit": "npcdrv"
+ },
+ "wip/npcHandleHitXp": {
+  "kinds": [
+   14,
+   0,
+   0
+  ],
+  "linepct": 86.67,
+  "lines": 14,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.20",
+  "status": "far",
+  "tip": "cd568e8",
+  "unit": "npcdrv"
+ },
+ "wip/npcNameToPtr": {
+  "linepct": 76.6,
+  "lines": 11,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "94.00",
+  "status": "far",
+  "tip": "81eaf82",
+  "unit": "npcdrv"
+ },
+ "wip/npcReadSetupFile": {
+  "linepct": 73.99,
+  "lines": 58,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "95.97",
+  "status": "far",
+  "tip": "f88a328",
+  "unit": "npcdrv"
+ },
+ "wip/npcSetAnim": {
+  "checksums": "rloading #   Too many errors printed, aborting program User break, cancelled... ninja: build stopped: subcommand failed.",
+  "kinds": [
+   0,
+   0,
+   0
+  ],
+  "linepct": 100.0,
+  "lines": 0,
+  "master": "9ff31b2",
+  "note": "",
+  "official": 0.0,
+  "parked": "76.00",
+  "status": "zero lines, % unclear",
+  "tip": "1d70030",
+  "unit": "npcdrv"
+ },
+ "wip/npcTimerDisp": {
+  "kinds": [
+   8,
+   0,
+   0
+  ],
+  "linepct": 94.21,
+  "lines": 7,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.87",
+  "status": "far",
+  "tip": "1e79990",
+  "unit": "npcdrv"
+ },
+ "wip/npcTimerMain": {
+  "kinds": [
+   37,
+   0,
+   1
+  ],
+  "linepct": 68.55,
+  "lines": 39,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.45",
+  "status": "far",
+  "tip": "ae012bb",
+  "unit": "npcdrv"
+ },
+ "wip/npcTryCatchCard": {
+  "master": "9ff31b2",
+  "note": "File: src\\npcdrv.c | 2023:     for (; p != 0; p = p->nextPart) { | (10123) ';' expected",
+  "parked": "99.90",
+  "status": "does not build",
+  "tip": "c71e297",
+  "unit": "npcdrv"
+ },
+ "wip/npcUpdateSetupFile": {
+  "linepct": 72.92,
+  "lines": 13,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.50",
+  "status": "far",
+  "tip": "c927965",
+  "unit": "npcdrv"
+ },
+ "wip/npcUpdateSetupFile0To1": {
+  "linepct": 49.0,
+  "lines": 102,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "69.75",
+  "status": "far",
+  "tip": "a37fdd9",
+  "unit": "npcdrv"
+ },
+ "wip/npcUpdateSetupFile1To2": {
+  "linepct": 17.79,
+  "lines": 134,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "49.21",
+  "status": "far",
+  "tip": "8507dc2",
+  "unit": "npcdrv"
+ },
+ "wip/npcUpdateSetupFile2To3": {
+  "linepct": 5.48,
+  "lines": 293,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "28.26",
+  "status": "far",
+  "tip": "c9b6be2",
+  "unit": "npcdrv"
+ },
+ "wip/npcUpdateSetupFile3To4": {
+  "linepct": 48.29,
+  "lines": 181,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "78.82",
+  "status": "far",
+  "tip": "24b0ef2",
+  "unit": "npcdrv"
+ },
+ "wip/npcUpdateSetupFile4To5": {
+  "linepct": 39.81,
+  "lines": 189,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "73.68",
+  "status": "far",
+  "tip": "0eb23ec",
+  "unit": "npcdrv"
+ },
+ "wip/npcUpdateSetupFile5To6": {
+  "linepct": 46.69,
+  "lines": 193,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "76.49",
+  "status": "far",
+  "tip": "c497b71",
+  "unit": "npcdrv"
+ },
+ "wip/offscreenEntry": {
+  "master": "9ff31b2",
+  "note": "File: src\\offscreen.c | 33: { | (10505) illegal overloading 'offscreenEntry(const char *)'",
+  "parked": "98.89",
+  "status": "does not build",
+  "tip": "6ced1f2",
+  "unit": "offscreen"
+ },
+ "wip/offscreenNameToId": {
+  "kinds": [
+   3,
+   2,
+   0
+  ],
+  "linepct": 89.8,
+  "lines": 5,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.95",
+  "status": "near",
+  "tip": "f627e33",
+  "unit": "offscreen"
+ },
+ "wip/parseGet1Next": {
+  "master": "9ff31b2",
+  "note": "File: src\\parse.c | 45: { | (10505) illegal overloading 'parseGet1Next(long, void *)'",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "45d8353",
+  "unit": "parse"
+ },
+ "wip/parseGet1Next-2": {
+  "kinds": [
+   21,
+   8,
+   0
+  ],
+  "linepct": 88.02,
+  "lines": 29,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.71",
+  "status": "far",
+  "tip": "4b5e5d1",
+  "unit": "parse"
+ },
+ "wip/parsePush": {
+  "kinds": [
+   15,
+   2,
+   0
+  ],
+  "linepct": 86.29,
+  "lines": 17,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.68",
+  "status": "far",
+  "tip": "17ad4f3",
+  "unit": "parse"
+ },
+ "wip/pausewinDisp": {
+  "linepct": 76.86,
+  "lines": 115,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "86.85",
+  "status": "far",
+  "tip": "c552766",
+  "unit": "pausewin"
+ },
+ "wip/pausewinMsgBoxDisp": {
+  "linepct": 74.3,
+  "lines": 46,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "b9a1c81",
+  "unit": "pausewin"
+ },
+ "wip/pausewinMsgBoxMain": {
+  "master": "9ff31b2",
+  "note": "File: src\\pausewin.c | 868: void pausewinMsgBoxMain(PausewinEntry * entry); | (10197) illegal function overloading",
+  "parked": "99.97",
+  "status": "does not build",
+  "tip": "2933d90",
+  "unit": "pausewin"
+ },
+ "wip/pausewinNumberToString": {
+  "kinds": [
+   10,
+   0,
+   0
+  ],
+  "linepct": 92.13,
+  "lines": 10,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.95",
+  "status": "far",
+  "tip": "290cdf8",
+  "unit": "pausewin"
+ },
+ "wip/pausewinSetMessage": {
+  "kinds": [
+   5,
+   1,
+   0
+  ],
+  "linepct": 92.21,
+  "lines": 6,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.99",
+  "status": "near",
+  "tip": "da8446d",
+  "unit": "pausewin"
+ },
+ "wip/pluswinBgDisp": {
+  "master": "9ff31b2",
+  "note": "File: src\\pausewin.c | 859: } PluswinBgColours; | (10140) undefined identifier 'PluswinBgColours'",
+  "parked": "58.62",
+  "status": "does not build",
+  "tip": "17c63dd",
+  "unit": "pausewin"
+ },
+ "wip/pluswinBgDispSub": {
+  "kinds": [
+   45,
+   0,
+   0
+  ],
+  "linepct": 61.4,
+  "lines": 66,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.88",
+  "status": "far",
+  "tip": "1f71a76",
+  "unit": "pausewin"
+ },
+ "wip/pluswinCardCtrlDisp": {
+  "kinds": [
+   19,
+   2,
+   0
+  ],
+  "linepct": 86.71,
+  "lines": 21,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.71",
+  "status": "far",
+  "tip": "0479419",
+  "unit": "pausewin"
+ },
+ "wip/pluswinCardsWinOpen": {
+  "kinds": [
+   76,
+   1,
+   8
+  ],
+  "linepct": 75.64,
+  "lines": 85,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.38",
+  "status": "far",
+  "tip": "0c38ba7",
+  "unit": "pausewin"
+ },
+ "wip/pluswinChapterButtonDisp": {
+  "linepct": 57.26,
+  "lines": 53,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "77.26",
+  "status": "far",
+  "tip": "bf6d364",
+  "unit": "pausewin"
+ },
+ "wip/pluswinChapterLevelDisp": {
+  "kinds": [
+   14,
+   1,
+   3
+  ],
+  "linepct": 76.62,
+  "lines": 18,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.72",
+  "status": "far",
+  "tip": "c2bab42",
+  "unit": "pausewin"
+ },
+ "wip/pluswinChapterLevelPreviewDisp": {
+  "master": "9ff31b2",
+  "note": "File: src\\pausewin.c | 1013: { | (10197) illegal function overloading",
+  "parked": "70.59",
+  "status": "does not build",
+  "tip": "7942bc6",
+  "unit": "pausewin"
+ },
+ "wip/pluswinChapterTitleDisp": {
+  "linepct": 32.84,
+  "lines": 135,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "77.11",
+  "status": "far",
+  "tip": "10041bf",
+  "unit": "pausewin"
+ },
+ "wip/pluswinClose": {
+  "master": "9ff31b2",
+  "note": "File: src\\pausewin.c | 833: { | (10197) illegal function overloading",
+  "parked": "99.99",
+  "status": "does not build",
+  "tip": "f5eecfa",
+  "unit": "pausewin"
+ },
+ "wip/pluswinCloseChapters": {
+  "kinds": [
+   23,
+   1,
+   0
+  ],
+  "linepct": 86.13,
+  "lines": 24,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.99",
+  "status": "far",
+  "tip": "9e333b0",
+  "unit": "pausewin"
+ },
+ "wip/pluswinCloseChapters-2": {
+  "kinds": [
+   23,
+   1,
+   0
+  ],
+  "linepct": 86.13,
+  "lines": 24,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "aaaf950",
+  "unit": "pausewin"
+ },
+ "wip/pluswinCloseFromSubmenu": {
+  "kinds": [
+   4,
+   1,
+   0
+  ],
+  "linepct": 90.2,
+  "lines": 5,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.98",
+  "status": "near",
+  "tip": "8216698",
+  "unit": "pausewin"
+ },
+ "wip/pluswinKeyItemDisp": {
+  "linepct": 74.7,
+  "lines": 84,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "95.92",
+  "status": "far",
+  "tip": "57b606f",
+  "unit": "pausewin"
+ },
+ "wip/pluswinKeyItemWinOpen": {
+  "kinds": [
+   41,
+   0,
+   5
+  ],
+  "linepct": 79.28,
+  "lines": 46,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.47",
+  "status": "far",
+  "tip": "a3e8274",
+  "unit": "pausewin"
+ },
+ "wip/pluswinMain": {
+  "kinds": [
+   30,
+   1,
+   374
+  ],
+  "linepct": 64.67,
+  "lines": 189,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.11",
+  "status": "far",
+  "tip": "02dc9f3",
+  "unit": "pausewin"
+ },
+ "wip/pluswinMapsWinOpen": {
+  "linepct": 53.2,
+  "lines": 190,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "80.82",
+  "status": "far",
+  "tip": "d4d1bcb",
+  "unit": "pausewin"
+ },
+ "wip/pluswinOpen": {
+  "master": "9ff31b2",
+  "note": "File: src\\pausewin.c | 859: { | (10197) illegal function overloading",
+  "parked": "93.21",
+  "status": "does not build",
+  "tip": "32a39bc",
+  "unit": "pausewin"
+ },
+ "wip/pluswinRecipesWinOpen": {
+  "linepct": 70.92,
+  "lines": 139,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "95.30",
+  "status": "far",
+  "tip": "58c6bd8",
+  "unit": "pausewin"
+ },
+ "wip/projShadowEnd": {
+  "linepct": 86.58,
+  "lines": 20,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "93.56",
+  "status": "far",
+  "tip": "86e69b2",
+  "unit": "shadowdrv"
+ },
+ "wip/romFontGetWidth": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "241736e"
+ },
+ "wip/romFontPrintGX": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "241736e"
+ },
+ "wip/runMode0Main": {
+  "linepct": 88.1,
+  "lines": 5,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "near",
+  "tip": "8b5c6c0",
+  "unit": "guide"
+ },
+ "wip/runMode1Main": {
+  "linepct": 57.45,
+  "lines": 20,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "a35b3e8",
+  "unit": "guide"
+ },
+ "wip/runMode2Main": {
+  "linepct": 83.65,
+  "lines": 104,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "7b34915",
+  "unit": "guide"
+ },
+ "wip/runMode3Main": {
+  "linepct": 90.13,
+  "lines": 23,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "ece6b63",
+  "unit": "guide"
+ },
+ "wip/runMode4Main": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "8ec833f"
+ },
+ "wip/runMode5Main": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "8ec833f"
+ },
+ "wip/selectWindow_Disp": {
+  "linepct": 18.37,
+  "lines": 120,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "56.26",
+  "status": "far",
+  "tip": "aa8e09c",
+  "unit": "msgdrv"
+ },
+ "wip/selectWindow_Main": {
+  "linepct": 41.82,
+  "lines": 160,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "89.07",
+  "status": "far",
+  "tip": "f7eb4f0",
+  "unit": "msgdrv"
+ },
+ "wip/seqGamePreloadConnectedMaps": {
+  "linepct": 81.92,
+  "lines": 49,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.74",
+  "status": "far",
+  "tip": "bb5ed87",
+  "unit": "seq_game"
+ },
+ "wip/seqGamePreloadScriptsSpawnedNpcs": {
+  "kinds": [
+   16,
+   0,
+   0
+  ],
+  "linepct": 88.49,
+  "lines": 16,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.46",
+  "status": "far",
+  "tip": "3149007",
+  "unit": "seq_game"
+ },
+ "wip/seqGameReadConnectedMapNames": {
+  "kinds": [
+   43,
+   0,
+   0
+  ],
+  "linepct": 69.72,
+  "lines": 43,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.83",
+  "status": "far",
+  "tip": "a017289",
+  "unit": "seq_game"
+ },
+ "wip/seq_gameInit": {
+  "kinds": [
+   13,
+   0,
+   0
+  ],
+  "linepct": 75.0,
+  "lines": 13,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.98",
+  "status": "far",
+  "tip": "d20baee",
+  "unit": "seq_game"
+ },
+ "wip/setupSpawnItems": {
+  "kinds": [
+   4,
+   0,
+   0
+  ],
+  "linepct": 91.84,
+  "lines": 4,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.55",
+  "status": "near",
+  "tip": "f7413a6",
+  "unit": "setup_data"
+ },
+ "wip/shadowCharShadowDisp_Collision": {
+  "linepct": 35.19,
+  "lines": 105,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "88.99",
+  "status": "far",
+  "tip": "01250b4",
+  "unit": "shadowdrv"
+ },
+ "wip/shadowCharShadowDisp_Projection": {
+  "kinds": [
+   8,
+   0,
+   0
+  ],
+  "linepct": 97.01,
+  "lines": 8,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.89",
+  "status": "far",
+  "tip": "f71d6c8",
+  "unit": "shadowdrv"
+ },
+ "wip/shadowCharShadowInit": {
+  "master": "9ff31b2",
+  "note": "expected one source file, found []",
+  "parked": "-",
+  "status": "not applied",
+  "tip": "8411fd5"
+ },
+ "wip/shadowDisp": {
+  "linepct": 25.17,
+  "lines": 324,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "96.00",
+  "status": "far",
+  "tip": "6d08af5",
+  "unit": "shadowdrv"
+ },
+ "wip/shadowEntry": {
+  "linepct": 24.73,
+  "lines": 70,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "88.69",
+  "status": "far",
+  "tip": "b6a30c3",
+  "unit": "shadowdrv"
+ },
+ "wip/shadowEntryMode": {
+  "linepct": 46.81,
+  "lines": 50,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "85.18",
+  "status": "far",
+  "tip": "8caff71",
+  "unit": "shadowdrv"
+ },
+ "wip/shadowGetDepthShadowColor": {
+  "kinds": [
+   24,
+   0,
+   0
+  ],
+  "linepct": 24.32,
+  "lines": 28,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "94.32",
+  "status": "far",
+  "tip": "4c401b4",
+  "unit": "shadowdrv"
+ },
+ "wip/spline_getvalue": {
+  "master": "9ff31b2",
+  "note": "File: src\\mapdrv.c | 1643:     s32 hi, lo, mid, i, j; | (10333) object 'hi' redefined",
+  "parked": "-",
+  "status": "does not build",
+  "tip": "e826bad",
+  "unit": "mapdrv"
+ },
+ "wip/spline_maketable": {
+  "kinds": [
+   61,
+   0,
+   33
+  ],
+  "linepct": 76.07,
+  "lines": 95,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "-",
+  "status": "far",
+  "tip": "94d132c",
+  "unit": "mapdrv"
+ },
+ "wip/spmarioInit": {
+  "kinds": [
+   61,
+   4,
+   5
+  ],
+  "linepct": 85.88,
+  "lines": 71,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "98.69",
+  "status": "far",
+  "tip": "1d023fe",
+  "unit": "spmario"
+ },
+ "wip/spsndBGMOn_f_d": {
+  "linepct": 85.06,
+  "lines": 46,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "95.96",
+  "status": "far",
+  "tip": "16eb2e2",
+  "unit": "spmario_snd"
+ },
+ "wip/spsndENVMain": {
+  "linepct": 59.83,
+  "lines": 92,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "94.26",
+  "status": "far",
+  "tip": "da8794d",
+  "unit": "spmario_snd"
+ },
+ "wip/spsndENVOn_f_d": {
+  "kinds": [
+   7,
+   2,
+   126
+  ],
+  "linepct": 92.39,
+  "lines": 22,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "97.17",
+  "status": "far",
+  "tip": "e59b2a1",
+  "unit": "spmario_snd"
+ },
+ "wip/spsndInit": {
+  "kinds": [
+   5,
+   0,
+   2
+  ],
+  "linepct": 95.88,
+  "lines": 7,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.85",
+  "status": "far",
+  "tip": "a577658",
+  "unit": "spmario_snd"
+ },
+ "wip/spsndUnpause": {
+  "master": "9ff31b2",
+  "note": "File: src\\spmario_snd.c | 200: } SpsndVoices; | (10140) undefined identifier 'SpsndVoices'",
+  "parked": "86.67",
+  "status": "does not build",
+  "tip": "f3e73db",
+  "unit": "spmario_snd"
+ },
+ "wip/textureGroupEntry": {
+  "master": "9ff31b2",
+  "note": "File: src\\animdrv.c | 98:     for (i = 0; i < w->textureGroupNum; i++) | (10123) ';' expected",
+  "parked": "99.62",
+  "status": "does not build",
+  "tip": "e8919be",
+  "unit": "animdrv"
+ },
+ "wip/wiiDvdCheckThread": {
+  "master": "9ff31b2",
+  "note": "no stub for it in master (already decompiled there?)",
+  "parked": "99.96",
+  "status": "not applied",
+  "tip": "2609847"
+ },
+ "wip/winMgrDisp": {
+  "linepct": 61.28,
+  "lines": 103,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "87.72",
+  "status": "far",
+  "tip": "6825891",
+  "unit": "winmgr"
+ },
+ "wip/winMgrSeq": {
+  "linepct": 84.18,
+  "lines": 31,
+  "master": "9ff31b2",
+  "note": "",
+  "parked": "99.42",
+  "status": "far",
+  "tip": "9aed11a",
+  "unit": "winmgr"
  }
 }

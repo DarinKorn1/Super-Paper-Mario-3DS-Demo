@@ -62,6 +62,12 @@ def load():
 def save(d):
     tmp = state_path.with_suffix('.tmp')
     tmp.write_text(json.dumps(d, indent=1, sort_keys=True) + '\n', encoding='utf-8', newline='\n')
+    for _ in range(30):  # Windows: another program (git, an editor) may hold the file for a moment
+        try:
+            os.replace(tmp, state_path)
+            return
+        except PermissionError:
+            time.sleep(1)
     os.replace(tmp, state_path)
 
 

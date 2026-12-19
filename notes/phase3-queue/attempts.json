@@ -17206,11 +17206,11 @@
   "good_enough": false,
   "last": "no differing lines",
   "result": {
-   "logged": true,
-   "note": "gave up at 4/6: 100% by objdiff but wrong value: code 100% but data lbl_80cf9268 (0x160, ~60 relocs) and lbl_80cacbe0 must be defined in unit for value check; needs data work",
-   "pct": 99.99,
-   "ref": "wip/func_80c45bdc 8c0024a",
-   "time": 1797365628
+   "logged": false,
+   "note": "exact on re-measure",
+   "pct": null,
+   "ref": "-",
+   "time": 1797663764
   },
   "size": 144
  },
