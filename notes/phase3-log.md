@@ -1930,3 +1930,6 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2776 | relf_02.c | func_80c48c88 | medium | 472 | yes | 100 | 3 | b9d71f0 | str base then += offset fixed reg alloc |
 | 2777 | relf_02.c | func_80c48e60 | medium | 348 | yes | 100 | 1 | c4f75b2 | matched first build; evtSetValue with string ptr, float via s32 cast |
 | 2778 | relf_02.c | func_80c48fbc | medium | 236 | yes | 100 | 1 | 5158f19 | straightforward string compare chain |
+| 2779 | relf_02.c | func_80c490a8 | small | 104 | yes | 100 | 2 | dd95ac8 | ordering fixed with local |
+| 2780 | relf_02.c | func_80c49110 | small | 108 | yes | 100 | 2 | d7b3bba | matched first try |
+| 2781 | relf_02.c | func_80c4917c | small | 124 | yes | 100 | 1 | 88cfb0c | matched first try |
