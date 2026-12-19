@@ -1941,3 +1941,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2787 | relf_02.c | func_80c493e8 | tiny | 64 | yes | 100 | 1 | b0aa9f3 | easy |
 | 2788 | relf_02.c | func_80c49428 | tiny | 48 | yes | 100 | 1 | 060396b | easy |
 | 2789 | relf_02.c | func_80c49458 | medium | 152 | functionally complete | 98.03 | 3 | wip/func_80c49458 8cf9a14 | only register numbering differs; loop over global struct |
+| 2790 | relf_02.c | func_80c494f0 | small | 128 | yes | 100 | 1 | b4837c3 | pool array base, easy |

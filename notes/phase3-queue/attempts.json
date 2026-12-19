@@ -18180,6 +18180,20 @@
   },
   "size": 152
  },
+ "relf_02:func_80c494f0": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "pool array base, easy",
+   "pct": 100.0,
+   "ref": "b4837c3",
+   "time": 1797668813
+  },
+  "size": 128
+ },
  "relf_04:func_80ca9864": {
   "builds": 4,
   "cap": 4,
