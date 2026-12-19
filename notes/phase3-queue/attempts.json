@@ -5161,10 +5161,10 @@
   "last": "only numbering/labels/pool",
   "result": {
    "logged": true,
-   "note": "u32 shift into u16 locals before the branch; remaining: store/li scheduling after first smartAlloc",
-   "pct": 99.44444,
-   "ref": "wip/func_80064a68 678631f",
-   "time": 1796761238
+   "note": "exact on re-measure",
+   "pct": 100.0,
+   "ref": "6433a2e",
+   "time": 1797663751
   },
   "size": 144
  },

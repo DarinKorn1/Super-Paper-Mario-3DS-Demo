@@ -1933,3 +1933,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2779 | relf_02.c | func_80c490a8 | small | 104 | yes | 100 | 2 | dd95ac8 | ordering fixed with local |
 | 2780 | relf_02.c | func_80c49110 | small | 108 | yes | 100 | 2 | d7b3bba | matched first try |
 | 2781 | relf_02.c | func_80c4917c | small | 124 | yes | 100 | 1 | 88cfb0c | matched first try |
+| 2782 | envdrv.c | func_80064a68 | medium | 144 | yes | 100 | 3 | 6433a2e | exact on re-measure |
