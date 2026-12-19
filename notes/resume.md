@@ -143,7 +143,16 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
       Unchanged (98.35%). Merge note: take the wip's Relf01Entry (pos Vec3, unk_14, unk_18) and write master's
       `(Vec3 *)&e->unk_4` as `&e->pos`; func_80c48188 stays 100% with that.
     - `animSetMaterial_Texture` animdrv.c: 2 builds; whole-function register colouring plus two swaps. Unchanged.
-    - Not tried yet: func_801822c8 (big conflict, 3 stubs before), spmarioInit, pluswinMain (pool), acMain, func_80021570.
+    - `acMain` acdrv.c: 8 builds (cap; 3 failed compiles) -> 99.82% on new `wip/acMain-cleanup` (a7bf5aa). Merge: keep
+      master's static `wp`, rename acMain's own WpadWork local to `wpad`. Left: float colouring in the (f32) h block and the
+      alpha clamp in r0 instead of r3.
+    - `func_80021570` ac_scissor.c: 2 builds; register colouring throughout; declaration orders gave 78 -> 72 lines. Unchanged.
+    - `spmarioInit` spmario.c: 4 builds; modes/wide swap r30/r31 and the original uses `addi r3, rX, 0` (not `mr`) for
+      `&modes[0]`; declaration orders, macro spellings and field-address forms no change. Unchanged.
+    - Pool-blocked too (1 build or none): `func_801822c8` (string at pool 0x2b, earlier stub uses the pool), `pluswinMain`
+      (pool 0xaa vs 0x63).
+    - The 98% list is done. Waiting on cleanup/work for the main session's merge (after 49c7ee0): cfdac2a func_800524d0,
+      f7f1a30 func_80022590, 18b845f func_80c48188, b4d28f3 func_80c45dd4, eaa6e50 func_8016bbf4.
     - Tricks that worked this round: `/ 2` for `* 0.5f` (fixes fmadds/fmuls operand order), splitting a statement into its own
       line to stop fusing, `case N: break;` for a dead `b`, a doubled `x != 0 || x != 0` for a `bne`+`beq` pair, a relF float
       table entry instead of a literal (check the original's `@ha` symbol), reading a field before an `if`.
