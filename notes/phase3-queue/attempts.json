@@ -18124,6 +18124,20 @@
   },
   "size": 44
  },
+ "relf_02:func_80c4939c": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "no differing lines",
+  "result": {
+   "logged": true,
+   "note": "simple evt, offset cast",
+   "pct": 100.0,
+   "ref": "1a1d7f5",
+   "time": 1797666341
+  },
+  "size": 76
+ },
  "relf_04:func_80ca9864": {
   "builds": 4,
   "cap": 4,
