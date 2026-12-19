@@ -18110,6 +18110,20 @@
   },
   "size": 104
  },
+ "relf_02:func_80c49370": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "float hoisted above call (psq f31 save); could not stop it",
+   "pct": 100.0,
+   "ref": "033809f",
+   "time": 1797665664
+  },
+  "size": 44
+ },
  "relf_04:func_80ca9864": {
   "builds": 4,
   "cap": 4,

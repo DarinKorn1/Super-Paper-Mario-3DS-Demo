@@ -1936,3 +1936,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2782 | envdrv.c | func_80064a68 | medium | 144 | yes | 100 | 3 | 6433a2e | exact on re-measure |
 | 2783 | relf_02.c | func_80c491f8 | medium | 272 | functionally complete | 99.56 | 5 | wip/func_80c491f8 07f97b5 | struct overlay, locals declared in reverse; fp/seven reg swap remains |
 | 2784 | relf_02.c | func_80c49308 | small | 104 | incomplete | 84.62 | 4 | wip/func_80c49308 e250727 | compare result scheduling differs; used !(z<1150) |
+| 2785 | relf_02.c | func_80c49370 | tiny | 44 | yes | 100 | 4 | 033809f | float hoisted above call (psq f31 save); could not stop it |
