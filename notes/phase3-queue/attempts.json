@@ -18166,6 +18166,20 @@
   },
   "size": 48
  },
+ "relf_02:func_80c49458": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "result": {
+   "logged": true,
+   "note": "only register numbering differs; loop over global struct",
+   "pct": 98.02631,
+   "ref": "wip/func_80c49458 8cf9a14",
+   "time": 1797668291
+  },
+  "size": 152
+ },
  "relf_04:func_80ca9864": {
   "builds": 4,
   "cap": 4,
