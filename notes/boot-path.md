@@ -1,0 +1,317 @@
+# Boot path: from `main` to a working title screen (paper check)
+
+Written 2026-12-20. Read-only study of `spm-decomp` master (EU0) and the build output in `build/EU0` (dtk asm and `report.json`, state of 2026-12-20 15:32).
+Nothing built, edited or run; nothing in `spm-decomp` touched. Other notes read: `phase4-feasibility.md`, `galaxyctr-study.md`, `remeasure.md`, `resume.md`.
+All counts come from a call graph built from the disassembly (`bl`/`b` targets and every `symbol@ha/@l/@sda21` reference, so function pointers passed
+as arguments count) plus the status data of the repository. The scripts are in the session scratchpad, not in the repository; they can be re-run and kept in
+`notes/tools/` if you want them.
+
+## 1. Findings in short
+
+1. **The title screen is a NW4R layout (`nw4r::lyt`).** `seqTitleInitLayout` (`seq_title.c`) loads `lyt/title.bin.<lang>`, builds a `Layout`, binds two `.brlan`
+   animations and `Draw`s it every frame. The layout engine is **not decompiled and has no names** (only 9 `lyt` symbols exist; the rest of the engine is `func_802e....` to
+   `func_8030....`, reached through vtables). Following vtables, the title layout needs about **238 undecompiled functions, 61,732 B** in that address range. This is the largest single dependency
+   of the first milestone and is not visible in the "remaining work" counts.
+2. **`spmarioInit` is a stub** (near-miss, 85.88%). It is the one boot function still a stub and it is mostly OS/VI/GX setup that the 3DS replaces anyway: write it by hand for the port.
+3. **relF is not needed for the title screen.** No main.dol function on the path references a relF function. `relMain` only loads and links `relF.bin`
+   and calls its `_prolog` (16,916 B, relF unit `relf_03`), which registers every map by calling `mapDataPtr` 468 times. `isRelLoaded` is called only by `seq_mapChangeMain`.
+   (Section 3: what to replace.)
+4. **The game code on the path (sets A+B below) is 662 functions, 289,704 B. 541 functions (133,344 B, 46% by size) are finished** (linked or exact).
+   **121 functions (156,360 B) are not**: 98 near-misses, 22 huge deferred, 1 not attempted (`fsort`). After taking out what the 3DS replaces anyway
+   (all of `spmario_snd`: 12 functions, 16,872 B, and `wpadMain`), **108 functions, 136,640 B remain** that someone has to write.
+5. **The camera is the biggest hole** (16 functions, 27,816 B in `camdrv`, `cam_road`, `cam_shift`); then animation (`animdrv`, 13 functions, 22,284 B),
+   which is needed for the logo and possibly the title.
+6. **Skipping the logo shrinks the work** (suggested for milestone 1): the logo scene needs `seq_logoDisp` (huge, 3,136 B), `animPoseEntry` (huge, 2,380 B), the `msg`/`evt`
+   machinery for the "hold the Remote sideways" script (`lbl_804e5280`, 30 function pointers), and TPL/LZ loading. A hand-written `spmarioInit` can start in `SEQ_TITLE` directly.
+7. **Almost all the data on the path is raw** (section 5): .bss 79,980 B, .data 11,321 B, .rodata 63,384 B, .sbss 333 B, .sdata 369 B, .sdata2 2,320 B. Only a few hundred bytes are defined in C.
+8. **GX needs 54 functions for the narrow path** (logo, title, camera draw, init) and 86 for the whole path; the title layout alone adds the TEV and vertex-format calls (section 6).
+9. **Sound is isolated behind `spsnd*`** (17 functions called from the path, 4 direct `AI*`/`AX*` calls): a silent milestone is a no-op stub file (section 7).
+
+## 2. The path, step by step
+
+### 2.1 Entry and main loop (`src/main.c`, 26 lines, linked)
+
+`main` calls `spmarioInit()` then `spmarioMain()` once, then loops forever: `DEMOBeforeRender` → `spmarioDisp` → `spmarioMain` → `DEMODoneRender`.
+`spmarioDisp` only calls `camDraw()` (the draw is driven by camera entries, see 2.5). `__start` and the C runtime init are library (`Runtime.PPCEABI.H`, `__init_*`): replaced by the 3DS entry.
+
+### 2.2 `spmarioInit` (not decompiled; asm read from the original build)
+
+In order of the asm call list: `DEMOInit` (17 call sites; sets up VI, OS, the MEM heap `DemoUseMEMHeap`, the frame buffers, GX), then OS/VI/SC setup
+(`OSGetResetCode`, `OSSetResetCallback`, `OSSetPowerCallback`, `SCGetAspectRatio/Language/ProgressiveMode`, `VIGetTvFormat/ScanMode/DTVStatus`, `VISetPostRetraceCallback(viPostCallback)`,
+`VIWaitForRetrace`, `GXSetCopyClear`), creates and resumes the DVD check thread (`OSCreateThread(wiiDvdCheckThread)`, `OSResumeThread`), `DVDMgrInit`, `DVDSetAutoFatalMessaging`,
+then the game init calls, all single, straight-line: `debugInit`, `smartInit` (heaps), `fileInit`, `sysInitMutex`, `sysRandInit`, `fontmgrInit`, `romFontInit`, `dispInit`, `camInit`, `lightInit`,
+`msgInit`, `animInit`, `acInit`, `bgInit`, `caseInit`, `effInit`, `envInit`, `evtmgrInit`, `extInit`, `fadeInit`, `frameInit`, `hitInit`, `homebuttonInit`, `hudInit`, `iconInit`, `imgInit`,
+`itemInit`, `mapInit`, `marioInit`, `mobjInit`, `nandInit`, `npcInit`, `offscreenInit`, `pausewinInit`, `pouchInit`, `relInit`, `shadowInit`, `spsndInit`, `sptextureInit`,
+`swInit`, `winMgrInit`, `windowInit`, `wpadInit`, `seqInit_SPMARIO`, `seqSetSeq` (first sequence). Five of these init functions are near-misses (`camInit` 47.84%, `lightInit`, `marioInit`, `msgInit`, `spsndInit`); the rest are exact or linked.
+Wii-specific game code that the port replaces: `viPostCallback`, `wiiDvdCheckThread`, `wiiRumbleCheck`, `resetButtonRestart`, `shutdownConsole`, `homeButtonRestart`, `returnToWiiMenu` (all in `spmario.c`, exact C; they drive reset/power/disc-cover/Remote-rumble logic).
+
+### 2.3 `spmarioMain` (exact C, in `spmario.c`), every frame
+
+`wpadMain` → `homebuttonMain` (if it returns false) → `seqMain`, `nandMain`, `sptextureMain`, `msgdrvMain`, `bgMain`, `shadowMain`, `animMain`, `camMain`, `windowMain`, `mapMain`, `hitMain`,
+`evtmgrMain`, `hitRecalcMatrices`, `mapDisp`, `marioMain`, `pouchMain`, `mobjMain`, `fadeMain`, `frameMain`, `imgMain`, `lightMain`, `offscreenMain`, `itemMain`, `npcMain`, `caseMain`, `iconMain`,
+`extMain`, `envMain`, `winMgrMain`, `hudMain`, `pausewinMain`, `acMain`, `effMain`, `relMain`; then `spsndMain`, then the reset/shutdown checks (`DVDGetDriveStatus`, `OSRestart`...).
+`seqMain` runs the current sequence through the table `seq_data` (`seqdef.c`): logo → title → (game, map change, game over, load). Boot starts at the logo; `seq_logoMain` ends with `seqSetSeq(SEQ_TITLE)`.
+
+**Sets used in the tables.** A = boot (`main`, `spmarioInit`) + logo/title sequence functions + `spmarioDisp`. B = the per-frame drivers that I judge to run real code at the title
+(`wpadMain seqMain nandMain sptextureMain msgdrvMain camMain windowMain evtmgrMain fadeMain frameMain imgMain lightMain relMain spsndMain winMgrMain hudMain iconMain shadowMain animMain bgMain offscreenMain extMain effMain envMain`).
+C = drivers whose work needs a map, Mario, NPCs or a menu (`mapMain mapDisp hitMain hitRecalcMatrices marioMain pouchMain mobjMain itemMain npcMain caseMain acMain pausewinMain homebuttonMain`).
+**This split is a judgement from reading the first lines of each `*Main`, not a trace** (eight of C are stubs on master, so I could not read their guards). The title does call
+`marioReset` and `marioPoseInit`, so `marioMain` may run real code (Mario on the title or logo): it is the first thing to confirm in Dolphin (section 9).
+
+### 2.4 Logo and title
+
+- `seq_logo` (logo): `seq_logoInit` loads the "hold sideways" TPL (`holdSidewaysTpl`, 18,256 B, `TPLBind`, `CXUncompressLZ`), `seq_logoMain` runs the event script `lbl_804e5280` (984 B, 30 function pointers: `evt_msg_print`, `evt_msg_select`, ...), fades, draws Mario's pose (`animPoseEntry`, `marioPoseInit`) and `seq_logoDisp` (huge, 60 inline FIFO writes). Ends with `seqSetSeq(SEQ_TITLE)`.
+- `seq_title` (title, **linked**): `seq_titleInit` resets sound, configures the HUD (`func_8019be84`), `fadeEntry`, `marioReset`, **`seqTitleInitLayout`** (the NW4R layout above, loaded from the disc with `fileAllocf` + `CXUncompressLZ`, own MEM expanded heap),
+  starts BGM. `seq_titleMain` waits for the fade (`fadeIsFinish`), then **`wpadGetButtonsPressed(0)` bit 8** (the A/Start-type button) → fade → `seqSetSeq(SEQ_LOAD)` (file select; not part of milestone 1); after 1,800 frames without input it fades and starts the intro (`seqSetSeq(SEQ_MAPCHANGE, "aa4_01")`).
+  `dispEntry(CAM_ID_2D, 4, 1000.0, seqTitleDispCb, ...)` registers the draw; `seqTitleDisp` animates and draws the layout, and blinks the "push" pane through its `Material`.
+  **"Responding to input" therefore needs: `wpadGetButtonsPressed`, `fadeEntry/fadeIsFinish`, `seqSetSeq` and the next sequence's `Init` not crashing** (or a stub `seq_load` that shows nothing).
+
+### 2.5 Drawing
+
+`camDraw` (called from `spmarioDisp`) walks the camera list and runs the `dispEntry` callbacks queued during the frame in camera/order (`dispdrv`, `camdrv`). Callbacks expected at the title (from the static graph, not traced) are
+`seqTitleDispCb`, the fade overlay (`fadeMain`/`fadeDisp`), `shadowDisp` (queued every frame by `shadowMain`: 8 entries, `strncmp(gp->mapName, ...)`), `animPaperPoseDisp`, `hudDisp` and anything `windowMain`/`winMgrMain`/`iconMain`/`frameMain` queue.
+Setup for each camera is `GXSetViewport/Scissor/Projection/ZMode/BlendMode/...` (30 GX call sites, 11 distinct, in the `camDraw` subtree).
+
+### 2.6 NAND, DVD, heap (what boot touches)
+
+- Heaps: `DEMOInit` creates a MEM expanded heap; the game's own allocators `smartInit`, `__memAlloc`, `memClear` are linked. `MEMCreateExpHeapEx`, `MEMAllocFromExpHeapEx`, `MEMAllocFromAllocator` are library.
+- DVD: `DVDMgrInit` and `dvdmgr.c` (linked) sit on `DVDConvertPathToEntrynum`, `DVDOpen`, `DVDReadAsyncPrio`; `filemgr.c` (linked) is the file layer used by the title (`fileAllocf`, `fileAsyncf`).
+- NAND: `nandInit` (linked) and `nandMain` (exact) run every frame; they reference `lz_saveImagesTpl` (20,567 B, the save banner images) and the `NAND*Async` family. A port that reports "no save" is enough for milestone 1.
+
+## 3. What the REL loader does, and what the 3DS replaces
+
+`relMain` (`relmgr.c`, linked) runs every frame until `wp->loaded`:
+
+| Step | What it does | 3DS replacement |
+|---|---|---|
+| 1 | Looks for `<DVDRoot>/rel/relF.bin` (LZ-compressed), else `relF.rel`, with `DVDConvertPathToEntrynum`, loads it with `fileAsyncf`/`fileAllocf` | Not needed: relF is linked into the program |
+| 2 | Decompresses with `CXGetCompressionHeader` + `CXUncompressLZ` into a `HEAP_MAIN` block (or copies the plain `.rel`) | Not needed |
+| 3 | Allocates and clears the REL's bss (`relFile->bssSize`) | relF's globals are ordinary `.bss` in the port |
+| 4 | `OSLink(relFile, bss)`: resolves relocations against main.dol, so relF code can call game functions and game code can call into relF | Done by the linker (the gap: relF functions have `func_80c4....` names; they need real symbols, `relf_00..04` are asm only) |
+| 5 | `relFile->prolog()`: relF's `_prolog` (16,916 B) calls `mapDataPtr` 468 times and writes 447 data addresses into the map table (the map list lives in relF's data) | Port version `relfInit()` that fills the map table directly (a loop over data, no decompilation needed if the table is converted as data) |
+| 6 | Sets `loaded = true`; `isRelLoaded` is read only by `seq_mapChangeMain` | `relMain` becomes "set loaded"; the title never needs the REL's functions |
+
+For milestone 1 `relMain` is a no-op that sets `loaded = true`. relF matters at the first map change (section 8, after the title).
+
+## 4. Status of every function on the path
+
+Status names: **linked** = file marked `Matching` and linked; **exact** = 100% and values checked in a `NonMatching` file; **near-miss** = stub on master with a `wip/` branch (percent is "Line %" from `notes/remeasure.md`; `-` means the branch does not build or is not applied on current master);
+**not attempted**; **huge/deferred** = over 2,044 B, no `wip/` branch; **unsplit gap** = no source file; **library/SDK** = Wii SDK, MSL, NW4R, Bluetooth and similar code (`library tail` after `0x80256728` and the runtime units); **library (runtime/libc)** = `memcpy`, `memset`, `strlen`, `__div2i`..., which are unnamed-unit gap functions but are runtime code.
+Cells are functions / bytes. (Sets: section 2.3. The library/SDK count for the boot set is large because `DEMOInit`, `VIInit` and the Bluetooth/WPAD init chains are reached from `spmarioInit`; what matters is the boundary in section 4.3.)
+
+| Set | linked | exact | near-miss | not attempted | huge/deferred | unsplit gap | library/SDK | library (runtime/libc) |
+|---|---|---|---|---|---|---|---|---|
+| A. Core: boot + logo/title + draw | 68 / 26,560 | 173 / 39,148 | 46 / 37,744 | 1 / 1,456 | 10 / 28,532 | 0 / 0 | 1720 / 457,120 | 19 / 3,116 |
+| B. Active per-frame drivers (added) | 173 / 29,972 | 127 / 37,664 | 52 / 51,360 | 0 / 0 | 12 / 37,268 | 0 / 0 | 59 / 8,628 | 0 / 0 |
+| A+B (title path) | 241 / 56,532 | 300 / 76,812 | 98 / 89,104 | 1 / 1,456 | 22 / 65,800 | 0 / 0 | 1779 / 465,748 | 19 / 3,116 |
+| C. Gated world/pause/HOME (added) | 42 / 10,568 | 731 / 184,768 | 320 / 250,896 | 2 / 860 | 51 / 197,928 | 155 / 67,744 | 154 / 41,648 | 0 / 0 |
+| A+B+C (static upper bound) | 283 / 67,100 | 1031 / 261,580 | 418 / 340,000 | 3 / 2,316 | 73 / 263,728 | 155 / 67,744 | 1933 / 507,396 | 19 / 3,116 |
+
+### 4.1 Totals for the title path (A+B, game code only)
+
+- **662 game functions, 289,704 B. Finished: 541 functions, 133,344 B. Not finished: 121 functions, 156,360 B** (98 near-miss, 22 huge, 1 not attempted).
+- Of the 121 not finished: sound `spmario_snd` 12 functions (16,872 B) are replaced by stubs; `wpadMain` (2,848 B, huge) is replaced by the platform's input layer; **108 functions, 136,640 B remain.** They split as:
+  - near-misses **at 85% or better**: 16 functions, 13,296 B (mostly register or ordering differences; usable as they are for a port that does not need exact matches);
+  - near-misses **below 85%**: 36 functions, 30,184 B;
+  - near-misses **whose branch does not build or is not applied** (no usable percent): 37 functions, 39,028 B (`cam3dMain`, `mapSetMaterialTev` 10,212 B, `hudMain`, `msgdrvMain`, `camMain`...);
+  - huge: **18 functions, 52,676 B**: `animPoseMain` 5,180, `hudDisp` 3,612, `func_8019b0dc` 3,496, `func_800513d0` 3,464, `renderProc` 3,420, `iconGX` 3,344, `func_80050684` 3,172, `seq_logoDisp` 3,136, `func_8004fa9c` 3,048, `func_80052734` 2,660, `func_8006a3ac` 2,544, `animPoseEntry` 2,380, `animPaperPoseDispSub` 2,336, `fadeMain` 2,272, `func_8004ec64` 2,264, `animPoseRefresh` 2,216, `func_800603b0` 2,072, `func_80075b40` 2,060;
+  - 1 not attempted: `fsort` (`system.c`, 1,456 B).
+- **Unsplit gaps:** none of the 19 gap functions on the path is game code; they are runtime routines (`memcpy`, `memset`, `strlen`, `__div2i`, `__cvt_*`, `__va_arg`, `__throw_catch_compare`, ...). The game-code gaps (155 functions, 67,744 B, effects and similar) are only in the gated set C.
+
+### 4.2 Not-finished functions by unit (A+B)
+
+`[A]` marks functions in the core set (boot, logo/title, draw); unmarked ones come from the per-frame drivers (B). Total 156,360 B (the sum of the table; it includes sound and `wpadMain`).
+
+| Unit | Fns | Bytes | Functions (bytes, %) |
+|---|---|---|---|
+| `animdrv` | 13 | 22,284 | `animPoseMain` 5,180 (huge); `renderProc` 3,420 (huge); `animPoseEntry` 2,380 (huge) [A]; `animPaperPoseDispSub` 2,336 (huge); `animPoseRefresh` 2,216 (huge) [A]; `_animPoseDrawMtx` 1,888 does not build; `animSetMaterial_Texture` 1,644 82.18%; `animPoseRelease` 1,012 95.27% [A]; `dispProc` 948 does not build; `animGroupBaseAsync` 328 does not build [A]; `animSetMaterial_ChangeTexture` 324 does not build; `textureGroupEntry` 320 does not build [A]; `func_8004cfa8` 288 does not build |
+| `spmario_snd` | 12 | 16,872 | `spsndSFXMain` 5,960 (huge); `__spsndSFXOn` 2,264 (huge) [A]; `spsndBGMMain` 2,052 (huge); `func_80238b04` 1,484 75.69%; `func_80237bd0` 1,256 91.45% [A]; `spsndBGMOn_f_d` 1,124 85.06% [A]; `spsndENVMain` 836 59.83%; `spsndInit` 664 95.88% [A]; `func_802388f4` 528 95.77%; `func_802380b8` 404 46.53% [A]; `func_8023ce20` 244 71.88% [A]; `func_80237a10` 56 does not build [A] |
+| `cam_road` | 6 | 14,000 | `func_800513d0` 3,464 (huge) [A]; `func_80050684` 3,172 (huge) [A]; `func_8004fa9c` 3,048 (huge) [A]; `func_80052734` 2,660 (huge) [A]; `func_80052158` 888 81.71% [A]; `func_80053d1c` 768 73.71% [A] |
+| `mapdrv` | 4 | 12,648 | `mapSetMaterialTev` 10,212 does not build; `spline_maketable` 1,516 76.07%; `func_8007eff0` 460 86.89%; `func_8007ee24` 460 86.89% |
+| `camdrv` | 8 | 11,992 | `cam3dMain` 4,688 does not build [A]; `func_80055ce0` 3,176 does not build [A]; `camMain` 1,260 not applied; `camInit` 1,020 47.84% [A]; `func_8005885c` 696 does not build; `func_80058404` 664 does not build [A]; `func_80056948` 280 does not build [A]; `func_80055c10` 208 does not build [A] |
+| `hud` | 4 | 9,516 | `hudDisp` 3,612 (huge); `func_8019b0dc` 3,496 (huge); `hudMain` 1,428 does not build; `hudUpdateStats` 980 83.91% |
+| `shadowdrv` | 10 | 6,468 | `shadowDisp` 1,688 25.17%; `shadowCharShadowDisp_Projection` 1,068 97.01%; `cylinderShadowDraw` 860 75.88%; `shadowCharShadowDisp_Collision` 628 35.19%; `projShadowEnd` 564 86.58%; `depthShadowEnd` 492 88.98%; `cylinder` 424 does not build; `shadowEntry` 364 24.73%; `shadowCharShadowInit` 232 not applied [A]; `shadowGetDepthShadowColor` 148 24.32% |
+| `framedrv` | 6 | 6,420 | `func_8006a3ac` 2,544 (huge); `func_80069b8c` 1,572 does not build; `func_80067c94` 1,040 49.46%; `func_8006a1b0` 508 does not build; `func_800680a4` 432 does not build; `func_80069a48` 324 does not build |
+| `fontmgr` | 8 | 5,320 | `FontDrawMessageMtx` 1,928 38.92% [A]; `_JUTFont_DrawPos` 1,192 -9.57% [A]; `FontGetMessageWidthLine` 848 75.86% [A]; `HSV2RGB` 496 60.15% [A]; `JUTFont_CodeToGlyph` 368 does not build [A]; `FontDrawStart` 224 25.42% [A]; `FontDrawStart_alpha` 216 does not build; `func_801a2ec4` 48 does not build [A] |
+| `eff_sub` | 5 | 4,964 | `func_800603b0` 2,072 (huge); `func_8005bf88` 1,268 85.97%; `func_8006002c` 900 92.09%; `func_8005fc64` 544 64.33%; `func_8005ff78` 180 78.0% |
+| `icondrv` | 2 | 4,668 | `iconGX` 3,344 (huge) [A]; `iconNumberDispGx` 1,324 65.82% |
+| `imgdrv` | 3 | 4,632 | `func_80075b40` 2,060 (huge); `func_80075554` 1,516 89.87%; `func_80077240` 1,056 does not build |
+| `fadedrv` | 2 | 4,312 | `fadeMain` 2,272 (huge); `fadeEntry` 2,040 68.36% [A] |
+| `bgdrv` | 2 | 3,424 | `func_8004ec64` 2,264 (huge); `bgMain` 1,160 78.48% |
+| `seq_logo` | 1 | 3,136 | `seq_logoDisp` 3,136 (huge) [A] |
+| `wpadmgr` | 1 | 2,848 | `wpadMain` 2,848 (huge) [A] |
+| `himo` | 2 | 2,484 | `func_801a5834` 1,432 56.27%; `func_801a5418` 1,052 48.33% |
+| `envdrv` | 2 | 2,460 | `func_80064014` 1,700 does not build; `envMain` 760 73.98% |
+| `mario_hit` | 1 | 1,832 | `func_80131ee8` 1,832 85.89% [A] |
+| `cam_shift` | 2 | 1,824 | `func_80054080` 1,796 42.27% [A]; `func_80054784` 28 does not build [A] |
+| `spmario` | 1 | 1,788 | `spmarioInit` 1,788 85.88% [A] |
+| `winmgr` | 2 | 1,768 | `winMgrDisp` 1,004 61.28%; `winMgrSeq` 764 84.18% |
+| `romfont` | 2 | 1,696 | `romFontPrintGX` 1,288 not applied [A]; `romFontGetWidth` 408 not applied [A] |
+| `system` | 1 | 1,456 | `fsort` 1,456 (not attempted) [A] |
+| `msgdrv` | 6 | 1,432 | `msgdrvMain` 488 does not build; `msgInit` 376 52.13% [A]; `msgSearch` 216 does not build; `msgGetCommand` 160 79.59% [A]; `msgPreLoad` 120 66.67% [A]; `msg_compare` 72 80.0% |
+| `parse` | 3 | 1,408 | `parseGet1Next` 840 does not build [A]; `parsePush` 436 86.29% [A]; `getTag` 132 80.56% [A] |
+| `mario` | 2 | 1,324 | `marioInit` 788 81.19% [A]; `marioReset` 536 79.86% [A] |
+| `lightdrv` | 2 | 1,112 | `lightGetNearObj` 676 88.6% [A]; `lightInit` 436 81.65% [A] |
+| `dispdrv` | 2 | 552 | `func_8005bd04` 468 71.79% [A]; `func_8005bf08` 84 does not build |
+| `search` | 1 | 456 | `func_802498f4` 456 does not build [A] |
+| `treasuremap` | 1 | 360 | `func_8019beb4` 360 not applied [A] |
+| `itemdrv` | 1 | 344 | `itemTypeNameToId` 344 90.32% [A] |
+| `levelupwindow` | 1 | 304 | `func_801817b8` 304 88.76% |
+| `offscreen` | 1 | 176 | `offscreenNameToId` 176 89.8% |
+| `acdrv` | 1 | 80 | `acIsRunning` 80 does not build |
+
+### 4.3 Library boundary: what the platform layer must provide
+
+Library or SDK functions called **directly from game code** on the path (A+B): **278 distinct**. "GalaxyCTR has" means a definition of that name in `galaxyctr-beta/platform/3ds/rvl/` or in the decompiled SDK files it reuses (name match only; the signature was not compared).
+
+| Family | Distinct | Call sites | GalaxyCTR has | Missing in GalaxyCTR |
+|---|---|---|---|---|
+| GX | 86 | 2890 | 0 | `GXBegin` `GXCallDisplayList` `GXClearBoundingBox` `GXClearVtxDesc` `GXCopyTex` `GXGetProjectionv` `GXGetScissor` `GXGetTexBufferSize` `GXGetTexObjFmt` `GXGetTexObjHeight` `GXGetTexObjWidth` `GXGetViewportv` `GXInitLightAttn` `GXInitLightColor` ... |
+| unnamed func_ (sound lib, nw4r) | 32 | 60 | 0 | `func_802f4d0c` `func_802f54a0` `func_802f56d8` `func_802f5d64` `func_802fa8e4` `func_802fa8f4` `func_802fa928` `func_802fbf10` `func_802fc1f8` `func_802fc280` `func_802fcec0` `func_802fceec` `func_802fd018` `func_802fecb8` ... |
+| OS | 28 | 62 | 19 | `OSGetFontEncode` `OSGetFontTexel` `OSGetMEM1ArenaHi` `OSGetMEM1ArenaLo` `OSGetResetCode` `OSLink` `OSLoadFont` `OSSetMEM1ArenaLo` `OSSetResetCallback` |
+| matrix/vector | 27 | 2855 | 21 | `C_MTXFrustum` `C_MTXLightFrustum` `PSMTX44MultVec` `PSMTXInvXpose` `PSMTXRotRad` `PSVecMag` |
+| MSL/other named | 25 | 1054 | 3 | `PPCHalt` `QUATMtx` `acos` `atan2` `bsearch` `cos` `floor` `fmod` `memcmp` `memmove` `pow` `printf` `sin` `sprintf` ... |
+| KPAD/WPAD | 18 | 29 | 12 | `KPADCalibrateDPD` `KPADDisableDPD` `KPADEnableDPD` `KPADSetFSStickClamp` `WPADIsDpdEnabled` `WPADIsMotorEnabled` |
+| NAND | 11 | 37 | 2 | `NANDChangeDirAsync` `NANDCheckAsync` `NANDCreateAsync` `NANDDeleteAsync` `NANDReadAsync` `NANDSafeCloseAsync` `NANDSafeOpenAsync` `NANDSeekAsync` `NANDWriteAsync` |
+| VI | 10 | 58 | 7 | `VIGetScanMode` `VISetTimeToDimming` `VISetVSyncTimingTest` |
+| MEM | 9 | 26 | 7 | `MEMFindContainHeap` `MEMGetSizeForMBlockExpHeap` |
+| DVD | 7 | 13 | 6 | `DVDSetAutoFatalMessaging` |
+| AX/AI | 4 | 4 | 2 | `AXInit` `AXQuit` |
+| nw4r (named) | 4 | 8 | 0 | `Attach__Q34nw4r3lyt19ArcResourceAccessorFPvPCc` `GetFrameSize__Q34nw4r3lyt13AnimTransformCFv` `GetLayoutRect__Q34nw4r3lyt6LayoutFv` `Panic__Q24nw4r2dbFPCce` |
+| runtime | 4 | 5 | 0 | `__ct__Q34nw4r3lyt19ArcResourceAccessorFv` `__ct__Q34nw4r3lyt6LayoutFv` `__throw` `__unexpected` |
+| DEMO | 4 | 66 | 0 | `DEMOBeforeRender` `DEMODoneRender` `DEMOGetRenderModeObj` `DEMOInit` |
+| SC | 3 | 13 | 3 | none |
+| CX | 3 | 21 | 0 | `CXGetCompressionHeader` `CXGetUncompressedSize` `CXUncompressLZ` |
+| TPL | 3 | 46 | 2 | `TPLGetGXTexObjFromPalette` |
+
+The unnamed `func_802f....`-`func_8031....` group is the sound library and the NW4R layout/font code; the sound part disappears with the stubs of section 7. The hidden NW4R layout dependency is section 6.2.
+**Wii-only game code on the path replaced by the platform:** `wpadMain` (input), the whole of `spmario_snd`, `homebuttonMain`/`homebuttonDisp` (the HOME menu belongs to the 3DS), `viPostCallback`, `wiiDvdCheckThread`, `wiiRumbleCheck`.
+
+### 4.4 Units on the path with their function counts
+
+(L = linked, E = exact, nm = near-miss, na = not attempted. Game units only.)
+
+acdrv (2 E, 1 nm); animdrv (33 E, 8 nm, 5 huge); bgdrv (2 E, 1 nm, 1 huge); cam_road (2 nm, 4 huge, 6 E); cam_shift (2 nm, 1 E); camdrv (8 nm, 15 E); casedrv (1 E); charmwindow (3 E); charpixlitemwin (1 E); debug (3 L); dispdrv (7 E, 2 nm); dvdmgr (8 L); eff_sub (4 nm, 1 huge); effdrv (5 E); envdrv (5 E, 2 nm); evt_door (1 E); evt_img (1 E); evt_msg (1 E); evtmgr (24 L); evtmgr_cmd (129 L); extdrv (3 E); fadedrv (5 E, 1 nm, 1 huge); fairy (3 E); filemgr (14 L); fontmgr (5 E, 8 nm); framedrv (2 E, 5 nm, 1 huge); guide (1 E); gxsub (2 E); himo (2 nm); hitdrv (8 E); homebuttondrv (5 E); hud (2 E, 2 nm, 2 huge); icondrv (7 E, 1 huge, 1 nm); imgdrv (13 E, 2 nm, 1 huge); itemdrv (1 E, 1 nm); levelupwindow (2 E, 1 nm); lightdrv (2 nm, 5 E); main (1 L); mapdrv (10 E, 4 nm); mario (2 nm, 16 E); mario_fairy (2 E); mario_hit (1 nm); mario_motion (3 E); mario_pouch (12 L); mario_sbr (1 E); mario_status (4 E); memory (11 L); mobjdrv (1 E); mot_fairy_other (2 E); mot_slit (2 E); msgdrv (6 nm, 4 E); nandmgr (11 L); npcdrv (1 E); offscreen (7 E, 1 nm); parse (4 E, 3 nm); pausewin (1 E); relmgr (2 L); romfont (3 E, 2 nm); search (1 E, 1 nm); seq_logo (3 E, 1 huge); seq_title (6 L); seqdrv (4 L); shadowdrv (24 E, 10 nm); spmario (1 nm, 8 E); spmario_snd (9 nm, 23 E, 3 huge); sptexture (5 L); swdrv (11 L); system (16 E, 1 na); treasuremap (1 nm); windowdrv (5 E); winmgr (2 E, 2 nm); wpadmgr (9 E, 1 huge)
+
+## 5. Data used by the path
+
+Objects referenced directly by the path's functions (A+B), from the dtk asm of each unit. "Raw" means the object is only in the disassembled data blocks (`.rodata`/`.data` of `auto_*` splits)
+or is only declared `extern lbl_...` in C, so it is **not C**. Sizes include everything reached, shared tables whole. Pointer tables are not followed.
+
+| Section | Kind | Objects | Bytes |
+|---|---|---|---|
+| `.bss` | C-defined | 10 | 58,936 |
+| `.bss` | raw: only extern in C | 4 | 6,024 |
+| `.bss` | raw: unsplit .data/.rodata block | 26 | 15,020 |
+| `.data` | C-defined | 4 | 540 |
+| `.data` | raw: only extern in C | 12 | 1,460 |
+| `.data` | raw: unsplit .data/.rodata block | 48 | 9,321 |
+| `.rodata` | raw: only extern in C | 19 | 22,500 |
+| `.rodata` | raw: unsplit .data/.rodata block | 83 | 40,884 |
+| `.sbss` | C-defined | 23 | 78 |
+| `.sbss` | raw: only extern in C | 3 | 16 |
+| `.sbss` | raw: unsplit .data/.rodata block | 41 | 239 |
+| `.sdata` | C-defined | 13 | 52 |
+| `.sdata` | raw: only extern in C | 4 | 20 |
+| `.sdata` | raw: unsplit .data/.rodata block | 49 | 297 |
+| `.sdata2` | raw: only extern in C | 135 | 376 |
+| `.sdata2` | raw: unsplit .data/.rodata block | 645 | 1,944 |
+
+Totals: .bss 79,980 B, .data 11,321 B, .rodata 63,384 B, .sbss 333 B, .sdata 369 B, .sdata2 2,320 B. `.bss`/`.sbss` are zero-initialised (no raw data). **Initialised data to convert: about 77 KB**, of which `.rodata` is 63 KB. It is dominated by a few blobs; the rest is strings, jump tables and float constants (`.sdata2`: 2,320 B in about 780 objects):
+
+| Object | Section | Bytes | Where |
+|---|---|---|---|
+| `lz_saveImagesTpl` | `.rodata` | 20,567 | nandmgr.s |
+| `holdSidewaysTpl` | `.rodata` | 18,256 | auto_06_80349538_rodata.s |
+| `ag2tg` | `.rodata` | 9,416 | auto_06_80349538_rodata.s |
+| `itemDataTable` | `.data` | 3,427 | auto_07_803F5CE0_data.s |
+| `homeButtonNotAllowedTpl` | `.rodata` | 2,128 | auto_06_80349538_rodata.s |
+| `treasureMapText` | `.rodata` | 1,824 | auto_06_80349538_rodata.s |
+| `lbl_80326828` | `.rodata` | 1,640 | auto_06_80326378_rodata.s |
+| `lbl_804e5280` | `.data` | 984 | auto_07_804E5280_data.s |
+| `lbl_803241f0` | `.rodata` | 984 | auto_06_8031BF80_rodata.s |
+| `lbl_8042a550` | `.data` | 840 | spmario.s |
+| `lbl_80408540` | `.data` | 814 | auto_07_80406D28_data.s |
+| `lbl_804062a0` | `.data` | 736 | auto_07_803F5CE0_data.s |
+
+- Event scripts: only `lbl_804e5280` (logo script, 984 B, 30 function pointers, all `exact`/`linked`). Skipping the logo removes it. No relF data is used.
+- Table of function pointers outside the set found in reached data: `seq_data` (the sequence table, 72 B, 12 pointers; needs the other sequences' functions to exist, or stubs), `lbl_80426bb8` (Mario motion table, 624 B, from `marioChgMotSub`), `lz_saveImagesTpl`.
+- Files read at run time (not in the binary): `lyt/title.bin.<lang>` (LZ, NW4R layout archive), `wicon.tpl`, `wicon.bin` (HUD icons), message files, fonts, the sequence TPLs.
+  These are disc files for the converter, not `.data`.
+- Needed conversions: big-endian to little-endian for the `.sdata2` floats, `.rodata` jump tables (the compiler rebuilds them), strings (bytes, unchanged), and the TPL headers (`holdSidewaysTpl`, `lz_saveImagesTpl` keep their texel data as is).
+
+## 6. GX subset
+
+### 6.1 Calls from game code (static call sites in the asm, not counting calls inside library code)
+
+**Narrow path (logo + title + camera draw + init): 54 distinct functions, 274 call sites:**
+GXSetVtxAttrFmt 15, GXSetVtxDesc 15, GXSetZMode 13, GXSetAlphaCompare 12, GXSetBlendMode 12, GXSetZCompLoc 12, GXSetTevColor 10, GXSetChanCtrl 9, GXSetTevOrder 9, GXSetTevColorIn 8, GXBegin 7, GXLoadPosMtxImm 7, GXSetNumChans 7, GXSetProjection 7, GXSetTexCoordGen2 7, GXClearVtxDesc 6, GXLoadTexObj 6, GXSetChanMatColor 6, GXSetCullMode 6, GXSetCurrentMtx 6, GXSetNumTevStages 6, GXSetNumTexGens 6, GXSetTevAlphaIn 6, GXSetTevAlphaOp 6, GXSetTevColorOp 6, GXGetTexBufferSize 5, GXGetTexObjHeight 5, GXSetFog 5, GXGetTexObjWidth 4, GXInitTexObjLOD 4, GXInitLightColor 3, GXInitLightPos 3, GXInitTexObj 3, GXLoadLightObjImm 3, GXLoadTexMtxImm 3, GXSetScissor 3, GXSetTevOp 3, GXInitLightAttn 2, GXSetAlphaUpdate 2, GXSetTevSwapMode 2, GXGetProjectionv 1, GXInitLightDir 1, GXInitLightDistAttn 1, GXInitLightSpot 1, GXReadDrawSync 1, GXSetChanAmbColor 1, GXSetColorUpdate 1, GXSetCopyClear 1, GXSetDrawSync 1, GXSetTevDirect 1, GXSetTevKColor 1, GXSetTevKColorSel 1, GXSetViewport 1, GXSetZScaleOffset 1.
+
+**Added by the rest of the title path (A+B), not in the narrow set:**
+GXSetArray 19, GXCallDisplayList 10, GXSetTexCopyDst 10, GXCopyTex 9, GXPixModeSync 9, GXSetTexCopySrc 9, GXClearBoundingBox 6, GXReadBoundingBox 6, GXSetProjectionv 6, GXSetTevKAlphaSel 6, GXSetTevSwapModeTable 6, GXGetViewportv 5, GXGetScissor 4, GXSetNumIndStages 4, GXInvalidateTexAll 3, GXSetLineWidth 3, GXLoadNrmMtxImm 2, GXSetZTexture 2, GXGetTexObjFmt 1, GXInitTexObjCI 1, GXInitTexObjData 1, GXInitTexObjFilter 1, GXInitTexObjWrapMode 1, GXInitTlutObj 1, GXInvalidateVtxCache 1, GXLoadTlut 1, GXProject 1, GXSetIndTexCoordScale 1, GXSetIndTexMtx 1, GXSetIndTexOrder 1, GXSetTevColorS10 1, GXSetTevIndWarp 1.
+
+Notes:
+- Inline FIFO writes (`GXPosition3f32`, `GXColor`, `GXTexCoord2f32`... are inlines that store to the GX FIFO): 854 write instructions on the title path, in 21 functions. The big ones: `windowDispGX2_Waku_col` 180 (exact), `shadowCharShadowDisp_Projection` 112,
+  `iconGX` 72 (huge), `seq_logoDisp` 60 (huge), `func_8006a3ac` 54 (huge, `framedrv`), `renderProc` 48 (huge, `animdrv`), `_JUTFont_DrawPos` 44, `func_8004ec64` 40 (huge, `bgdrv`). The immediate-mode layer must support
+  `GXBegin` with quads, triangles and strips, position/colour/texcoord in f32, u8 colour and s16 forms.
+- The first version of the layer can be driven by the order above: viewport/scissor/projection/Z/blend/alpha/cull/colour-update (camera setup), `GXSetVtxDesc/AttrFmt/ClearVtxDesc`, the TEV stage family (`GXSetTevOrder`, `ColorIn/AlphaIn/ColorOp/AlphaOp`, `SetTevOp`, `SwapMode`), `GXLoadTexObj/InitTexObj`, `GXLoadPosMtxImm/SetCurrentMtx`, `GXBegin`.
+  `GXSetTevOrder` (73 sites) and the four TEV in/op functions (about 65 each) are the most used: **the TEV is the heart of the layer**, as it is in GalaxyCTR (`tev_compile.cpp`).
+
+### 6.2 The title's NW4R layout adds GX through undecompiled code
+
+`seqTitleDisp` calls `Layout::Draw`, which runs inside the library (about 238 functions, 61,732 B in the nw4r range `0x802e....`-`0x8030....`). From those functions the GX calls are:
+GXSetVtxAttrFmt 21, GXSetVtxDesc 21, GXSetChanCtrl 15, GXSetTevOrder 15, GXSetTevAlphaIn 11, GXSetTevColorIn 11, GXSetTevSwapModeTable 11, GXSetTevSwapMode 9, GXSetBlendMode 8, GXSetNumTevStages 8, GXSetTevDirect 8, GXClearVtxDesc 7, GXSetNumChans 7, GXSetNumIndStages 7, GXSetNumTexGens 7, GXSetTexCoordGen2 7, GXSetFog 6, GXSetZTexture 6, GXSetTevAlphaOp 5, GXSetTevColorOp 5, GXSetTevKColor 4, GXSetTevOp 4, GXInitTexObj 3, GXSetTevColorS10 3, GXSetTevKAlphaSel 3, GXSetTevKColorSel 3, GXBegin 2, GXInitTexObjLOD 2, GXLoadTexObj 2, GXSetAlphaCompare 2, GXSetTevColor 2, GXSetTevIndirect 2, GXGetTexObjTlut 1, GXInitTexObjCI 1, GXInitTexObjTlut 1, GXInitTlutObj 1, GXLoadPosMtxImm 1, GXLoadTexMtxImm 1, GXLoadTexObjPreLoaded 1, GXLoadTlut 1, GXReadDrawSync 1, GXSetChanMatColor 1, GXSetCurrentMtx 1, GXSetDrawSync 1, GXSetIndTexCoordScale 1, GXSetIndTexMtx 1, GXSetIndTexOrder 1, GXSetProjection 1.
+New compared with the narrow list above: GXGetTexObjTlut, GXInitTexObjCI, GXInitTexObjTlut, GXInitTlutObj, GXLoadTexObjPreLoaded, GXLoadTlut, GXSetIndTexCoordScale, GXSetIndTexMtx, GXSetIndTexOrder, GXSetNumIndStages, GXSetTevColorS10, GXSetTevIndirect, GXSetTevKAlphaSel, GXSetTevSwapModeTable, GXSetZTexture. These include `GXSetTevIndirect`/`SetTevDirect` and `GXSetNumIndStages` (indirect texturing), `GXSetTevSwapModeTable` (11 sites), `GXSetTevColorS10`, `GXInitTexObjTlut`/`GXLoadTlut` (palette textures).
+**Implication:** the title screen needs an NW4R layout engine, not only GX. Two ways, to decide before the milestone starts: (a) decompile `nw4r::lyt` (about 238 functions, but there is also the `ut` font part); (b) take Petari's `src/nw4r` and `libs/nw4r` (CC0, compiled by GalaxyCTR) if the version is compatible
+(not checked: layout/Pane struct layouts and `brlyt` versions must match what SPM's files use). Either way the layout materials go through a TEV-to-combiner compiler, which GalaxyCTR already has (`tev_compile.cpp`, MIT).
+
+## 7. Sound: what a silent milestone must stub
+
+Game-side wrapper (`spmario_snd.c`), the only sound API the rest of the game sees. Functions called from the title path (A+B) and the number of static call sites over the whole static scope:
+`spsndSFXOn` 111, `spsndSFX_flagOn` 29, `spsndSFXOff` 9, `spsndBGMOff_f_d_alt` 9, `spsndBGMOn` 8, `spsndExit` 6, `spsndClearFlag` 6, `spsndSFXOnVol` 5, `func_8023dc90` 3, `func_8023b38c` 3,
+`spsndSFX_chkName` 2, `spsndSFX_chk` 2, `spsndSetSFXReverbMode` 1, `spsndMain` 1, `spsndInit` 1, `spsndGetFlag` 1, `func_8023ce20` 1.
+Added by the gated set C (world, pause): `spsndSFXOn_3D`, `spsndPause`, `spsndUnpause`, `spsndSetFlag`, `spsndBGMOff`, `spsndGetSFXEntry`, `spsndSetSfxPlayerPos`, `spsndSFX_vol`, `spsndSFX_pit`, `spsndSFXOn_UnkEffect`, `func_8023d0dc`, `func_8023b77c`, `func_8023cfe8`, `func_8023ce1c`, `func_8023b680`, `func_8023cc98`, `func_8023dda4`.
+Direct library calls from game code: `AIInit`, `AIRegisterDMACallback` (in `spmarioInit`), `AXInit`, `AXQuit`. Everything else in the sound subtree sits below these functions (the unnamed `func_802f....`-`func_8031....` AX and NW4R snd code) and goes away with the stubs.
+
+Rules for the stub file: every function above returns 0 or does nothing, **except** the query functions that other code may wait on: `spsndGetFlag` (called by `seq_logoMain`), `spsndSFX_chk`, `spsndSFX_chkName` and `spsndBGMOn` return values: return 0 and check that no loop on the path waits for a sound to start or end.
+The title itself plays `BGM_EVT_TITLE1` (`spsndBGMOn`) and `SFX_SYS_PRESS_START1` (`spsndSFXOn`), nothing else needs to be heard. No sound file is read when these are stubbed.
+
+## 8. Priority order when decompilation resumes
+
+This is a proposal. **"Exact" is not needed for the port**: a function that is functionally right (a near-miss of 85% or more, or a hand-written version) is enough, so the matching rules (attempt caps, good-enough stop at 98%) can be relaxed on the path.
+
+| Priority | What | Size | Why first |
+|---|---|---|---|
+| P0 | **Platform rewrites, not decompilation:** `spmarioInit` (start in `SEQ_TITLE`), `relMain` (no-op), `wpadMain`+`wpadGetButtonsPressed` glue, `spmario_snd` stub file, Wii-only functions in 2.2, `homebuttonMain`. Choose the nw4r layout route (6.2). | `spmario_snd` (12 stubs) + `wpadMain` + about 8 Wii-only functions | No decompilation needed; unblocks everything and removes 19,720 B from the list |
+| P1 | **Camera cluster:** `camdrv` (8 fns, 11,992 B: `cam3dMain` 4,688, `func_80055ce0` 3,176, `camInit` 47.8%, `camMain`...), `cam_road` (6 fns, 14,000 B, four of them huge), `cam_shift` (2 fns, 1,824 B) | 27,816 B | Nothing draws without a camera; it is about 20% of what is left |
+| P2 | **Cheap near-misses on the path** (at 85% or more), starting with `fadeEntry`, `marioInit`, `lightGetNearObj`, `msgGetCommand`, `animPoseRelease`, `shadowCharShadowDisp_Projection`, `itemTypeNameToId`... | 16 fns, 13,296 B | Quick wins, mostly already written on `wip/` branches |
+| P3 | **Text and fade:** `fontmgr` (8 fns, 5,320 B: `FontDrawMessageMtx` 38.9%, `_JUTFont_DrawPos` -9.6%), `romfont` (2, `romFontPrintGX` and `romFontGetWidth`), `msgdrv`, `parse`, `fadedrv` (`fadeMain` huge 2,272 B) | about 14 KB | The title text, fade and any message draw |
+| P4 | **Draw support:** `dispdrv` (2), `framedrv` (6 fns, 6,420 B), `shadowdrv` (10, 6,468 B), `bgdrv` (2), `imgdrv` (3), `hud` (4, 9,516 B, two huge), `icondrv` (2, `iconGX` huge), `eff_sub` (5), `winMgr` (2), `envdrv` (2) | about 50 KB | Registered every frame; some may turn out not to run at the title (confirm first) |
+| P5 | **Animation:** `animdrv` (13 fns, 22,284 B: `animPoseMain` 5,180, `renderProc` 3,420, `animPaperPoseDispSub` 2,336, `animPoseEntry`...) | 22,284 B | Needed for the logo's Mario; the title needs it only if Mario is shown |
+| P6 | **After milestone 1:** gated set C (world, Mario, NPCs, items, map), the 155 game-code gap functions, relF (`_prolog` and map data) for the first map change; `seq_load`, `seq_game`. | the rest | |
+
+**Huge functions on the path (the "large-function" candidates):** 18 functions, 52,676 B after leaving out `spsndSFXMain`, `__spsndSFXOn`, `spsndBGMMain` and `wpadMain`: `animPoseMain` 5,180, `hudDisp` 3,612, `func_8019b0dc` 3,496, `func_800513d0` 3,464, `renderProc` 3,420, `iconGX` 3,344, `func_80050684` 3,172, `seq_logoDisp` 3,136, `func_8004fa9c` 3,048, `func_80052734` 2,660, `func_8006a3ac` 2,544, `animPoseEntry` 2,380, `animPaperPoseDispSub` 2,336, `fadeMain` 2,272, `func_8004ec64` 2,264, `animPoseRefresh` 2,216, `func_800603b0` 2,072, `func_80075b40` 2,060.
+Skipping the logo drops `seq_logoDisp` and `animPoseEntry` from this list.
+
+### Weekly allowance split
+
+I could not find a definition of "the large-function plan" in the notes (`resume.md` says `large-plan.md` was not created and its definitions were never given), so I assume it means the deferred huge and large functions. On that assumption:
+
+| Share | What | Note |
+|---|---|---|
+| **40%** | P2 + P3 + P4 non-huge: the near-misses and the unattempted `fsort` on the path | about 89 functions, 82,508 B, most with a `wip/` branch |
+| **30%** | The large-function plan, **restricted to the path's huge functions first** (list above, camera `cam_road` first) | Each costs much more than a normal function; these are the order the plan should take |
+| **15%** | P0 platform rewrites and the GX/layout work | Not decompilation; shifts weekly allowance to the porting sessions |
+| **15%** | Keep running: cleanup retries of 98-99% near-misses (they are mostly on the path anyway) and Antigravity merges | The old 25% cleanup share folds in here |
+
+relF (the former 75% strand) stops until the first map change: the title needs none of it. If you prefer to keep it going, put it at 10% taken from the first row.
+
+## 9. What I could not determine, and how to settle it
+
+- **Which drivers really run code at the title** (sets B and C are my judgement). Cheapest check: Dolphin's CPU profiler or a breakpoint list on the harness build, or a run with `hybrid` builds that stub each gated driver in turn and watch for a difference. Until then A+B is an estimate, and the real path is somewhere between A and A+B+C.
+- **The NW4R layout closure** (238 functions) was followed through vtables that the dtk output keeps as `lbl_8050....` data; virtual calls through objects created elsewhere (for example pane types built by `Layout::Build`) may add more. Treat it as a lower bound.
+- **Function pointers inside script data** other than the logo script and the vtables were not followed; event scripts of the title are not known to exist (the title seems to use none).
+- **Percentages** are "Line %" from `remeasure.md` (2026-12-19) or the parked value; for near-misses whose branch does not build, there is no value.
+- **Whether skipping the logo is safe**: `seq_titleInit` does not obviously depend on logo state, but the logo loads textures (`holdSidewaysTpl`) and primes `sptexture`/`msg`; test it.
+- **Whether `wpadGetButtonsPressed(0) >> 8 & 1`** is the button that maps to the 3DS A or START: from the `WPAD_BUTTON_*` bits it is probably the Wii A button (bit 8): check in `wpadmgr.c`.
+- **GalaxyCTR coverage** is by name only (section 4.3).
