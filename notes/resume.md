@@ -2,6 +2,14 @@
 
 Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator loop: `CLAUDE.md`.
 
+## PAUSED (2026-12-20)
+User paused all new matching while studying GalaxyCTR to pick the functions the 3DS boot path needs. Start no new functions until told.
+- **Last attempt finished:** relf_02 batch 19 (`func_80c497bc`, 100%, 3 builds), landed. Master `12fea93` pushed through `safe_push.py` (main.dol OK, relF.rel OK) after merging the 5 `cleanup/work` commits (`func_800524d0`, `func_80022590`, `func_80c48188`, `func_80c45dd4`, `func_8016bbf4`; `check_matches --commits`: checked 5, not exactly 100%: 0; cleanup/work is now an ancestor of master).
+- **Processes:** none of mine running (checked python/ninja/objdiff list; nothing of Antigravity touched). Tier 0 never started, so nothing to resume there. `remeasure.py` finished (880 branches, `notes/remeasure.md`).
+- **relF queues:** relf_02 stopped before batch 20/599 (`func_80c498cc:196`; batches 1-19 done in address order; wip near-misses: `func_80c487dc` 86.57, `func_80c48990` 99.94, `func_80c491f8` 99.56, `func_80c49308` 84.62, `func_80c49458` 98.03, `func_80c495fc` 89.83). relf_01: 35/53 exact, 18 near-misses on wip, unlinked. relf_03 queued (217), relf_04 near-miss `func_80ca9864` 99.71%, relf_00 5/5 exact but unlinked.
+- **large-plan / Tier 0 / harness coverage check:** `notes/large-plan.md` not created; Tier 0 and coverage check not started (definitions never given). Ranking would come from `notes/remeasure.md`.
+- **To resume:** `python -I notes/tools/phase3_queue.py next relf_02.c`, launch one `decomp-matcher` (sonnet; effort low for tiny/small) per the coordinator loop in `CLAUDE.md`, then `land.py relf_02.c`. Cleanup retries: a quarter of each window. Re-run `remeasure.py` after master changes if wanted.
+
 ## Phase 3b (started 2026-12-12; plan: `phase3b-plan.md`, counts: `remaining-work.md`)
 Phase 3 ended with `search.c` (#116, last plan row). Two strands, approved by the user 2026-12-12; roughly 75% of each usage window for A, 25% for B.
 Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`, file `SPM_harness/emulator.lock`; `dolphin_test.py` and `azahar_test.py` take it, waiting up to an hour).
