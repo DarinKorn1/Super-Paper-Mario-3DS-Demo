@@ -153,6 +153,9 @@ Only one emulator at a time across both folders (lock: `notes/tools/emu_lock.py`
       (pool 0xaa vs 0x63).
     - The 98% list is done. Waiting on cleanup/work for the main session's merge (after 49c7ee0): cfdac2a func_800524d0,
       f7f1a30 func_80022590, 18b845f func_80c48188, b4d28f3 func_80c45dd4, eaa6e50 func_8016bbf4.
+  - PAUSED 2026-12-20 on request. Stop point: the 95-98% band is NOT started (no function in it tried yet). Resume at the
+    first 95.00-97.99% row of notes/deferred.md, in list order; build each wip once unchanged first. cleanup/work is clean at
+    eaa6e50; nothing uncommitted in spm-decomp-cleanup.
     - Tricks that worked this round: `/ 2` for `* 0.5f` (fixes fmadds/fmuls operand order), splitting a statement into its own
       line to stop fusing, `case N: break;` for a dead `b`, a doubled `x != 0 || x != 0` for a `bne`+`beq` pair, a relF float
       table entry instead of a literal (check the original's `@ha` symbol), reading a field before an `if`.

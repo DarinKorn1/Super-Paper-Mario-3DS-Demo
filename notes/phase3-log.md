@@ -1947,3 +1947,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2793 | relf_02.c | func_80c49688 | small | 104 | yes | 100 | 1 | 7ddc5da | straight match |
 | 2794 | relf_02.c | func_80c496f0 | small | 80 | yes | 100 | 1 | 1051147 | straight match |
 | 2795 | relf_02.c | func_80c49740 | small | 124 | yes | 100 | 1 | 8c540c7 | straight match |
+| 2796 | relf_02.c | func_80c497bc | medium | 272 | yes | 100 | 3 | d53d7d4 | i declared before p fixed regs |
