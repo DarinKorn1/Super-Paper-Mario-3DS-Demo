@@ -1944,3 +1944,6 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2790 | relf_02.c | func_80c494f0 | small | 128 | yes | 100 | 1 | b4837c3 | pool array base, easy |
 | 2791 | relf_02.c | func_80c49570 | medium | 140 | yes | 100 | 1 | 8d75e0c | straightforward event cmd |
 | 2792 | relf_02.c | func_80c495fc | medium | 140 | incomplete | 89.83 | 6 | wip/func_80c495fc fc0ac7c | pane boundary index codegen: MWCC strength-reduces pane*8 and pane*2+1 into one add/lfs 0x4; original keeps separate shifts |
+| 2793 | relf_02.c | func_80c49688 | small | 104 | yes | 100 | 1 | 7ddc5da | straight match |
+| 2794 | relf_02.c | func_80c496f0 | small | 80 | yes | 100 | 1 | 1051147 | straight match |
+| 2795 | relf_02.c | func_80c49740 | small | 124 | yes | 100 | 1 | 8c540c7 | straight match |
