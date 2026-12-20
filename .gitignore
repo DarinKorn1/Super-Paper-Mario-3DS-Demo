@@ -28,3 +28,7 @@ spm3ds-demo/notes-screen/
 .claude/settings.local.json
 # Dolphin test worktree of spm-decomp (branch test/dolphin; game files + build output inside)
 spm-decomp-test/
+
+# 3DS port reference repos (read-only, cloned separately)
+galaxyctr-beta/
+MKW-3DS/
