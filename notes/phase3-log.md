@@ -1943,3 +1943,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2789 | relf_02.c | func_80c49458 | medium | 152 | functionally complete | 98.03 | 3 | wip/func_80c49458 8cf9a14 | only register numbering differs; loop over global struct |
 | 2790 | relf_02.c | func_80c494f0 | small | 128 | yes | 100 | 1 | b4837c3 | pool array base, easy |
 | 2791 | relf_02.c | func_80c49570 | medium | 140 | yes | 100 | 1 | 8d75e0c | straightforward event cmd |
+| 2792 | relf_02.c | func_80c495fc | medium | 140 | incomplete | 89.83 | 6 | wip/func_80c495fc fc0ac7c | pane boundary index codegen: MWCC strength-reduces pane*8 and pane*2+1 into one add/lfs 0x4; original keeps separate shifts |

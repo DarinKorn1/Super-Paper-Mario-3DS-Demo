@@ -18208,6 +18208,20 @@
   },
   "size": 140
  },
+ "relf_02:func_80c495fc": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "result": {
+   "logged": true,
+   "note": "pane boundary index codegen: MWCC strength-reduces pane*8 and pane*2+1 into one add/lfs 0x4; original keeps separate shifts",
+   "pct": 89.828575,
+   "ref": "wip/func_80c495fc fc0ac7c",
+   "time": 1797804331
+  },
+  "size": 140
+ },
  "relf_04:func_80ca9864": {
   "builds": 4,
   "cap": 4,
