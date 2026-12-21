@@ -457,32 +457,34 @@ Result: **10 of 10 consistent with the rule "cosmetic labels are only given to c
 
 The 36 unfinished title-path functions (section 10, sound and `wpadMain` excluded). Near-miss source = the `wip/<function>` branch tip, compiled and classified as in 12.1. The percentages in the "was" column are the old `remeasure.md` values and can be stale (for instance `camInit` is listed at 47.84% but 215 of its 255 instructions are identical today).
 
-**Usable for the port now (REG_ONLY / POOL_ONLY / ORDER_ONLY): 2 functions, 1,620 B**
+**Hand review, 2026-12-21 (session A).** For each function I read every differing hunk and, where the classifier could not see it, compared the data behind the difference: pool constants by value (every `lfs`/`lfd` pool entry, original against ours, as raw bytes), string-pool offsets by the string found at each offset, and the symbol and call lists. Method files are in the scratchpad, not in the repo.
 
-| Function | Unit | Bytes | Was | Label |
+**Usable for the port now: 7 functions, 6,868 B** (source = the `wip/<function>` branch tip; none is on master yet)
+
+| Function | Unit | Bytes | Label | Why every difference keeps the meaning |
 |---|---|---|---|---|
-| `camMain` | camdrv | 1,260 | not applied | REG_ONLY (321 of 327 instructions identical) |
-| `func_8019beb4` | treasuremap | 360 | not applied | REG_ONLY (89 of 92 identical) |
+| `camMain` | camdrv | 1,260 | REG_ONLY | register numbers only (321 of 327 instructions identical) |
+| `func_8019beb4` | treasuremap | 360 | REG_ONLY | register numbers only |
+| `camInit` | camdrv | 1,020 | COSMETIC_MIX, reviewed | four copies of "load constant, divide, store" with the float registers renumbered and one load moved; all 105 pool references have the same values |
+| `gxsubDrawQuadGradient` | gxsub | 536 | COSMETIC_MIX, reviewed | the GX FIFO address is in r3 instead of r4 and the byte loads are scheduled before the stores; the sequence, count and offsets of the FIFO stores are identical |
+| `msg_compare` | msgdrv | 72 | COSMETIC_MIX, reviewed | the same four instructions in another order (link-register save and the load of `msgStrings` swapped) |
+| `func_80131ee8` | mario_hit | 1,832 | LOGIC, reviewed | string-pool base is another object (offsets 0x53... against 0x37...) but the five strings at those offsets are identical (`A_1_b`, `A_4_b`, `A_1_c`, `A_4_c`, `A_4`); the rest is a float-register swap; all 54 pool references equal |
+| `spmarioInit` | spmario | 1,788 | LOGIC, reviewed | r30/r31 swapped, two `addi rX,rY,0` written as `mr`, string offsets differ but the strings are the same (`default`, the SJIS "already registered" message, the assert line 0x2e9), jump tables and calls identical |
 
-**COSMETIC_MIX, to review by hand: 4 functions, 2,064 B**
+**Not usable:** `itemTypeNameToId` (344 B, LOGIC) is a real error: its second prefix string is `ITEM_ID_KEY_` where the original has `ITEM_ID_COOK_` (the third is `ITEM_ID_CARD_` in both). Stays in the queue. **`parsePush` (436 B) is exact on master**: `270b299` ("Decompile parsePush (cleanup retry ...)") is in `master`'s history (session C merged `cleanup/work`), so it leaves the list; `msgGetCommand`, `shadowCharShadowDisp_Projection` and `func_801161b0` from 12.1 are there as well. Caution for the port: `camMain` and `camInit` live in `camdrv.c`, which session B has uncommitted edits in (claim `cam3dMain`), so merge by function, not by file.
 
-| Function | Unit | Bytes | Was | Note |
-|---|---|---|---|---|
-| `camInit` | camdrv | 1,020 | 47.84% | 215/255 identical; registers and order only |
-| `gxsubDrawQuadGradient` | gxsub | 536 | 68.35% | 101/139 identical |
-| `parsePush` | parse | 436 | 86.29% | `addi` immediates flagged; an exact fix exists on a cleanup branch (`270b299`), check whether it is merged |
-| `msg_compare` | msgdrv | 72 | 80.0% | 16/20 identical |
+**Still LOGIC, in the queue: 15 functions, 7,660 B** (`fadeEntry` 2,040, `FontGetMessageWidthLine` 848, `marioInit` 788, `marioReset` 536, `HSV2RGB` 496, `func_8005bd04` 468, `lightInit` 436, `msgInit` 376, `JUTFont_CodeToGlyph` 368, `itemTypeNameToId` 344, `shadowCharShadowInit` 232, `FontDrawStart` 224, `msgSearch` 216, `FontDrawColor` 156, `getTag` 132). Not reviewed by hand.
 
-**LOGIC, stays in the queue: 17 functions, 11,400 B** (`fadeEntry` 2,040, `func_80131ee8` 1,832, `spmarioInit` 1,788, `FontGetMessageWidthLine` 848, `marioInit` 788, `marioReset` 536, `HSV2RGB` 496, `func_8005bd04` 468, `lightInit` 436, `msgInit` 376, `JUTFont_CodeToGlyph` 368, `itemTypeNameToId` 344, `shadowCharShadowInit` 232, `FontDrawStart` 224, `msgSearch` 216, `FontDrawColor` 156, `getTag` 132). Expect about 4 in 10 of the LOGIC labels to be same-meaning rewrites (12.1), so a hand look at the 85%+ ones (`func_80131ee8`, `spmarioInit`, `itemTypeNameToId`) is the cheapest next step; the classifier shows the first reason for each.
+A fix to my tooling: the compile helper had read the `wip/` source in the console code page, so any source with Japanese text (such as `spmarioInit`) compiled with garbled strings. After switching to UTF-8 all 22 labels were rerun and none changed; `spmarioInit` only looked different because of it.
 
 **No near-miss source that compiles or exists, so no label: 13 functions**
 - compile against today's headers fails (9): `cam3dMain` 4,688, `FontDrawMessageMtx` 1,928, `_JUTFont_DrawPos` 1,192, `parseGet1Next` 840, `func_8005885c` 696, `msgdrvMain` 488, `animGroupBaseAsync` 328, `textureGroupEntry` 320, `func_801a2ec4` 48 (the `wip/` source needs to be ported to the current headers first; this was already the "does not build" state in `remeasure.md`).
 - huge, deferred, no source (3): `animPoseEntry` 2,380, `fadeMain` 2,272, `homebuttonMain` 2,180 (stub candidate).
 - not attempted (1): `fsort` 1,456.
 
-**What this changes in the milestone count.** Of the 33,780 B unfinished for a silent title, 1,620 B can already be used, 2,064 B need a review, and 11,400 B are labelled LOGIC. The remaining 18,700 B have no near-miss to judge (13 functions). **NW4R:** none of the 124 NW4R functions that ran has a near-miss branch (all are unsplit `func_802e...` code without source), so there is nothing to label there; see 15.
+**What this changes in the milestone count.** Of the 33,780 B unfinished for a silent title, 6,868 B (7 functions) can already be used, 436 B (`parsePush`) is done on master, 7,660 B (15) are LOGIC, and 18,700 B (13) have no near-miss to judge. **NW4R:** none of the 124 NW4R functions that ran has a near-miss branch (all are unsplit `func_802e...` code without source), so there is nothing to label there; see 15.
 
-## 15. NW4R: how to do the 124 functions that ran (proposal, not started)
+## 15. NW4R: how to do the 124 functions that ran (proposal; pilot of 10 done 2026-12-21, results at the end)
 
 **What the 124 are.** Of the 239 functions (62,056 B) reachable through layout vtables, 124 (30,148 B) ran at the title: 44 tiny (1,308 B), 24 small (2,352 B), 48 medium (12,312 B), 6 large (6,276 B), 2 huge (7,900 B). The other 115 (31,908 B: 48 tiny, 18 small, 40 medium, 6 large, 3 huge) are needed later (window, text box, other menus), not for the title.
 
@@ -501,6 +503,29 @@ The 36 unfinished title-path functions (section 10, sound and `wpadMain` exclude
 
 **Recommendation.** Option A, in this order: (1) the version-match tables (no builds); (2) a pilot of 10 functions with and without the draft; (3) if the pilot averages 2 builds or fewer, the whole 124 (title-path first), otherwise fall back to B only for the classes that do not match, in particular the 2 huge ones (7,900 B), which the matching rules defer anyway. B is the contingency, not the first choice, because the full game needs the full library and A produces it.
 
+
+### 15.1 Pilot results (2026-12-21, worktree `spm-decomp-nw4r`, branch `nw4r/pilot`, commit on that branch only)
+
+**Version check first.** The Layout class matches Petari/Galaxy: size 0x24, same members (anim list +4, root pane +0x10, group container +0x14, size +0x18/+0x1c, origin type +0x20), Pane size 0xd4 and `mbUserAllocated` at 0xd2. Galaxy has 13 Layout virtuals, SPM has 11 (two extra `CreateAnimTransform` overloads); SPM's `Rect` field order is left, top, right, bottom (the old SPM header had bottom and right swapped; fixed). The SDK-style code is compiled with `-use_lmw_stmw off` (found from `__dt__`: the original saves with `_savegpr_27`, not `stmw`); compiler is the same GC/3.0a5.2 as the game code.
+
+**Unit.** `src/nw4r/lyt_layout.cpp`, split 0x802EB4F0-0x802EBFC4. Measured with `fdiff.py --root` (compile and compare the disassembly; the official report % was not available because a full worktree build was not run, so "exact" here means 0 differing lines).
+
+| Function | Size | Arm | Builds | Result |
+|---|---|---|---|---|
+| `__dt__` | 284 | with draft | 2 | exact |
+| `BindAnimation` | 36 | with draft | 1 | exact |
+| `CalculateMtx` | 32 | with draft | 1 | exact |
+| `GetLayoutRect` | 100 | with draft | 6 | 21 of 26 lines; only float-pool order and one store order differ |
+| `CreateAnimTransform` | 388 | with draft (partial) | 2 | compiles, 105 vs 110 lines, structure close, not matched |
+| `__ct__` | 68 | no draft | 1 | exact apart from the pool label |
+| `UnbindAnimation` | 36 | no draft | 1 | exact |
+| `Draw` | 32 | no draft | 2 (one header fix) | exact |
+| `Animate` | 32 | no draft | 1 | exact |
+| `BuildPaneObj` | 524 | no draft | 6 | 121 of 144 lines; only the r31/r4 copy order differs |
+
+**Reading it.** Arm A (draft): 3 exact of 5, avg 2.4 builds. Arm B (no draft): 3 exact + 1 pool-label-only of 5, avg 2.2 builds. For tiny functions the draft makes no measurable difference: the asm is a few lines either way and the SPM headers already described the vtable. The draft helped most where the logic is long and non-obvious (`__dt__`, the anim-list loop with `Erase`). It helped least on `CreateAnimTransform` (Galaxy's version is a thin wrapper around a different structure) and `GetLayoutRect` (compiler pool order). Most of the cost was header work (virtual signatures, `Rect` constructor, pane subclass sizes), which is a one-off for the whole `lyt` namespace and does not depend on a draft.
+
+**Recommendation.** Do the remaining NW4R functions with the draft when the draft exists and its class layout was checked (as here), but do not wait for it: for tiny and small functions it is not needed. Budget about 2 builds for tiny and small, 5 to 6 for medium, as for the main game code. Do the header work once per class first (Pane, Material, Picture, TextBox, Window) because every function in the namespace needs it. Master push and the official % need a full build in the worktree and a clean `spm-decomp` master, so nothing from the pilot was pushed to master; the exact functions are on `nw4r/pilot`.
 
 ## 16. Added 2026-12-21: undecompiled GQR5 setter for `hitdrv` (title-path queue)
 
