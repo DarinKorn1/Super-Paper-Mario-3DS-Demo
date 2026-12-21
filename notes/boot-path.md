@@ -405,7 +405,7 @@ I could not measure function sizes or percent-equal from the Galaxy side: Petari
 
 ## 12. Matching rule draft: "register/ordering only" or "changes logic"
 
-**Script (draft, not run on the queue): [notes/tools/classify_diff.py](tools/classify_diff.py).** It takes the original function (dtk `.s`) and ours (the same disassembly `fdiff.py` makes) and returns one of `IDENTICAL`, `REG_ONLY`, `POOL_ONLY`, `ORDER_ONLY`, `COSMETIC_MIX`, `LOGIC`, with the reasons for a `LOGIC`. `--selftest` runs 5 invented snippets (no game code) and passes: renamed register, swapped `beq`/`bne`, changed immediate, two independent `li` swapped, two stores swapped.
+**Script (draft, not run on the queue): [notes/tools/classify_diff.py](tools/classify_diff.py).** It takes the original function (dtk `.s`) and ours (the same disassembly `fdiff.py` makes) and returns one of `IDENTICAL`, `REG_ONLY`, `POOL_ONLY`, `ORDER_ONLY`, `COSMETIC_MIX`, `LOGIC`, with the reasons for a `LOGIC`. `--selftest` runs 5 invented snippets (no game code) and passes.
 
 **Procedure.**
 1. Normalise labels (already in `fdiff.py`).
@@ -414,7 +414,37 @@ I could not measure function sizes or percent-equal from the Galaxy side: Petari
 4. A function is **cosmetic** when every hunk is one of those three. That feeds the existing "good enough" rule (≥ 98%, 3 attempts); a `LOGIC` result at a high percentage means the source differs in meaning, so it goes to "cleanup retries" even at 95%+.
 5. Where it will be wrong: (a) an instruction reorder across a possibly aliasing load and store (the check is conservative, so these show as LOGIC, not missed); (b) a changed constant that happens to appear elsewhere (the multiset test can miss swapping two equal-count constants: `check_values.py` stays the arbiter); (c) a different but equivalent opcode (`mr` vs `ori`, `cntlzw` forms): shows as LOGIC though it is cosmetic. It never says a function is matched.
 
-**Before using it on the queue**, check ten known near-misses by hand, five cosmetic and five not, and tune the rules. Not done (the request was to draft only).
+**Validated on 2026-12-21: see 12.1** (10 real cases and 20 mutants). It was then run on the unfinished title-path functions (section 14), not on the whole queue.
+
+### 12.1 Validation on real code (2026-12-21) and the fixes it caused
+
+**Method.** `git log --all` in `spm-decomp` has pairs "WIP <fn> (measured 99.x%)" followed by "Decompile <fn> (cleanup retry ...)" (20 functions). For each, the near-miss version is the unit source at the WIP commit; I compiled it with the unit's own flags from `build.ninja` (compiler run directly on a copy under the scratchpad, nothing written in the repo, no `build.py` attempts used), disassembled it with `dtk`, and ran `classify_diff.py` against the original `.s`. The ground truth is the source change of the final fix (what the retry commit actually edited). 10 of the 20 could be compiled (the other 10: two touch only relF, one has no WIP source, seven do not compile any more against today's headers: "illegal function overloading" and similar).
+
+| Function | What the fix changed in C | Label (final script) | Verdict |
+|---|---|---|---|
+| `shadowCharShadowDisp_Projection` | order of two declarations | REG_ONLY | agree |
+| `mobj_sui_15` | removed a temporary variable | REG_ONLY | agree |
+| `parsePush` | order of two statements, `d = ++depth` | COSMETIC_MIX (addi immediates flagged) | agree (review step catches it) |
+| `func_801cce10` | removed temporaries; stack frame differed | COSMETIC_MIX | agree |
+| `func_800524d0` | regrouped a float expression (changes fused multiply-add use) | LOGIC | agree (rounding can differ) |
+| `wiiDvdCheckThread` | `* 0.5f` became `/ 2` (other constant and opcode) | LOGIC | agree |
+| `func_801161b0` | null check written as a conditional expression (same meaning, other branch layout) | LOGIC | same meaning, so a false alarm |
+| `msgGetCommand` | `u8`/`char` casts (same meaning, other extend/load instructions) | LOGIC | false alarm |
+| `func_80022590` | `if` restructured around a temp (same meaning) | LOGIC | false alarm |
+| `func_801bcc8c` | condition inverted and branches swapped (same meaning) | LOGIC | false alarm |
+
+Result: **10 of 10 consistent with the rule "cosmetic labels are only given to changes that did not change the instruction mix or data flow"**: 4 of 4 cosmetic fixes were labelled cosmetic, 2 of 2 real changes were LOGIC, and 4 same-meaning rewrites were labelled LOGIC (the script cannot prove them equal, so they stay in the queue: it is conservative, not wrong). No cosmetic label on a function whose fix changed behaviour.
+
+**Mutation check (the sample has no behaviour-changing fixes, so I made some).** For the same functions, the final source was altered (first integer constant + 1, first `==` to `!=`, `<` to `>`, or `+` to `-`) and recompiled: 20 mutants, 14 compiled, **14 of 14 labelled LOGIC**, none cosmetic.
+
+**What the first version got wrong, and the fixes (all in the script).**
+1. Unnamed pool labels differ in name (`lbl_805af7c4` in the original, `"@1907"` in ours): all anonymous pool references now compare equal; the reference *kind* (`@ha`/`@l`/`@sda21`) is compared; the value behind it is left to `check_values.py`.
+2. A named variable (`work`) against the original's unnamed data (`lbl_...`) was reported as a symbol difference: now blanked the same way.
+3. Register mapping had to be one-to-one per hunk, which wrongly rejected ordinary register-allocation differences (one register reused for two values in one version, two registers in the other). Replaced by a whole-function **data-flow signature** (producer shape, consumer shape, operand slot, register-blind and order-blind); it is the check that catches "a value now comes from another instruction".
+4. Stack offsets and frame size counted as immediates and as shape differences (every function with a different spill layout was LOGIC): stack slots (`N(r1)`), `addi rX, r1, N` and the frame size are now ignored.
+5. A moved instruction shows as a delete and an insert in different places: the hunk is now judged over the whole span from the first to the last change, with `addi` immediates treated as pool offsets there.
+
+**Known limits.** (a) A real `addi` constant change inside a mixed hunk is reported as COSMETIC_MIX with a "verify with check_values.py" note, never as REG/POOL/ORDER_ONLY. (b) Floating-point fusion differences (`fmadds` against `fmuls`+`fadds`) are LOGIC (they change rounding). (c) A swapped-branch rewrite is LOGIC even when equal in meaning. (d) The check does not know about aliasing between loads and stores, it only requires stores, calls and branches to keep their order. (e) A label is not a match: only the official percentage and `check_values.py` decide that.
 
 ## 13. What this addendum could not settle
 
@@ -422,3 +452,52 @@ I could not measure function sizes or percent-equal from the Galaxy side: Petari
 - A flag does not distinguish a function that ran once at init from one called every frame. For frame-rate and per-frame budgeting, a counter variant is needed.
 - relF functions (the map table fill, `_prolog`) were not instrumented; only `relMain` showed in the flags.
 - The NW4R comparison is by structure and vtable sizes only; no function was compiled and diffed. ogws was not available.
+
+## 14. Labels for the unfinished title-path functions (2026-12-21)
+
+The 36 unfinished title-path functions (section 10, sound and `wpadMain` excluded). Near-miss source = the `wip/<function>` branch tip, compiled and classified as in 12.1. The percentages in the "was" column are the old `remeasure.md` values and can be stale (for instance `camInit` is listed at 47.84% but 215 of its 255 instructions are identical today).
+
+**Usable for the port now (REG_ONLY / POOL_ONLY / ORDER_ONLY): 2 functions, 1,620 B**
+
+| Function | Unit | Bytes | Was | Label |
+|---|---|---|---|---|
+| `camMain` | camdrv | 1,260 | not applied | REG_ONLY (321 of 327 instructions identical) |
+| `func_8019beb4` | treasuremap | 360 | not applied | REG_ONLY (89 of 92 identical) |
+
+**COSMETIC_MIX, to review by hand: 4 functions, 2,064 B**
+
+| Function | Unit | Bytes | Was | Note |
+|---|---|---|---|---|
+| `camInit` | camdrv | 1,020 | 47.84% | 215/255 identical; registers and order only |
+| `gxsubDrawQuadGradient` | gxsub | 536 | 68.35% | 101/139 identical |
+| `parsePush` | parse | 436 | 86.29% | `addi` immediates flagged; an exact fix exists on a cleanup branch (`270b299`), check whether it is merged |
+| `msg_compare` | msgdrv | 72 | 80.0% | 16/20 identical |
+
+**LOGIC, stays in the queue: 17 functions, 11,400 B** (`fadeEntry` 2,040, `func_80131ee8` 1,832, `spmarioInit` 1,788, `FontGetMessageWidthLine` 848, `marioInit` 788, `marioReset` 536, `HSV2RGB` 496, `func_8005bd04` 468, `lightInit` 436, `msgInit` 376, `JUTFont_CodeToGlyph` 368, `itemTypeNameToId` 344, `shadowCharShadowInit` 232, `FontDrawStart` 224, `msgSearch` 216, `FontDrawColor` 156, `getTag` 132). Expect about 4 in 10 of the LOGIC labels to be same-meaning rewrites (12.1), so a hand look at the 85%+ ones (`func_80131ee8`, `spmarioInit`, `itemTypeNameToId`) is the cheapest next step; the classifier shows the first reason for each.
+
+**No near-miss source that compiles or exists, so no label: 13 functions**
+- compile against today's headers fails (9): `cam3dMain` 4,688, `FontDrawMessageMtx` 1,928, `_JUTFont_DrawPos` 1,192, `parseGet1Next` 840, `func_8005885c` 696, `msgdrvMain` 488, `animGroupBaseAsync` 328, `textureGroupEntry` 320, `func_801a2ec4` 48 (the `wip/` source needs to be ported to the current headers first; this was already the "does not build" state in `remeasure.md`).
+- huge, deferred, no source (3): `animPoseEntry` 2,380, `fadeMain` 2,272, `homebuttonMain` 2,180 (stub candidate).
+- not attempted (1): `fsort` 1,456.
+
+**What this changes in the milestone count.** Of the 33,780 B unfinished for a silent title, 1,620 B can already be used, 2,064 B need a review, and 11,400 B are labelled LOGIC. The remaining 18,700 B have no near-miss to judge (13 functions). **NW4R:** none of the 124 NW4R functions that ran has a near-miss branch (all are unsplit `func_802e...` code without source), so there is nothing to label there; see 15.
+
+## 15. NW4R: how to do the 124 functions that ran (proposal, not started)
+
+**What the 124 are.** Of the 239 functions (62,056 B) reachable through layout vtables, 124 (30,148 B) ran at the title: 44 tiny (1,308 B), 24 small (2,352 B), 48 medium (12,312 B), 6 large (6,276 B), 2 huge (7,900 B). The other 115 (31,908 B: 48 tiny, 18 small, 40 medium, 6 large, 3 huge) are needed later (window, text box, other menus), not for the title.
+
+**Checking the version match first (about half a day, no builds).** SPM's `Layout` vtable (`lbl_80507330`, 56 bytes) holds 11 functions, 284, 768, 388, 36, 36, 20, 36, 32, 32, 32 and 416 bytes long (10 of the 11 ran). Galaxy's `Layout` has 13 virtual functions. The first check is to map SPM's 11 slots to Galaxy's 13 by role and size (the 768-byte one is `Build`; the 36-byte ones are probably the bind/unbind pair), identify the two Galaxy slots SPM lacks, and compare data member offsets from the constructors (`__ct__Q34nw4r3lyt6LayoutFv`, 0x802eb4f0) with Galaxy's `layout.h`. Repeat per class (Pane, Picture, TexMap, Material, Group, Bounding, resource accessors, `ut::LinkList`): about 10 classes, each a small table (slot count, member offsets, sizeof). Where a class matches within one or two members, take Galaxy's source for it as the draft; where it does not, write it from the asm with Galaxy as a reference for names.
+
+**Option A: decompile with Galaxy's source as the draft (matching, the project's method).**
+- Effort, from this project's own history (`phase3-log.md`, 2,798 rows: tiny 1.4 builds and 96% exact, small 1.8 / 88%, medium 3.1 / 64%, large 6.4 / 27%, huge deferred): for 122 functions without a draft, about 62 + 43 + 149 + 38 = **290 builds**, **about 96 exact (79%)**, 26 left at near-miss or deferred, and about 63 subagent runs (tiny and small batch 8–10 and 5 per run: about 9 runs; medium and large one each: 54).
+- With a draft: the structure and names come for free, so I would expect fewer builds, but that is a guess: Galaxy is a later NW4R and the compiler flags may differ in small things (inlining of the ut helpers). **Measure before promising**: pilot on 10 functions of `Layout` and `Pane` with and without the draft, count builds and exact results, then scale. A fair range for the whole 124 is **150 to 290 builds**, 1 to 3 weeks at the current pace (the pace depends on the weekly allowance, which I do not measure here).
+- Cost outside matching: the header work (struct layouts and vtables, about 10 classes) and `#ifdef __3DS__` free code (Galaxy's port edits in `lyt_material.cpp` and `lyt_common.cpp` are separate and MIT).
+- Result: all of `lyt` ends up as C in the decomp, so the later menus (pause, file select, windows, text boxes) are covered by the same work; the 115 other functions follow with the same method. The whole closure is about 239 functions, 62 KB.
+
+**Option B: a 3DS-only layout player (not matching, written later).**
+- The game's own title code calls the NW4R API (`Layout::Build`, `Draw`, `Animate`, `GetRootPane`, `FindPaneByName`, ...), so a replacement has to provide those entry points with the right behaviour; its internals are free.
+- Scope for the title only: read the `.brlyt`/`.brlan`/TPL data, build the pane tree, draw pictures through Citro3D quads (GalaxyCTR's `tev_compile.cpp` handles the TEV), animate with key frames. Windows and text boxes would still be needed for later screens.
+- Size: Galaxy's whole `lyt` is 4,242 lines; a title-only subset is probably **1,500 to 2,500 lines** of new C/C++, written once, with no matching builds but verification by screenshot against Dolphin (the harness can do that). Effort 1 to 2 weeks, but the work is **thrown away or redone** when the other screens need the full library, and it adds a second implementation to keep in step with the game's data formats.
+
+**Recommendation.** Option A, in this order: (1) the version-match tables (no builds); (2) a pilot of 10 functions with and without the draft; (3) if the pilot averages 2 builds or fewer, the whole 124 (title-path first), otherwise fall back to B only for the classes that do not match, in particular the 2 huge ones (7,900 B), which the matching rules defer anyway. B is the contingency, not the first choice, because the full game needs the full library and A produces it.
+
