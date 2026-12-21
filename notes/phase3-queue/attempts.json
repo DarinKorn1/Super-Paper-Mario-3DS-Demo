@@ -19853,16 +19853,24 @@
   "size": 348
  },
  "shadowdrv:shadowCharShadowDisp_Projection": {
-  "builds": 7,
-  "cap": 7,
+  "builds": 8,
+  "cap": 8,
   "good_enough": true,
   "last": "only numbering/labels/pool",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "frame/locals: block-scoped Vec3 inits, drawCount cond; f27/f28 swap left",
    "pct": 99.88764,
    "ref": "wip/shadowCharShadowDisp_Projection f71d6c8",
    "time": 1797068152
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "wip reapplied; only f27/f28 swap of k1/k2 left, GOOD-ENOUGH",
+   "pct": 99.88764,
+   "ref": "wip/shadowCharShadowDisp_Projection-2 8b78e4e",
+   "time": 1797893723
   },
   "size": 1068
  },
