@@ -10711,16 +10711,24 @@
   "size": 36
  },
  "imgdrv:func_80075554": {
-  "builds": 8,
-  "cap": 8,
+  "builds": 14,
+  "cap": 14,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "only diff besides labels: load order of the two offscreenId != -1 args (sub1 loaded first in original)",
    "pct": 99.87599,
    "ref": "wip/func_80075554 eea0966",
    "time": 1796767241
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "retry: tlut args written as (x != -1 ? 1UL : 0UL) fixed arg register order; header got real prototypes for func_80075554/func_80075b40",
+   "pct": 99.90765,
+   "ref": "wip/func_80075554-2 fa1f09f",
+   "time": 1797894324
   },
   "size": 1516
  },
