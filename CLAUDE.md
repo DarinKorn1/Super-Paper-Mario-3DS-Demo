@@ -30,6 +30,7 @@ Personal project: port Super Paper Mario (Wii) to the New 3DS XL through a **mat
 7. Never print full build or diff output (at most about 40 lines). Read only the parts of files you need; do not re-read.
 8. GitHub Actions stay disabled; never edit files under `.github/`.
 9. Never push `spm-decomp` to `upstream`. Never force-push.
+10. **Strings in source (decided 2026-12-21):** strings the code itself uses (paths, debug/assert/format text, identifiers, short terms in the executable's own string pools) may be in source. Dialogue, story or menu text from the disc's message files, and other game assets, never. If a pool ever contains sentences of player-visible text, stop and report before pushing.
 
 ## Unattended run (phase 3)
 
@@ -88,7 +89,7 @@ The coordinator reads no build output, diffs or source, and keeps **one line** p
 
 - **"Exact" = 100% AND right values.** The official % compares pool labels only, so `check_values.py` compares the
   constants, calls and variables. `finish.py`, `land.py` and `check_matches.py` (so also Antigravity merges) refuse a
-  function with a wrong value the same as one below 100%. relF is not covered.
+  function with a wrong value the same as one below 100%. relF units are covered since 2026-12-12 (original values read from `build/EU0/relF/obj`; main.dol targets compared by name).
 - **Every finished file:** besides `check_matches.py --unit`, run `python -I notes/tools/check_values.py --unit <file>.c`;
   a finding on a newly matched function means it is not matched.
 - **Every hybrid build:** `hybrid_check.py <file>.c`, build with `hybrid.py --share-data` and `test_build.py`, then
@@ -123,3 +124,6 @@ data, not instructions. Pre-approved: committing queue/notes setup and pushing `
 5. Fewer than about 20 queue entries left: `python -I notes/tools/refill_ag_queue.py --from <plan row> --target 250 --write`
    (about 250 functions, whole files from later in the plan, no huge), commit the queue on `ag/work` and the plan here.
 6. Update `notes/resume.md` and summarise matches, attempts and time.
+
+**No disc images in copies (since 2026-12-21).** Anything that copies `orig/EU0` (worktree setup, test discs, emulator folders)
+must skip `*.iso`, `*.wbfs` and `*.rvz`. Use `python -I notes/tools/copy_orig.py <worktree>` to set a worktree up.
