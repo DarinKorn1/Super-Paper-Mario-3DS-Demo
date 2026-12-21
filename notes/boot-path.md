@@ -453,14 +453,6 @@ Result: **10 of 10 consistent with the rule "cosmetic labels are only given to c
 - relF functions (the map table fill, `_prolog`) were not instrumented; only `relMain` showed in the flags.
 - The NW4R comparison is by structure and vtable sizes only; no function was compiled and diffed. ogws was not available.
 
-## 10. Added 2026-12-21: undecompiled GQR5 setter for `hitdrv` (title-path queue)
-
-The port replaces the paired-single load `psq_lx ..., 1, 5` in `hitLoadS16` (`hitdrv.c`, branch `port/3ds`, change #3) with C that
-uses the scale last written by `evt_env.c`. The original sets GQR5 (s16 load scale) somewhere that is **not decompiled**: it is not in
-`hitdrv.c` or `evt_env.c`'s `fastCastS16` path. Until it is found and decompiled, collision vertices read through `hitLoadS16` may be
-scaled wrongly. Add to P1/P4 of section 8: find the `mtspr GQR5` writer in the callers of `hitCalcVtxPosition` (`hitdrv`) in the asm
-(`build/EU0/asm`), decompile it or record the scale it writes, and replace the borrowed scale by it.
-
 ## 14. Labels for the unfinished title-path functions (2026-12-21)
 
 The 36 unfinished title-path functions (section 10, sound and `wpadMain` excluded). Near-miss source = the `wip/<function>` branch tip, compiled and classified as in 12.1. The percentages in the "was" column are the old `remeasure.md` values and can be stale (for instance `camInit` is listed at 47.84% but 215 of its 255 instructions are identical today).
@@ -508,4 +500,13 @@ The 36 unfinished title-path functions (section 10, sound and `wpadMain` exclude
 - Size: Galaxy's whole `lyt` is 4,242 lines; a title-only subset is probably **1,500 to 2,500 lines** of new C/C++, written once, with no matching builds but verification by screenshot against Dolphin (the harness can do that). Effort 1 to 2 weeks, but the work is **thrown away or redone** when the other screens need the full library, and it adds a second implementation to keep in step with the game's data formats.
 
 **Recommendation.** Option A, in this order: (1) the version-match tables (no builds); (2) a pilot of 10 functions with and without the draft; (3) if the pilot averages 2 builds or fewer, the whole 124 (title-path first), otherwise fall back to B only for the classes that do not match, in particular the 2 huge ones (7,900 B), which the matching rules defer anyway. B is the contingency, not the first choice, because the full game needs the full library and A produces it.
+
+
+## 16. Added 2026-12-21: undecompiled GQR5 setter for `hitdrv` (title-path queue)
+
+The port replaces the paired-single load `psq_lx ..., 1, 5` in `hitLoadS16` (`hitdrv.c`, branch `port/3ds`, change #3) with C that
+uses the scale last written by `evt_env.c`. The original sets GQR5 (s16 load scale) somewhere that is **not decompiled**: it is not in
+`hitdrv.c` or `evt_env.c`'s `fastCastS16` path. Until it is found and decompiled, collision vertices read through `hitLoadS16` may be
+scaled wrongly. Add to P1/P4 of section 8: find the `mtspr GQR5` writer in the callers of `hitCalcVtxPosition` (`hitdrv`) in the asm
+(`build/EU0/asm`), decompile it or record the scale it writes, and replace the borrowed scale by it.
 
