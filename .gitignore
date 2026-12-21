@@ -32,3 +32,6 @@ spm-decomp-test/
 # 3DS port reference repos (read-only, cloned separately)
 galaxyctr-beta/
 MKW-3DS/
+
+# Port worktree of spm-decomp (branch port/3ds, local only; build output inside)
+spm-decomp-port/
