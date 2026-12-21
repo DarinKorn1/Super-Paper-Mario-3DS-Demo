@@ -15816,16 +15816,24 @@
   "size": 136
  },
  "offscreen:offscreenNameToId": {
-  "builds": 3,
-  "cap": 3,
+  "builds": 4,
+  "cap": 4,
   "good_enough": true,
   "last": "only numbering/labels/pool",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "only string-pool offsets differ (earlier assert strings belong to undecompiled offscreenEntry)",
    "pct": 99.954544,
    "ref": "wip/offscreenNameToId f627e33",
    "time": 1796758943
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "retry: used master's lbl_803245c8 pool offsets; only diff is wp symbol name",
+   "pct": 100.0,
+   "ref": "b9a80ae",
+   "time": 1797893310
   },
   "size": 176
  },
