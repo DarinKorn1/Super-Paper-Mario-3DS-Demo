@@ -4,7 +4,8 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Claims (check before starting a function; add `<function> — <session> — <time>`; remove the line when finished)
 Session B works the measured list from the largest down, session C from the smallest upward.
-- animPoseRelease — B — 2026-12-21 16:08
+- cam3dMain — B — 2026-12-21 16:20
+- msgPreLoad — C — 2026-12-21 16:40
 
 ## RESUMED 2026-12-21 (title path only; queue: `notes/boot-path-queue.md`)
 User resumed matching until the weekly reset (Tue ~14:00). Scope: the 36 Dolphin-measured title functions (boot-path.md sections 10-11; queue file section 2: camdrv, fontmgr, fadedrv, animdrv first, by size). Raised caps (tiny 4, small 6, medium 10, large 14, huge 20; `build.py`, earlier builds count; old records reopen). Strongest model for large/huge. Skip sound, wpadMain, spmarioInit, relF, NW4R, homebuttonMain (to be stubbed), the 29 world drivers.
@@ -19,9 +20,10 @@ User paused all new matching while studying GalaxyCTR to pick the functions the 
 - **To resume:** `python -I notes/tools/phase3_queue.py next relf_02.c`, launch one `decomp-matcher` (sonnet; effort low for tiny/small) per the coordinator loop in `CLAUDE.md`, then `land.py relf_02.c`. Cleanup retries: a quarter of each window. Re-run `remeasure.py` after master changes if wanted.
 
 ## Cleanup RESUMED 2026-12-21 (until the weekly reset, Tue ~2 PM; large/huge allowed; title-path list in `boot-path.md` first, then the 95-98% band)
-No session-B claims were listed in this file. On `cleanup/work` (spm-decomp-cleanup, not yet merged; `check_matches --commits master..cleanup/work`: 5 checked, 0 not exact), all exact + `check_values` 0 findings:
+Session C (me). MERGED to master and pushed 2026-12-21 via safe_push (both checksums OK). Landed (`check_matches --commits master..cleanup/work`: 5 checked, 0 not exact), all exact + `check_values` 0 findings:
 `shadowCharShadowDisp_Projection` (2 builds: declare `k2` before `k1`), `parsePush` (4: `s32 d = ++work.depth;`, `level = 0` before `state = 0`), `msgGetCommand` (3: `u8 c = (u8) *command;` with `switch ((char) c)`), `func_801161b0` (2: null case goes through the shared tail via a nested ternary), `func_800e0a84` (1: wip unchanged is exact now).
 Tried, unchanged (all on their wip branches): `animPoseRelease` (6 builds, group/texGroup r29/r30 swap, 5 declaration shapes), `lightGetNearObj` (4, i/s register swap), `func_800808f0` (4, commuted `add` of entry base), `func_8014209c` (2, one `fneg` scheduled before the store), `evt_cam3d_evt_zoom_in` (2, a5/a6 r23/r28). Pool-blocked: `marioInit` (rodata 0x120 vs 0x20), `func_80131ee8` (string pool 0x53 vs 0x35). relF wips (`func_80c47310`) no longer cherry-pick cleanly (relf_01.c conflict): redo by hand. Next: title-path rows not yet tried (`fadeEntry`, `spmarioInit` retries, camera huge functions), then the remaining 95-98% rows (`func_8013f7e8`, `func_8016a198`, `func_8002e4c8`, `evt_mobj_kaze`).
+Remaining difference kind per stopped function (for checking the classifier): `animPoseRelease` register swap (B has since landed it exact); `lightGetNearObj` register swap (loop counter vs pointer); `func_800808f0` instruction order (commuted `add` operands) plus a label; `func_8014209c` instruction order (`fneg` vs store scheduling) plus labels; `evt_cam3d_evt_zoom_in` register swap (r23/r28); `marioInit` pool/data offset (rodata 0x120 vs 0x20) plus register; `func_80131ee8` pool offset (string 0x53 vs 0x35) plus float register swaps; `func_80c47310` not looked at (relF paused, see `deferred.md`).
 
 ## Phase 3b (started 2026-12-12; plan: `phase3b-plan.md`, counts: `remaining-work.md`)
 Phase 3 ended with `search.c` (#116, last plan row). Two strands, approved by the user 2026-12-12; roughly 75% of each usage window for A, 25% for B.
