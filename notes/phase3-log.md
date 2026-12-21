@@ -1951,3 +1951,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2797 | offscreen.c | offscreenNameToId | medium | 176 | yes | 100 | 4 | b9a80ae | retry: used master's lbl_803245c8 pool offsets; only diff is wp symbol name |
 | 2798 | shadowdrv.c | shadowCharShadowDisp_Projection | large | 1068 | functionally complete | 99.89 | 8 | wip/shadowCharShadowDisp_Projection-2 8b78e4e | wip reapplied; only f27/f28 swap of k1/k2 left, GOOD-ENOUGH |
 | 2799 | imgdrv.c | func_80075554 | large | 1516 | incomplete | 99.91 | 14 | wip/func_80075554-2 fa1f09f | retry: tlut args written as (x != -1 ? 1UL : 0UL) fixed arg register order; header got real prototypes for func_80075554/func_80075b40 |
+| 2800 | animdrv.c | animPoseRelease | large | 1012 | yes | 100 | 8 | ce3af58 | Paper-path group release needs block-local TextureGroup/AnimGroup pair (tex declared first) in its own inline; header return s32->void |

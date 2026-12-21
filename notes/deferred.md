@@ -581,3 +581,6 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 - Replay 8 (2026-12-12): near-misses `func_800680a4`, `func_80068358`, `func_80068e60`, `func_800691c0` (framedrv), `func_8005bf88`,
   `func_8005f82c` (eff_sub) and `func_8001e5f0` (ac_pendulum_crane_timing) broke their hybrids (freeze or zeroed values); which one
   is not isolated. Do not use these in a hybrid until bisected. See `dolphin-test-plan.md` section 23.
+
+## relF cleanup retries paused (2026-12-21)
+relF is paused until the first map change (`boot-path.md`). Session C (cleanup) skips every relF wip: `func_80c47310` (97.01% line, 2 lines; its wip no longer cherry-picks onto `cleanup/work`, conflict in `rel/relf_01.c`), `func_80ca9864` (relf_04, 1 line) and the other relf_01 near-misses. Resume them when relF restarts.

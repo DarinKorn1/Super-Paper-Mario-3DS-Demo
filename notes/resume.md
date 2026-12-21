@@ -2,7 +2,15 @@
 
 Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator loop: `CLAUDE.md`.
 
-## PAUSED (2026-12-20)
+## Claims (check before starting a function; add `<function> — <session> — <time>`; remove the line when finished)
+Session B works the measured list from the largest down, session C from the smallest upward.
+- animPoseRelease — B — 2026-12-21 16:08
+
+## RESUMED 2026-12-21 (title path only; queue: `notes/boot-path-queue.md`)
+User resumed matching until the weekly reset (Tue ~14:00). Scope: the 36 Dolphin-measured title functions (boot-path.md sections 10-11; queue file section 2: camdrv, fontmgr, fadedrv, animdrv first, by size). Raised caps (tiny 4, small 6, medium 10, large 14, huge 20; `build.py`, earlier builds count; old records reopen). Strongest model for large/huge. Skip sound, wpadMain, spmarioInit, relF, NW4R, homebuttonMain (to be stubbed), the 29 world drivers.
+Done: offscreenNameToId exact (master b9a80ae); shadowCharShadowDisp_Projection 99.89 and func_80075554 99.91 usable on wip/. Running: animPoseRelease. One working tree, so one function at a time; flow: matcher -> `land.py <unit>`.
+
+## (older) PAUSED (2026-12-20)
 User paused all new matching while studying GalaxyCTR to pick the functions the 3DS boot path needs. Start no new functions until told.
 - **Last attempt finished:** relf_02 batch 19 (`func_80c497bc`, 100%, 3 builds), landed. Master `12fea93` pushed through `safe_push.py` (main.dol OK, relF.rel OK) after merging the 5 `cleanup/work` commits (`func_800524d0`, `func_80022590`, `func_80c48188`, `func_80c45dd4`, `func_8016bbf4`; `check_matches --commits`: checked 5, not exactly 100%: 0; cleanup/work is now an ancestor of master).
 - **Processes:** none of mine running (checked python/ninja/objdiff list; nothing of Antigravity touched). Tier 0 never started, so nothing to resume there. `remeasure.py` finished (880 branches, `notes/remeasure.md`).

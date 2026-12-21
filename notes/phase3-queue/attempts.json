@@ -1316,16 +1316,24 @@
   "size": 212
  },
  "animdrv:animPoseRelease": {
-  "builds": 3,
-  "cap": 3,
-  "good_enough": true,
-  "last": "only numbering/labels/pool",
-  "result": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "no differing lines",
+  "previous": {
    "logged": true,
    "note": "Same body as animPoseAutoRelease's inline; header return type s32->void; only group/texGroup register swap (r29/r30) in both release paths left",
    "pct": 99.74308,
    "ref": "wip/animPoseRelease 11450c5",
    "time": 1797141102
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "Paper-path group release needs block-local TextureGroup/AnimGroup pair (tex declared first) in its own inline; header return s32->void",
+   "pct": 100.0,
+   "ref": "ce3af58",
+   "time": 1797894876
   },
   "size": 1012
  },
