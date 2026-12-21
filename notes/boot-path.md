@@ -484,6 +484,16 @@ A fix to my tooling: the compile helper had read the `wip/` source in the consol
 
 **What this changes in the milestone count.** Of the 33,780 B unfinished for a silent title, 6,868 B (7 functions) can already be used, 436 B (`parsePush`) is done on master, 7,660 B (15) are LOGIC, and 18,700 B (13) have no near-miss to judge. **NW4R:** none of the 124 NW4R functions that ran has a near-miss branch (all are unsplit `func_802e...` code without source), so there is nothing to label there; see 15.
 
+**Added 2026-12-21 (session C), msgdrv whole-pool and data work.** On master (pushed): the whole msgdrv string pool is one array in `msgdrv.c` (`msgPool`), which made `msgPreLoad`, `msgSetTalkPose`, `msgSetStayPose` and `msgWindow_Continue` exact (they were pool-blocked). The three below are not exact (the pool is now right, only registers differ) and `classify_diff.py` says REG_ONLY for each, so they are **usable for the port now (register numbering only)**; source = the `-pool` branch tip in `spm-decomp` (never on master):
+
+| Function | Unit | Bytes | Label | Source branch | What is left |
+|---|---|---|---|---|---|
+| `msgSearch` | msgdrv | 216 | REG_ONLY (classify_diff) | `wip/msgSearch-pool` | file pointer r30 vs r31 and the offset temp swapped (5 builds) |
+| `msgSearchNoFallback` | msgdrv | 188 | REG_ONLY (classify_diff) | `wip/msgSearchNoFallback-pool` | the same r30/r31 swap (2 builds; same loop as `msgSearch`) |
+| `msgLoad` | msgdrv | 340 | REG_ONLY (classify_diff) | `wip/msgLoad-pool` | `p` in r30 instead of r29 (6 builds) |
+
+Not marked: `lightInit` (436 B; `wip/lightInit-cleanup`): two separate 0xFF colour constants now give the original data layout, but the classifier says LOGIC (immediate operands) and one `addi`/`sth` order difference remains, so it stays in the queue. `msgWindow_Entry` (`wip/msgWindow_Entry-pool`): data-blocked by the jump table object and LOGIC by the classifier. `msgWindow_Clear_Main` (`wip/msgWindow_Clear_Main-pool`): switch shape differs (LOGIC).
+
 ## 15. NW4R: how to do the 124 functions that ran (proposal; pilot of 10 done 2026-12-21, results at the end)
 
 **What the 124 are.** Of the 239 functions (62,056 B) reachable through layout vtables, 124 (30,148 B) ran at the title: 44 tiny (1,308 B), 24 small (2,352 B), 48 medium (12,312 B), 6 large (6,276 B), 2 huge (7,900 B). The other 115 (31,908 B: 48 tiny, 18 small, 40 medium, 6 large, 3 huge) are needed later (window, text box, other menus), not for the title.
