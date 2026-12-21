@@ -1,6 +1,6 @@
 # Compile report: every game source for ARM
 
-Flags: `-x c++ -std=gnu++14 -march=armv6k -mtune=mpcore -mfloat-abi=hard -mtp=soft -O2 -fno-short-enums -fshort-wchar -fstack-reuse=none -fno-strict-aliasing -fno-math-errno -mword-relocations -ffunction-sections -fdata-sections -fno-exceptions -fno-rtti -w -D__3DS__ -DDECOMP -DSPM_EU0 -DVERSION_EU0 -DBUILD_VERSION=0 -DNDEBUG=1 -Iplatform/3ds/include/compat -Iinclude -Ispm-headers/include -Ispm-headers/decomp -Iplatform/3ds/include -Iplatform/3ds/host -Ibuild/EU0/include -include platform/3ds/include/compat_3ds.h -fpermissive`
+Flags: `-x c++ -std=gnu++14 -march=armv6k -mtune=mpcore -mfloat-abi=hard -mtp=soft -O2 -fno-short-enums -fshort-wchar -fstack-reuse=none -fno-strict-aliasing -fno-math-errno -mword-relocations -ffunction-sections -fdata-sections -fno-exceptions -fno-rtti -w -D__3DS__ -DDECOMP -DSPM_EU0 -DVERSION_EU0 -DBUILD_VERSION=0 -DNDEBUG=1 -Iplatform/3ds/include/compat -Iinclude -Ispm-headers/include -Ispm-headers/decomp -Iplatform/3ds/include -Iplatform/3ds/host -Ibuild/EU0/include -include platform/3ds/include/compat_3ds.h`
 
 **143 of 143 files compile, 0 fail.** (src: 137, rel: 6.)
 Classification is by the FIRST error of each file.
@@ -163,17 +163,15 @@ Classification is by the FIRST error of each file.
 | src/winmgr.c | OK | 0 |  |
 | src/wpadmgr.c | OK | 0 |  |
 
-## Strict mode (without -fpermissive), for the record
+## History: -fpermissive
 
-**137 of 143 files compile, 6 fail.** (src: 137, rel: 6.)
-
-These 6 files only fail because GCC is stricter than Metrowerks: pointer compared with integer in `spm/system.h` (`evt_ac`, `filemgr`, `memory`), function pointer to `void*` (`charmwindow`, `mario_status`), `extern` then `static` (`rel/dan.c`). The build therefore uses `-fpermissive`; no decomp edit needed.
+The first version needed `-fpermissive` for 6 files (GCC stricter than Metrowerks). It was removed 2026-12-21: `evt_ac`, `filemgr`, `memory` are fixed by `platform/3ds/include/compat/spm/system.h` (assert macros), `charmwindow` and `mario_status` by `(void *)` casts and `rel/dan.c` by `DAN_STATIC`, all under `#ifdef __3DS__` (PENDING_DECOMP_CHANGES.md #6, #7); `rvl/vi.cpp` got two enum casts. All 143 files compile without the flag; `--permissive` remains only as an experiment switch.
 
 ## Header comparison: Petari (platform/3ds/include/revolution) against spm-decomp (spm-headers/include/wii)
 
 2026-12-21. Method: the same `sizeof` compiled for ARM from each side (devkitARM, our flags) for every structure named in spm-headers' `wii/*.h` plus a few others. No path exists in both trees (spm uses `wii/`, Petari `revolution/`), so nothing was overwritten; the game code sees spm-headers, the copied `rvl/*.cpp` see Petari's.
 
-**One structure used by SPM differs:** `NANDCommandBlock`: spm-headers 184 bytes (0xB8, 0xBC only for KR0), Petari 188 bytes. SPM's `nandmgr.c` passes it to `NAND*Async` calls. The copied `nand.cpp` completes calls at once and was not checked for use of the fields. **Not guessed: decide before NAND runs.**
+**One structure used by SPM differed: `NANDCommandBlock`** (spm-headers 184 bytes = 0xB8 for EU0, Petari 188). Resolved 2026-12-21: our copy of `include/revolution/nand.h` drops Petari's trailing `simpleFlag` and static-asserts 0xB8; the copied `nand.cpp` never references the block (see PENDING_DECOMP_CHANGES.md, NAND).
 
 Equal on both sides: DVDCommandBlock 48, DVDDir 12, DVDDirEntry 12, DVDFileInfo 60, GXColor 4, GXColorS10 8, GXLightObj 64, GXRenderModeObj 60, GXTexObj 32, GXTlutObj 12, KPADStatus 132, Mtx 48, NANDBanner 61600, NANDFileInfo 140, OSContext 712, OSMutex 24, OSThread 792, OSThreadLink 8, OSThreadQueue 8, OSTime 8, OSTick 4, Vec2 8, WPADInfo 24.
 
@@ -187,12 +185,24 @@ Files changed against master in src/rel/spm-headers/config/tools, preprocessed W
 
 | File | Result |
 |---|---|
+| rel/dan.c | identical (46201 tokens) |
 | rel/relf_01.c | identical (19191 tokens) |
+| src/charmwindow.c | identical (4292 tokens) |
 | src/eff_score.c | identical (8709 tokens) |
 | src/evt_env.c | identical (16073 tokens) |
 | src/hitdrv.c | identical (20001 tokens) |
+| src/mario_status.c | identical (33513 tokens) |
 | src/system.c | identical (6827 tokens) |
 
 **All identical.**
 
 This proves only that the preprocessed Wii source is the same. It does not replace building and checking the `main.dol` / `relF.rel` checksums.
+
+## Wii build check on port/3ds (real build)
+
+2026-12-21, tree `spm-decomp-port` (branch `port/3ds`, all decomp edits listed in PENDING_DECOMP_CHANGES.md, no `-fpermissive`).
+Command: `python -I notes/tools/build.py --wii-check --root spm-decomp-port` (configure, full `ninja`, then `dtk shasum -c config/EU0/build.sha1`).
+
+Result: `ninja exit 0`, **main.dol OK, relF.rel OK**. The first run (5 edits) and the second run (after the 6 further fixes: system.h shim, casts, `DAN_STATIC`) both passed.
+
+Local-only inputs copied from `spm-decomp` (all ignored by git, none tracked): `orig/EU0/sys`, `orig/EU0/files`, `build/compilers`, `build/tools`.
