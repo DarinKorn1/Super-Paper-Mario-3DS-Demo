@@ -315,3 +315,110 @@ relF (the former 75% strand) stops until the first map change: the title needs n
 - **Whether skipping the logo is safe**: `seq_titleInit` does not obviously depend on logo state, but the logo loads textures (`holdSidewaysTpl`) and primes `sptexture`/`msg`; test it.
 - **Whether `wpadGetButtonsPressed(0) >> 8 & 1`** is the button that maps to the 3DS A or START: from the `WPAD_BUTTON_*` bits it is probably the Wii A button (bit 8): check in `wpadmgr.c`.
 - **GalaxyCTR coverage** is by name only (section 4.3).
+
+---
+
+# Addendum, 2026-12-21: measured in Dolphin, NW4R comparison, near-miss classifier
+
+Nothing in `spm-decomp` was touched and no decompilation was resumed. Scripts used live outside the project (session scratchpad); the harness files are in `C:\Users\ender\SPM_harness\instr\`.
+
+## 10. Which functions actually run (Dolphin, measured)
+
+**Method.** The original `main.dol` (the harness's copy, sha equal to `build/EU0/main.dol`) was patched in a copy: the first instruction of each of 4,895 functions (every main.dol function from 0x8001da60 to 0x8031bf00 that is game or SDK code, minus compiler helpers, `__OS*` and exception vectors) was replaced by a branch to a 16-byte trampoline. The trampoline writes one 16-bit flag into unused C++ exception-table space, runs the displaced instruction and jumps back. Dolphin ran it from a fresh user folder under `emu_lock`; the script only reads the flag block with `ReadProcessMemory` (read-only handle) and ends only the Dolphin it started. The flags show *that* a function ran, not how often or with which arguments. relF was not instrumented (only `relMain` runs from it). Nothing from the disc was written to the repo.
+
+| Run | Variant | Result |
+|---|---|---|
+| 1 | untouched boot (`SEQ_LOGO`), no input | logo (`now_seq` 0), then it fell to `SEQ_MAPCHANGE`/`SEQ_GAME` by itself after about 45 s (seq 3, 2): the game does not stop at the title when nobody presses a button |
+| 2 | `spmarioInit`'s `seqSetSeq(0,...)` patched to `seqSetSeq(1,...)` (start at the title), 12 s of idle, then key `2` (Wiimote button 2 in the harness config) | title drawn and animated (screenshot checked), key accepted, `now_seq` went 1 → 5 (`SEQ_LOAD`) within 0.5 s, load screen ran 6 s |
+| 3 | as 2, with 12 world drivers made `blr` | title identical, input accepted, 1,804 functions |
+| 4 | as 2, with 29 drivers made `blr` (`mapMain`, `mapDisp`, `hitMain`, `hitRecalcMatrices`, `marioMain`, `pouchMain`, `mobjMain`, `itemMain`, `npcMain`, `caseMain`, `acMain`, `pausewinMain`, `evtmgrMain`, `bgMain`, `shadowMain`, `animMain`, `effMain`, `envMain`, `extMain`, `imgMain`, `iconMain`, `lightMain`, `offscreenMain`, `frameMain`, `winMgrMain`, `hudMain`, `relMain`, `nandMain`, `spsndMain`) | title screenshot identical, input accepted, `now_seq` 1 → 5 | 
+
+A second, partial instrumentation (the 3,862 main.dol game-range functions not in the first set, 16 more ran, all on the load screen) was folded into the totals. One attempt that instrumented the OS/SDK tail crashed in `__OSInitAudioSystem` (its patched `DCFlushRange` is entered before the exception tables are usable; unrelated to the game) and was dropped.
+
+**Result 1: the world drivers are not needed.** In run 4 the title is drawn and answers input with all 29 drivers above stubbed to return. So `marioMain`, `npcMain`, `mapMain`, `hitMain`, `pausewinMain`, `itemMain`, `caseMain`, `acMain` etc. (set C and most of set B in section 4) can be **empty stubs for the silent-title milestone**. They are still called every frame, and they run real code in the unmodified game (run 2: 281 of the 662 predicted game functions ran, plus 69 outside set A+B), but nothing on the title depends on their result. One caveat: the milestone must not then go further than the title (`SEQ_LOAD` and the intro need the world).
+
+**Result 2: totals, measured (run 4, the minimal path: boot → title idle → input accepted → load screen started).**
+
+| | static estimate (section 4, A+B) | measured, drivers stubbed | measured, nothing stubbed (run 2) |
+|---|---|---|---|
+| game functions that run | 662 / 289,704 B | **219 / 90,516 B** | 366 / 237,664 B |
+| of which finished (linked or exact) | 541 / 133,344 B | 175 / 47,876 B | 271 / 79,904 B |
+| of which not finished | 121 / 156,360 B | **44 / 42,640 B** | 95 / 157,760 B |
+| not finished, without sound and `wpadMain` | 108 / 136,640 B | **36 / 33,780 B** | 83 / about 130,000 B |
+
+So the real hole for a silent title is **36 functions, 33,780 B**, a quarter of the static estimate. By class: 16 near-misses below 85% (11,248 B), 12 near-misses whose branch does not build or is not applied (9,844 B), 4 near-misses at 85% or better (4,400 B), 3 huge (6,832 B), 1 not attempted (`fsort`, 1,456 B). 1,353 library/SDK functions also ran (572 unnamed-by-prefix "other", 375 unnamed `func_`, 108 `GX*`, 55 `OS*`, 37 `WPAD*`, 23 `AX*`, 19 `MEM*`, 18 `WUD*`, 18 `SC*`, 17 `DVD*`, 12 `KPAD*`, 10 `VI*`).
+
+**Result 3: the worst gaps, measured (36 functions, in this order of bytes):**
+
+| Unit | Functions (bytes) | Status |
+|---|---|---|
+| `camdrv` | `cam3dMain` 4,688 (does not build), `camMain` 1,260 (not applied), `camInit` 1,020 (47.8%), `func_8005885c` 696 (does not build) = **7,664** | only 4 of the 16 camera-cluster functions are needed for the title (cam3dDraw etc. ran only with the world drivers) |
+| `fontmgr` | `FontDrawMessageMtx` 1,928 (38.9%), `_JUTFont_DrawPos` 1,192, `FontGetMessageWidthLine` 848, `HSV2RGB` 496, `JUTFont_CodeToGlyph` 368, `FontDrawStart` 224, `FontDrawColor` 156, `func_801a2ec4` 48 = **5,260** | the text path of the title menu; 8 functions, all far from matching, but small |
+| `fadedrv` | `fadeMain` 2,272 (huge), `fadeEntry` 2,040 (68.4%) = **4,312** | the fade at the title |
+| `animdrv` | `animPoseEntry` 2,380 (huge), `animGroupBaseAsync` 328, `textureGroupEntry` 320 = **3,028** | title uses 3 of the 13 |
+| `homebuttondrv` | `homebuttonMain` 2,180 (huge) | runs from the first frame; could be a stub (HOME menu) |
+| others | `func_80131ee8` 1,832 (85.9%), `spmarioInit` 1,788 (85.9%), `fsort` 1,456 (not tried), `parse` ×3 1,408, `marioInit`/`marioReset` 1,324, `msgdrv` ×4 1,152, `gxsubDrawQuadGradient` 536, `func_8005bd04` 468, `lightInit` 436, `itemTypeNameToId` 344, `func_8019beb4` 360, `shadowCharShadowInit` 232 | |
+
+Plus **8 functions / 8,860 B of sound and `wpadMain`** (`spmario_snd` and `wpadMain`, 2,848 B), which the silent milestone stubs (section 7).
+
+**Result 4: what the static estimate got wrong.**
+- *Wrongly in the path:* most of set B and all of C (world, pause, HOME): about 80% of the static bytes. They run but are not needed (result 1).
+- *Missed by the static graph:* 13 game functions outside set A+B ran in the minimal run (small, reached through function pointers). Sound's functions, `wpadMain` and `homebuttonMain` run from frame 1, as predicted.
+- *`mapMain`/`mapDisp`/`hitMain`:* run, but with an empty or near-empty body in the title (their subtrees ran 1 of 7, 10 of 62 and 3 of 7 functions).
+- *Camera cluster:* of the 16 functions / 27,816 B, 4 / 7,664 B are on the title path (the camera is initialised and ticked). `cam_road` and `cam_shift` do not run.
+- *nw4r range:* of the 239 functions / 62,056 B in 0x802e0000–0x80310000 reachable through the layout vtables (section 4), **124 / 30,148 B ran**; the 115 that did not (31,908 B: `func_802ee768` 3,656, `func_802e8b80` 2,652, `func_802e68e4` 2,648, ...) are probably the window, text-box, animation-blend and exception paths that this title does not exercise. The title shows pictures, panes and one animation only, so the minimum for the milestone is roughly half of the 238 (about 30 KB), not all. A different part of the title (a later menu) was not exercised.
+- *Not exercised:* the 1,800-frame idle timeout (the intro), the save-file prompt, the Wiimote pointer, the `SEQ_LOAD` screen after 6 s. A run of 12 s idle is enough for the title loop to run; the demo and the file select would add functions.
+
+**Updated priorities.** Section 8 stands except that P1 (path near-misses, about 30 functions) and P2 (path huge) shrink to the 36 functions above, and the camera, world and HOME drivers move out of the milestone. The three huge ones that remain on the path are `fadeMain` (2,272 B), `animPoseEntry` (2,380 B) and `homebuttonMain` (2,180 B, stub-able).
+
+## 11. NW4R: this project against GalaxyCTR (Petari) and ogws
+
+**What is available locally (nothing was downloaded).** `galaxyctr-beta/src/nw4r` (db 2 files, lyt 15, math 2, ut 10 = 5,975 lines of source) and `libs/nw4r/include` (44 headers). `ogws` is **not** on this machine (`MKW-3DS/licenses/ogws-CC0.txt` is only a licence file; `ttyd/` is the Paper Mario TTYD decomp and has no nw4r). A comparison with ogws needs a separate download, which I did not do.
+
+**Same version or not.** Galaxy (Super Mario Galaxy 2, 2010) uses a later NW4R than Super Paper Mario (2007):
+- SPM's `Layout` vtable (`lbl_80507330`, 56 bytes) holds 11 function pointers; Galaxy's `Layout` declares 13 virtual functions (`Build`, three `CreateAnimTransform` overloads, `BindAnimation`, `UnbindAnimation`, `UnbindAllAnimation`, `SetAnimationEnable`, `CalculateMtx`, `Draw`, `Animate`, `SetTagProcessor` and the destructor). Two are missing in SPM's.
+- The 2010 headers have 23 virtuals on `Pane`, 16 on `Window`, 10 on `TextBox`, 8 on `Material`, 7 on `Picture`; SPM's other vtables were not counted; only `Layout` was (11 against 13).
+- Resource (`.brlyt`) formats may differ between the two versions; not checked.
+- Galaxy's tree has no `nw4r::g3d` or `snd`; SPM does not need them for the title either (its sound engine is `spmario_snd`/AX).
+
+**By module (function counts in Galaxy's sources; SPM numbers are the title-path closure from section 4).**
+
+| Module | Galaxy (Petari) | SPM title path (not finished) | Taking it directly | Adaptation |
+|---|---|---|---|---|
+| `lyt` (pane, picture, window, textBox, material, layout, group, bounding, animation, texMap, common, resource accessors) | 15 files, 4,242 lines, 285 functions (pane 43, material 59, window 57, textBox 28, layout 20, picture 18, animation 19) | most of the 239 (124 ran); all of `lyt` | **reference first, not drop-in**: same class tree, same names, same algorithms (the matching decomp is of the 2010 build); Layout/Pane/Material layouts differ by one or two members and vtable slots | every function must be re-matched against SPM's compiler output (Metrowerks, different library version), but Petari's source is a good first draft (names, member offsets, control flow). How many need only small edits is not measured |
+| `ut` (CharWriter, TextWriterBase, Font, ResFont, RomFont, LinkList, CharStrmReader, TagProcessorBase) | 10 files, 1,259 lines | few on the title (8 `nw4r` named, `LinkListImpl` dtor, glyph reading by the text path) | closest match: `ut` changed least between versions | the 3DS glyph path in Galaxy (`CharWriter` native triangles) is port code, not decomp |
+| `math` | 2 files, 314 lines | small | `MTX`/`VEC` wrappers: take directly | none |
+| `db` | 2 files, 160 lines | debug only | skip | stub |
+| `g3d`, `snd` | none | none on the title | n/a | n/a |
+
+I could not measure function sizes or percent-equal from the Galaxy side: Petari's repository contains source, not the compiled sizes for SPM's compiler, and no byte comparison is possible without compiling it with SPM's toolchain. Judged by structure only: **the 238-function closure is the same set of classes with the same roles**, which is worth most as a *source of names, struct layouts and control flow*, so a function can be matched in fewer builds; it is not a source of matching code. A proper measurement would be: take Petari's function for the same class, compile with SPM's flags, and `fdiff` it; I did not run that (matching is paused).
+
+**Licences.** Petari's decompilation (the `src/nw4r`, `libs/nw4r` and `LICENSE-Petari` files) is CC0, so it can be copied freely. GalaxyCTR's own port code (`platform/3ds/…`, `#ifdef __3DS__` blocks inside `src/nw4r`) is MIT: copying needs the MIT notice kept. The `pysar-core` and `qt-pyside6` files (GPL) are not used. In SPM's decomp, copied code from Petari should be recorded in the commit message and the project's licence note even though CC0 requires nothing.
+
+**How GalaxyCTR draws layouts, and what it covers.** Read: `platform/3ds/gx/tev_compile.cpp` (354 lines), `tev_terms.h` (454), `include/TevCompile3DS.hpp`, `HARDWARE_LIMITS.md`, `PENDING_DECOMP_CHANGES.md`.
+- **Path.** Layout materials do not go through a GX emulation (the 3DS target links no GX or GD function). `Material::SetupGX` is edited under `#ifdef __3DS__` to call `rvl...` helpers that fill an `RvlTevDesc` (the `GXSetTevOrder/ColorIn/AlphaIn/ColorOp/AlphaOp/KColorSel/KAlphaSel/SwapMode/SwapModeTable/ColorS10/KColor` values as data); `tev_compile.cpp` compiles that to PICA texture combiner stages, with rules and approximations in `tev_terms.h`. Quads go out as native textured triangles (`lyt_common.cpp`, `lyt_material.cpp`).
+- **Swap tables: covered.** `texSwap`/`rasSwap` per stage are resolved through `swapTables` (`rvlTevDefaultSwapTables` sets the GX defaults); `tev_terms.h` has a "Swap tables" section (`swappedColorOp`). The only lost case is a swap that the PICA cannot express in one stage (reorder of three channels, not yet measured).
+- **`GXSetTevColorS10` (the TEV colour registers): covered** (named in the header, mapped to constant/buffer stages).
+- **Palettes (`GXInitTexObjTlut`, `GXLoadTlut`): covered at load time.** Indexed images are expanded to RGBA8 by `rvl3DSGetNativeTIMGTexture` (native.cpp); I did not check what happens when a palette is replaced after loading. The PICA has no palette lookup.
+- **Indirect textures (`GXSetTevIndirect`, `GXSetIndTexOrder`, `GXSetIndTexMtx`, `GXSetIndTexCoordScale`, `GXSetNumIndStages`): approximated, partially.** The PICA has none. For layout materials, one texture plus one indirect stage = a blend of two samples (`setupDistortion`/`addDistortionStages`, e.g. the smoke picture); every other indirect layout material is drawn without the offset; particles get a CPU grid. **Measured in Dolphin (run 4, section 10):** at the title `GXSetTevSwapModeTable`, `GXSetTevSwapMode`, `GXSetTevColorS10` and `GXSetTevKColor` run, so the swap-table and TEV-colour support matters for the title and exists in GalaxyCTR. `GXSetTevIndirect`, `GXSetTevDirect`, `GXSetNumIndStages` and `GXSetIndTexCoordScale` also run, but `GXSetIndTexOrder` and `GXSetIndTexMtx` do not: the layout only sets the "direct" (no indirect stage) case. No title material uses an indirect texture. `GXLoadTlut` and `GXInitTexObjCI` do not run: no palette (TLUT) texture is used at the title (`GXInitTexObjTlut` is outside the instrumented set, not measured).
+- **Conclusion for the title.** What the title needs from the GX layer (108 GX functions ran, mostly init) is covered in design by GalaxyCTR's lyt/TEV path; the indirect-texture gap does not touch the title.
+
+## 12. Matching rule draft: "register/ordering only" or "changes logic"
+
+**Script (draft, not run on the queue): [notes/tools/classify_diff.py](tools/classify_diff.py).** It takes the original function (dtk `.s`) and ours (the same disassembly `fdiff.py` makes) and returns one of `IDENTICAL`, `REG_ONLY`, `POOL_ONLY`, `ORDER_ONLY`, `COSMETIC_MIX`, `LOGIC`, with the reasons for a `LOGIC`. `--selftest` runs 5 invented snippets (no game code) and passes: renamed register, swapped `beq`/`bne`, changed immediate, two independent `li` swapped, two stores swapped.
+
+**Procedure.**
+1. Normalise labels (already in `fdiff.py`).
+2. *Whole-function signals first, any difference is LOGIC:* opcode multiset, call targets in order, symbol and pool references (`@ha/@l/@sda21`), immediate operands (pool-offset `addi`s excluded), branch opcodes in order.
+3. If all those are equal, only register numbers, instruction order and pool offsets can differ. Split into hunks (difflib on the normalised lines) and test each: same shape with registers blanked → *register hunk*, which must be a **consistent one-to-one register mapping** (an inconsistent mapping means a value is read from somewhere else: LOGIC); same shape with `addi` offsets blanked → *pool*; same multiset of instructions moved → *order hunk*, accepted only if stores, calls and branches keep their order and each register's producers/consumers are unchanged.
+4. A function is **cosmetic** when every hunk is one of those three. That feeds the existing "good enough" rule (≥ 98%, 3 attempts); a `LOGIC` result at a high percentage means the source differs in meaning, so it goes to "cleanup retries" even at 95%+.
+5. Where it will be wrong: (a) an instruction reorder across a possibly aliasing load and store (the check is conservative, so these show as LOGIC, not missed); (b) a changed constant that happens to appear elsewhere (the multiset test can miss swapping two equal-count constants: `check_values.py` stays the arbiter); (c) a different but equivalent opcode (`mr` vs `ori`, `cntlzw` forms): shows as LOGIC though it is cosmetic. It never says a function is matched.
+
+**Before using it on the queue**, check ten known near-misses by hand, five cosmetic and five not, and tune the rules. Not done (the request was to draft only).
+
+## 13. What this addendum could not settle
+
+- The title was tested through the sequence the game uses at start, with the Wiimote button 2; the A button (mouse) path, a controller-less start and the first 12 s only were not covered; the instrumented functions show *that* a function ran, not that its result matters (that was settled only for the 29 stubbed drivers, by looking at the picture and the sequence number).
+- A flag does not distinguish a function that ran once at init from one called every frame. For frame-rate and per-frame budgeting, a counter variant is needed.
+- relF functions (the map table fill, `_prolog`) were not instrumented; only `relMain` showed in the flags.
+- The NW4R comparison is by structure and vtable sizes only; no function was compiled and diffed. ogws was not available.
