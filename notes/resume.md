@@ -4,7 +4,6 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Claims (check before starting a function; add `<function> — <session> — <time>`; remove the line when finished)
 Session B works the measured list from the largest down, session C from the smallest upward.
-- Dolphin measurement title -> file select -> new file -> first map (boot-path.md new section; uses the emulator lock) — B — 2026-12-22 07:00
 - relF preparation: rel/relf_00-03.c setup, func_80c46d94, func_80c48734, func_80c47310 (relf_01), then relF functions named by B's first-map list — A — 2026-12-22. Worktree spm-decomp-nw4r (branch relf/work); nw4r layout work is finished (Atan2FIdx landed; AX manager deferred).
 - NEEDED BY THE PORT (hand-review or finish; not claimed): `JUTFont_CodeToGlyph` (fontmgr, 368 B). The 3DS build runs the 93.70% near-miss `wip/JUTFont_CodeToGlyph-2` (96.01% on the older `wip/JUTFont_CodeToGlyph`). classify_diff.py 2026-12-22: **LOGIC** (one extra `lbz` of a stack byte, two hunks that change instructions, the rest register numbering). It is on the title-to-text path (`JUTFontSetup` and every message window call it): please make it exact or review the logic against the original before text is relied on. -- port session
 

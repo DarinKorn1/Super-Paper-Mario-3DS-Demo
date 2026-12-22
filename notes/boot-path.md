@@ -701,3 +701,291 @@ Exact on master (no branch needed): offscreenNameToId, animPoseRelease, fadeMain
 **`msgMain` talkVolume (session C's question), verdict: safe.** The original sign-extends the byte three times before `spsndSFXOnVol(name, volume)`; ours passes the plain `lbz`. The callee `spsndSFXOnVol` (0x8023B120) starts with `extsb r4, r4` and passes the result on, so it only reads the low 8 bits as signed whatever the caller left in the upper bits; the three calls in `msgMain` all go to `spsndSFXOnVol`. Same behaviour, so `msgMain` stays "usable for the port" (the jump table object is the remaining difference). Also: the pushed `safe_push.py` (commit `550b990`, session C's notes commit) is not half-finished: it equals the version I committed and tested (`d9d899c`, `98ecd37`, now `d031f75`), and `550b990` also added four `__pycache__/*.pyc` files to the repo, which should be removed from git by whoever owns them.
 
 **relF near-misses usable for the port (2026-12-22, session A).** Both differ from the original only in register numbering (`classify`-style reading of the fdiff: every differing line is register/label only). `func_80c47310` (relf_01, 268 B, 99.85%: f29/f30 numbering of the `fmadds` result) on `wip/func_80c47310-2`; `func_80c48734` (relf_01, 168 B, 98.69%: pool base r5/r6 and two index temporaries) on `wip/func_80c48734-2`. Both are rebased on master (the older `wip/` branches no longer apply). `func_80c46d94` is exact on master.
+
+## 15. Second path: title -> file select -> new file -> first map (Dolphin, measured)
+
+**DRAFT, 2026-12-22.** Measured in the harness Dolphin with instrumented copies of the original code. Nothing in `spm-decomp`
+was changed; the instrumented builds and flag dumps stay in `C:\Users\ender\SPM_harness\instr2\` (outside the repo).
+"Exact" below means 100% in `spm-decomp/build/EU0/report.json` (build of 2026-12-22 02:23); `check_values.py` was not run.
+
+### 15.1 Method and coverage
+
+- **Instrumentation** as in section 10 (first instruction of each function branches to a trampoline in the exception-table
+  space that sets a flag, runs the displaced instruction and returns), with 1-byte flags (17 B per function) so more fit.
+  Only functions that did **not** run on session A's title path (its two title runs, 1,887 names) were instrumented, so
+  every flag that is set is a new function. Two builds, each run once over the whole path:
+  - `game`: 5,461 main.dol game functions (0x8001da60-0x80256728).
+  - `lib`: 1,056 functions at 0x802a0000-0x8031bf00 (NW4R range and other libraries) plus **994 of the 1,033 relF functions**.
+- **relF coverage (obtained).** `relMain` allocates the decompressed size of `relF.bin` from `HEAP_MAIN` and links it; it
+  loaded at the same address in all runs (module at 0x80c45820, `.text` at 0x80c458fc, read from the OS module list,
+  also with untouched code). So the relF `.text` bytes were patched directly (branch to a trampoline in main.dol, return
+  branch to the fixed address), recompressed with `nlzss_compress.py`, and put on the run's disc copy. 39 relF functions
+  whose first word carries a relocation were skipped. The run booted and reached the first map, and 54 relF flags were set.
+- **Not instrumented:** the SDK tail 0x80256728-0x802a0000 (OS/GX/DVD/...: instrumenting it stops the boot at frame 0, as
+  session A found), compiler helpers, 1 function whose first instruction is a `bl`. Flags only show that a function ran.
+- **Input:** Wiimote buttons injected as keys into the harness Dolphin (brought to the front, as in section 10), fresh user
+  folder **without** the game save (so the game creates one), screenshots for viewing only.
+- **Session A's title-start patch is not usable beyond the title.** With `seqSetSeq(1)` (start at the title, skipping the
+  logo) the text-window bubble is not drawn and the prologue stops for good at the Pure Heart scene in `mac_02`; a control
+  run with the same patch and no instrumentation stops at the same place, and an untouched boot passes it. So the measured
+  runs boot normally: logo, "no save file, create?" -> Yes, opening story (`aa4_01`, skipped with 2), title, Start, file
+  select, File 1, name "A", Done, Yes, "Save complete", prologue, `mac_02`. One patched run (it stopped at the heart) was
+  kept only to place functions that first ran in the opening story at the stage where they run on the path (387 functions).
+- **Player can move** (checked in both runs): after the heart scene in `mac_02`, `mario.x` went 0 -> 169.7 (right 1 s) ->
+  0.03 (left 1 s) and the HUD is shown. Then walk 3 s each way and jump: no further new function.
+- **Not exercised:** reading at normal speed (text advanced with 2 every 1.4 s), the Tippi pointer, the pause menu, leaving
+  `mac_02`, the 1,800-frame title timeout.
+
+### 15.2 Stages
+
+Functions first seen in each stage (count / bytes). Game = main.dol game code. Lib = 0x802a0000+ (all unsplit, mostly NW4R).
+
+| Stage | Game new | of which exact | not finished | relF | Lib |
+|---|---|---|---|---|---|
+| 0 boot extras: logo, save creation, opening story (`aa4_01`) | 39 / 16,524 | 34 / 9,248 | 5 / 7,276 | 9 / 19,020 | 75 / 18,656 |
+| 0b title (missed by the title-start baseline) | 1 / 120 | 1 / 120 | 0 | 0 | 13 / 2,624 |
+| 1 file select, name entry, save | 101 / 66,552 | 79 / 20,604 | 22 / 45,948 | 0 | 0 |
+| 2 new file: first map change | 116 / 56,048 | 87 / 20,712 | 29 / 35,336 | 0 | 0 |
+| 3 prologue cutscenes (`aa1_01`, `aa1_02`, `aa2_01`, `aa2_02`) | 589 / 284,940 | 422 / 99,744 | 167 / 185,196 | 18 / 8,200 | 15 / 2,592 |
+| 4 first map `mac_02` (Flipside) until control | 291 / 128,120 | 198 / 43,592 | 93 / 84,528 | 27 / 6,428 | 3 / 796 |
+| 5 player control (move, jump) | 17 / 14,876 | 5 / 1,028 | 12 / 13,848 | 0 | 0 |
+
+Stage 0 is on the real boot path but before the title (session A started at the title). Library functions first seen in
+stage 0 may also run later (no patched run for them). Stage 1 includes the message windows ("Use this name?", "Save
+complete") and the save write.
+
+### 15.3 Totals for the path (stages 1-5, game code)
+
+**1,114 new functions / 550,536 B; finished 791 / 185,680 B; not finished 323 / 364,856 B** (in 107 units).
+
+| Status of the 323 | Functions | Bytes |
+|---|---|---|
+| near-miss on a `wip/` branch | 227 | 189,748 |
+| - of which does not build / not applied (`remeasure.md`) | 87 | 71,340 |
+| - of which below 85% | 95 | 83,444 |
+| - of which 85-95% | 35 | 24,632 |
+| - of which 95% or better | 8 | 8,544 |
+| - no measured % | 2 | 1,788 |
+| huge, deferred | 36 | 124,364 |
+| unsplit gap (`auto_` unit) | 44 | 37,596 |
+| usable for the port (sections 14 / review notes: `msgMain`, `msgWindow_Entry`, `msgLoad`, imgdrv `func_80075554`) | 4 | 4,808 |
+| on master below 100%, no `wip/` branch (`_hitEnt` 99.0%, `func_800e6a94` 85.1%, ...) | 6 | 4,552 |
+| not attempted (`evt_npc_glide_to` 1,668, `evt_read_setup_file` 916, `evt_shop_set_defs` 716, ...) | 6 | 3,788 |
+
+By size class: huge 53 / 185,820 B, large 111 / 131,352, medium 136 / 45,948, small 13 / 1,388, tiny 10 / 348.
+Boot extras (stage 0): 5 unfinished / 7,276 B (`seq_logoDisp` 3,136 huge, `func_8011bc08` 2,256 and `func_8011ceb4` 1,100
+in `fairy`, `msgWindow_Clear_Main` 768 usable, `func_80061a34` 16).
+relF: 54 functions / 33,648 B ran, 9 exact, **45 unfinished / 32,116 B**. Lib range: 106 functions / 24,668 B, all unsplit.
+
+**Units with the most unfinished bytes (stages 1-5)**
+
+| Unit | New (n / B) | Not finished (n / B) | Biggest unfinished |
+|---|---|---|---|
+| `npcdrv` | 82 / 63,568 | 39 / 55,772 | `func_801b84d4` 7,248, `func_801ba124` 5,592, `func_801cdb84` 3,972 |
+| `mapdrv` | 63 / 55,736 | 30 / 36,828 | `mapSetMaterialTev` 10,212, `mapLoad` 8,840, `mapSetMaterial` 1,800 |
+| `mario_hit` | 52 / 40,040 | 17 / 23,604 | `func_80138b38` 4,764, `func_80134dd8` 2,352, `func_8013c6f0` 2,220 |
+| `msgdrv` | 19 / 21,044 | 10 / 19,556 | `msgAnalize` 6,800, `msgDisp` 3,276, `msgWindow_Main` 2,060 |
+| `animdrv` | 39 / 28,844 | 9 / 16,744 | `animPoseDisp_MakeExtTexture` 4,372, `renderProc` 3,420, `animPoseRefresh` 2,216 |
+| `cam_road` | 14 / 17,836 | 7 / 16,300 | `func_800513d0` 3,464, `func_80050684` 3,172, `func_8004fa9c` 3,048 |
+| `eff_sub` | 16 / 14,564 | 8 / 14,224 | `func_8005c47c` 11,564, `func_8005f1a8` 1,668, `func_8005f82c` 432 |
+| `mario` | 56 / 20,372 | 19 / 13,280 | `marioReInit` 2,140, `marioPreDisp` 1,896, `func_80125998` 1,692 |
+| `mario_motion` | 27 / 16,164 | 10 / 9,132 | `func_80148c28` 2,648, `marioSetJumpPara` 2,224, `marioFall` 880 |
+| `mobjdrv` | 16 / 9,632 | 11 / 8,768 | `mobjHitEntry` 3,800, `mobjCalcMtx` 1,008, `mobjEntry` 724 |
+| `hud` | 4 / 7,556 | 3 / 7,536 | `hudDisp` 3,612, `func_8019b0dc` 3,496, `hudReInit` 428 |
+| `evt_door` | 17 / 7,888 | 7 / 6,948 | `func_800e47a8` 3,852, `evt_door_enable_disable_dokan_desc` 720 |
+| `auto_func_800c4160_text` | 1 / 6,248 | 1 / 6,248 | `func_800c4160` 6,248 (unsplit) |
+| `framedrv` | 13 / 5,956 | 11 / 5,804 | `func_80069b8c` 1,572, `func_80067c94` 1,040, `func_80068358` 944 |
+| `evt_npc` | 43 / 13,168 | 7 / 5,760 | `evt_npc_walk_to` 2,280, `evt_npc_glide_to` 1,668 |
+| `nameent` | 5 / 5,076 | 2 / 4,840 | `func_80182cc8` 2,964, `func_8018385c` 1,876 |
+
+### 15.4 The 30 biggest unfinished new functions (stages 1-5)
+
+| Function | Unit | Bytes | Status | Stage |
+|---|---|---|---|---|
+| `func_8005c47c` | eff_sub | 11,564 | huge/deferred | 3 |
+| `mapSetMaterialTev` | mapdrv | 10,212 | near-miss, does not build | 1 |
+| `mapLoad` | mapdrv | 8,840 | near-miss, does not build | 2 |
+| `func_801b84d4` | npcdrv | 7,248 | huge/deferred | 4 |
+| `msgAnalize` | msgdrv | 6,800 | huge/deferred | 1 |
+| `func_800c4160` | unsplit | 6,248 | unsplit gap | 3 |
+| `func_801ba124` | npcdrv | 5,592 | huge/deferred | 5 |
+| `func_80138b38` | mario_hit | 4,764 | near-miss 82.6% | 3 |
+| `animPoseDisp_MakeExtTexture` | animdrv | 4,372 | huge/deferred | 3 |
+| `func_801cdb84` | npcdrv | 3,972 | huge/deferred | 3 |
+| `func_800e47a8` | evt_door | 3,852 | huge/deferred | 3 |
+| `mobjHitEntry` | mobjdrv | 3,800 | huge/deferred | 4 |
+| `func_800d6674` | evt_sub | 3,628 | huge/deferred | 4 |
+| `hudDisp` | hud | 3,612 | huge/deferred | 3 |
+| `func_8019b0dc` | hud | 3,496 | huge/deferred | 3 |
+| `func_800513d0` | cam_road | 3,464 | huge/deferred | 3 |
+| `renderProc` | animdrv | 3,420 | huge/deferred | 1 |
+| `msgDisp` | msgdrv | 3,276 | huge/deferred | 1 |
+| `func_80055ce0` | camdrv | 3,176 | near-miss, does not build | 3 |
+| `func_80050684` | cam_road | 3,172 | huge/deferred | 3 |
+| `mtx_setup` | npcdrv | 3,172 | huge/deferred | 3 |
+| `func_8004fa9c` | cam_road | 3,048 | huge/deferred | 3 |
+| `func_80182cc8` | nameent | 2,964 | huge/deferred | 1 |
+| `seq_mapChangeMain` | seq_mapchange | 2,868 | huge/deferred | 2 |
+| `func_8009b1b8` | unsplit | 2,860 | unsplit gap | 3 |
+| `func_801b0ed4` | npcdrv | 2,832 | huge/deferred | 4 |
+| `func_801b4514` | npcdrv | 2,744 | huge/deferred | 3 |
+| `npcEntry` | npcdrv | 2,740 | huge/deferred | 3 |
+| `func_801c25d8` | npcdrv | 2,680 | huge/deferred | 3 |
+| `func_801b2928` | npcdrv | 2,680 | huge/deferred | 4 |
+
+### 15.5 relF functions that ran
+
+54 functions / 33,648 B (stage 0: 9 in `relf_03`, the opening story; stage 3: 18 in `relf_02`; stage 4: 13 in `relf_02` and
+14 in `relf_01`, of which 9 exact). Unfinished, by unit (all "not attempted" unless marked):
+- `relf_03` (stage 0, 9 / 19,020 B): `_prolog` 16,916 (huge/deferred; symbol size as listed), `func_80ca8bd8` 796,
+  `func_80ca8a94` 324, `func_80ca88cc` 312, `func_80ca8fc4` 244, `func_80ca8a04` 144, `func_80ca90b8` 144,
+  `func_80ca8ef4` 104, `func_80ca8f5c` 36.
+- `relf_02` stage 3 (18 / 8,200 B): `func_80c7ed74` 3,136 (huge/deferred), `func_80c7fbac` 1,292, `func_80c80790` 536,
+  `func_80c7f9b4` 504, `func_80c7ec18` 348, `func_80c803c0` 332, `func_80c80280` 320, `func_80c80154` 300,
+  `func_80c7e938` 212, `func_80c7ea0c` 204, `func_80c80590` 188, `func_80c8064c` 188, `func_80c7eb78` 160,
+  `func_80c7ead8` 160, `func_80c8050c` 132, `func_80c80744` 76, `func_80c80708` 60, `func_80c800b8` 52.
+- `relf_02` stage 4 (13 / 3,728 B): `func_80c4c300` 1,200, `func_80c4ad58` 440, `evt_machi_set_elv_descs` 376,
+  `func_80c4c1dc` 292, `func_80c4c0a0` 224, `func_80c4b4d0` 216, `func_80c4b6ec` 216, `func_80c4b15c` 168,
+  `func_80c4b7c4` 164, `func_80c4b868` 132, `func_80c4b8ec` 108, `func_80c4c7b0` 100, `func_80c4c180` 92.
+- `relf_01` stage 4 (5 / 1,168 B): `func_80c47098` 632 (near-miss, does not build), `func_80c47310` 268 (near-miss 97.0%),
+  `func_80c45c78` 116 (near-miss 90.3%), `func_80c46554` 92 (near-miss, does not build), `func_80c486f8` 60 (near-miss 80.0%).
+
+### 15.6 Proposed priority order
+
+1. **Make the path's "does not build" near-misses compile again** (87 functions / 71 KB), first those of stages 1-2:
+   `mapLoad` 8,840, `mapSetMaterialTev` 10,212, `mapSetMaterial` 1,800, `_mapDispMapObj` 1,588, `marioReInit` 2,140,
+   `mapSetTextureMatrix`, `fairyEntry`, `makeDisplayList`, `mapSetMaterialFogMapObj`, `mapReset`, `_animPoseDrawMtx`,
+   `dispProc`, `msgDispKeyWait`, `FontDrawCode`, `FontDrawStart_alpha`. Cheap compared with new work, and the source
+   exists; then hand-review for "usable" as in section 14. Every map load goes through `mapdrv`.
+2. **Stages 1-2, the rest** (51 functions / 81 KB in total for the two stages): the message system (`msgAnalize` 6,800,
+   `msgDisp` 3,276, `msgWindow_Main` 2,060 huge; `msgWindow_disp`, `selectWindow_Main`/`_Disp`, `_evt_msg_print`, the
+   font functions), `nameent` (`func_80182cc8` huge, `func_8018385c`), `seq_mapChangeMain` 2,868 (huge), `animPoseRefresh`,
+   `renderProc`, `bgdrv` `func_8004ec64`, `hitdrv` `_hitEnt` (99.0% on master) and `hitCalcVtxPosition`. These run on every
+   text box and every map change, so every later milestone needs them.
+3. **Player control** (stage 5: 12 functions / 13.8 KB) and the per-frame drivers a controllable map uses: `mot_walk`
+   `func_80119040`/`func_80119584`, `npcdrv` `func_801ba124`, the 7 unsplit functions at 0x800ba858-0x800c9cf4 (split them
+   first), the unfinished `mario`/`mario_motion`/`mario_hit` functions (46 / 46 KB, many near-misses at 85-98%), `hud` (`hudDisp`,
+   `func_8019b0dc`), `framedrv`, `cam_road`.
+4. **First map and prologue scripts** (stages 3-4: 260 functions / 270 KB): the `npcdrv` cluster (39 / 55.8 KB, mostly
+   huge), `evt_npc`/`evt_door`/`evt_sub`, `eff_sub` `func_8005c47c` 11,564, unsplit `func_800c4160` 6,248, and the relF map
+   code (`relf_01`/`relf_02`, 36 functions / 13 KB, mostly small and not attempted). Idea, not tested: a port milestone
+   could skip the prologue by starting the new file in `mac_02`, which would postpone most of this group.
+5. **Boot extras** (stage 0): `seq_logoDisp`, the two `fairy` functions and the `relf_03` opening-story code, only if the
+   port keeps the logo and the opening story.
+
+### 15.7 Appendix: every unfinished new function by unit (stages 1-5, plus relF)
+
+Codes: H huge/deferred, D near-miss that does not build or is not applied, N<n> near-miss at n% (`remeasure.md`),
+N? near-miss without a %, U usable for the port, G unsplit gap, P<n> on master at n% without a `wip/` branch,
+A not attempted, s0 = first ran in stage 0.
+
+- `npcdrv` (39, 55,772 B): func_801b84d4 7248 H, func_801ba124 5592 H, func_801cdb84 3972 H, mtx_setup 3172 H, func_801b0ed4 2832 H, func_801b4514 2744 H, npcEntry 2740 H, func_801c25d8 2680 H, func_801b2928 2680 H, func_801cb754 2096 H, func_801c3d94 2064 H, func_801c4afc 1604 D, func_801b7a20 1604 N45, func_801d1580 1564 N67, func_801be9c4 1296 N71, func_801b8064 1136 N75, func_801b5214 1120 N47, func_801c8760 996 N54, func_801ceb08 932 N61, func_801bb6fc 832 N73, npcReadSetupFile 800 N74, npcDispSub 740 D, npcAddPart 616 N62, func_801bd584 600 N30, _npcSetAnim 564 N57, func_801b0264 540 N77, func_801be7c8 508 N61, func_801ceeac 500 N19, func_801c8b98 432 N81, func_801adda4 332 D, func_801c3bc4 240 D, func_801aabe4 192 D, npcUpdateSetupFile 176 N72, npcNameToPtr 168 N76, npcDisp_general 164 D, func_801c2558 128 N78, npcGetDefense 120 D, npcDisp 28 D, npcSetAnim 20 N0
+- `mapdrv` (30, 36,828 B): mapSetMaterialTev 10212 D, mapLoad 8840 D, mapSetMaterial 1800 D, mapSetPolygon 1616 N32, _mapDispMapObj 1588 D, _mapEnt 1512 N50, mapCalcAnimMatrix 1016 N27, mapGrpFlagOn 972 N94, mapGrpFlag4On 972 N94, mapSetTextureMatrix 888 D, mapEntryAnimation 828 N83, mapGrpFlagOff 816 D, mapGrpFlag4Off 816 D, makeDisplayList 648 D, mapSetMaterialFogMapObj 640 D, mapUnLoad 516 N93, mapObjFlagOn 472 N88, func_8007ee24 460 N86, func_8007eff0 460 N86, Locate 348 N93, mapObjSetColor 220 N87, mapReset 212 D, func_800808f0 196 N96, mapSearchDmdMaterial 172 D, mapSearchAnmObj 164 D, func_8008f324 132 N81, func_8008f2a4 128 N78, mapSetFog 80 D, mapResetPaperAmbColor 64 A, mapSetPaperAmbColor 40 N10
+- `mario_hit` (17, 23,604 B): func_80138b38 4764 N82, func_80134dd8 2352 N87, func_8013c6f0 2220 N19, func_8013a9ac 2156 N96, func_80137180 2036 N98, func_80137974 1944 N94, func_8013c084 1644 N95, func_8013a464 1352 N80, func_8013d408 1328 N91, func_8013dc60 1204 N90, func_80138260 664 N90, func_8014209c 632 N97, func_801429fc 424 N87, func_80133ca0 284 N72, func_8013cf9c 232 N83, func_80134ba8 188 D, func_80142ba4 180 D
+- `msgdrv` (10, 19,556 B): msgAnalize 6800 H, msgDisp 3276 H, msgWindow_Main 2060 H, msgWindow_disp 2024 N11, msgMain 1968 U, selectWindow_Main 996 N41, msgWindow_Entry 768 U, selectWindow_Disp 568 N18, msgLoad 556 U, msgDispKeyWait 540 D
+- `relF/relf_03` (9, 19,020 B): _prolog 16916 H s0, func_80ca8bd8 796 A s0, func_80ca8a94 324 A s0, func_80ca88cc 312 A s0, func_80ca8fc4 244 A s0, func_80ca8a04 144 A s0, func_80ca90b8 144 A s0, func_80ca8ef4 104 A s0, func_80ca8f5c 36 A s0
+- `animdrv` (9, 16,744 B): animPoseDisp_MakeExtTexture 4372 H, renderProc 3420 H, animPoseRefresh 2216 H, _animPoseDrawMtx 1888 D, animSetMaterial_Texture 1644 N82, animPoseSetEffect 1412 D, dispProc 948 D, animPoseSetLocalTime 520 D, animSetMaterial_ChangeTexture 324 D
+- `cam_road` (7, 16,300 B): func_800513d0 3464 H, func_80050684 3172 H, func_8004fa9c 3048 H, func_80052734 2660 H, func_800533cc 2300 H, func_80052158 888 N81, func_80053d1c 768 N73
+- `eff_sub` (8, 14,224 B): func_8005c47c 11564 H, func_8005f1a8 1668 N?, func_8005f82c 432 N87, func_8005fe84 244 N26, func_80060bc8 144 D, func_8005f9e8 92 D, func_8005fab0 40 N20, func_8005fad8 40 N20
+- `mario` (19, 13,280 B): marioReInit 2140 D, marioPreDisp 1896 D, func_80125998 1692 N77, marioMakeDispDir 1172 N75, marioHandleSqaush 924 N92, func_801289bc 864 D, marioUpdateRespawnPos 832 N68, func_80126e6c 732 N78, func_8012a168 492 D, func_80127f5c 412 D, func_801280f8 324 N85, func_80123f0c 296 N54, marioSetPaneBoundaries 280 N68, func_8012c948 272 N93, func_8012a064 260 D, marioUpdateCatch 244 D, func_8012b2c4 172 D, func_8012b218 172 D, marioIsAnimFinished 104 N69
+- `relF/relf_02` (31, 11,928 B): func_80c7ed74 3136 H, func_80c7fbac 1292 A, func_80c4c300 1200 A, func_80c80790 536 A, func_80c7f9b4 504 A, func_80c4ad58 440 A, evt_machi_set_elv_descs 376 A, func_80c7ec18 348 A, func_80c803c0 332 A, func_80c80280 320 A, func_80c80154 300 A, func_80c4c1dc 292 A, func_80c4c0a0 224 A, func_80c4b4d0 216 A, func_80c4b6ec 216 A, func_80c7e938 212 A, func_80c7ea0c 204 A, func_80c80590 188 A, func_80c8064c 188 A, func_80c4b15c 168 A, func_80c4b7c4 164 A, func_80c7eb78 160 A, func_80c7ead8 160 A, func_80c8050c 132 A, func_80c4b868 132 A, func_80c4b8ec 108 A, func_80c4c7b0 100 A, func_80c4c180 92 A, func_80c80744 76 A, func_80c80708 60 A, func_80c800b8 52 A
+- `mario_motion` (10, 9,132 B): func_80148c28 2648 N83, marioSetJumpPara 2224 N36, marioFall 880 D, func_8014a2bc 744 N98, func_80144908 692 N81, func_8014465c 684 N79, marioSetFallPara 532 D, marioLandCamShake 436 D, marioChangeCharacter 148 N87, func_8014ab68 144 N90
+- `mobjdrv` (11, 8,768 B): mobjHitEntry 3800 H, mobjCalcMtx 1008 N88, mobjEntry 724 D, func_8002dfc4 692 N74, func_8002d2c0 672 N64, func_8002e278 592 N26, func_80029e50 492 N79, mobjSetPosition 256 N89, func_8002ea54 184 N54, mobjNameToPtr 180 N88, func_8002d914 168 N78
+- `hud` (3, 7,536 B): hudDisp 3612 H, func_8019b0dc 3496 H, hudReInit 428 N71
+- `evt_door` (7, 6,948 B): func_800e47a8 3852 H, evt_door_enable_disable_dokan_desc 720 D, evt_door_set_dokan_descs 636 D, evt_door_enable_disable_door_desc 624 D, evt_door_set_map_door_descs 496 D, evt_door_enable_disable_map_door_desc 492 D, evt_door_flag_onoff 128 D
+- `auto_func_800c4160_text` (1, 6,248 B): func_800c4160 6248 G
+- `framedrv` (11, 5,804 B): func_80069b8c 1572 D, func_80067c94 1040 N49, func_80068358 944 D, func_8006a1b0 508 D, func_800698ac 412 D, func_80069420 364 D, func_80069334 236 D, func_8006958c 224 N80, func_800691c0 196 N60, func_80069284 176 D, func_80068254 132 N87
+- `evt_npc` (7, 5,760 B): evt_npc_walk_to 2280 H, evt_npc_glide_to 1668 A, evt_read_setup_file 916 A, func_800fe92c 324 A, evt_npc_get_unitwork 236 D, evt_npc_set_unitwork 236 D, evt_npc_flip 100 A
+- `nameent` (2, 4,840 B): func_80182cc8 2964 H, func_8018385c 1876 N66
+- `guide` (7, 4,764 B): runMode2Main 2300 N83, func_8012167c 644 N80, guideReInit 600 D, runMode5Main 512 D, guideDispMain 396 D, runMode1Main 172 N57, func_801215f0 140 N89
+- `effdrv` (3, 3,940 B): func_800623f8 2316 H, func_80061eb8 1344 N90, effEntryType 280 N73
+- `camdrv` (3, 3,664 B): func_80055ce0 3176 D, func_80056948 280 D, func_80055c10 208 D
+- `evt_sub` (1, 3,628 B): func_800d6674 3628 H
+- `eff_pure_heart` (2, 3,620 B): func_80095cf0 2596 H, func_80094e44 1024 D
+- `mario_sbr` (4, 3,512 B): func_80153978 1492 D, func_80154694 1376 N46, func_80152fec 352 N83, func_80153854 292 D
+- `fontmgr` (7, 3,464 B): FontDrawStringMtx 1024 N45, FontDrawStringVecPitch 968 N35, FontDrawCode 536 D, FontDrawCodeMtx 448 D, FontDrawStart_alpha 216 D, FontDrawColorIDX 152 N79, kanjiGetWidth 120 N?
+- `seq_mapchange` (2, 3,276 B): seq_mapChangeMain 2868 H, _unload 408 N96
+- `evt_eff` (2, 3,272 B): evt_eff 2444 H, func_800e6250 828 P99.5
+- `bgdrv` (4, 2,972 B): func_8004ec64 2264 H, func_8004e4b0 344 N67, func_8004e608 264 D, func_8004f5f0 100 N81
+- `auto_func_8009b1b8_text` (1, 2,860 B): func_8009b1b8 2860 G
+- `mot_walk` (2, 2,688 B): func_80119040 1348 N74, func_80119584 1340 N65
+- `hitdrv` (2, 2,620 B): _hitEnt 1360 P99.0, hitCalcVtxPosition 1260 N39
+- `icondrv` (4, 2,556 B): iconNumberDispGx 1324 N65, iconEntry 668 D, iconGetTexObj 400 D, func_80074fe8 164 N86
+- `spmario_snd` (2, 2,556 B): func_80238b04 1484 N75, spsndENVOn_f_d 1072 N92
+- `auto_func_800c2f70_text` (1, 2,504 B): func_800c2f70 2504 G
+- `mot_stay` (1, 2,488 B): func_80111fe8 2488 N71
+- `seq_game` (4, 2,204 B): seqGamePreloadConnectedMaps 972 N81, seqGamePreloadScriptsSpawnedNpcs 520 N88, seqGameReadConnectedMapNames 516 N69, seq_gameInit 196 N75
+- `auto_func_800b69ac_text` (1, 2,200 B): func_800b69ac 2200 G
+- `itemdrv` (2, 2,176 B): itemEntry 2044 D, itemNameToPtr 132 N87
+- `mario_acrobat` (1, 2,124 B): func_8012db74 2124 N55
+- `evt_mobj` (1, 2,072 B): evt_mobj_blk 2072 H
+- `evt_env` (2, 2,048 B): func_800e6a94 1288 P85.1, func_800e679c 760 P99.8
+- `evt_msg` (1, 2,004 B): _evt_msg_print 2004 N89
+- `mot_swim` (1, 1,960 B): func_80114fa4 1960 N74
+- `cam_shift` (2, 1,824 B): func_80054080 1796 N42, func_80054784 28 D
+- `windowdrv` (1, 1,792 B): func_80039d40 1792 D
+- `dispdrv` (1, 1,784 B): func_8005b60c 1784 N86
+- `auto_func_800bb8c0_text` (1, 1,764 B): func_800bb8c0 1764 G
+- `auto_func_800b606c_text` (1, 1,740 B): func_800b606c 1740 G
+- `auto_func_8009c61c_text` (1, 1,696 B): func_8009c61c 1696 G
+- `fairy` (2, 1,660 B): fairyEntry 872 D, _fairyReInit 788 N81
+- `auto_func_800bad84_text` (1, 1,644 B): func_800bad84 1644 G
+- `imgdrv` (1, 1,516 B): func_80075554 1516 U
+- `auto_func_8009bce4_text` (1, 1,488 B): func_8009bce4 1488 G
+- `auto_func_800ae3dc_text` (1, 1,188 B): func_800ae3dc 1188 G
+- `auto_func_8009ad28_text` (1, 1,168 B): func_8009ad28 1168 G
+- `relF/relf_01` (5, 1,168 B): func_80c47098 632 D, func_80c47310 268 N97, func_80c45c78 116 N90, func_80c46554 92 D, func_80c486f8 60 N80
+- `shadowdrv` (3, 1,156 B): cylinder 424 D, shadowEntryMode 368 N46, shadowEntry 364 N24
+- `eff_spm_get` (1, 1,004 B): func_80093c34 1004 N19
+- `auto_func_800c2ba4_text` (1, 972 B): func_800c2ba4 972 G
+- `auto_func_800b7244_text` (1, 944 B): func_800b7244 944 G
+- `auto_func_8009c2b4_text` (1, 844 B): func_8009c2b4 844 G
+- `auto_func_800c99a8_text` (1, 844 B): func_800c99a8 844 G
+- `auto_func_8009ccbc_text` (1, 804 B): func_8009ccbc 804 G
+- `evt_snd` (1, 732 B): evt_snd_get_bgm_wait_time 732 N64
+- `evt_cam` (1, 728 B): evt_cam3d_evt_zoom_in 728 N96
+- `mario_fairy` (1, 716 B): func_801311bc 716 N82
+- `evt_shop` (1, 716 B): evt_shop_set_defs 716 A
+- `mot_mega_star` (1, 716 B): func_80118bbc 716 N86
+- `auto_func_800c3c30_text` (1, 684 B): func_800c3c30 684 G
+- `auto_func_800c3edc_text` (1, 644 B): func_800c3edc 644 G
+- `evt_mario` (2, 632 B): evt_mario_key_off 416 D, evt_mario_tamara_chg_mode 216 D
+- `auto_func_800c39bc_text` (1, 628 B): func_800c39bc 628 G
+- `auto_func_800c9cf4_text` (1, 620 B): func_800c9cf4 620 G
+- `mario_status` (1, 596 B): func_80154ce8 596 N76
+- `auto_func_800c2990_text` (1, 532 B): func_800c2990 532 G
+- `auto_func_800ba668_text` (1, 496 B): func_800ba668 496 G
+- `auto_func_800bb6fc_text` (1, 452 B): func_800bb6fc 452 G
+- `offscreen` (1, 396 B): offscreenEntry 396 D
+- `auto_func_800bac00_text` (1, 388 B): func_800bac00 388 G
+- `auto_func_800ba858_text` (1, 376 B): func_800ba858 376 G
+- `casedrv` (1, 352 B): caseDelete 352 N83
+- `auto_func_800accfc_text` (1, 328 B): func_800accfc 328 G
+- `auto_func_800bdb24_text` (1, 324 B): func_800bdb24 324 G
+- `mot_fairy_other` (1, 312 B): func_80170384 312 D
+- `auto_func_800ace44_text` (1, 308 B): func_800ace44 308 G
+- `levelupwindow` (1, 304 B): func_801817b8 304 N88
+- `auto_func_800bb3f0_text` (1, 304 B): func_800bb3f0 304 G
+- `extdrv` (1, 296 B): extLoadTexture 296 N91
+- `auto_func_800ba430_text` (1, 288 B): func_800ba430 288 G
+- `auto_func_800bd97c_text` (1, 288 B): func_800bd97c 288 G
+- `auto_func_800ba55c_text` (1, 268 B): func_800ba55c 268 G
+- `treasuremap` (1, 264 B): func_8019c234 264 D
+- `auto_func_800b5f68_text` (1, 260 B): func_800b5f68 260 G
+- `evt_item` (1, 236 B): evt_item_entry 236 P99.7
+- `auto_func_800ba9d0_text` (1, 232 B): func_800ba9d0 232 G
+- `evt_hit` (1, 228 B): func_800eadec 228 D
+- `auto_func_800b6864_text` (1, 228 B): func_800b6864 228 G
+- `evt_map` (1, 220 B): evt_mapobj_color 220 D
+- `map_data` (1, 216 B): mapDataEvtPtr 216 N83
+- `auto_func_800bb520_text` (1, 216 B): func_800bb520 216 G
+- `auto_func_800c98d8_text` (1, 208 B): func_800c98d8 208 G
+- `auto_func_800bda9c_text` (1, 136 B): func_800bda9c 136 G
+- `auto_func_800cbf18_text` (1, 132 B): func_800cbf18 132 G
+- `auto_func_800b75f4_text` (1, 132 B): func_800b75f4 132 G
+- `auto_func_800acc54_text` (1, 128 B): func_800acc54 128 G
+- `evt_seq` (1, 80 B): evt_seq_wait 80 P99.0
+- `acdrv` (1, 80 B): acIsRunning 80 D
+- `auto_03_800ACCD4_text` (1, 40 B): func_800accd4 40 G
+- `auto_03_800B6738_text` (1, 36 B): func_800b6754 36 G
+- `auto_03_800BA550_text` (1, 12 B): func_800ba550 12 G
