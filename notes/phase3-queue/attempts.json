@@ -9111,7 +9111,7 @@
   },
   "regime": 2,
   "result": {
-   "logged": false,
+   "logged": true,
    "note": "edge/color helpers inlined; defined pooled .data arrays (colors, pitch, scale) in-unit; red via sdata2 bytes; remaining: edge-block stack slot order, fontColor byte reads via reg, pool/symbol names",
    "pct": 99.25934,
    "ref": "wip/FontDrawMessageMtx-2 1150fd6",
