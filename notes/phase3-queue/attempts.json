@@ -1154,7 +1154,7 @@
   "last": "differs",
   "regime": 2,
   "result": {
-   "logged": false,
+   "logged": true,
    "note": "gave up at 19/20: huge; testAlloc inlined 1 recursion level via macro + dont_inline; opt_common_subs/opt_loop_invariants off fix wp reloads and non-ctr loop; left: pose/releaseType register swap (r29/r31) and assert beq+b shape",
    "pct": 94.65714,
    "ref": "wip/animPoseEntry 378f6ae",
