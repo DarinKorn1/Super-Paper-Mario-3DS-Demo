@@ -5,9 +5,8 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 ## Claims (check before starting a function; add `<function> — <session> — <time>`; remove the line when finished)
 Session B works the measured list from the largest down, session C from the smallest upward.
 - msgMain — C — 2026-12-21 22:00
-- camMain — B — 2026-12-21 19:55
-- nw4r Pane class (0x802EA15C-0x802EB2D8, src/nw4r/lyt_pane.cpp, worktree spm-decomp-nw4r) — A — 2026-12-21 21:30
-- (B, unlogged, land.py refuses while C's unpushed local commits (msgInit, marioReset) sit on spm-decomp master: fadeMain exact (pushed via merge folder), cam3dMain 99.65 wip/cam3dMain-2, animPoseEntry 94.66 wip/animPoseEntry, fadeEntry 99.58 wip/fadeEntry-2)
+- _JUTFont_DrawPos — B — 2026-12-21 20:20
+- nw4r Picture (0x802EBFD0-0x802EC4EC), TextBox (0x802EC5A0..), Window (0x802ED0C4..), Material (huge, deferred) — A — 2026-12-21 22:30. Pane done except ctor, SetColorElement, GetVtxPos (wip/nw4r-*). Branch nw4r/classes in worktree spm-decomp-nw4r; merge via safe_push --root spm-decomp-merge.
 
 ## RESUMED 2026-12-21 (title path only; queue: `notes/boot-path-queue.md`)
 User resumed matching until the weekly reset (Tue ~14:00). Scope: the 36 Dolphin-measured title functions (boot-path.md sections 10-11; queue file section 2: camdrv, fontmgr, fadedrv, animdrv first, by size). Raised caps (tiny 4, small 6, medium 10, large 14, huge 20; `build.py`, earlier builds count; old records reopen). Strongest model for large/huge. Skip sound, wpadMain, spmarioInit, relF, NW4R, homebuttonMain (to be stubbed), the 29 world drivers.
