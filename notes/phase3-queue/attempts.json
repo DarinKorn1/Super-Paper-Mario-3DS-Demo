@@ -11873,6 +11873,21 @@
   },
   "size": 200
  },
+ "mapdrv:mapLoad": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 2/20: revived parked 11f7d44 onto master: lightEntry/mapLoad/Sub2 header decls, wii/arc.h types + local ARCOpen decl; 71% not 93.5% because mapSearchDmdJointSub2 is still a stub on master so MWCC cannot inline its 16 copies (parked branch defined it); decompile Sub2 on master first, then rebuild",
+   "pct": 71.34887,
+   "ref": "wip/mapLoad-2 6ee81da",
+   "time": 1797966129
+  },
+  "size": 8840
+ },
  "mapdrv:mapSetMaterialTev": {
   "builds": 8,
   "cap": 8,

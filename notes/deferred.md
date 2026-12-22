@@ -580,6 +580,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | _JUTFont_DrawPos | fontmgr.c | 1192 | 75.97%, wip/_JUTFont_DrawPos-3 13317e9 |
 | FontDrawStart | fontmgr.c | 224 | 95.89%, wip/FontDrawStart-3 f89a2a5 |
 | mapSetMaterialTev | mapdrv.c | 10212 | 98.33%, wip/mapSetMaterialTev-2 de31459 |
+| mapLoad | mapdrv.c | 8840 | 71.35%, wip/mapLoad-2 6ee81da |
 <!-- retry-end -->
 
 - `seq_game.c`: `loadMapdataBin` is exact only with a made-up helper `seqGameStringPoolPad()` (holds the string "p_wii_" in place). Remove it once the earlier function using that string is decompiled, and before linking the file.
