@@ -11837,6 +11837,21 @@
   },
   "size": 200
  },
+ "mario:marioInit": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 6/14: code identical to original; only diffs are .rodata offsets (Vec3 consts at 0x18 vs 0x120) and string pool, because earlier mario.c rodata (name strings + one Vec3) is not decompiled yet; fixed scale floats 0.8/2.0",
+   "pct": 99.22335,
+   "ref": "wip/marioInit-2 a9a1d19",
+   "time": 1797919810
+  },
+  "size": 788
+ },
  "mario_hit:func_80131ee8": {
   "builds": 11,
   "cap": 11,

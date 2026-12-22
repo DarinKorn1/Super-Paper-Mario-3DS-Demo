@@ -5,7 +5,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 ## Claims (check before starting a function; add `<function> — <session> — <time>`; remove the line when finished)
 Session B works the measured list from the largest down, session C from the smallest upward.
 - msgMain — C — 2026-12-21 22:00
-- parseGet1Next — B — 2026-12-22 01:15
+- marioInit — B — 2026-12-22 01:30
 - nw4r Material (0x802EFAAC.., ctor+setup, 20-build cap lifted) — A — 2026-12-22 00:30. Pane, Picture, TextBox, Window, Bounding done (exact on master). Worktree spm-decomp-nw4r, branch nw4r/classes; merge via safe_push --root spm-decomp-merge.
 
 ## RESUMED 2026-12-21 (title path only; queue: `notes/boot-path-queue.md`)
