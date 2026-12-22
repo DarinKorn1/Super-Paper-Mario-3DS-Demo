@@ -21800,6 +21800,21 @@
   },
   "size": 16
  },
+ "system:fsort": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "TTYD fsort adapted; lo/hi/gt/tail/p must be function-local statics (no alias reloads); k signed, (s32)n shift",
+   "pct": 100.0,
+   "ref": "4bc41a9",
+   "time": 1797918507
+  },
+  "size": 1456
+ },
  "treasuremap:func_8019beb4": {
   "builds": 1,
   "cap": 1,

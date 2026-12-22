@@ -1970,3 +1970,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2816 | fontmgr.c | FontDrawColor | medium | 156 | incomplete | 38.15 | 10 | wip/FontDrawColor-2 6fac6b7 | cap: original loads all color bytes up front (two reads each, r31 holds r); struct-copy/field/prod-first shapes all schedule loads differently |
 | 2817 | fontmgr.c | func_801a2ec4 | tiny | 48 | yes | 100 | 5 | 1d9b658 | UNKNOWN_FUNCTION(void) prototype blocked params; header now takes (s32, void *) |
 | 2818 | mario_hit.c | func_80131ee8 | large | 1832 | functionally complete | 99.90 | 11 | wip/func_80131ee8-2 c7436d1 | only e's middle temp (f4 vs f27) in angle block plus string-pool offset 0x1e short from earlier stubs; ~50 variants of decls/init/angle/sc forms did not move it |
+| 2819 | system.c | fsort | large | 1456 | yes | 100 | 4 | 4bc41a9 | TTYD fsort adapted; lo/hi/gt/tail/p must be function-local statics (no alias reloads); k signed, (s32)n shift |
