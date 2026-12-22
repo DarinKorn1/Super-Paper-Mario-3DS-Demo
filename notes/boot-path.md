@@ -487,6 +487,7 @@ A fix to my tooling: the compile helper had read the `wip/` source in the consol
 **Added 2026-12-21 (session C), msgdrv whole-pool and data work.** On master (pushed): the whole msgdrv string pool is one array in `msgdrv.c` (`msgPool`), which made `msgPreLoad`, `msgSetTalkPose`, `msgSetStayPose` and `msgWindow_Continue` exact (they were pool-blocked). The three below are not exact (the pool is now right, only registers differ) and `classify_diff.py` says REG_ONLY for each, so they are **usable for the port now (register numbering only)**; source = the `-pool` branch tip in `spm-decomp` (never on master):
 
 | Function | Unit | Bytes | Label | Source branch | What is left |
+| `msgdrvMain` | msgdrv | 428 | REG_ONLY (classify_diff) | `wip/msgdrvMain-pool` | register numbering only (n/2 temp, pool-base register); on origin as backup |
 |---|---|---|---|---|---|
 | `msgSearch` | msgdrv | 216 | REG_ONLY (classify_diff) | `wip/msgSearch-pool` | file pointer r30 vs r31 and the offset temp swapped (5 builds) |
 | `msgSearchNoFallback` | msgdrv | 188 | REG_ONLY (classify_diff) | `wip/msgSearchNoFallback-pool` | the same r30/r31 swap (2 builds; same loop as `msgSearch`) |
