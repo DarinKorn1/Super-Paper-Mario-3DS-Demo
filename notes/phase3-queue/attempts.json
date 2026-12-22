@@ -16074,15 +16074,23 @@
   "size": 132
  },
  "parse:parseGet1Next": {
-  "builds": 3,
-  "cap": 3,
+  "builds": 5,
+  "cap": 5,
   "good_enough": true,
   "last": "only numbering/labels/pool",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "restored from wip; header returns s32; only out/j register swap in string loops",
    "pct": 99.71429,
    "ref": "wip/parseGet1Next-2 4b5e5d1"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "Return type is s32 (result multiplied); header changed, parseTagGet1 uses != 0; remaining diff is out/j register swap in string cases",
+   "pct": 99.71429,
+   "ref": "wip/parseGet1Next-3 0e926bf",
+   "time": 1797919340
   },
   "size": 840
  },
