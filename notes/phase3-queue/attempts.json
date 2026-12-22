@@ -11873,6 +11873,21 @@
   },
   "size": 200
  },
+ "mapdrv:_mapDispMapObj": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "revived on current master; mapTestXLU really takes 3 alpha bytes (cast at call), if/else for isOpaque; remaining r27/r31 swap in the 0x80 loop + pool offset",
+   "pct": 99.881615,
+   "ref": "wip/_mapDispMapObj-2 7740e3c",
+   "time": 1797969650
+  },
+  "size": 1588
+ },
  "mapdrv:mapLoad": {
   "builds": 20,
   "cap": 20,
