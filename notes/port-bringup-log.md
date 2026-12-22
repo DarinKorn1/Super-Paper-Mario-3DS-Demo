@@ -61,3 +61,9 @@ Also: the `.rodata` blobs and the pointer table `lbl_804285d0` now come from the
 - Language: gp->language was never set (0 = Japanese files). Now mapped from the 3DS system language as the original does.
 - Title layout: no pane has rotation or negative scale; all picture texcoords are 0..1; the odd bits (rainbow bar, elements outside the view) are the pre-animation state: the layout animations (title_Start) are not applied yet. That is the next real step.
 - The wrist-strap screen is skipped on purpose (PENDING 14: the sequence starts at SEQ_TITLE).
+
+## 2026-12-22: ROM font, MEMFindContainHeap, timing, build stub rules
+- Build: platform compile errors stop the build; stubs only from `platform/3ds/stub_list.txt`; summary at the end of every build (now 39 stubs: 26 game, 1 data, 8 SDK gaps, 4 host gaps).
+- `MEMFindContainHeap` implemented (the hardware log ended at it, in `operator delete`). Azahar 75 s run: frames keep counting through the intro switch (3900 frames at 65 s, 59.8 fps, draws stop at 48,681 = blank screen). A frame without draws is now presented as a cleared frame, so the count no longer depends on drawing.
+- Frame line now: elapsed time, fps over the last 5 s, logic time to the first draw, screen sync, draw time, retrace wait. Azahar (PC): about 0.1 ms logic + 2.7 ms draw per frame on the title.
+- ROM font: glyphs from `papermarioset_EU.bfn` (checked: 'A' renders, width 17). The game's own JUT font (`fontmgrInit`, `JUTFontSetup`) now runs too: `func_801a2ec4`, `JUTFont_CodeToGlyph`, byte-swapped font file. No text is on the title screen itself: its text is only the HOME-menu/error text (ROM font) and message windows, so "text appears" is not reached yet.
