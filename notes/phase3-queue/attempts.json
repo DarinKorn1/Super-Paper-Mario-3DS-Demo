@@ -19969,6 +19969,21 @@
   },
   "size": 408
  },
+ "seq_load_sub:loadMain": {
+  "builds": 15,
+  "cap": 15,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "huge state machine; needed unit-defined data (temp .bss defs) for the r31 data-base register, per-case block-scoped str local for string-pool base register, pressed-before-held decl order, str assigned inside fileAsyncf arg, x/4.0f for fmadds order",
+   "pct": 100.0,
+   "ref": "028ad96",
+   "time": 1797972238
+  },
+  "size": 4468
+ },
  "seq_logo:seq_logoExit": {
   "builds": 1,
   "cap": 1,
