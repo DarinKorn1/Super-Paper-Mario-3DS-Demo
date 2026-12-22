@@ -1147,6 +1147,21 @@
   },
   "size": 852
  },
+ "animdrv:animPoseEntry": {
+  "builds": 19,
+  "cap": 19,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": false,
+   "note": "gave up at 19/20: huge; testAlloc inlined 1 recursion level via macro + dont_inline; opt_common_subs/opt_loop_invariants off fix wp reloads and non-ctr loop; left: pose/releaseType register swap (r29/r31) and assert beq+b shape",
+   "pct": 94.65714,
+   "ref": "wip/animPoseEntry 378f6ae",
+   "time": 1797897922
+  },
+  "size": 2380
+ },
  "animdrv:animPoseGetAnimBaseDataPtr": {
   "builds": 1,
   "cap": 1,
@@ -2396,6 +2411,36 @@
    "ref": "9b2b206"
   },
   "size": 100
+ },
+ "camdrv:cam3dMain": {
+  "builds": 19,
+  "cap": 19,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 19/20: Rebuilt from wip on current header (padding split only, casts for named fields); fixed stack order via inline dest copy, 64-bit tick math, atan2 float inline, separate zoom locals; left: float/volatile register allocation (decl-order search found nothing) and rodata offsets from undecompiled neighbours",
+   "pct": 99.649315,
+   "ref": "wip/cam3dMain-2 56b4aae",
+   "time": 1797896515
+  },
+  "size": 4688
+ },
+ "camdrv:camMain": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "Retry from wip 99.84%; cos/amp split into locals fixed fsubs reg; last diff is f1/f2 swap of cos result vs targetDistance reload in ortho shake block",
+   "pct": 99.90476,
+   "ref": "wip/camMain-2 33ac82c",
+   "time": 1797900984
+  },
+  "size": 1260
  },
  "casedrv:caseCheckHitObj": {
   "builds": 1,
@@ -8716,16 +8761,24 @@
   "size": 12
  },
  "fadedrv:fadeEntry": {
-  "builds": 8,
-  "cap": 8,
+  "builds": 14,
+  "cap": 14,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "jump-table switches matched; only case 1-8 differs: original keeps wp->entries base in r3 for entries[1]/[0]/[2], ours folds offsets",
    "pct": 99.58235,
    "ref": "wip/fadeEntry 6c33d01",
    "time": 1796763543
+  },
+  "regime": 2,
+  "result": {
+   "logged": false,
+   "note": "gave up at 14/14: retry: original keeps wp+8 as a phi base and adds 0x90/0x120; ours folds into wp+0x98/0x128 (2 lines); tried entries+2, entries+=2, per-branch release, no entries var",
+   "pct": 99.58235,
+   "ref": "wip/fadeEntry-2 d4165dc",
+   "time": 1797899456
   },
   "size": 2040
  },
@@ -8798,6 +8851,21 @@
    "time": 1796762218
   },
   "size": 44
+ },
+ "fadedrv:fadeMain": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": false,
+   "note": "no m2c draft (jump tables); local FadeMainEntry overlay; arg arrays are [10]; pCurData set before args",
+   "pct": 100.0,
+   "ref": "d9db099",
+   "time": 1797898445
+  },
+  "size": 2272
  },
  "fadedrv:fadeSetMapChangeTransition": {
   "builds": 1,
@@ -9031,15 +9099,23 @@
   "size": 12
  },
  "fontmgr:FontDrawMessageMtx": {
-  "builds": 7,
-  "cap": 7,
+  "builds": 14,
+  "cap": 14,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "gave up at 7/8: large; structure and frame match, register allocation differs (inlined color/start helpers, hoisted consts)",
    "pct": 79.91909,
    "ref": "wip/FontDrawMessageMtx c2523bc"
+  },
+  "regime": 2,
+  "result": {
+   "logged": false,
+   "note": "edge/color helpers inlined; defined pooled .data arrays (colors, pitch, scale) in-unit; red via sdata2 bytes; remaining: edge-block stack slot order, fontColor byte reads via reg, pool/symbol names",
+   "pct": 99.25934,
+   "ref": "wip/FontDrawMessageMtx-2 1150fd6",
+   "time": 1797900395
   },
   "size": 1928
  },
