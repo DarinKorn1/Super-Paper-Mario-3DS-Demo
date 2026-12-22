@@ -599,3 +599,6 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 
 ## relF cleanup retries paused (2026-12-21)
 relF is paused until the first map change (`boot-path.md`). Session C (cleanup) skips every relF wip: `func_80c47310` (97.01% line, 2 lines; its wip no longer cherry-picks onto `cleanup/work`, conflict in `rel/relf_01.c`), `func_80ca9864` (relf_04, 1 line) and the other relf_01 near-misses. Resume them when relF restarts.
+
+## NW4R sound: after the first map (2026-12-22)
+`func_802f47f4` (AX manager constructor, 0x4A0), `func_802f4c94`, `func_802f4cb4`, `func_802f4d0c`, `func_802f4d70` (its helpers, singleton setup, destructor), `func_802f4de8` (init, AX callbacks), `func_802f4ebc`, `func_802f4f28` (fade/update): NW4R sound (`snd::detail`, AX), not decompiled. The first milestones are silent (`spsnd*` stubbed), so they do not run on the 3DS. Do them after the first map.
