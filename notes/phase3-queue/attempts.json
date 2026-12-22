@@ -9080,15 +9080,23 @@
   "size": 448
  },
  "fontmgr:FontDrawColor": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 10,
+  "cap": 10,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "needs extra saved reg r31; could not reproduce load order",
    "pct": 38.153847,
    "ref": "wip/FontDrawColor e119d0f"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "cap: original loads all color bytes up front (two reads each, r31 holds r); struct-copy/field/prod-first shapes all schedule loads differently",
+   "pct": 38.153847,
+   "ref": "wip/FontDrawColor-2 6fac6b7",
+   "time": 1797916731
   },
   "size": 156
  },
