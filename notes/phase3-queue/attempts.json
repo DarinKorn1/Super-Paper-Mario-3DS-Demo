@@ -9340,15 +9340,23 @@
   "size": 848
  },
  "fontmgr:HSV2RGB": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 10,
+  "cap": 10,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "float reg numbering (f29/f31 swap) and load order unresolved",
    "pct": 65.3629,
    "ref": "wip/HSV2RGB 468ab99"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "pool via /256.0f and s-before-v order fixed float ops; prologue scheduling (mr r31 placement) remains",
+   "pct": 67.701614,
+   "ref": "wip/HSV2RGB-2 ffdb557",
+   "time": 1797914401
   },
   "size": 496
  },
