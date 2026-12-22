@@ -55,3 +55,9 @@ Also: the `.rodata` blobs and the pointer table `lbl_804285d0` now come from the
 ## 2026-12-21, night: title background (runs 20-27)
 - Run 20: `SEQ_TITLE`, loader crashed (read-after-swap bug in `lyt_3ds.cpp`), fixed. Run 21-22: camera tables were zero (`lbl_80407d88`, ...): now copied from `main.dol` data. Run 23: `gp->fps` was 0 so the animation frame never advanced: set to 60. Run 24-26: draws submitted but invisible: depth compare was mirrored (GX 0..1 vs PICA 1..0): fixed in `gfx.c` (`mapDepthTest`). Run 27: the NW4R interpolate stage needs two constant colours in one stage (PICA has one): `gfx.c` now splits such a stage into two combiners; alpha channel compared by `k[3]`.
 - Result (Azahar, New 3DS mode): the title background draws (sky, clouds, hills). Open: a rainbow bar (a material/colour not handled yet), animations do not run (static), no text (ROM font next).
+
+## 2026-12-21, night: after the first Original 3DS XL test
+- The "empty stub" host functions in the user's log came from a `thread.c` that did not compile in that build (my sed error: `phase` undeclared); fixed and pushed with `hostGameFps`. Azahar 30 s run: frames count up (1200 by 30 s), no `STUB HIT: host*`.
+- Language: gp->language was never set (0 = Japanese files). Now mapped from the 3DS system language as the original does.
+- Title layout: no pane has rotation or negative scale; all picture texcoords are 0..1; the odd bits (rainbow bar, elements outside the view) are the pre-animation state: the layout animations (title_Start) are not applied yet. That is the next real step.
+- The wrist-strap screen is skipped on purpose (PENDING 14: the sequence starts at SEQ_TITLE).
