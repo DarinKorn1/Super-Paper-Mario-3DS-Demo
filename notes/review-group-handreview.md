@@ -32,3 +32,26 @@ resolved to the values they hold, pool symbols paired by value) compared every c
 | _JUTFont_DrawPos | wip/_JUTFont_DrawPos-3 (75.97%) | USABLE | Agent's claim only roughly right: mnemonic counts equal except one `mr`, but the code is also re-scheduled, stack frame 0x120 vs 0x130, one fewer saved GPR (r16 vs r15). Verified: inlined width-search loop identical under a consistent renaming (r7/r8, r9/r10); after it all 51 ordered side effects equal (GXBegin(0x80,0,4), 2 irand(0x40), 4 HSV2RGB args, 44 FIFO stores to 0xCC008000), the 23 loads are the same set (font block fields, glyph widths, gp frame counter, constants 1.0f/2.0f, both int-to-float doubles, hsv bytes AA FF FF); loads only reordered, no aliasing stores. The missing `mr` is a copy the original keeps of one quotient; same values result |
 
 Port note: _JUTFont_DrawPos needs master's `GXColor HSV2RGB(GXColor)` prototype; the branch header conflicts only on that line.
+
+## Session D branches (2026-12-22)
+
+Same method, plus `classify_diff.py` (orig `build/EU0/asm/<unit>.s`, ours = fdiff's `%TEMP%/decomp-matcher/<unit>.ours.s`).
+
+| Function | Branch | Verdict | classify_diff | Reason |
+|---|---|---|---|---|
+| getTag | wip/getTag-2 (74a5848, 99.55%) | USABLE | LOGIC (false alarm) | Same loop, compares (0x20/0x9/0xa/0xd, 127, '>'), loads/stores; `tagBuf[128]` = original bss lbl_805254c0 (0x80). Only diff: `stb` stores the `extsb` result instead of the raw `lbz` byte; a byte store keeps the low 8 bits, same byte. The classifier flags that as "data flow differs". Original is `local`: may be made `static` |
+| parseGet1Next | wip/parseGet1Next-3 (0e926bf, 99.71%) | USABLE, but only with the parseTagGet1 fix below | REG_ONLY | Register numbering only (j/out swapped r23/r24, `stbx` operands commuted); all 19 value refs equal (`work`+0x54, "j<64", "j<256", "%d", "%f", "0", both SJIS assert messages, sscanf/__assert2, 3 recursive calls) |
+| animGroupBaseAsync | wip/animGroupBaseAsync-2 (795f2f9, 99.68%) | USABLE | ORDER_ONLY | Same call sequence and args; the two 0x40 stack buffers swapped (0x8/0x48) consistently, strcmp(entry, search) order kept; two independent loop increments swapped; all 17 value refs equal ("%s/%s", "a", "animdrv.c", line 0x1488, fallback name +0x239); same -1/0 return chain |
+
+parse.h check for parseGet1Next (branch: returns s32, parseTagGet1 does `!= 0`):
+- Callers in the original: only parse.s. The 3 recursive calls use r3 in `mullw` (product of results), and
+  parseTagGet1 returns r3 untouched. No other unit calls parseGet1Next. So the original returns a plain int: s32 is right
+  (bool would add a normalisation).
+- But parseTagGet1 then also returns that raw int. The branch's `bool r = parseGet1Next(...) != 0` adds
+  `neg/or/srwi`: **parseTagGet1 drops from 100% to 88.46%.** Full build (fdiff --score): checksums OK (nothing relinked);
+  check_matches baseline vs branch: parse.c 7 checked, 2 -> 3 not exact (parseTagGet1 new; getTag/parseGet1Next stubs
+  at 0% before); evt_sub.c 68: 11 -> 11; treasuremap.c 4: 2 -> 2; dan.c 25: 9 -> 9 (same names).
+- Fix tested by one compile: `s32 parseTagGet1` (header and parse.c, `s32 r`, no `!= 0`, `r = 0`) gives parseTagGet1
+  name-only diff again (same as master) and leaves parseGet1Next unchanged. All 42 parseTagGet1 call sites (evt_sub,
+  treasuremap, relF dan/relf_02/auto_00) overwrite r3 right after the call, so the return type change affects no caller.
+  Not committed; the full build with this fix was not re-run.
