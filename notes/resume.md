@@ -5,7 +5,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 ## Claims (check before starting a function; add `<function> — <session> — <time>`; remove the line when finished)
 Session B works the measured list from the largest down, session C from the smallest upward.
 - msgMain — C — 2026-12-21 22:00
-- lightInit — B — 2026-12-22 03:10
+- func_8019beb4 — B — 2026-12-22 03:30
 - nw4r layout classes (animation, DrawInfo, loader reviewed; next: remaining title-path NW4R functions) — A — 2026-12-22. Worktree spm-decomp-nw4r, branch nw4r/material; merge via safe_push --root spm-decomp-merge.
 
 ## RESUMED 2026-12-21 (title path only; queue: `notes/boot-path-queue.md`)
