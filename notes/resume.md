@@ -6,7 +6,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 Session B works the measured list from the largest down, session C from the smallest upward.
 - Dolphin measurement title -> file select -> new file -> first map (boot-path.md new section; uses the emulator lock) — B — 2026-12-22 07:00
 - other shifted-pool units (spmarioInit next), then 95-98% band — C — 2026-12-22
-- nw4r layout classes (animation, DrawInfo, loader reviewed; next: remaining title-path NW4R functions) — A — 2026-12-22. Worktree spm-decomp-nw4r, branch nw4r/material; merge via safe_push --root spm-decomp-merge.
+- nw4r layout classes (remaining title-path NW4R functions func_802f464c, func_802f47f4 and the small ones after them in src/nw4r/ only; also notes/tools/classify_diff.py and safe_push.py) — A — 2026-12-22. Worktree spm-decomp-nw4r, branch nw4r/material; merge via safe_push --root spm-decomp-merge. Merge branches are patches of my own changes on top of origin/master only.
 - NEEDED BY THE PORT (hand-review or finish; not claimed): `JUTFont_CodeToGlyph` (fontmgr, 368 B). The 3DS build runs the 93.70% near-miss `wip/JUTFont_CodeToGlyph-2` (96.01% on the older `wip/JUTFont_CodeToGlyph`). classify_diff.py 2026-12-22: **LOGIC** (one extra `lbz` of a stack byte, two hunks that change instructions, the rest register numbering). It is on the title-to-text path (`JUTFontSetup` and every message window call it): please make it exact or review the logic against the original before text is relied on. -- port session
 
 ## RESUMED 2026-12-21 (title path only; queue: `notes/boot-path-queue.md`)
