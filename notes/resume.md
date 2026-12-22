@@ -4,6 +4,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Claims (check before starting a function; add `<function> — <session> — <time>`; remove the line when finished)
 Session B works the measured list from the largest down, session C from the smallest upward.
+- mapSetMaterialTev (mapdrv; revive the parked wip branch so it builds on current master) — B — 2026-12-22 12:30
 - relF first-map stage 4 (boot-path 15.5): relf_01 func_80c47098, func_80c45c78, func_80c46554, func_80c486f8; relf_02 func_80c4c300, func_80c4ad58, evt_machi_set_elv_descs, func_80c4c1dc, func_80c4c0a0, func_80c4b4d0, func_80c4b6ec, func_80c4b15c, func_80c4b7c4, func_80c4b868, func_80c4b8ec, func_80c4c7b0, func_80c4c180, largest first — A — 2026-12-22. Worktree spm-decomp-nw4r (branch relf/work). Stage 3 and relf_03 left alone. Relf_00 pilot landed; nw4r layout finished.
 - NEEDED BY THE PORT (hand-review or finish; not claimed): `JUTFont_CodeToGlyph` (fontmgr, 368 B). The 3DS build runs the 93.70% near-miss `wip/JUTFont_CodeToGlyph-2` (96.01% on the older `wip/JUTFont_CodeToGlyph`). classify_diff.py 2026-12-22: **LOGIC** (one extra `lbz` of a stack byte, two hunks that change instructions, the rest register numbering). It is on the title-to-text path (`JUTFontSetup` and every message window call it): please make it exact or review the logic against the original before text is relied on. -- port session
 
