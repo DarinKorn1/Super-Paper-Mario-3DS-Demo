@@ -506,7 +506,7 @@ All measured exactly 100% in a full worktree build, `check_values.py` 0 findings
 - **Material** (14 exact, `lyt_material.cpp`, merge `5d0afaf54`): `__ct__` (4.1 KB, 16 builds), `__dt__`, `ReserveGXMem`, the memory-block accessors (`GetTexMapAry`, `GetTexSRTAry`, `GetTexCoordGenAry`), `SetTextureNum`, `SetTexCoordGenNum`, `BindAnimation`, `UnbindAnimation`, `UnbindAllAnimation`, `Animate`, `AddAnimationLink`, `SetAnimationEnable`. **TexMap** (`lyt_texmap.cpp`, 2 exact): `Set`, `SetImageEntry` (reads a TPL image into a texture slot). `TexMap::ReplaceImage` is 99.03% (one register choice), branch `wip/nw4r-TexMap-ReplaceImage`.
 - **ArcResourceAccessor / ResourceAccessor** (`lyt_resource.cpp`, 8 exact, merge `ec2252f51`): `ResourceAccessor` constructor and destructor, `ArcResourceAccessor` constructor, `Attach`, `GetResource`, `GetFont`, and the two archive-lookup helpers (`FindNameResource`, `GetResourceSub`). They need the ARC functions of the SDK (`ARCInitHandle`, `ARCOpenDir`, ... in the new header `wii/arc.h`); strings "." and ".." stay unpooled in `.sdata`, so the nw4r flags now drop `-str pool`.
 - **Group / GroupContainer** (`lyt_group.cpp`, 5 exact): `Group` constructor and destructor, `GroupContainer` destructor, `AppendGroup`, `FindGroupByName`. **Common helpers** (`lyt_common.cpp`, 4 exact): `EqualsResName`, `EqualsMaterialName`, `TestFileVersion`, `TestFileHeader`.
-- **Layout loader still near-miss** (`wip/nw4r-layout-loader`, all instruction-identical or close, differences are register numbering and one load order): `Layout::Build` 88.1% (needs 2 more attempts on the register choice), `CreateAnimTransform` 98.7% (same instructions, registers only; counts as functionally complete), `BuildPaneObj` 90.9%, `GetLayoutRect` 94.4% (pool order). Session D can use these: the logic is the Wii one and is correct.
+- **Layout loader, near-miss, NOT marked usable** (`wip/nw4r-layout-loader`; `classify_diff.py` says LOGIC for all four, so by the rule session D keeps its temporary versions and may use these as a reference): `Layout::Build` 88.1%: ours has 14 `mr` against the original's 15 (one register copy fewer), the other differences are register numbering and the order of the layout-size stores; the script stops at the first signal, so calls, constants and branches were not compared by it (by eye they are equal). `CreateAnimTransform` 98.7%: same opcodes, but two instructions (`add` and `li`) are swapped in one hunk and the registers are permuted over the whole function, which the script's per-hunk check reads as LOGIC. `BuildPaneObj` 90.9%: ours has 6 `mr` against 10 (the original saves the data pointer in each `case`, ours once at the top). `GetLayoutRect` 94.4%: the constant load and two stores are reordered across a store. The behaviour looks the same in all four; this is the classifier's conservative verdict, not a measured difference.
 - **Material `SetupGX`** (`wip/nw4r-Material-SetupGX`, 82.7%, not matching): it only sets GX state (channels, texture objects, TEV stages, indirect stages, alpha compare, blend). Written for correctness from the draft's Wii path and untested at runtime; session D's 3DS layer may replace it. Same branch: `TexMap::Get` for the texture object (98.95%) and `SetIndTexMtx`. Still open: `CalcTextureMtx` (written, unscored), `SetColorElement`.
 - **For the 3DS build:** `LoadMtx` ends in `GXLoadPosMtxImm`/`GXSetCurrentMtx` and `Picture::DrawSelf` calls the unwritten `DrawQuad`, `SetVertexFormat` and `Material::SetupGX`; those GX calls are where the 3DS layer plugs in (Galaxy replaces them with DirectDraw, see section 11).
 
@@ -581,3 +581,33 @@ uses the scale last written by `evt_env.c`. The original sets GQR5 (s16 load sca
 scaled wrongly. Add to P1/P4 of section 8: find the `mtspr GQR5` writer in the callers of `hitCalcVtxPosition` (`hitdrv`) in the asm
 (`build/EU0/asm`), decompile it or record the scale it writes, and replace the borrowed scale by it.
 
+
+## 14. Matching results on the title path (session B, 2026-12-21/22)
+
+Labels: **exact** = 100% and value-clean, on master. **usable** = >=98%, only register/ordering/pool-label differences (for the port). **review** = 85-98%, or >=98% whose remaining difference was not inspected (marked "not inspected"). **open** = below 85%, stays in the queue. Measured by `finish.py`/`land.py` (official %), branch = `wip/<name>` in `spm-decomp`.
+
+| Function | Unit | Bytes | Result | Label | Branch / note |
+|---|---|---|---|---|---|
+| offscreenNameToId | offscreen | 176 | 100% (4 builds) | exact | master |
+| animPoseRelease | animdrv | 1,012 | 100% (8) | exact | master |
+| fadeMain | fadedrv | 2,272 | 100% (5) | exact | master (was huge) |
+| func_8005885c | camdrv | 696 | 100% (2) | exact | master |
+| func_801a2ec4 | fontmgr | 48 | 100% (5) | exact | master |
+| shadowCharShadowDisp_Projection | shadowdrv | 1,068 | 99.89% | usable | f27/f28 numbering only; `-2` |
+| func_80075554 | imgdrv | 1,516 | 99.91% | usable | pool labels only; `-2` |
+| camInit | camdrv | 1,020 | 99.06% | usable | pool labels (named sdata2 floats vs literals); `-2` |
+| animGroupBaseAsync | animdrv | 328 | 99.68% | usable | stack-buffer and loop-increment order; `-2` |
+| cam3dMain | camdrv | 4,688 | 99.65% | review (not inspected) | huge, 19 builds; `-2` |
+| camMain | camdrv | 1,260 | 99.90% | review (not inspected) | `-2` |
+| fadeEntry | fadedrv | 2,040 | 99.58% | review (not inspected) | `-2` |
+| textureGroupEntry | animdrv | 320 | 99.62% | review (not inspected) | `-2` |
+| FontDrawMessageMtx | fontmgr | 1,928 | 99.26% | review (not inspected) | `-2` |
+| FontGetMessageWidthLine | fontmgr | 848 | 96.66% | review | `-2` |
+| animPoseEntry | animdrv | 2,380 | 94.66% | review | r29/r31 swap + one assert branch shape; huge, 19 builds |
+| JUTFont_CodeToGlyph | fontmgr | 368 | 93.70% | review | `-2` (the older `wip/JUTFont_CodeToGlyph` scored 96.01) |
+| _JUTFont_DrawPos | fontmgr | 1,192 | 74.41% | open | `-2` |
+| HSV2RGB | fontmgr | 496 | 67.70% | open | `-2` |
+| FontDrawStart | fontmgr | 224 | 72.62% | open | `-2` |
+| FontDrawColor | fontmgr | 156 | 38.15% | open | `-2` |
+
+The "not inspected" rows are above 98% but nobody has checked whether the leftover differences are only numbering/order. A classifier run (section 12) would settle them; until then treat them as review.
