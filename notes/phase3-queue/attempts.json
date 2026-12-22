@@ -9089,23 +9089,17 @@
  },
  "fontmgr:FontDrawColor": {
   "builds": 10,
-  "cap": 10,
+  "cap": 18,
   "good_enough": false,
   "last": "differs",
   "previous": {
-   "logged": true,
-   "note": "needs extra saved reg r31; could not reproduce load order",
-   "pct": 38.153847,
-   "ref": "wip/FontDrawColor e119d0f"
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "cap: original loads all color bytes up front (two reads each, r31 holds r); struct-copy/field/prod-first shapes all schedule loads differently",
    "pct": 38.153847,
    "ref": "wip/FontDrawColor-2 6fac6b7",
    "time": 1797916731
   },
+  "regime": 2,
   "size": 156
  },
  "fontmgr:FontDrawColorIDX": {
@@ -9248,23 +9242,17 @@
  },
  "fontmgr:FontDrawStart": {
   "builds": 10,
-  "cap": 10,
+  "cap": 18,
   "good_enough": false,
   "last": "differs",
   "previous": {
-   "logged": true,
-   "note": "register/schedule diffs, stack frame 0x20 vs 0x30",
-   "pct": 72.55357,
-   "ref": "wip/FontDrawStart 4c29cd1"
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "inline helper with Vec3 by value reproduces stack copy; extra saved reg (r30) remains, color read order differs",
    "pct": 72.625,
    "ref": "wip/FontDrawStart-2 cd64bfa",
    "time": 1797916281
   },
+  "regime": 2,
   "size": 224
  },
  "fontmgr:FontDrawStart_alpha": {
@@ -9381,23 +9369,17 @@
  },
  "fontmgr:HSV2RGB": {
   "builds": 10,
-  "cap": 10,
+  "cap": 18,
   "good_enough": false,
   "last": "differs",
   "previous": {
-   "logged": true,
-   "note": "float reg numbering (f29/f31 swap) and load order unresolved",
-   "pct": 65.3629,
-   "ref": "wip/HSV2RGB 468ab99"
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "pool via /256.0f and s-before-v order fixed float ops; prologue scheduling (mr r31 placement) remains",
    "pct": 67.701614,
    "ref": "wip/HSV2RGB-2 ffdb557",
    "time": 1797914401
   },
+  "regime": 2,
   "size": 496
  },
  "fontmgr:JUTFontSetup": {
@@ -9448,23 +9430,24 @@
   "size": 680
  },
  "fontmgr:_JUTFont_DrawPos": {
-  "builds": 14,
-  "cap": 14,
+  "builds": 22,
+  "cap": 22,
   "good_enough": false,
   "last": "differs",
   "previous": {
-   "logged": true,
-   "note": "gave up at 6/8: reg alloc differs (16 vs 17 saved GPRs), logic reconstructed",
-   "pct": 51.503357,
-   "ref": "wip/_JUTFont_DrawPos 86501a7"
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "fixed floats (2.0/1.0 not 1.0/0.5), HSV2RGB is GXColor by value; scale-1.0 inline param keeps fmuls; still reg alloc one GPR short and stack slot order mirrored",
    "pct": 74.40939,
    "ref": "wip/_JUTFont_DrawPos-2 f1bd6a6",
    "time": 1797911989
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "Removing the outer inline wrapper fixed the stack layout (hsv/temps order) and early 1.0f load; float defs ordered u,w,h,ws,hs,v fixed FP regs; same instruction set now, only GPR allocation differs (orig uses r15-r31, one more saved reg; x in r29, t0/hue in r31/r30). Header: HSV2RGB now GXColor(GXColor), _JUTFont_DrawPos prototyped.",
+   "pct": 75.966446,
+   "ref": "wip/_JUTFont_DrawPos-3 13317e9",
+   "time": 1797930583
   },
   "size": 1192
  },
