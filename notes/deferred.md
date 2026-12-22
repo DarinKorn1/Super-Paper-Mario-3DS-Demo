@@ -576,6 +576,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | FontDrawColor | fontmgr.c | 156 | 38.15%, wip/FontDrawColor-2 6fac6b7 |
 | marioInit | mario.c | 788 | 99.22%, wip/marioInit-2 a9a1d19 |
 | gxsubDrawQuadGradient | gxsub.c | 536 | 88.88%, wip/gxsubDrawQuadGradient-2 778e0c9 |
+| lightInit | lightdrv.c | 436 | 97.94%, wip/lightInit-2 91fdeb5 |
 <!-- retry-end -->
 
 - `seq_game.c`: `loadMapdataBin` is exact only with a made-up helper `seqGameStringPoolPad()` (holds the string "p_wii_" in place). Remove it once the earlier function using that string is decompiled, and before linking the file.

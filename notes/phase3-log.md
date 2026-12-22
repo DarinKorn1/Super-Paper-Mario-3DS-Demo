@@ -1976,3 +1976,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2822 | parse.c | getTag | medium | 132 | functionally complete | 99.55 | 6 | wip/getTag-2 74a5848 | register-only: lbz into r0 vs r4 for char c; build cap reached on first new build |
 | 2823 | gxsub.c | gxsubDrawQuadGradient | medium | 536 | incomplete | 88.88 | 10 | wip/gxsubDrawQuadGradient-2 778e0c9 | colour bytes loaded into u8 locals once (declared start-first) fixes r30/r31; remaining: lbz scheduling and lis r4 vs r3 for the FIFO pointer |
 | 2824 | dispdrv.c | func_8005bd04 | medium | 468 | yes | 100 | 8 | ef1964c | GXColor locals initialised to 0xff (struct copy) and full DispUnkWork layout fixed it |
+| 2825 | lightdrv.c | lightInit | medium | 436 | incomplete | 97.94 | 10 | wip/lightInit-2 91fdeb5 | retry: wip form ~97.9%; remaining diff is instruction scheduling around strcpy/colour stack stores; macro/pointer variants gained 3 lines only in-context |
