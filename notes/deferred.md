@@ -582,6 +582,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | mapSetMaterialTev | mapdrv.c | 10212 | 98.33%, wip/mapSetMaterialTev-2 de31459 |
 | mapLoad | mapdrv.c | 8840 | 71.35%, wip/mapLoad-2 6ee81da |
 | mapLoad | mapdrv.c | 8840 | 99.67%, wip/mapLoad-3 9a452e8 |
+| mapSetMaterial | mapdrv.c | 1800 | 99.99%, wip/mapSetMaterial-2 f1e95c0 |
 <!-- retry-end -->
 
 - `seq_game.c`: `loadMapdataBin` is exact only with a made-up helper `seqGameStringPoolPad()` (holds the string "p_wii_" in place). Remove it once the earlier function using that string is decompiled, and before linking the file.

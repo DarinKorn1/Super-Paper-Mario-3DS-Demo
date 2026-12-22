@@ -11910,6 +11910,21 @@
   },
   "size": 1040
  },
+ "mapdrv:mapSetMaterial": {
+  "builds": 13,
+  "cap": 13,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 13/14: revived parked body on current master: GXInitTexObjLOD arg order, inline texNameToId helper, TPLGet entry kept, no light/entry/table/name locals + decl order via variants; only .rodata offsets remain (wrapTbl/lightIds/dir sit in the lbl_80328d08 block after statics of undecompiled mapSetMaterialTev etc. and before mapSetMaterialLight's statics, which master reads via extern lbl_80328d98)",
+   "pct": 99.98889,
+   "ref": "wip/mapSetMaterial-2 f1e95c0",
+   "time": 1797969248
+  },
+  "size": 1800
+ },
  "mapdrv:mapSetMaterialTev": {
   "builds": 8,
   "cap": 8,
