@@ -16076,15 +16076,23 @@
   "size": 24
  },
  "parse:getTag": {
-  "builds": 5,
-  "cap": 5,
+  "builds": 6,
+  "cap": 6,
   "good_enough": true,
   "last": "only numbering/labels/pool",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "only c in r4 vs r0 differs",
    "pct": 99.545456,
    "ref": "wip/getTag de92a81"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "register-only: lbz into r0 vs r4 for char c; build cap reached on first new build",
+   "pct": 99.545456,
+   "ref": "wip/getTag-2 74a5848",
+   "time": 1797920598
   },
   "size": 132
  },
@@ -16149,15 +16157,23 @@
   "size": 52
  },
  "parse:parsePush": {
-  "builds": 4,
-  "cap": 4,
+  "builds": 5,
+  "cap": 5,
   "good_enough": true,
   "last": "only numbering/labels/pool",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "register numbering only at end; decl order i,n,text,state,start,level",
    "pct": 99.6789,
    "ref": "wip/parsePush 17ad4f3"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "SUPERSEDED (session B, 2026-12-22): session C made parsePush exact on master (270b299) meanwhile; this wip near-miss duplicated it. Retry: GOOD-ENOUGH at build 5; register swap in depth+1 store and li order",
+   "pct": 99.6789,
+   "ref": "wip/parsePush-2 5a13692",
+   "time": 1797920215
   },
   "size": 436
  },
