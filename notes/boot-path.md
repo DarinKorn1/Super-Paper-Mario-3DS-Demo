@@ -548,6 +548,8 @@ Full build in `spm-decomp-nw4r` (`build.py --wii-check`): both checksums OK. Off
 
 **Tool changes (same day).** `sync_master.py` (used by `land.py`) refuses on uncommitted changes without touching them, rebases clean branches, aborts conflicting rebases; tested in a throwaway worktree for all three cases.
 
+**Merge-folder race (2026-12-21, fixed).** Two sessions ran `safe_push.py --root spm-decomp-merge` at once; one moved the folder under the other, whose run reported success without its merge reaching `origin`. Fix in `safe_push.py`: an exclusive lock (`C:/Users/ender/SPM_harness/merge.lock`, owner pid; a second run waits 30 minutes then refuses with a message; a dead owner's lock is removed; tested: stale, live and normal), a check that the folder's HEAD is still the merged commit before pushing (refuses and leaves the folder alone if not), and after the push a fetch plus `merge-base --is-ancestor` check that `origin/master` contains the pushed commit (otherwise it exits with FAILED). **Audit:** all 1,266 log rows that name a plain commit hash exist and are on `origin/master`; `395e259` and `1e061ca` (my merges) are on `origin/master`. The merge folder's reflog shows one lost push: `832aa02` "Merge cleanup/work" is not on `origin/master`, but the same `cleanup/work` tip (`366029f`) was merged again as `401797f` and the whole branch is on `origin/master`, so no content is missing. Rule: nothing but `safe_push.py` may use the merge folder.
+
 ## 16. Added 2026-12-21: undecompiled GQR5 setter for `hitdrv` (title-path queue)
 
 The port replaces the paired-single load `psq_lx ..., 1, 5` in `hitLoadS16` (`hitdrv.c`, branch `port/3ds`, change #3) with C that

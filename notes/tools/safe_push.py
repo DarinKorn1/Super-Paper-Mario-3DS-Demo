@@ -9,6 +9,9 @@ usage: python -I notes/tools/safe_push.py --root spm-decomp-merge --merge <branc
   Fetches origin, checks out origin/master there, merges <branch> (a local branch of the repository), builds,
   checks both checksums, optionally runs check_values.py on the named functions, and pushes HEAD to origin master.
   spm-decomp's working tree is never touched. On any failure the merge folder is reset to origin/master and nothing is pushed.
+  Exclusive lock (since 2026-12-21): the whole run holds C:/Users/ender/SPM_harness/merge.lock (owner pid + time). A second run waits up to
+  30 minutes and then refuses with a message; a lock whose owner process is gone is stale and is taken over.
+  After the push it fetches and confirms that origin/master contains the pushed commit; otherwise it reports failure.
   The folder must be named spm-decomp-merge (never spm-decomp, never spm-decomp-ag) and sit inside the project.
 """
 import os
@@ -41,6 +44,69 @@ def run(cmd, timeout=3600, cwd=None):
     return subprocess.run(cmd, cwd=cwd or dec, capture_output=True, text=True, errors='replace', timeout=timeout)
 
 
+LOCK = Path('C:/Users/ender/SPM_harness/merge.lock')
+_have_lock = False
+
+
+def _alive(pid):
+    import ctypes
+    h = ctypes.windll.kernel32.OpenProcess(0x1000, False, int(pid))
+    if not h:
+        return False
+    code = ctypes.c_ulong()
+    ok = ctypes.windll.kernel32.GetExitCodeProcess(h, ctypes.byref(code))
+    ctypes.windll.kernel32.CloseHandle(h)
+    return bool(ok) and code.value == 259
+
+
+def take_lock(wait=int(os.environ.get('SAFE_PUSH_LOCK_WAIT', 1800))):
+    """Exclusive lock for the merge folder; waits, then refuses. Stale locks (dead owner) are removed."""
+    import atexit
+    import json
+    import time
+    global _have_lock
+    LOCK.parent.mkdir(parents=True, exist_ok=True)
+    end = time.time() + wait
+    told = False
+    while True:
+        try:
+            fd = os.open(LOCK, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            with os.fdopen(fd, 'w') as f:
+                json.dump({'pid': os.getpid(), 'tool': 'safe_push --root ' + ' '.join(args), 'time': time.strftime('%Y-%m-%d %H:%M:%S')}, f)
+            _have_lock = True
+            atexit.register(drop_lock)
+            return
+        except FileExistsError:
+            try:
+                info = json.loads(LOCK.read_text(encoding='utf-8'))
+            except (OSError, ValueError):
+                info = {}
+            if info.get('pid') and not _alive(info['pid']):
+                try:
+                    LOCK.unlink()  # stale: the run that held it crashed
+                    print('removed stale merge lock of dead pid', info['pid'])
+                except OSError:
+                    pass
+                continue
+            if time.time() > end:
+                sys.exit(f"REFUSED: the merge folder is in use by another safe_push run ({info.get('tool')}, pid {info.get('pid')}, "
+                         f"since {info.get('time')}); nothing was changed. Run again when it has finished.")
+            if not told:
+                print(f"waiting for the merge folder lock (held by pid {info.get('pid')} since {info.get('time')})", flush=True)
+                told = True
+            time.sleep(10)
+
+
+def drop_lock():
+    global _have_lock
+    if _have_lock:
+        try:
+            LOCK.unlink()
+        except OSError:
+            pass
+        _have_lock = False
+
+
 def reset_merge_folder():
     run(['git', 'merge', '--abort'])
     run(['git', 'checkout', '-q', '--detach', 'origin/master'])
@@ -48,6 +114,7 @@ def reset_merge_folder():
 
 
 if root_name:
+    take_lock()
     if run(['git', 'branch', '--show-current']).stdout.strip():
         sys.exit('REFUSED: the merge folder must have a detached HEAD')
     if run(['git', 'status', '--porcelain', '--untracked-files=no']).stdout.strip():
@@ -64,6 +131,7 @@ if root_name:
         reset_merge_folder()
         sys.exit('REFUSED: merge failed (merge folder reset, nothing pushed): ' + out)
     print('merged', merge_branch, 'onto origin/master')
+    merged_sha = run(['git', 'rev-parse', 'HEAD']).stdout.strip()
 else:
     if run(['git', 'branch', '--show-current']).stdout.strip() != 'master':
         sys.exit('REFUSED: spm-decomp is not on master')
@@ -96,7 +164,14 @@ if root_name and opt('--unit'):
     print('\n'.join((cv.stdout + cv.stderr).strip().splitlines()[-10:]))
     if cv.returncode:
         fail('REFUSED: value check found a wrong value, nothing pushed')
+if root_name and run(['git', 'rev-parse', 'HEAD']).stdout.strip() != merged_sha:
+    sys.exit('REFUSED: the merge folder HEAD moved during the run (someone else used it); nothing pushed, folder left as it is')
+pushed_sha = run(['git', 'rev-parse', 'HEAD' if root_name else 'master']).stdout.strip()
 p = run(['git', 'push', '-q', 'origin', 'HEAD:master' if root_name else 'master'], timeout=300)
 if p.returncode:
     fail(f'push failed: {(p.stderr or p.stdout).strip()[:400]}')
-print('pushed master to origin' + (' from the merge folder' if root_name else ''))
+f2 = run(['git', 'fetch', '-q', 'origin'], timeout=300)
+inc = run(['git', 'merge-base', '--is-ancestor', pushed_sha, 'origin/master'])
+if f2.returncode or inc.returncode:
+    sys.exit(f'FAILED: push reported success but origin/master does not contain {pushed_sha[:9]}. Do not assume it landed.')
+print(f'pushed master to origin' + (' from the merge folder' if root_name else '') + f'; verified: origin/master contains {pushed_sha[:9]}')
