@@ -4,7 +4,8 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Claims (check before starting a function; add `<function> — <session> — <time>`; remove the line when finished)
 Session B works the measured list from the largest down, session C from the smallest upward.
-- animPoseEntry — B — 2026-12-21 18:10
+- msgMain — C — 2026-12-21 22:00
+- fadeEntry — B — 2026-12-21 19:00
 - nw4r Pane class (0x802EA15C-0x802EB2D8, src/nw4r/lyt_pane.cpp, worktree spm-decomp-nw4r) — A — 2026-12-21 21:30
 - (B, to land: cam3dMain 99.65% on wip/cam3dMain-2, 19 builds; `land.py camdrv` refused until C's 4 unpushed msgdrv commits on master are pushed by C)
 
