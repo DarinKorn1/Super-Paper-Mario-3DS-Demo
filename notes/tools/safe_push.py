@@ -5,6 +5,7 @@ usage: python -I notes/tools/safe_push.py
   prints the result and runs `git push origin master` only if main.dol and relF.rel are both OK.
 
 usage: python -I notes/tools/safe_push.py --root spm-decomp-merge --merge <branch> [--unit <file>.c --funcs a,b] [--dry-run]
+  A merge also refuses if any function that is exact on origin/master is not exact after it (whether the merge touches it or not).
   Since 2026-12-22 a merge also runs check_matches.py on every function whose definition it adds or changes and refuses unless all are exactly 100% with right values (--dry-run does every check and pushes nothing).
   Merge folder mode (since 2026-12-21). spm-decomp-merge is a worktree used only for merging: its HEAD is detached.
   Fetches origin, checks out origin/master there, merges <branch> (a local branch of the repository), builds,
@@ -115,6 +116,31 @@ def reset_merge_folder():
     run(['git', 'reset', '-q', '--hard', 'origin/master'])
 
 
+def exact_set():
+    """{unit/function} that measure exactly 100% in the current build's report.json."""
+    rep = json.load(open(dec / 'build/EU0/report.json', encoding='utf-8'))
+    return sorted(f"{u['name']}/{f['name']}" for u in rep['units'] for f in u.get('functions', []) if f.get('fuzzy_match_percent') == 100)
+
+
+def baseline_exact():
+    """The exact functions on origin/master. Cached per commit in the merge folder; otherwise origin/master is built
+    first (an incremental build) and measured, so the merge can be compared against it."""
+    sha = run(['git', 'rev-parse', 'origin/master']).stdout.strip()
+    cache = dec / 'build/EU0/exact-master.json'
+    if cache.exists():
+        c = json.load(open(cache, encoding='utf-8'))
+        if c.get('sha') == sha:
+            return set(c['exact'])
+    print('measuring origin/master first (needed to compare the merge against it)')
+    b0 = run(['ninja'])
+    if b0.returncode:
+        reset_merge_folder()
+        sys.exit('REFUSED: origin/master itself does not build in the merge folder')
+    ex = exact_set()
+    json.dump({'sha': sha, 'exact': ex}, open(cache, 'w', encoding='utf-8'))
+    return set(ex)
+
+
 if root_name:
     take_lock()
     if run(['git', 'branch', '--show-current']).stdout.strip():
@@ -127,6 +153,7 @@ if root_name:
     if run(['git', 'rev-parse', '--verify', '-q', merge_branch]).returncode:
         sys.exit(f'REFUSED: no local branch {merge_branch}')
     reset_merge_folder()
+    BASE = baseline_exact()
     m = run(['git', 'merge', '--no-edit', '-m', f'Merge {merge_branch}', merge_branch])
     if m.returncode:
         out = (m.stdout + m.stderr).strip()[-400:]
@@ -196,6 +223,16 @@ def base_names(sym):
     return {sym if sym.startswith('func_') else sym.split('__')[0]}
 
 
+def check_nothing_lost():
+    """Every function that is exact on origin/master must still be exact after the merge, changed by it or not."""
+    now = set(exact_set())
+    lost = sorted(BASE - now)
+    print(f'exact on origin/master: {len(BASE)}; exact after the merge: {len(now)}; lost: {len(lost)}')
+    if lost:
+        print('\n'.join('  lost: ' + x[:110] for x in lost[:20]))
+        fail('REFUSED: the merge makes a function that is exact on origin/master not exact (or removes it); nothing pushed. Build the branch as a patch of your own changes on top of origin/master')
+
+
 def check_changed_functions():
     """Every function this merge adds or changes must be exactly 100% (the land.py rule): a near-miss cannot reach master."""
     names = definition_names(run(['git', 'diff', '--unified=0', 'origin/master', 'HEAD', '--', 'src', 'rel']).stdout)
@@ -217,6 +254,7 @@ def check_changed_functions():
 
 
 if root_name:
+    check_nothing_lost()
     check_changed_functions()
 if root_name and opt('--unit'):
     cv = run([sys.executable, '-I', str(proj / 'notes/tools/check_values.py'), '--root', str(dec), '--unit', opt('--unit'),
@@ -239,4 +277,6 @@ f2 = run(['git', 'fetch', '-q', 'origin'], timeout=300)
 inc = run(['git', 'merge-base', '--is-ancestor', pushed_sha, 'origin/master'])
 if f2.returncode or inc.returncode:
     sys.exit(f'FAILED: push reported success but origin/master does not contain {pushed_sha[:9]}. Do not assume it landed.')
+if root_name:
+    json.dump({'sha': pushed_sha, 'exact': exact_set()}, open(dec / 'build/EU0/exact-master.json', 'w', encoding='utf-8'))
 print(f'pushed master to origin' + (' from the merge folder' if root_name else '') + f'; verified: origin/master contains {pushed_sha[:9]}')
