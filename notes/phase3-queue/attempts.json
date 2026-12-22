@@ -9304,15 +9304,23 @@
   "size": 8
  },
  "fontmgr:FontGetMessageWidthLine": {
-  "builds": 8,
-  "cap": 8,
+  "builds": 14,
+  "cap": 14,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "needed inline glyph-width helper with switch (hoists magic), decl order for regs; clrlwi compare differences remain",
    "pct": 93.287735,
    "ref": "wip/FontGetMessageWidthLine 1adebeb"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "fontFindWidth inline reused; implicit float->u16 needs explicit casts (-W error) which force early clrlwi; original defers u16 clipping; 16 variants tried, best 28 diff lines",
+   "pct": 96.66038,
+   "ref": "wip/FontGetMessageWidthLine-2 c0832bc",
+   "time": 1797913095
   },
   "size": 848
  },
