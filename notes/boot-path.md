@@ -643,9 +643,9 @@ The "not inspected" rows are above 98% but nobody has checked whether the leftov
 | parseGet1Next | parse | 840 | 99.71% | usable | out/j register swap; s32 return on branch; `-3` |
 | getTag | parse | 132 | 99.55% | usable | register only; `-2` |
 | marioInit | mario | 788 | 99.22% | usable | code identical; .rodata offset of Vec3 constants differs (earlier mario.c rodata not decompiled); `-2` |
-| itemTypeNameToId | itemdrv | 344 | 99.97% | usable | string-pool offset only (earlier stubs); `-2` |
+| itemTypeNameToId | itemdrv | 344 | 99.97% | **back in the queue** (not usable) | session A found it uses the wrong prefix string (`ITEM_ID_KEY_`, the original has `ITEM_ID_COOK_`); the official % cannot see it. Session C is fixing it: do not take. `wip/itemTypeNameToId-2` is wrong |
 | lightInit | lightdrv | 436 | 97.94% | review | `-2` |
 | gxsubDrawQuadGradient | gxsub | 536 | 88.88% | review | colour load order, lis r4/r3; `-2` |
-| shadowCharShadowInit | shadowdrv | 232 | 100% alone, but makes the exact `shadowInit` 65.19% | open | inlined into shadowInit in the original; not on master; `wip/shadowCharShadowInit-master` |
+| shadowCharShadowInit | shadowdrv | 232 | 100% alone (3 builds), but as a separate function it makes the exact `shadowInit` 65.19% | **usable for the port** (exact standalone) | the original inlines it into `shadowInit`, so master keeps `shadowInit` exact and this stays a stub there; the 3DS build still calls it separately: take the standalone version from `wip/shadowCharShadowInit-master` (d27435c) |
 
 msgdrv (msgInit, msgGetCommand, msgPreLoad, msgWindow_Continue, msgSetTalkPose/StayPose) and `marioReset` were done by session C; `msgdrvMain`, `msgSearch`, `msg_compare` not by me. Untouched on purpose: `homebuttonMain`, spsnd*, `wpadMain`, `spmarioInit`, NW4R, the 29 world drivers.

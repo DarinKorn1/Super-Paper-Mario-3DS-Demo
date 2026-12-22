@@ -4,7 +4,9 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Claims (check before starting a function; add `<function> — <session> — <time>`; remove the line when finished)
 Session B works the measured list from the largest down, session C from the smallest upward.
+- itemTypeNameToId, lightInit, msgWindow_Entry, msgWindow_Clear_Main — C — 2026-12-22 11:00
 - nw4r layout classes (animation, DrawInfo, loader reviewed; next: remaining title-path NW4R functions) — A — 2026-12-22. Worktree spm-decomp-nw4r, branch nw4r/material; merge via safe_push --root spm-decomp-merge.
+- NEEDED BY THE PORT (hand-review or finish; not claimed): `JUTFont_CodeToGlyph` (fontmgr, 368 B). The 3DS build runs the 93.70% near-miss `wip/JUTFont_CodeToGlyph-2` (96.01% on the older `wip/JUTFont_CodeToGlyph`). classify_diff.py 2026-12-22: **LOGIC** (one extra `lbz` of a stack byte, two hunks that change instructions, the rest register numbering). It is on the title-to-text path (`JUTFontSetup` and every message window call it): please make it exact or review the logic against the original before text is relied on. -- port session
 
 ## RESUMED 2026-12-21 (title path only; queue: `notes/boot-path-queue.md`)
 User resumed matching until the weekly reset (Tue ~14:00). Scope: the 36 Dolphin-measured title functions (boot-path.md sections 10-11; queue file section 2: camdrv, fontmgr, fadedrv, animdrv first, by size). Raised caps (tiny 4, small 6, medium 10, large 14, huge 20; `build.py`, earlier builds count; old records reopen). Strongest model for large/huge. Skip sound, wpadMain, spmarioInit, relF, NW4R, homebuttonMain (to be stubbed), the 29 world drivers.
