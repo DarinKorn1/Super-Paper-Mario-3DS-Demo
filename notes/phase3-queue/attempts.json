@@ -9368,10 +9368,10 @@
   "size": 848
  },
  "fontmgr:HSV2RGB": {
-  "builds": 10,
-  "cap": 18,
-  "good_enough": false,
-  "last": "differs",
+  "builds": 12,
+  "cap": 12,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
   "previous": {
    "logged": true,
    "note": "pool via /256.0f and s-before-v order fixed float ops; prologue scheduling (mr r31 placement) remains",
@@ -9380,6 +9380,13 @@
    "time": 1797914401
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "GXColor by value in/out; h=360*r/256, s before v fixed order",
+   "pct": 100.0,
+   "ref": "1519d49",
+   "time": 1797930829
+  },
   "size": 496
  },
  "fontmgr:JUTFontSetup": {
