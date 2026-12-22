@@ -169,6 +169,8 @@ def definition_names(diff_text):
             cur = (('relF/' if m.group(1) == 'rel' else 'main/') + m.group(2)) if m else None
             if cur:
                 out.setdefault(cur, set())
+        elif cur and line.startswith('@@'):
+            out[cur].update(re.findall(r'~?(\w+)\s*\(', line.split('@@')[-1]))  # git names the function a hunk sits in
         elif cur and line.startswith('+') and not line.startswith('+++'):
             t = line[1:]
             if not t or t[0] in ' \t#/}{' or t.rstrip().endswith(';'):
