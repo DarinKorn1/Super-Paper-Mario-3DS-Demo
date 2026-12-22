@@ -1,6 +1,6 @@
-"""One emulator at a time across both folders (spm-decomp / spm-decomp-test and spm-decomp-cleanup).
+"""One Dolphin and one Azahar at a time (separate locks: the two harnesses use separate folders, so they may run together). Used by dolphin_test.py and azahar_test.py.
 
-Used by dolphin_test.py and azahar_test.py. The lock is the file C:/Users/ender/SPM_harness/emulator.lock, created atomically and holding
+Used by dolphin_test.py and azahar_test.py. The locks are C:/Users/ender/SPM_harness/emulator-dolphin.lock and emulator-azahar.lock (chosen from the tool name), created atomically and holding
 {"pid", "tool", "time"} of the owner. A lock whose owner process no longer exists is stale and is taken over. A second run waits (polling) up to
 `wait` seconds and then gives up with a message; it never stops the other emulator.
 
@@ -15,7 +15,8 @@ import sys
 import time
 from pathlib import Path
 
-LOCK = Path(os.environ.get('EMU_LOCK_FILE') or 'C:/Users/ender/SPM_harness/emulator.lock')
+LOCK_DIR = Path("C:/Users/ender/SPM_harness")
+LOCK = Path(os.environ.get("EMU_LOCK_FILE") or LOCK_DIR / "emulator.lock")  # replaced per emulator by acquire()
 _mine = False
 
 
@@ -36,7 +37,9 @@ def _write(pid, tool):
 
 
 def acquire(tool, wait=3600):
-    global _mine
+    global _mine, LOCK
+    if not os.environ.get('EMU_LOCK_FILE'):
+        LOCK = LOCK_DIR / ('emulator-azahar.lock' if tool.startswith('azahar') else 'emulator-dolphin.lock')  # one lock per emulator (separate folders)
     LOCK.parent.mkdir(parents=True, exist_ok=True)
     end = time.time() + wait
     shown = False
