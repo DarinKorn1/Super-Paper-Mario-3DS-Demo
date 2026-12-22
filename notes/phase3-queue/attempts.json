@@ -1949,16 +1949,24 @@
   "size": 260
  },
  "animdrv:textureGroupEntry": {
-  "builds": 6,
-  "cap": 6,
-  "good_enough": false,
-  "last": "differs",
-  "result": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "previous": {
    "logged": true,
    "note": "register-only diff: free-slot pointer in r29 vs r27; free-slot search as static inline with out pointer gave the branch shape",
    "pct": 99.625,
    "ref": "wip/textureGroupEntry e8919be",
    "time": 1797138623
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "needed msl/stdio include; free-slot inline helper; group reg r29 vs r27 in free path only",
+   "pct": 99.625,
+   "ref": "wip/textureGroupEntry-2 efabe20",
+   "time": 1797915765
   },
   "size": 320
  },
