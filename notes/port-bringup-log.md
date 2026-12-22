@@ -34,3 +34,15 @@ Disc extracted with Dolphin's DolphinTool (read-only) to `C:\Users\ender\SPM_ext
 | 13 | **All init functions finish and the main loop starts** (`wpadMain` stub hit). Real GX/TPL calls reached from `nandInit`/treasure map: `TPLBind`, `GXGetTexBufferSize`. Stopped as agreed | `nandInit` reads the save-image TPL that the stub `TPLBind` never relocated (about 10,000 invalid reads); `func_8005bd04`, `marioInit`, `shadowCharShadowInit`, `wpadMain`, `camMain`, `fadeMain`, `msgdrvMain` and the OS font functions are still stubs | none yet |
 
 ROM font (item 4): not done yet. The OS font stubs (`OSGetFontEncode`, `OSLoadFont`, `OSGetFontTexel`) are still empty; `font/papermarioset_*.bfn` is on the SD folder. Next after the GX layer starts.
+
+## 2026-12-21, night: GX/TPL layer, first picture
+| Run | How far | What stopped it | Change made |
+|---|---|---|---|
+| 14 | GX layer (`platform/3ds/gx/gx3ds.cpp`, `host/gfx.c`, shader `gx.v.pica`) builds and links; `TPLBind` real, invalid-read flood gone | `seqdef.c` missing from the build (seq_data null → jump to 0) | added to UNITS |
+| 15 | Game thread died with a null function | `__cntlzw` was a stub returning 0, so the scheduler picked the wrong thread | own `__cntlzw` (`rvl/msl_abs.cpp`) |
+| 16 | Camera table null in `camMain` | `camInit` was not decompiled | near-miss `camInit` from `wip/camInit` under `__3DS__` (#15), storage for `lbl_805adf78` |
+| 17 | dispEntry draws nothing: `pDispWork` was zeroed during `pausewinInit` | `func_80243958` (search.c) memsets a null work pointer; `charPixlItemWinInit` memset 0xa8 over a smaller ARM struct | storage for `lbl_805ae1c0`, padded storage in charpixlitemwin |
+| 18 | **A real game picture draws** (the Wii Remote wrist-strap screen, TPL decoded from the disc's files, one textured quad) | upside down | projection `x' = -y` |
+| 19 | Picture upright (Azahar). `.3dsx` built | stopped here as agreed | |
+
+Also: the `.rodata` blobs and the pointer table `lbl_804285d0` now come from the user's own `main.dol` at build time (`tools/dol_assets.py`).
