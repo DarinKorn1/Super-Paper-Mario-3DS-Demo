@@ -980,16 +980,24 @@
   "size": 8
  },
  "animdrv:animGroupBaseAsync": {
-  "builds": 5,
-  "cap": 5,
+  "builds": 6,
+  "cap": 6,
   "good_enough": true,
   "last": "only numbering/labels/pool",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "static inline name lookup; only the two loop increments are swapped: try 'entry += 0x20, i += 0x20' in the for header",
    "pct": 99.756096,
    "ref": "wip/animGroupBaseAsync 0222516",
    "time": 1797138884
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "good-enough: only stack-buffer order and loop increment order differ; likely fix: declare searchName before entryName and write entry += 0x20 before i += 0x20",
+   "pct": 99.68293,
+   "ref": "wip/animGroupBaseAsync-2 795f2f9",
+   "time": 1797915348
   },
   "size": 328
  },
