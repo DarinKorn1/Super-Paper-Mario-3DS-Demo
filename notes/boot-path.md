@@ -658,3 +658,30 @@ msgdrv (msgInit, msgGetCommand, msgPreLoad, msgWindow_Continue, msgSetTalkPose/S
 **NW4R, 2026-12-22 (merge `0850e51dd`).** New on master, all exact: `lyt_texcoord.cpp` (`TexCoordAry` ctor/Free/Reserve/SetSize/Copy, `detail::IsModulateVertexColor`, `detail::MultipleAlpha`), `detail::FindAnimationLink` (func_802f3678), `Material::FindAnimationLink`, and `ResourceAccessor::GetFont` (the default virtual returning 0). Rule learned: an exact-only branch must be built as a patch of my own changes on top of `origin/master` (`git diff nw4r/exactN nw4r/material | git apply --3way`), never by checking out whole folders from `nw4r/material`, or it reverts other sessions' work (the safeguard in 12.3 caught this: `treasuremap` func_8019beb4). Tool fix: `check_values.py`/`hybrid_check.py` split `--funcs` on commas outside `<>`, so template-named functions can be checked.
 
 **Text functions (session B, 2026-12-22).** `HSV2RGB` 67.70 -> **exact** (12 builds; `GXColor HSV2RGB(GXColor)`, master) and `FontDrawColor` 38.15 -> **exact** (13 builds, master) after the caps were raised (+8 builds each, my decision, recorded in `attempts.json`). `FontDrawStart` 95.89% (`wip/FontDrawStart-3`) and `_JUTFont_DrawPos` 75.97% (`wip/_JUTFont_DrawPos-3`, 22 builds) stay near-misses, but the hand-review (`notes/review-group-handreview.md`, "Text functions") finds both **usable for the port**: FontDrawStart differs only in register numbers, labels and the order of the same `a*alpha/255` instructions; `_JUTFont_DrawPos` has the same 51 calls/stores in the same order (GXBegin(0x80,0,4), 2 x irand(0x40), the four HSV2RGB arguments, 44 FIFO writes), the same 23 reads and values; frame size 0x120 vs 0x130 and one missing harmless `mr`. Port note: on `-3` use master's `HSV2RGB(GXColor)` prototype. All the text functions the title needs from fontmgr are now exact or usable; `FontDrawMessageMtx`, `FontGetMessageWidthLine`, `JUTFont_CodeToGlyph` were reviewed usable earlier.
+
+**Branch to use for every function marked usable in section 14 (session B, 2026-12-22).** Rule: where a function has several `wip/` branches, use the one in this table. The unsuffixed `wip/<name>` and lower-numbered branches are older attempts on an older master and are superseded, even if their parked % was higher (for example `wip/animGroupBaseAsync` parked 99.76% on an old base and does not build on current master; `-2` is the one measured 99.68% on current master). "review" = hand-reviewed (`notes/review-group-handreview.md`); "matcher" = verdict from the matcher's report of the remaining differences, not hand-reviewed.
+
+| Function | Use branch (origin) | Commit | Measured % | Basis |
+|---|---|---|---|---|
+| animGroupBaseAsync | `wip/animGroupBaseAsync-2` | 795f2f9 | 99.68 | matcher: stack-buffer and loop-increment order only |
+| shadowCharShadowDisp_Projection | `wip/shadowCharShadowDisp_Projection-2` | 8b78e4e | 99.89 | matcher: f27/f28 numbering only |
+| func_80075554 | `wip/func_80075554-2` | fa1f09f | 99.91 | matcher: pool labels only (the imgdrv.h prototypes are in that branch) |
+| camInit | `wip/camInit-2` | 0938795 | 99.06 | matcher: pool labels only |
+| func_80131ee8 | `wip/func_80131ee8-2` | c7436d1 | 99.90 | matcher: one temp in f4 instead of f27 |
+| parseGet1Next | `wip/parseGet1Next-3` | 0e926bf | 99.71 | matcher: out/j register swap (s32 return in parse.h) |
+| getTag | `wip/getTag-2` | 74a5848 | 99.55 | matcher: register only |
+| marioInit | `wip/marioInit-3` | fe11597 | 99.26 | newer than `-2` (a9a1d19, 99.22): built on the mario.c rodata prefix, "register numbering only" per its commit message; not made by session B, not hand-reviewed |
+| shadowCharShadowInit | `wip/shadowCharShadowInit-master` | d27435c | 100 alone | exact standalone (breaks `shadowInit` if put on master) |
+| cam3dMain | `wip/cam3dMain-2` | 56b4aae | 99.65 | review (the port must define `lbl_805afc00` = 0.5f) |
+| camMain | `wip/camMain-2` | 33ac82c | 99.90 | review (not `-master`, which is old) |
+| fadeEntry | `wip/fadeEntry-2` | d4165dc | 99.58 | review |
+| textureGroupEntry | `wip/textureGroupEntry-2` | efabe20 | 99.62 | review |
+| FontDrawMessageMtx | `wip/FontDrawMessageMtx-2` | 1150fd6 | 99.26 | review |
+| FontGetMessageWidthLine | `wip/FontGetMessageWidthLine-2` | c0832bc | 96.66 | review |
+| animPoseEntry | `wip/animPoseEntry` | 378f6ae | 94.66 | review (only branch) |
+| JUTFont_CodeToGlyph | `wip/JUTFont_CodeToGlyph-2` | 8b1f55b | 93.70 | review (preferred over the older 96.01% `wip/JUTFont_CodeToGlyph`, which conflicts with master) |
+| gxsubDrawQuadGradient | `wip/gxsubDrawQuadGradient-2` | 778e0c9 | 88.88 | review |
+| FontDrawStart | `wip/FontDrawStart-3` | f89a2a5 | 95.89 | review |
+| _JUTFont_DrawPos | `wip/_JUTFont_DrawPos-3` | 13317e9 | 75.97 | review (use master's `GXColor HSV2RGB(GXColor)`) |
+
+Exact on master (no branch needed): offscreenNameToId, animPoseRelease, fadeMain, func_8005885c, func_801a2ec4, fsort, func_8005bd04, func_8019beb4, HSV2RGB, FontDrawColor, parsePush. Left out on purpose: `itemTypeNameToId` (wrong string, session C) and `lightInit` (session C). Branch heads checked against origin on 2026-12-22.
