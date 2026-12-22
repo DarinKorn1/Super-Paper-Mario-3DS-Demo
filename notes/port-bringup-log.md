@@ -14,3 +14,12 @@ Each run: `python -I platform/3ds/tools/run_azahar.py` in `spm-decomp-port` (bui
 **Blocker:** the title needs the game's data files from the user's own disc copy (extracted, EU0, into `orig/EU0/files`, then `python -I platform/3ds/tools/copy_game_files.py`). Not extracted by Claude (disc image, never touched).
 
 Stubs still hit before the first draw (next ones to replace): `OSGetFontEncode/OSLoadFont/OSGetFontTexel` (ROM font, needs the font file), `lightInit`, `msgInit` (undecompiled game code), `CXGetUncompressedSize/CXUncompressLZ` (LZ decompression, GalaxyCTR may have `cx`), `func_8005bd04`.
+
+## 2026-12-21, later: game data extracted
+Disc extracted with Dolphin's DolphinTool (read-only) to `C:\Users\ender\SPM_extract`, its `DATA/files` copied into `orig/EU0/files` (git-ignored, 405 MB, 2,744 entries on the SD folder).
+
+| Run | How far | What stopped it | Change made |
+|---|---|---|---|
+| 6 | Font file found; `bgInit` writes through a NULL work pointer | `lbl_805adf60` and 7 more undecompiled work-area pointers are NULL | `game/stubs_3ds.cpp` defines them, each pointing at a zeroed 64 KB block |
+| 7 | `frameInit` writes through NULL | `static FrameWork * framedrv_wp;` is never set in the decomp (also `effsub_wp`, `evt_door_wp`, `npcdrv_wp`) | `#ifdef __3DS__` own storage in those 4 files (PENDING #10) |
+| 8 | **First graphics calls reached**: `TPLBind`, `GXGetTexBufferSize` hit (stubs). Stopped here as agreed | Still invalid writes in `imgInit` (same kind: NULL work pointer); `lightInit`, `msgInit`, LZ and OS font stubs still empty | none yet |
