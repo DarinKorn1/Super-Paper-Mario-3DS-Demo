@@ -9487,15 +9487,23 @@
   "size": 8
  },
  "fontmgr:func_801a2ec4": {
-  "builds": 4,
-  "cap": 4,
+  "builds": 5,
+  "cap": 5,
   "good_enough": false,
-  "last": "build failed",
-  "result": {
+  "last": "no differing lines",
+  "previous": {
    "logged": true,
    "note": "compile errors (DVDEntry namespace, unused arg) ate the cap",
    "pct": null,
    "ref": "wip/func_801a2ec4 ea58669"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "UNKNOWN_FUNCTION(void) prototype blocked params; header now takes (s32, void *)",
+   "pct": 100.0,
+   "ref": "1d9b658",
+   "time": 1797917057
   },
   "size": 48
  },

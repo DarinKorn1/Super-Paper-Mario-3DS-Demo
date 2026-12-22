@@ -1968,3 +1968,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2814 | animdrv.c | textureGroupEntry | medium | 320 | functionally complete | 99.62 | 8 | wip/textureGroupEntry-2 efabe20 | needed msl/stdio include; free-slot inline helper; group reg r29 vs r27 in free path only |
 | 2815 | fontmgr.c | FontDrawStart | medium | 224 | incomplete | 72.62 | 10 | wip/FontDrawStart-2 cd64bfa | inline helper with Vec3 by value reproduces stack copy; extra saved reg (r30) remains, color read order differs |
 | 2816 | fontmgr.c | FontDrawColor | medium | 156 | incomplete | 38.15 | 10 | wip/FontDrawColor-2 6fac6b7 | cap: original loads all color bytes up front (two reads each, r31 holds r); struct-copy/field/prod-first shapes all schedule loads differently |
+| 2817 | fontmgr.c | func_801a2ec4 | tiny | 48 | yes | 100 | 5 | 1d9b658 | UNKNOWN_FUNCTION(void) prototype blocked params; header now takes (s32, void *) |
