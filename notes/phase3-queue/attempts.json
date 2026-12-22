@@ -9374,15 +9374,23 @@
   "size": 1048
  },
  "fontmgr:JUTFont_CodeToGlyph": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 10,
+  "cap": 10,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "register allocation of blk/glyph/hi never matched",
    "pct": 96.01087,
    "ref": "wip/JUTFont_CodeToGlyph 29f1d6b"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "register shift: extra reg holds pfh separately from blk (likely loop not using ctr); hi byte via union loads late; variants tried but ranking output lost",
+   "pct": 93.695656,
+   "ref": "wip/JUTFont_CodeToGlyph-2 8b1f55b",
+   "time": 1797914993
   },
   "size": 368
  },
