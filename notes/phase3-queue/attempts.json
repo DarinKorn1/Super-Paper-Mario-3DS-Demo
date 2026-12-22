@@ -20169,16 +20169,24 @@
   "size": 480
  },
  "shadowdrv:shadowCharShadowInit": {
-  "builds": 2,
-  "cap": 2,
+  "builds": 3,
+  "cap": 3,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "local GXColor init alpha 0x6e; cached work pointer before smartAlloc call fixed frame",
    "pct": 0.0,
    "ref": "wip/shadowCharShadowInit",
    "time": 1796786260
+  },
+  "regime": 2,
+  "result": {
+   "logged": false,
+   "note": "was inlined into shadowInit; #pragma dont_inline on/off around shadowInit keeps the call and emits it separately",
+   "pct": 100.0,
+   "ref": "d27435c",
+   "time": 1797922863
   },
   "size": 232
  },

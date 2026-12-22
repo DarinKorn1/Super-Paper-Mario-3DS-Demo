@@ -487,6 +487,7 @@ The 36 unfinished title-path functions (section 10, sound and `wpadMain` exclude
 **Still LOGIC, in the queue: 15 functions, 7,660 B** (`fadeEntry` 2,040, `FontGetMessageWidthLine` 848, `marioInit` 788, `marioReset` 536, `HSV2RGB` 496, `func_8005bd04` 468, `lightInit` 436, `msgInit` 376, `JUTFont_CodeToGlyph` 368, `itemTypeNameToId` 344, `shadowCharShadowInit` 232, `FontDrawStart` 224, `msgSearch` 216, `FontDrawColor` 156, `getTag` 132). Not reviewed by hand.
 
 A fix to my tooling: the compile helper had read the `wip/` source in the console code page, so any source with Japanese text (such as `spmarioInit`) compiled with garbled strings. After switching to UTF-8 all 22 labels were rerun and none changed; `spmarioInit` only looked different because of it.
+| `msgMain` | msgdrv | 1,788 | LOGIC by classify_diff, but only because 3 `extsb` are missing (opcode counts differ only in `extsb` 3 vs 0); instruction-order hunks at the 3 volume calls | `wip/msgMain-pool2` (older: `wip/msgMain-pool`) | (1) `spsndSFXOnVol(name, (u8)(s8)talkVolume)`: original sign-extends the byte (`lbz`+`extsb`), ours does not; the callee then does `(s8) volume` itself (`__spsndSFXOn(name, (s8) volume, ...)`), so the behaviour is the same. (2) the jump table is our own object, not the original `jumptable_80405E70` (data-blocked). Everything else (history index, switch on u16, loop locals) is shaped like the original. **Usable for the port**, session A to confirm the extsb reading. Source tricks used: `volatile` read of `progress` in the first compare; `(s32 *) ((u8 *) s + n*4 + 0xf044)` read for the history compare |
 
 **No near-miss source that compiles or exists, so no label: 13 functions**
 - compile against today's headers fails (9): `cam3dMain` 4,688, `FontDrawMessageMtx` 1,928, `_JUTFont_DrawPos` 1,192, `parseGet1Next` 840, `func_8005885c` 696, `msgdrvMain` 488, `animGroupBaseAsync` 328, `textureGroupEntry` 320, `func_801a2ec4` 48 (the `wip/` source needs to be ported to the current headers first; this was already the "does not build" state in `remeasure.md`).
@@ -624,3 +625,22 @@ Labels: **exact** = 100% and value-clean, on master. **usable** = >=98%, only re
 | FontDrawColor | fontmgr | 156 | 38.15% | open | `-2` |
 
 The "not inspected" rows are above 98% but nobody has checked whether the leftover differences are only numbering/order. A classifier run (section 12) would settle them; until then treat them as review.
+
+**Addendum (2026-12-22), the rest of the measured list:**
+
+| Function | Unit | Bytes | Result | Label | Note |
+|---|---|---|---|---|---|
+| fsort | system | 1,456 | 100% (4 builds) | exact | master; made static as in the original |
+| func_8005bd04 | dispdrv | 468 | 100% (8) | exact | master |
+| func_8019beb4 | treasuremap | 360 | 100% (2) | exact | master (old 99.41% was a pool shift) |
+| parsePush | parse | 436 | exact on master by session C (270b299) | exact | my wip/parsePush-2 (99.68) superseded |
+| func_80131ee8 | mario_hit | 1,832 | 99.90% | usable | one temp lands in f4 not f27; `-2` |
+| parseGet1Next | parse | 840 | 99.71% | usable | out/j register swap; s32 return on branch; `-3` |
+| getTag | parse | 132 | 99.55% | usable | register only; `-2` |
+| marioInit | mario | 788 | 99.22% | usable | code identical; .rodata offset of Vec3 constants differs (earlier mario.c rodata not decompiled); `-2` |
+| itemTypeNameToId | itemdrv | 344 | 99.97% | usable | string-pool offset only (earlier stubs); `-2` |
+| lightInit | lightdrv | 436 | 97.94% | review | `-2` |
+| gxsubDrawQuadGradient | gxsub | 536 | 88.88% | review | colour load order, lis r4/r3; `-2` |
+| shadowCharShadowInit | shadowdrv | 232 | 100% alone, but makes the exact `shadowInit` 65.19% | open | inlined into shadowInit in the original; not on master; `wip/shadowCharShadowInit-master` |
+
+msgdrv (msgInit, msgGetCommand, msgPreLoad, msgWindow_Continue, msgSetTalkPose/StayPose) and `marioReset` were done by session C; `msgdrvMain`, `msgSearch`, `msg_compare` not by me. Untouched on purpose: `homebuttonMain`, spsnd*, `wpadMain`, `spmarioInit`, NW4R, the 29 world drivers.

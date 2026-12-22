@@ -4,7 +4,8 @@ usage: python -I notes/tools/safe_push.py
   Needs spm-decomp on master with a clean tree. Runs `ninja`, then `dtk shasum -c config/EU0/build.sha1`,
   prints the result and runs `git push origin master` only if main.dol and relF.rel are both OK.
 
-usage: python -I notes/tools/safe_push.py --root spm-decomp-merge --merge <branch> [--unit <file>.c --funcs a,b]
+usage: python -I notes/tools/safe_push.py --root spm-decomp-merge --merge <branch> [--unit <file>.c --funcs a,b] [--dry-run]
+  Since 2026-12-22 a merge also runs check_matches.py on every function whose definition it adds or changes and refuses unless all are exactly 100% with right values (--dry-run does every check and pushes nothing).
   Merge folder mode (since 2026-12-21). spm-decomp-merge is a worktree used only for merging: its HEAD is detached.
   Fetches origin, checks out origin/master there, merges <branch> (a local branch of the repository), builds,
   checks both checksums, optionally runs check_values.py on the named functions, and pushes HEAD to origin master.
@@ -158,6 +159,62 @@ sums = dict(re.findall(r'(main\.dol|relF\.rel): (\w+)', plain))
 print('checksums: ' + ', '.join(f'{k} {sums.get(k, "MISSING")}' for k in ('main.dol', 'relF.rel')))
 if sums.get('main.dol') != 'OK' or sums.get('relF.rel') != 'OK' or s.returncode:
     fail('REFUSED: checksums not both OK, nothing pushed')
+def definition_names(diff_text):
+    """{unit report name: identifiers that appear before a '(' in a non-indented added line} from a -U0 diff."""
+    out, cur = {}, None
+    for line in diff_text.splitlines():
+        if line.startswith('+++ b/'):
+            m = re.match(r'(src|rel)/(.+)\.(c|cpp)$', line[6:])
+            cur = (('relF/' if m.group(1) == 'rel' else 'main/') + m.group(2)) if m else None
+            if cur:
+                out.setdefault(cur, set())
+        elif cur and line.startswith('+') and not line.startswith('+++'):
+            t = line[1:]
+            if not t or t[0] in ' \t#/}{' or t.rstrip().endswith(';'):
+                continue  # indented lines are bodies and calls, not definitions
+            out[cur].update(re.findall(r'~?(\w+)\s*\(', t))
+    return out
+
+
+def base_names(sym):
+    """Source names a mangled symbol can be defined under: the function name, or the class for a constructor/destructor."""
+    if sym.startswith(('__ct__', '__dt__')):
+        rest = sym[6:]
+        m = re.match(r'Q(\d)', rest)
+        n, rest = (int(m.group(1)), rest[2:]) if m else (1, rest)
+        ident = None
+        for _ in range(n):
+            d = re.match(r'(\d+)', rest)
+            if not d:
+                break
+            ln = int(d.group(1))
+            ident, rest = rest[len(d.group(1)):len(d.group(1)) + ln], rest[len(d.group(1)) + ln:]
+        return {ident} if ident else set()
+    return {sym if sym.startswith('func_') else sym.split('__')[0]}
+
+
+def check_changed_functions():
+    """Every function this merge adds or changes must be exactly 100% (the land.py rule): a near-miss cannot reach master."""
+    names = definition_names(run(['git', 'diff', '--unified=0', 'origin/master', 'HEAD', '--', 'src', 'rel']).stdout)
+    rep = json.load(open(dec / 'build/EU0/report.json', encoding='utf-8'))
+    checked = bad = 0
+    for u in rep['units']:
+        if u['name'] not in names:
+            continue
+        fns = [f['name'] for f in u.get('functions', []) if base_names(f['name']) & names[u['name']]]
+        if not fns:
+            continue
+        checked += len(fns)
+        cm = run([sys.executable, '-I', str(proj / 'notes/tools/check_matches.py'), '--root', str(dec), '--in', u['name'].split('/', 1)[1], *fns])
+        print('\n'.join((cm.stdout + cm.stderr).strip().splitlines()[-8:]))
+        bad += cm.returncode != 0
+    print(f'changed functions checked (exactly 100% and right values): {checked}')
+    if bad:
+        fail('REFUSED: the merge changes a function that is not exactly 100%, nothing pushed (put near-misses on a wip/ branch)')
+
+
+if root_name:
+    check_changed_functions()
 if root_name and opt('--unit'):
     cv = run([sys.executable, '-I', str(proj / 'notes/tools/check_values.py'), '--root', str(dec), '--unit', opt('--unit'),
               *(['--funcs', opt('--funcs')] if opt('--funcs') else [])])
@@ -167,6 +224,11 @@ if root_name and opt('--unit'):
 if root_name and run(['git', 'rev-parse', 'HEAD']).stdout.strip() != merged_sha:
     sys.exit('REFUSED: the merge folder HEAD moved during the run (someone else used it); nothing pushed, folder left as it is')
 pushed_sha = run(['git', 'rev-parse', 'HEAD' if root_name else 'master']).stdout.strip()
+if '--dry-run' in args:
+    print('dry run: all checks passed, nothing pushed (merge folder reset)')
+    if root_name:
+        reset_merge_folder()
+    sys.exit(0)
 p = run(['git', 'push', '-q', 'origin', 'HEAD:master' if root_name else 'master'], timeout=300)
 if p.returncode:
     fail(f'push failed: {(p.stderr or p.stdout).strip()[:400]}')
