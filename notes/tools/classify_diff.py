@@ -264,13 +264,109 @@ def moved_is_safe(a_lines, b_lines):
     return True, ''
 
 
-def classify(orig, ours):
+def elf_symbols(path):
+    """({symbol name: (section bytes, offset)}) for the defined symbols of an ELF object (32-bit big-endian)."""
+    import struct
+    d = open(path, 'rb').read()
+    shoff, = struct.unpack('>I', d[0x20:0x24])
+    shentsize, shnum, shstrndx = struct.unpack('>HHH', d[0x2e:0x34])
+    secs = [struct.unpack('>10I', d[shoff + i * shentsize:shoff + i * shentsize + 40]) for i in range(shnum)]
+    out = {}
+    for sh in secs:
+        if sh[1] != 2:  # SHT_SYMTAB
+            continue
+        strs = secs[sh[6]]
+        names = d[strs[4]:strs[4] + strs[5]]
+        for i in range(sh[5] // 16):
+            nm, val, size, info, other, shndx = struct.unpack('>IIIBBH', d[sh[4] + i * 16:sh[4] + i * 16 + 16])
+            if 0 < shndx < shnum and secs[shndx][1] == 1:
+                sec = secs[shndx]
+                out[names[nm:names.index(b'\0', nm)].decode('ascii', 'replace')] = (d[sec[4]:sec[4] + sec[5]], val)
+    return out
+
+
+def dol_reader(objpath):
+    """A function addr -> bytes reading the original main.dol (orig/EU0/sys/main.dol next to build/), for pool labels
+    named lbl_<address> that the split object does not define itself."""
+    import struct
+    from pathlib import Path
+    dol = Path(__file__).resolve().parents[2] / 'spm-decomp/orig/EU0/sys/main.dol'
+    if not dol.exists():
+        return lambda addr: b''
+    d = dol.read_bytes()
+    offs, addrs, sizes = struct.unpack('>18I', d[0:72]), struct.unpack('>18I', d[0x48:0x90]), struct.unpack('>18I', d[0x90:0xd8])
+
+    def read(addr):
+        for o, a, z in zip(offs, addrs, sizes):
+            if z and a <= addr < a + z:
+                return d[o + addr - a:o + z]
+        return b''
+    return read
+
+
+def referenced_strings(lines, objpath):
+    """Multiset of the text strings a function addresses: follows `lis sym@ha` / `addi sym@l` / `addi reg, base, off` and
+    reads the NUL-terminated text at sym+off from the object's data. Compared between original and ours, because a string
+    behind a pool offset decides what the function does and the opcodes cannot show it."""
+    syms = elf_symbols(objpath)
+    rd = dol_reader(objpath)
+    regs, found = {}, collections.Counter()
+    tok = re.compile(r'^"?(.+?)"?(?:\+(0x[0-9a-fA-F]+|\d+))?@(ha|l|sda21)$')
+
+    def note(sym, off):
+        mm = re.fullmatch(r'lbl_([0-9A-Fa-f]{8})', sym)
+        if sym in syms or mm:
+            data, base = syms[sym] if sym in syms else (rd(int(mm.group(1), 16) + off), -off)
+            at = base + off
+            end = data.find(b'\0', at)
+            t = data[at:end] if end > at else b''
+            if len(t) >= 2 and all(0x20 <= c < 0x7f or c >= 0x80 for c in t):
+                found[t] += 1
+    for l in lines:
+        op = l.split(' ', 1)[0]
+        m = re.match(r'^(\w+) (r\d+), (.*)$', l)
+        if op == 'bl':
+            for r in ('r0', 'r3', 'r4', 'r5', 'r6', 'r7', 'r8', 'r9', 'r10', 'r11', 'r12'):
+                regs.pop(r, None)
+            continue
+        if not m or op.startswith(('st', 'cmp', 'b', 'mt')):
+            continue
+        d, rest = m.group(2), [x.strip() for x in m.group(3).split(',')]
+        old = dict(regs)
+        regs.pop(d, None)
+        if op == 'lis' and len(rest) == 1:
+            t = tok.match(rest[0])
+            if t and t.group(3) == 'ha':
+                regs[d] = (t.group(1), int(t.group(2), 0) if t.group(2) else 0)
+        elif op == 'addi' and len(rest) == 2:
+            t = tok.match(rest[1])
+            if t and t.group(3) in ('l', 'sda21'):
+                if t.group(3) == 'sda21' or (rest[0] in old and old[rest[0]][0] == t.group(1)):
+                    off = int(t.group(2), 0) if t.group(2) else 0
+                    regs[d] = (t.group(1), off)
+                    note(t.group(1), off)
+            elif rest[0] in old and re.fullmatch(r'-?(0x)?[0-9a-fA-F]+', rest[1]):
+                sym, o = old[rest[0]]
+                off = o + (int(rest[1], 0) if re.fullmatch(r'-?(0x[0-9a-fA-F]+|\d+)', rest[1]) else int(rest[1], 16))
+                regs[d] = (sym, off)
+                note(sym, off)
+        elif op == 'mr' and len(rest) == 1 and rest[0] in old:
+            regs[d] = old[rest[0]]
+    return found
+
+
+def string_differences(orig_lines, orig_obj, ours_lines, ours_obj):
+    a, b = referenced_strings(orig_lines, orig_obj), referenced_strings(ours_lines, ours_obj)
+    return sorted(((a - b) + (b - a)).keys())
+
+
+def classify(orig, ours, string_diff=None):
     """Collects every signal (no early exit) and returns (verdict, [reasons]). Register copies (`mr`) are not a
     signal by themselves: the data-flow signature follows a copy to the value it copied, so a copy only matters when
     some consumer (an operation or a call argument) ends up reading a different value."""
     orig, ours = normalise(orig), normalise(ours)
     reasons = []
-    if orig == ours:
+    if orig == ours and not string_diff:
         return 'IDENTICAL', []
     nomr = lambda ls: [l for l in ls if opcode(l) != 'mr']
     mro, mrm = nomr(orig), nomr(ours)
@@ -322,6 +418,8 @@ def classify(orig, ours):
                 kinds.add('ORDER')
                 break
             reasons.append(f'hunk at orig line {i1 + 1} changes instructions (not a permutation or renaming)')
+    if string_diff:
+        reasons.append('string pool contents differ (the strings in the object are not the same): ' + ', '.join(x.decode('latin-1') for x in string_diff[:4]))
     # 7. data flow, with copies followed
     fo, fm = flow_sig(orig), flow_sig(ours)
     if fo != fm:
@@ -356,6 +454,8 @@ def main():
     ap.add_argument('--orig-asm')
     ap.add_argument('--ours-asm')
     ap.add_argument('--function')
+    ap.add_argument('--orig-obj', help='original unit object (build/EU0/obj/<unit>.o): also compare the strings in its data sections')
+    ap.add_argument('--ours-obj', help='our unit object (build/EU0/src/<unit>.o)')
     ap.add_argument('--selftest', action='store_true')
     a = ap.parse_args()
     if a.selftest:
@@ -370,7 +470,8 @@ def main():
     o, m = functions(a.orig_asm), functions(a.ours_asm)
     if a.function not in o or a.function not in m:
         sys.exit(f'{a.function} missing in {"orig" if a.function not in o else "ours"}')
-    verdict, why = classify(o[a.function], m[a.function])
+    sd = string_differences(o[a.function], a.orig_obj, m[a.function], a.ours_obj) if a.orig_obj and a.ours_obj else None
+    verdict, why = classify(o[a.function], m[a.function], sd)
     print(f'{a.function}: {verdict}' + (' | ' + '; '.join(map(str, why)) if why else ''))
 
 
