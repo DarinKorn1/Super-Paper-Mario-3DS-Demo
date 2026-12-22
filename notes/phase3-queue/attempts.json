@@ -8774,7 +8774,7 @@
   },
   "regime": 2,
   "result": {
-   "logged": false,
+   "logged": true,
    "note": "gave up at 14/14: retry: original keeps wp+8 as a phi base and adds 0x90/0x120; ours folds into wp+0x98/0x128 (2 lines); tried entries+2, entries+=2, per-branch release, no entries var",
    "pct": 99.58235,
    "ref": "wip/fadeEntry-2 d4165dc",
@@ -8859,7 +8859,7 @@
   "last": "differs",
   "regime": 2,
   "result": {
-   "logged": false,
+   "logged": true,
    "note": "no m2c draft (jump tables); local FadeMainEntry overlay; arg arrays are [10]; pCurData set before args",
    "pct": 100.0,
    "ref": "d9db099",
