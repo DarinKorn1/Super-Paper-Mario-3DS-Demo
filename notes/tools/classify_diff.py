@@ -66,6 +66,8 @@ def functions(path):
 
 def normalise(body):
     names = {}
+    referenced = {m.group(0) for l in body if not l.endswith(':') for m in re.finditer(r'\.L_\w+', l)}
+    body = [l for l in body if not (re.fullmatch(r'\.L_\w+:', l) and l[:-1] not in referenced)]  # labels nothing jumps to
     for l in body:
         m = re.match(r'(\.L_\w+):', l)
         if m:
@@ -80,6 +82,7 @@ def blank(line):
     """The line with register numbers blanked (symbols and immediates stay)."""
     line = re.sub(r'("[^"]*"|[\w.$]+)@(ha|l|sda21|sda2)\b', r'SYM@\2', line)
     line = re.sub(r'-?(0x)?[0-9a-fA-F]+\(r1\)', 'STK(r1)', line)  # frame layout
+    line = re.sub(r'\.L\d+', '.LN', line)
     line = re.sub(r'^addi r1 r1 -?\S+$|^addi r1, r1, -?\S+$', 'addi r1, r1, FRAME', line)
     return REG.sub(lambda m: m.group(1) + 'N', line)
 
@@ -96,16 +99,34 @@ def regs(line):
     return [m.group(0) for m in REG.finditer(line)]
 
 
+COMMUTATIVE = {'add', 'mullw', 'mulhw', 'and', 'or', 'xor', 'nor', 'fadd', 'fadds', 'fmul', 'fmuls', 'cmpw', 'cmplw'}
+
+
+def fshape(line):
+    """Shape of an instruction for the data-flow signature: registers blanked, and the low half of an address or a
+    plain addi constant treated alike (a pool or stack offset, whose value check_values.py judges)."""
+    return re.sub(r'^(addi rN, rN,) (SYM@l|-?(0x)?[0-9a-fA-F]+)$', r'\1 IMM', blank(line))
+
+
 def flow_sig(lines):
     """Register-agnostic, order-agnostic data flow: a multiset of edges (producer shape, consumer shape, operand
     slot). Two functions that differ only in register numbering, scheduling or pool labels have the same one;
     a value that now comes from a different instruction, or an operand that changed, makes it differ."""
-    last, edges = {}, collections.Counter()
+    last, edges, live = {}, collections.Counter(), set()
+    snaps, dead_end = {}, False  # register state at each forward jump, so a label reached only by a jump starts from it
     for i, l in enumerate(lines):
         if l.endswith(':'):
+            live.clear()
+            if dead_end and l[:-1] in snaps:
+                last = dict(snaps[l[:-1]])
+            dead_end = False
             continue
         op = opcode(l)
         r = regs(l)
+        tgt = re.search(r'\.L\d+', l) if BRANCH.match(op) and op not in ('bl', 'bctrl') else None
+        if tgt:
+            snaps.setdefault(tgt.group(0), dict(last))
+        dead_end = op in ('b', 'blr', 'bctr')
         if op.startswith(('cmp', 'fcmp')):
             d = {r[0] if r and r[0].startswith('cr') else 'cr0'}
             u = [x for x in r if not x.startswith('cr')]
@@ -119,18 +140,39 @@ def flow_sig(lines):
             d, u = set(), []
         if op.endswith('.'):
             d = set(d) | {'cr0'}
-        for slot, x in enumerate(u):
+        for x in u:
+            if op != 'bl':
+                live.discard(x)
+        if op == 'bl':
+            # the argument registers of a call are consumed here: r3.. and f1.. in sequence, as far as something
+            # defined them since the last call
+            u = [x for k in range(3, 11) for x in ['r%d' % k]]
+            u = [x for x in u if x in live]
+            u += [x for x in ['f%d' % k for k in range(1, 9)] if x in live]
+        def node_of(x):
             src = last.get(x)
             if src is None:
-                node = 'ENTRY:' + (x if x in ('r1', 'r2', 'r13') or re.fullmatch(r'r([3-9]|10)|f[1-8]', x) else x[0])
-            else:
-                node = blank(lines[src])
-            edges[(node, blank(l), slot)] += 1
+                return 'ENTRY:' + (x if x in ('r1', 'r2', 'r13') or re.fullmatch(r'r([3-9]|10)|f[1-8]', x) else x[0])
+            return src if isinstance(src, str) else fshape(lines[src])
+        if op in ('b', 'blr', 'bctr') or l.endswith(':'):
+            live.clear()  # nothing flows on from here to the next line in the listing
+        if op == 'mr' and len(r) == 2:
+            last[r[0]] = node_of(r[1])  # a copy: later readers see where the copied value came from
+            live.add(r[0])
+            continue
+        nodes = [node_of(x) for x in u]
+        if op.rstrip('.') in COMMUTATIVE:
+            nodes.sort()  # the order of the two operands does not matter
+        for slot, node in enumerate(nodes):
+            edges[(node, fshape(l), slot)] += 1
         for x in d:
             last[x] = i
+            live.add(x)
         if op == 'bl':
             for x in ['r0', 'r3', 'r4', 'r5', 'r6', 'r7', 'r8', 'r9', 'r10', 'r11', 'r12', 'f0'] + ['f%d' % k for k in range(1, 14)]:
                 last[x] = i
+            live.clear()
+            live.update(['r3', 'f1'])  # results
     return edges
 
 
@@ -185,21 +227,53 @@ def moved_is_safe(a_lines, b_lines):
     """Order-only hunk: same multiset; accept when no store/call/branch changed its position relative to the others
     and the (defs, uses) of the sequence are an order-compatible permutation: for every register, its writes
     keep their relative order against reads."""
-    def barriers(ls):
-        return [blank(l) for l in ls if STORE_OR_CALL.match(opcode(l)) or BRANCH.match(opcode(l))]
-    if barriers(a_lines) != barriers(b_lines):
+    def segments(ls):
+        # calls/branches/barriers keep their place; the stores between two of them may swap when no two of them
+        # name the same offset (different fields of the same or other objects)
+        segs, cur = [], []
+        for l in ls:
+            if re.match(r'^(st|psq_st)', opcode(l)) and not re.match(r'^st\w*u', opcode(l)):
+                cur.append(blank(l))
+            elif STORE_OR_CALL.match(opcode(l)) or BRANCH.match(opcode(l)):
+                segs.append(cur); segs.append([blank(l)]); cur = []
+            elif l.endswith(':'):
+                segs.append(cur); segs.append([l]); cur = []
+        segs.append(cur)
+        return segs
+    sa, sb = segments(a_lines), segments(b_lines)
+    if [sorted(x) for x in sa] != [sorted(x) for x in sb]:
         return False, 'stores/calls/branches reordered'
+    def keyed(seg):
+        out = []
+        for k, x in enumerate(seg):
+            o = re.search(r'(-?(?:0x)?[0-9a-fA-F]+)\(r\w+\)|(\bSYM@\w+)', x)
+            out.append(('STK%d' % k) if 'STK(' in x else (o.group(0) if o else x))  # stack slots are separate objects
+        return out
+    for ga, gb in zip(sa, sb):
+        if ga == gb:
+            continue
+        ka, kb = keyed(ga), keyed(gb)
+        for key in set(ka):
+            if ka.count(key) > 1:
+                # several stores name this offset (the bases may be different objects): their relative order must stay
+                if [x for x, y in zip(ga, ka) if y == key] != [x for x, y in zip(gb, kb) if y == key]:
+                    return False, 'two stores to the same offset swapped: ' + key
     # value flow is checked for the whole function by flow_sig() in classify()
     return True, ''
 
 
 def classify(orig, ours):
+    """Collects every signal (no early exit) and returns (verdict, [reasons]). Register copies (`mr`) are not a
+    signal by themselves: the data-flow signature follows a copy to the value it copied, so a copy only matters when
+    some consumer (an operation or a call argument) ends up reading a different value."""
     orig, ours = normalise(orig), normalise(ours)
     reasons = []
     if orig == ours:
         return 'IDENTICAL', []
-    # 1. opcode multiset
-    oa, ob = collections.Counter(map(opcode, orig)), collections.Counter(map(opcode, ours))
+    nomr = lambda ls: [l for l in ls if opcode(l) != 'mr']
+    mro, mrm = nomr(orig), nomr(ours)
+    # 1. opcode multiset (register copies excluded)
+    oa, ob = collections.Counter(map(opcode, mro)), collections.Counter(map(opcode, mrm))
     if oa != ob:
         diff = {k: (oa[k], ob[k]) for k in set(oa) | set(ob) if oa[k] != ob[k]}
         reasons.append(f'opcode counts differ (orig, ours): {diff}')
@@ -210,7 +284,7 @@ def classify(orig, ours):
     if symrefs(orig) != symrefs(ours):
         reasons.append('symbol/constant references differ')
     # 4. immediates (pool offsets excluded)
-    if immediates(orig, True) != immediates(ours, True):
+    if immediates(mro, True) != immediates(mrm, True):
         reasons.append('immediate operands differ')
     # 5. branch opcodes in order
     bo = [opcode(l) for l in orig if BRANCH.match(opcode(l))]
@@ -219,45 +293,49 @@ def classify(orig, ours):
         reasons.append('branches in a different order (may be a block reorder: check by hand)')
     elif bo != bm:
         reasons.append('branch opcodes differ')
-    if reasons:
-        return 'LOGIC', reasons
-    # all multiset signals equal: only registers, order and pool offsets can differ
-    sm = difflib.SequenceMatcher(None, orig, ours, autojunk=False)
+    # 6. hunks (copies left out: the flow signature below judges them)
+    sm = difflib.SequenceMatcher(None, mro, mrm, autojunk=False)
     kinds = set()
     for tag, i1, i2, j1, j2 in sm.get_opcodes():
         if tag == 'equal':
             continue
-        a, b = orig[i1:i2], ours[j1:j2]
+        a, b = mro[i1:i2], mrm[j1:j2]
         if len(a) == len(b) and [blank(x) for x in a] == [blank(x) for x in b]:
-            pairs = [(x, y) for la, lb in zip(a, b) for x, y in zip(regs(la), regs(lb))]
             kinds.add('REG')
         elif len(a) == len(b) and [pool_blank(x) for x in a] == [pool_blank(x) for x in b]:
             kinds.add('POOL')
         elif sorted(map(pool_blank, a)) == sorted(map(pool_blank, b)):
             ok, why = moved_is_safe(a, b)
             if not ok:
-                return 'LOGIC', [f'reordered lines {i1 + 1}-{i2}: {why}']
+                reasons.append(f'reordered lines {i1 + 1}-{i2}: {why}')
             kinds.add('ORDER')
         else:
             # a moved instruction shows up as a delete here and an insert elsewhere: judge the whole window
             ops = [o for o in sm.get_opcodes() if o[0] != 'equal']
-            wa, wb = orig[ops[0][1]:ops[-1][2]], ours[ops[0][3]:ops[-1][4]]
+            wa, wb = mro[ops[0][1]:ops[-1][2]], mrm[ops[0][3]:ops[-1][4]]
             if sorted(map(pool_blank, wa)) == sorted(map(pool_blank, wb)):
                 ok, why = moved_is_safe(wa, wb)
                 if not ok:
-                    return 'LOGIC', [f'reordered lines {ops[0][1] + 1}-{ops[-1][2]}: {why}']
-                return ('ORDER_ONLY' if (kinds <= {'ORDER'} and wa == wa and [x for x in wa if x not in wb] == [] ) else 'COSMETIC_MIX'), (['addi immediates differ: pool offsets or real constants, verify with check_values.py'] if sorted(map(blank, wa)) != sorted(map(blank, wb)) else [])
-            return 'LOGIC', [f'hunk at orig line {i1 + 1} changes instructions (not a permutation or renaming)']
-    if flow_sig(orig) != flow_sig(ours):
-        miss = flow_sig(orig) - flow_sig(ours)
-        return 'LOGIC', ['data flow differs (a value comes from another instruction), e.g. ' + str(list(miss)[:2])]
-    if kinds == {'REG'}:
-        return 'REG_ONLY', []
-    if kinds == {'POOL'} or kinds == {'POOL', 'REG'}:
-        return 'POOL_ONLY', []
-    if kinds == {'ORDER'}:
-        return 'ORDER_ONLY', []
-    return 'COSMETIC_MIX', sorted(kinds)
+                    reasons.append(f'reordered lines {ops[0][1] + 1}-{ops[-1][2]}: {why}')
+                kinds.add('ORDER')
+                break
+            reasons.append(f'hunk at orig line {i1 + 1} changes instructions (not a permutation or renaming)')
+    # 7. data flow, with copies followed
+    fo, fm = flow_sig(orig), flow_sig(ours)
+    if fo != fm:
+        miss = fo - fm
+        reasons.append('data flow differs (a value comes from another instruction), e.g. ' + str(list(miss)[:2]))
+    if reasons:
+        return 'LOGIC', reasons
+    copies = collections.Counter(map(opcode, orig))['mr'] != collections.Counter(map(opcode, ours))['mr']
+    note = ['register copies differ in number only (data flow equal)'] if copies else []
+    if kinds == {'REG'} or not kinds:
+        return 'REG_ONLY', note
+    if kinds <= {'POOL', 'REG'}:
+        return 'POOL_ONLY', note
+    if kinds <= {'ORDER'}:
+        return 'ORDER_ONLY', note
+    return 'COSMETIC_MIX', sorted(kinds) + note
 
 
 SELFTEST = [
@@ -265,7 +343,9 @@ SELFTEST = [
     ('LOGIC', ['cmpwi r3, 0x0', 'beq .L_a', 'li r3, 0x1', '.L_a:', 'blr'], ['cmpwi r3, 0x0', 'bne .L_b', 'li r3, 0x1', '.L_b:', 'blr']),
     ('LOGIC', ['li r3, 0x1', 'bl foo', 'blr'], ['li r3, 0x2', 'bl foo', 'blr']),
     ('ORDER_ONLY', ['li r3, 0x1', 'li r4, 0x2', 'bl foo', 'blr'], ['li r4, 0x2', 'li r3, 0x1', 'bl foo', 'blr']),
-    ('LOGIC', ['li r3, 0x1', 'stw r3, 0x0(r4)', 'li r3, 0x2', 'stw r3, 0x4(r4)'], ['li r3, 0x2', 'stw r3, 0x4(r4)', 'li r3, 0x1', 'stw r3, 0x0(r4)']),
+    ('ORDER_ONLY', ['li r3, 0x1', 'stw r3, 0x0(r4)', 'li r3, 0x2', 'stw r3, 0x4(r4)'], ['li r3, 0x2', 'stw r3, 0x4(r4)', 'li r3, 0x1', 'stw r3, 0x0(r4)']),
+    ('LOGIC', ['mr r5, r3', 'li r3, 0x0', 'bl foo', 'blr'], ['li r3, 0x0', 'bl foo', 'blr']),
+    ('REG_ONLY', ['mr r31, r3', 'li r4, 0x1', 'bl foo', 'mr r3, r31', 'blr'], ['li r4, 0x1', 'bl foo', 'blr']),
 ]
 
 
