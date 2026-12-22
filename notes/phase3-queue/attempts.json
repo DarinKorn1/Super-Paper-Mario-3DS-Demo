@@ -11584,15 +11584,23 @@
   "size": 164
  },
  "itemdrv:itemTypeNameToId": {
-  "builds": 3,
-  "cap": 3,
-  "good_enough": false,
-  "last": "differs",
-  "result": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "previous": {
    "logged": true,
    "note": "gave up at 3/6: string pool base only; prefixes guessed",
    "pct": 98.81396,
    "ref": "wip/itemTypeNameToId 08d07a3"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "Only string-pool offset differs (0xb6 vs 0x2a5); depends on strings of stubbed earlier functions in itemdrv.c",
+   "pct": 99.96512,
+   "ref": "wip/itemTypeNameToId-2 6dedfe3",
+   "time": 1797922335
   },
   "size": 344
  },
