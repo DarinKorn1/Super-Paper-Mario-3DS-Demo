@@ -11970,6 +11970,21 @@
   },
   "size": 788
  },
+ "mario:marioReInit": {
+  "builds": 17,
+  "cap": 17,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 17/20: revived 73f4f40 on current master: struct moved up, u32 flag args, s32 extsb locals, marioWork.* in effect loop, restore order, no CSE of wp+0xd0c, id0 declared first; left: spill choice (save18/id7 vs id1/id2) and loop register order",
+   "pct": 95.42804,
+   "ref": "wip/marioReInit-2 4a731c9",
+   "time": 1797970788
+  },
+  "size": 2140
+ },
  "mario_hit:func_80131ee8": {
   "builds": 11,
   "cap": 11,
