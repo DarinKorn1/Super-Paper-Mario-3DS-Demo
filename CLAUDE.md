@@ -108,6 +108,14 @@ The coordinator reads no build output, diffs or source, and keeps **one line** p
 - `python configure.py` (EU0); builds run inside the scripts (direct `ninja` is denied; `safe_push.py` builds master).
 - Official score: `fuzzy_match_percent` in `build/EU0/report.json` after a full `ninja`. 100 = matched.
 - `notes/tools/fdiff.py <file> <function>` compiles, disassembles (dtk) and prints only differing lines.
+- **Shifted string pool (technique, 2026-12-22):** when a function's strings sit at the wrong pool offset because
+  not-yet-decompiled functions above it own the first strings, add a TEMPORARY helper at the top of the `.c` file
+  (`<unit>_c_string_order(s32 i)`, one `if (i == k) s = "...";` per original pool string, in original order, with the
+  comment "exists only to reproduce the original string order; remove when the real functions are decompiled").
+  The compiler then lays the pool out as in the original and later uses dedup against it. Steps: `pool_bin.py <asm> <label> <out.bin>`
+  (outside the project; it holds game data, never commit it), `pool_list.py` to see offsets, `pool_order_gen.py <bin> <end_offset> <name>`
+  prints the helper. Only for units that are not linked (header says "not linked into the final dol"): the helper adds
+  code to the unit, so delete it before a unit is flipped to `Matching`. Rule 10 applies to every string listed.
 
 ## Antigravity (`spm-decomp-ag`, branch `ag/work`)
 
