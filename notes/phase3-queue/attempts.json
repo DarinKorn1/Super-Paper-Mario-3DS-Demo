@@ -11874,17 +11874,24 @@
   "size": 200
  },
  "mapdrv:mapLoad": {
-  "builds": 2,
-  "cap": 2,
+  "builds": 20,
+  "cap": 20,
   "good_enough": false,
   "last": "differs",
-  "regime": 2,
-  "result": {
+  "previous": {
    "logged": true,
    "note": "gave up at 2/20: revived parked 11f7d44 onto master: lightEntry/mapLoad/Sub2 header decls, wii/arc.h types + local ARCOpen decl; 71% not 93.5% because mapSearchDmdJointSub2 is still a stub on master so MWCC cannot inline its 16 copies (parked branch defined it); decompile Sub2 on master first, then rebuild",
    "pct": 71.34887,
    "ref": "wip/mapLoad-2 6ee81da",
    "time": 1797966129
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "Recursive Sub/Sub2/GetJointsSub/EntrySub copies come from MWCC inlining automatically; fixed by inline mapSearchDmdJoint wrapper (Sub2 path-buffer stack order), inline paper-amb reset (GXColor copy from global), 2nd switch case 20 for the stage check, first 4 chunk searches as inline fn (last 2 macro: all 6 inline exceeds MWCC inline limit and disables all inlining). Left: register numbering around ARC handle/fileInfo, sdata symbol names (+N addends), pool labels.",
+   "pct": 99.669685,
+   "ref": "wip/mapLoad-3 9a452e8",
+   "time": 1797968246
   },
   "size": 8840
  },
