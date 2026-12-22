@@ -217,3 +217,8 @@ relF has no extab/extabindex sections, so it was evidently built with C++ except
 (main.dol flags unchanged; all 124 non-relF objects byte-identical; checksums OK). With it on, linking any compiled relF unit fails for lack of
 `_eti_init_info`. Not yet proven by a linked matching unit: `relf_00` cannot link for another reason (its data is part of a larger pool; the
 auto split is not a real file boundary) and `dan.c` has an unresolved symbol name (`effSmallStarEntry`).
+
+## Tool output folders (2026-12-22)
+Scratch or generated output of any tool that reads the user's disc files (dol_assets.py, struct_data.py, pool_bin.py, converters, test dumps) goes only into
+`build/` or another git-ignored folder (the scratchpad), never the project root or an untracked folder beside the code. `dol_assets.emit_assets` now
+refuses an output folder that has no `build` component. Delete such output as soon as it has been read.
