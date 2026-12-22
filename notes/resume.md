@@ -5,8 +5,8 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 ## Claims (check before starting a function; add `<function> — <session> — <time>`; remove the line when finished)
 Session B works the measured list from the largest down, session C from the smallest upward.
 - msgMain — C — 2026-12-21 22:00
-- FontGetMessageWidthLine — B — 2026-12-21 21:30
-- nw4r TextBox (0x802EC5A0..), Window (0x802ED0C4..) — A — 2026-12-21 23:30. Pane and Picture done (exact on master; near-misses wip/nw4r-Pane-ctor, -CalculateMtx, -Picture-DrawSelf, -SetColorElement, -GetVtxPos). Material deferred (huge). Worktree spm-decomp-nw4r, branch nw4r/classes; merge via safe_push --root spm-decomp-merge.
+- func_8005885c — B — 2026-12-21 21:50
+- nw4r Material (0x802EFAAC.., ctor+setup, 20-build cap lifted) — A — 2026-12-22 00:30. Pane, Picture, TextBox, Window, Bounding done (exact on master). Worktree spm-decomp-nw4r, branch nw4r/classes; merge via safe_push --root spm-decomp-merge.
 
 ## RESUMED 2026-12-21 (title path only; queue: `notes/boot-path-queue.md`)
 User resumed matching until the weekly reset (Tue ~14:00). Scope: the 36 Dolphin-measured title functions (boot-path.md sections 10-11; queue file section 2: camdrv, fontmgr, fadedrv, animdrv first, by size). Raised caps (tiny 4, small 6, medium 10, large 14, huge 20; `build.py`, earlier builds count; old records reopen). Strongest model for large/huge. Skip sound, wpadMain, spmarioInit, relF, NW4R, homebuttonMain (to be stubbed), the 29 world drivers.

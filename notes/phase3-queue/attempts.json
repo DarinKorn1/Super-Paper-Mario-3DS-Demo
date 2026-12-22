@@ -2457,6 +2457,21 @@
   },
   "size": 1260
  },
+ "camdrv:func_8005885c": {
+  "builds": 2,
+  "cap": 2,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "fixed by passing fog GXColor by value (master gx.h) and adding real GXGetScissor prototype",
+   "pct": 100.0,
+   "ref": "6ce5754",
+   "time": 1797913566
+  },
+  "size": 696
+ },
  "casedrv:caseCheckHitObj": {
   "builds": 1,
   "cap": 1,
