@@ -15,6 +15,7 @@ usage: python -I notes/tools/safe_push.py --root spm-decomp-merge --merge <branc
   After the push it fetches and confirms that origin/master contains the pushed commit; otherwise it reports failure.
   The folder must be named spm-decomp-merge (never spm-decomp, never spm-decomp-ag) and sit inside the project.
 """
+import json
 import os
 import re
 import subprocess
