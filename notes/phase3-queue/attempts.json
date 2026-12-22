@@ -3280,16 +3280,24 @@
   "size": 1784
  },
  "dispdrv:func_8005bd04": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 8,
+  "cap": 8,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "colour init needs dead stack copies of two RGBA constants that MWCC elides; rest matches apart from registers",
    "pct": 89.871796,
    "ref": "wip/func_8005bd04 296b698",
    "time": 1796760416
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "GXColor locals initialised to 0xff (struct copy) and full DispUnkWork layout fixed it",
+   "pct": 100.0,
+   "ref": "ef1964c",
+   "time": 1797921365
   },
   "size": 468
  },
