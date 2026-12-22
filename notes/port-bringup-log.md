@@ -23,3 +23,14 @@ Disc extracted with Dolphin's DolphinTool (read-only) to `C:\Users\ender\SPM_ext
 | 6 | Font file found; `bgInit` writes through a NULL work pointer | `lbl_805adf60` and 7 more undecompiled work-area pointers are NULL | `game/stubs_3ds.cpp` defines them, each pointing at a zeroed 64 KB block |
 | 7 | `frameInit` writes through NULL | `static FrameWork * framedrv_wp;` is never set in the decomp (also `effsub_wp`, `evt_door_wp`, `npcdrv_wp`) | `#ifdef __3DS__` own storage in those 4 files (PENDING #10) |
 | 8 | **First graphics calls reached**: `TPLBind`, `GXGetTexBufferSize` hit (stubs). Stopped here as agreed | Still invalid writes in `imgInit` (same kind: NULL work pointer); `lightInit`, `msgInit`, LZ and OS font stubs still empty | none yet |
+
+## 2026-12-21, evening: LZ, temporary msgInit/lightInit, work areas
+| Run | How far | What stopped it | Change made |
+|---|---|---|---|
+| 9 | `msgInit` ran (reads `msg/jp/global.txt`) | `CXUncompressLZ` (stub) | Own `CXUncompressLZ`/`CXGetUncompressedSize` (LZ10, written from the format, `rvl/mem_extra.cpp`); temporary `msgInit`/`lightInit` from the `wip/` near-misses under `__3DS__` (#11; both labelled LOGIC in boot-path.md section 14, `msgInit` belongs to session C, not claimed at the time) |
+| 10 | LZ called with `ag2tg` | `ag2tg` is an asset kept inside main.dol; the stub made the size garbage (15 MB alloc) | `build_3ds.py` wraps the disc's `a/ag2tg.bin` as literal-only LZ10 into `build/3ds/gen` (never committed) |
+| 11 | `homebuttonInit` hit TPLBind/GX | Not a real GX milestone: removed from the 3DS `spmarioInit` | #12 |
+| 12 | NULL work pointers in 8 more drivers | `static XWork * wp;` never set in the decomp | own storage under `__3DS__`, #10 extended |
+| 13 | **All init functions finish and the main loop starts** (`wpadMain` stub hit). Real GX/TPL calls reached from `nandInit`/treasure map: `TPLBind`, `GXGetTexBufferSize`. Stopped as agreed | `nandInit` reads the save-image TPL that the stub `TPLBind` never relocated (about 10,000 invalid reads); `func_8005bd04`, `marioInit`, `shadowCharShadowInit`, `wpadMain`, `camMain`, `fadeMain`, `msgdrvMain` and the OS font functions are still stubs | none yet |
+
+ROM font (item 4): not done yet. The OS font stubs (`OSGetFontEncode`, `OSLoadFont`, `OSGetFontTexel`) are still empty; `font/papermarioset_*.bfn` is on the SD folder. Next after the GX layer starts.
