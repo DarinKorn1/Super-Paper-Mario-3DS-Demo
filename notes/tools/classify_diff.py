@@ -163,6 +163,8 @@ def flow_sig(lines):
         nodes = [node_of(x) for x in u]
         if op.rstrip('.') in COMMUTATIVE:
             nodes.sort()  # the order of the two operands does not matter
+        elif re.fullmatch(r'(l|st)(b|h|w|fs|fd)ux?|(l|st)(b|h|w|fs|fd)x', op) and len(nodes) >= 2:
+            nodes[-2:] = sorted(nodes[-2:])  # indexed access: base and index add, so their order does not matter
         for slot, node in enumerate(nodes):
             edges[(node, fshape(l), slot)] += 1
         for x in d:
