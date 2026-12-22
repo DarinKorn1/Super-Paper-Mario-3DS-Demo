@@ -989,3 +989,13 @@ A not attempted, s0 = first ran in stage 0.
 - `auto_03_800ACCD4_text` (1, 40 B): func_800accd4 40 G
 - `auto_03_800B6738_text` (1, 36 B): func_800b6754 36 G
 - `auto_03_800BA550_text` (1, 12 B): func_800ba550 12 G
+
+### 15.8 Usable for the port: first-map path (kept up to date by sessions B and C)
+
+Same meaning as section 14: a function that is not exact but whose only difference to the original is register numbering, instruction order or label/pool naming (classifier `REG_ONLY`, `POOL_ONLY`, `ORDER_ONLY` or `COSMETIC_MIX`), or one that a hand review found logic-equivalent. Each row names the exact `wip/` branch (all pushed to `origin`; use the branch, not the older one of the same name). Anything with a logic difference stays out of this table. Sessions B and C: add a row here whenever you leave a near-miss that qualifies; keep rows in the order added.
+
+| Function | Unit | Size | `wip/` branch | Label | Reason |
+|---|---|---|---|---|---|
+| `mapSetFog` | mapdrv | 80 | `wip/mapSetFog-2` | REG_ONLY | Same instructions and order; only register numbers differ (original wp in r11 and fogId*0x14 in r9). Builds on current master. |
+| `mapSearchAnmObj` | mapdrv | 164 | `wip/mapSearchAnmObj-2` | REG_ONLY | Same loop; r29/r30/r31 hold entry, count and animCount in a different permutation. |
+| `mapSearchDmdMaterial` | mapdrv | 172 | `wip/mapSearchDmdMaterial-2` | REG_ONLY | Same loops and calls; register numbering only. Needs the two local typedefs `MapFileMaterialName` and `MapFileMaterialNameTable` that the branch defines in `mapdrv.c`. |
