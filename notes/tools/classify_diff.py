@@ -75,7 +75,7 @@ def normalise(body):
     out = [re.sub(r'\.L_\w+', lambda m: names.get(m.group(0), m.group(0)), l) for l in body]
     # unnamed pool constants / strings (orig: lbl_805af7c4, ours: "@1907") are the same kind of thing: the
     # VALUE behind them is not visible here, check_values.py compares it
-    return [re.sub(r'lbl_[0-9a-fA-F]{8}|"?@\d+(?:@\w+)?"?(?=@)|"?@\d+"?(?=[@(,\s]|$)', 'POOL', l) for l in out]
+    return [re.sub(r'lbl_[0-9a-fA-F]{8}|[A-Za-z_]\w*\$\d+(?=@|\s|,|$)|"?@\d+(?:@\w+)?"?(?=@)|"?@\d+"?(?=[@(,\s]|$)', 'POOL', l) for l in out]
 
 
 def blank(line):
@@ -360,11 +360,37 @@ def string_differences(orig_lines, orig_obj, ours_lines, ours_obj):
     return sorted(((a - b) + (b - a)).keys())
 
 
+def canon_fcmpu(lines):
+    """`fcmpu crN, a, b` and `fcmpu crN, b, a` give the same equal/not-equal answer (NaN included: an unordered result
+    is "not equal" either way). When every branch that reads that condition register before it is compared again is
+    a beq or bne, put the two operands in a fixed order so the swap is not reported. If any other branch (blt, bgt,
+    ble, bge, ...) reads it, or none is found, the compare is left alone."""
+    out = list(lines)
+    for i, l in enumerate(lines):
+        m = re.fullmatch(r'fcmpu (cr\d+), (f\d+), (f\d+)', l)
+        if not m:
+            continue
+        cr, a, b = m.groups()
+        users = []
+        for l2 in lines[i + 1:]:
+            if re.match(r'(fcmp[uo]|cmp\w*) ' + cr + r'\b', l2) or (cr == 'cr0' and re.match(r'(cmp\w*) (?!cr)', l2)):
+                break
+            op = opcode(l2)
+            if BRANCH.match(op) and op not in ('b', 'bl', 'blr', 'bctr', 'bctrl', 'bdnz', 'bdz'):
+                mc = re.search(r'\bcr\d+\b', l2)
+                if (mc.group(0) if mc else 'cr0') == cr:
+                    users.append(op)
+        if users and all(u in ('beq', 'bne') for u in users):
+            x, y = sorted((a, b))
+            out[i] = f'fcmpu {cr}, {x}, {y}'
+    return out
+
+
 def classify(orig, ours, string_diff=None):
     """Collects every signal (no early exit) and returns (verdict, [reasons]). Register copies (`mr`) are not a
     signal by themselves: the data-flow signature follows a copy to the value it copied, so a copy only matters when
     some consumer (an operation or a call argument) ends up reading a different value."""
-    orig, ours = normalise(orig), normalise(ours)
+    orig, ours = canon_fcmpu(normalise(orig)), canon_fcmpu(normalise(ours))
     reasons = []
     if orig == ours and not string_diff:
         return 'IDENTICAL', []
@@ -439,6 +465,11 @@ def classify(orig, ours, string_diff=None):
 
 
 SELFTEST = [
+    ('IDENTICAL', ['fcmpu cr0, f1, f2', 'beq .L_a', 'li r3, 0x1', '.L_a:', 'blr'], ['fcmpu cr0, f2, f1', 'beq .L_b', 'li r3, 0x1', '.L_b:', 'blr']),
+    ('IDENTICAL', ['fcmpu cr0, f1, f2', 'bne .L_a', 'li r3, 0x1', '.L_a:', 'blr'], ['fcmpu cr0, f2, f1', 'bne .L_b', 'li r3, 0x1', '.L_b:', 'blr']),
+    ('LOGIC', ['fcmpu cr0, f1, f2', 'blt .L_a', 'li r3, 0x1', '.L_a:', 'blr'], ['fcmpu cr0, f2, f1', 'blt .L_b', 'li r3, 0x1', '.L_b:', 'blr']),
+    ('LOGIC', ['fcmpu cr0, f1, f2', 'bgt .L_a', 'li r3, 0x1', '.L_a:', 'blr'], ['fcmpu cr0, f2, f1', 'bgt .L_b', 'li r3, 0x1', '.L_b:', 'blr']),
+    ('LOGIC', ['fcmpu cr0, f1, f2', 'beq .L_a', 'bgt .L_a', 'li r3, 0x1', '.L_a:', 'blr'], ['fcmpu cr0, f2, f1', 'beq .L_b', 'bgt .L_b', 'li r3, 0x1', '.L_b:', 'blr']),
     ('REG_ONLY', ['mr r3, r31', 'li r4, 0x1', 'bl foo', 'blr'], ['mr r3, r30', 'li r4, 0x1', 'bl foo', 'blr']),
     ('LOGIC', ['cmpwi r3, 0x0', 'beq .L_a', 'li r3, 0x1', '.L_a:', 'blr'], ['cmpwi r3, 0x0', 'bne .L_b', 'li r3, 0x1', '.L_b:', 'blr']),
     ('LOGIC', ['li r3, 0x1', 'bl foo', 'blr'], ['li r3, 0x2', 'bl foo', 'blr']),
