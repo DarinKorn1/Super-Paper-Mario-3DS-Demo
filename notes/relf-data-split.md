@@ -36,3 +36,13 @@ The same layout is what a native build needs: the relF data is never in git, and
 - So yes: the extractor can take each unit's data from the user's relF.rel, convert it, and keep it out of git; the per-unit
   asm-only data objects here are the list of what it has to cover, unit by unit, and the checksum of the data objects is the
   check that the converter read the right bytes.
+
+## relf_03 `_prolog` is a table, not logic (2026-12-22, session A)
+
+`_prolog` (symbol size 16,916 B = 4,229 instructions) is all code, but there is no logic in it. Measured from the original assembly:
+- a 4-instruction constructor loop over `_ctors` (the standard rel prologue), then
+- **468 identical blocks**, 9 instructions each: `p = mapDataPtr(name)` where `name` = `lbl_80cf0600 + 7*i` (a 3,280-byte rodata pool of 468 seven-byte names), `if (p != 0) p->initScript = &<data label>;` (field 0x18 of `MapData`, "In rel, linked by prolog function" in `map_data.h`), and the 4-instruction epilogue. No branches other than the null check, no loops, no other calls, no arithmetic.
+- 442 distinct targets (some maps share a script): the init event scripts of the maps, 434 anonymous `.data` labels of relf_03 (`lbl_80e4a688` ... ) and the named `dan_*_init_evt` scripts (`dan_enemy_room_init_evt` x8, `dan_chest_room_init_evt` x8, `dan_30_init_evt`, `dan_70_init_evt`).
+So the function is a (map name -> init script) table written as code. The scripts themselves are event data (relf_03 `.data`, 48,432 B), the same kind of game data as in the other relF units.
+
+**Way to a correct map table on the 3DS: extractor, not decompile.** Reasons: (1) on the 3DS the pointers must point at the *converted* scripts, not at original-layout PPC data, so a matched `_prolog` (which stores `&lbl_...` of the original data) is not usable as is; (2) the table is mechanical, so an extractor that reads the user's own `relF.rel` at build time gets it exactly: walk `_prolog`'s fixed 9-word blocks, apply the relocations of the `lis`/`addi` pairs (name = rodata offset, script = data offset or named symbol), read the name from the pool, emit `{name, script index}`; (3) nothing from the disc goes into git. A decompile of `_prolog` stays optional (about one generated C file, likely one or two builds, but only worth it for the main.dol/relF link match of relf_03, which is blocked by the 2,000-plus other unmatched functions of that unit anyway).
