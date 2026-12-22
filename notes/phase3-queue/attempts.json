@@ -9241,7 +9241,7 @@
   "size": 24
  },
  "fontmgr:FontDrawStart": {
-  "builds": 10,
+  "builds": 18,
   "cap": 18,
   "good_enough": false,
   "last": "differs",
@@ -9253,6 +9253,13 @@
    "time": 1797916281
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "inline helper with u8 r/g/b/a locals fixes color regs; remaining regalloc of Vec3 scale copy and alpha div temps, not fixed by param order or statement order",
+   "pct": 95.89286,
+   "ref": "wip/FontDrawStart-3 f89a2a5",
+   "time": 1797931211
+  },
   "size": 224
  },
  "fontmgr:FontDrawStart_alpha": {
