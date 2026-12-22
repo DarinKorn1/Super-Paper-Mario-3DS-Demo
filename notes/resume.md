@@ -4,7 +4,6 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Claims (check before starting a function; add `<function> — <session> — <time>`; remove the line when finished)
 Session B works the measured list from the largest down, session C from the smallest upward.
-- Review group hand-review (JUTFont_CodeToGlyph, FontDrawMessageMtx, FontGetMessageWidthLine, then cam3dMain, camMain, fadeEntry, textureGroupEntry, animPoseEntry, gxsubDrawQuadGradient); then open text functions _JUTFont_DrawPos, HSV2RGB, FontDrawStart, FontDrawColor — B — 2026-12-22 05:10
 - nw4r layout classes (animation, DrawInfo, loader reviewed; next: remaining title-path NW4R functions) — A — 2026-12-22. Worktree spm-decomp-nw4r, branch nw4r/material; merge via safe_push --root spm-decomp-merge.
 - NEEDED BY THE PORT (hand-review or finish; not claimed): `JUTFont_CodeToGlyph` (fontmgr, 368 B). The 3DS build runs the 93.70% near-miss `wip/JUTFont_CodeToGlyph-2` (96.01% on the older `wip/JUTFont_CodeToGlyph`). classify_diff.py 2026-12-22: **LOGIC** (one extra `lbz` of a stack byte, two hunks that change instructions, the rest register numbering). It is on the title-to-text path (`JUTFontSetup` and every message window call it): please make it exact or review the logic against the original before text is relied on. -- port session
 

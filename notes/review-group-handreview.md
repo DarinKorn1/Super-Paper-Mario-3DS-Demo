@@ -20,3 +20,15 @@ from main.dol) and a jump-table check backed this up. No matcher builds counted;
 
 Notes for the port: cam3dMain uses `extern f32 lbl_805afc00` (0.5f in the original) and animPoseEntry needs the
 implicit GXColor copy; both are plain C semantics on the 3DS.
+
+## Text functions (2026-12-22)
+
+Same method. For _JUTFont_DrawPos a scratch symbolic execution of both instruction streams (stack slots and registers
+resolved to the values they hold, pool symbols paired by value) compared every call argument and every store.
+
+| Function | Branch | Verdict | Reason |
+|---|---|---|---|
+| FontDrawStart | wip/FontDrawStart-3 (95.89%) | USABLE | 21 of 23 differing lines are register numbering or names (fontScale = lbl_805173a0, fontColor/fontAlpha/fontEdge = the sbss labels); the other 2 are the `a*alpha/255` sequence (mulhw/add/srawi/srwi/add) scheduled differently with the same operations; same tables lbl_8042a368/lbl_8042a3b8, same stores, same call |
+| _JUTFont_DrawPos | wip/_JUTFont_DrawPos-3 (75.97%) | USABLE | Agent's claim only roughly right: mnemonic counts equal except one `mr`, but the code is also re-scheduled, stack frame 0x120 vs 0x130, one fewer saved GPR (r16 vs r15). Verified: inlined width-search loop identical under a consistent renaming (r7/r8, r9/r10); after it all 51 ordered side effects equal (GXBegin(0x80,0,4), 2 irand(0x40), 4 HSV2RGB args, 44 FIFO stores to 0xCC008000), the 23 loads are the same set (font block fields, glyph widths, gp frame counter, constants 1.0f/2.0f, both int-to-float doubles, hsv bytes AA FF FF); loads only reordered, no aliasing stores. The missing `mr` is a copy the original keeps of one quotient; same values result |
+
+Port note: _JUTFont_DrawPos needs master's `GXColor HSV2RGB(GXColor)` prototype; the branch header conflicts only on that line.
