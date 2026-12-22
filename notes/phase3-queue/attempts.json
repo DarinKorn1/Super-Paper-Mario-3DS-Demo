@@ -9088,10 +9088,10 @@
   "size": 448
  },
  "fontmgr:FontDrawColor": {
-  "builds": 10,
-  "cap": 18,
-  "good_enough": false,
-  "last": "differs",
+  "builds": 13,
+  "cap": 13,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
   "previous": {
    "logged": true,
    "note": "cap: original loads all color bytes up front (two reads each, r31 holds r); struct-copy/field/prod-first shapes all schedule loads differently",
@@ -9100,6 +9100,13 @@
    "time": 1797916731
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "by-value-like param: __restrict on GXColor* lets loads hoist above fontColor stores; struct copies byte-wise",
+   "pct": 100.0,
+   "ref": "24cf200",
+   "time": 1797931424
+  },
   "size": 156
  },
  "fontmgr:FontDrawColorIDX": {
