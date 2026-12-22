@@ -24,7 +24,7 @@ if not args or args[0].startswith('-'):
 f = args[0]
 stem = Path(f).with_suffix('').as_posix()
 t = root / (args[args.index('--root') + 1] if '--root' in args else 'spm-decomp-test')
-only = set(args[args.index('--funcs') + 1].split(',')) if '--funcs' in args else None
+only = set(__import__('re').split(r',(?![^<]*>)', args[args.index('--funcs') + 1])) if '--funcs' in args else None
 RELF = '--rel' in args  # a relF unit: original = build/EU0/relF/obj/<unit>.o, symbols = config/EU0/relF/symbols.txt, values read from that object
 WRITABLE = ('.bss', '.sbss', '.data', '.sdata', '.sbss2')
 CONST = ('.rodata', '.sdata2')

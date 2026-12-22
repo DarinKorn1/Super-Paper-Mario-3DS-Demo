@@ -7,6 +7,7 @@ every function that report.json scores at exactly 100. Run after a master build.
 Writes notes/phase3-queue/value-check.txt (all files) and exits 1 if any finding.
 """
 import json
+import re
 import subprocess
 import sys
 import tempfile
@@ -22,7 +23,7 @@ def opt(name, default=None):
 
 root = here.parents[1] / opt('--root', 'spm-decomp')
 unit = opt('--unit')
-only = set(opt('--funcs').split(',')) if '--funcs' in args else None
+only = set(re.split(r',(?![^<]*>)', opt('--funcs'))) if '--funcs' in args else None
 rep = json.load(open(root / 'build/EU0/report.json', encoding='utf-8'))
 found, checked, files = [], 0, 0
 with tempfile.TemporaryDirectory() as tmp:
