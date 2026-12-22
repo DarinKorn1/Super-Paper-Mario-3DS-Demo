@@ -9231,15 +9231,23 @@
   "size": 24
  },
  "fontmgr:FontDrawStart": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 10,
+  "cap": 10,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "register/schedule diffs, stack frame 0x20 vs 0x30",
    "pct": 72.55357,
    "ref": "wip/FontDrawStart 4c29cd1"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "inline helper with Vec3 by value reproduces stack copy; extra saved reg (r30) remains, color read order differs",
+   "pct": 72.625,
+   "ref": "wip/FontDrawStart-2 cd64bfa",
+   "time": 1797916281
   },
   "size": 224
  },
