@@ -109,7 +109,7 @@ def prepare_disc(build):
     """A disc folder per build: a copy of the pristine extraction with this build's main.dol and relF.bin."""
     d = HOME / 'discs' / build.name
     if not d.exists():
-        shutil.copytree(DISC, d)
+        shutil.copytree(DISC, d, ignore=shutil.ignore_patterns('*.iso', '*.wbfs', '*.rvz'))
     shutil.copy2(build / 'main.dol', d / 'sys/main.dol')
     shutil.copy2(build / 'relF.bin', d / 'files/rel/relF.bin')
     return d / 'sys/main.dol'

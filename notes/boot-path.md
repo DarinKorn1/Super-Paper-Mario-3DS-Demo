@@ -537,6 +537,12 @@ Not marked: `lightInit` (436 B; `wip/lightInit-cleanup`): two separate 0xFF colo
 
 **Recommendation.** Do the remaining NW4R functions with the draft when the draft exists and its class layout was checked (as here), but do not wait for it: for tiny and small functions it is not needed. Budget about 2 builds for tiny and small, 5 to 6 for medium, as for the main game code. Do the header work once per class first (Pane, Material, Picture, TextBox, Window) because every function in the namespace needs it. Master push and the official % need a full build in the worktree and a clean `spm-decomp` master, so nothing from the pilot was pushed to master; the exact functions are on `nw4r/pilot`.
 
+### 15.2 Official numbers, merge folder, first class (2026-12-21, later)
+
+Full build in `spm-decomp-nw4r` (`build.py --wii-check`): both checksums OK. Official %: `__ct__`, `__dt__`, `BindAnimation`, `UnbindAnimation`, `CalculateMtx`, `Draw`, `Animate` exactly 100% and value-clean (7 functions, `check_values.py` 0 findings). Near-misses: `CreateAnimTransform` 87.2%, `BuildPaneObj` 90.9%, `GetLayoutRect` 94.4% (local branches `wip/nw4r-<name>`). The 7 exact ones reached `origin/master` through the new merge folder (`safe_push.py --root spm-decomp-merge --merge nw4r/exact`, merge commit `395e259`): checksums OK, value check clean, `spm-decomp`'s working tree untouched. The pilot commit with the near-miss bodies is in master's history, but the files on master hold only the exact seven.
+
+**Pane class started** (branch `nw4r/classes`, claimed in `resume.md`): the real `Pane` member layout is now in `pane.hpp` (checked against the constructor: lists at 0x10/0x1c, material 0x28, translate/rotate/scale/size/matrices to 0xb4, names 0xb8/0xc9). The Pane constructor (`lyt_pane.cpp`, Petari draft) is 3 lines off: one reordered store (vtable store vs the child-link init) and the pool label; 3 builds, `wip/nw4r-Pane-ctor`. The other Pane functions (about 40 between 0x802EA15C and 0x802EB2D8) and the Material, Picture, TextBox and Window classes are not done.
+
 ## 16. Added 2026-12-21: undecompiled GQR5 setter for `hitdrv` (title-path queue)
 
 The port replaces the paired-single load `psq_lx ..., 1, 5` in `hitLoadS16` (`hitdrv.c`, branch `port/3ds`, change #3) with C that

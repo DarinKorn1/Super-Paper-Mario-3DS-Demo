@@ -24,7 +24,7 @@ app = Path(sys.argv[1]).resolve()
 if not app.exists():
     sys.exit(f'FAILED: no file {app}')
 if not (COPY / 'azahar.exe').exists():
-    shutil.copytree(SOURCE, COPY, ignore=shutil.ignore_patterns('user'))
+    shutil.copytree(SOURCE, COPY, ignore=shutil.ignore_patterns('user', '*.iso', '*.wbfs', '*.rvz'))
 (COPY / 'user').mkdir(exist_ok=True)
 shot = runpy.run_path(str(here / 'dolphin_test.py'), run_name='lib')['screenshot']
 out = HOME / 'runs' / (time.strftime('%Y%m%d-%H%M%S') + '-azahar-' + app.stem)

@@ -43,6 +43,15 @@ if not recs:
     sys.exit(f'{unit}: nothing finished to land')
 if run(['git', 'branch', '--show-current']).stdout.strip() != 'master' or run(['git', 'status', '--porcelain']).stdout.strip():
     sys.exit('REFUSED: spm-decomp must be on master and clean')
+# Since 2026-12-21 other work reaches origin/master through the merge folder (safe_push.py --root spm-decomp-merge):
+# bring this checkout up to date first (rebase our unpushed 'Decompile' commits on top; refuse on any conflict).
+run(['git', 'fetch', '-q', 'origin'], timeout=300)
+if run(['git', 'rev-list', '--count', 'master..origin/master']).stdout.strip() != '0':
+    rb = run(['git', 'rebase', 'origin/master'])
+    if rb.returncode:
+        run(['git', 'rebase', '--abort'])
+        sys.exit('REFUSED: could not rebase master onto origin/master (rebase aborted, nothing changed): ' + (rb.stderr or rb.stdout).strip()[:300])
+    print('master rebased onto origin/master')
 on_master = [n for n, v in recs.items() if not v['result']['ref'].startswith(('wip/', '-'))]
 subjects = run(['git', 'log', '--format=%s', 'origin/master..master']).stdout.splitlines()
 extra = [s for s in subjects if not (s.startswith('Decompile ') and
