@@ -46,3 +46,8 @@ ROM font (item 4): not done yet. The OS font stubs (`OSGetFontEncode`, `OSLoadFo
 | 19 | Picture upright (Azahar). `.3dsx` built | stopped here as agreed | |
 
 Also: the `.rodata` blobs and the pointer table `lbl_804285d0` now come from the user's own `main.dol` at build time (`tools/dol_assets.py`).
+
+## 2026-12-21, night: Original 3DS XL test build
+- The build needs nothing New-3DS-only at startup: no speed-up call, no second or third core thread, no extended memory request (a .3dsx has no exheader). The host's low-memory path (linear heap 22 MB when the application has 96 MB or less) was never linked in; `--wrap=__system_allocateHeaps` now is. New: a 12 MB linear heap tier when the application region is 72 MB or less (the usual 64 MB of an Original 3DS under the Homebrew Launcher): 17 MB MEM1 + at least 25 MB MEM2 + 2.5 MB host share + 12 MB linear = 56.5 MB.
+- Azahar set to "Original 3DS" (config restored to New afterwards): application memory 98,304 KB (Azahar gives 96 MB in this mode, so the 64 MB tier is untested), heap 73,636 KB, linear 22,528 KB, game arenas MEM1 17,408 KB + MEM2 44,928 KB; the logo picture draws as before.
+- New log line `System: Original|New 3DS, application memory ..., heap ..., linear heap ...` at the top of `sdmc:/spm/log.txt`.
