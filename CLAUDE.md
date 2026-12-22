@@ -31,6 +31,7 @@ Personal project: port Super Paper Mario (Wii) to the New 3DS XL through a **mat
 8. GitHub Actions stay disabled; never edit files under `.github/`.
 9. Never push `spm-decomp` to `upstream`. Never force-push.
 10. **Strings in source (decided 2026-12-21):** strings the code itself uses (paths, debug/assert/format text, identifiers, short terms in the executable's own string pools) may be in source. Dialogue, story or menu text from the disc's message files, and other game assets, never. If a pool ever contains sentences of player-visible text, stop and report before pushing.
+11. **Commit only your own files, by name (decided 2026-12-22):** `git add <file> <file>`, never `git add <folder>`, `-A` or `.`. Other sessions share the working tree and have unfinished edits; check `git status` / `git diff --cached --stat` before every commit. Check the Claims section of `notes/resume.md` before starting each function.
 
 ## Unattended run (phase 3)
 
