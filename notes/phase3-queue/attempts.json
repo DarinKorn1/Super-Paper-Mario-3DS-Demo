@@ -11837,6 +11837,21 @@
   },
   "size": 200
  },
+ "mario_hit:func_80131ee8": {
+  "builds": 11,
+  "cap": 11,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "only e's middle temp (f4 vs f27) in angle block plus string-pool offset 0x1e short from earlier stubs; ~50 variants of decls/init/angle/sc forms did not move it",
+   "pct": 99.89957,
+   "ref": "wip/func_80131ee8-2 c7436d1",
+   "time": 1797918048
+  },
+  "size": 1832
+ },
  "mobjdrv:func_800297c0": {
   "builds": 4,
   "cap": 4,
