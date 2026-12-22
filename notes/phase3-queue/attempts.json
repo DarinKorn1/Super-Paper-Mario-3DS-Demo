@@ -2427,6 +2427,21 @@
   },
   "size": 4688
  },
+ "camdrv:camInit": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "Vec3 compound literal with f32 t = tan, zero local; 47.8% earlier was struct/header drift; only pool labels differ",
+   "pct": 99.05882,
+   "ref": "wip/camInit-2 0938795",
+   "time": 1797912588
+  },
+  "size": 1020
+ },
  "camdrv:camMain": {
   "builds": 8,
   "cap": 8,

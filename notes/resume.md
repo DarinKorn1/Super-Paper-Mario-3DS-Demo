@@ -5,7 +5,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 ## Claims (check before starting a function; add `<function> — <session> — <time>`; remove the line when finished)
 Session B works the measured list from the largest down, session C from the smallest upward.
 - msgMain — C — 2026-12-21 22:00
-- _JUTFont_DrawPos — B — 2026-12-21 20:20
+- camInit — B — 2026-12-21 21:10
 - nw4r Picture (0x802EBFD0-0x802EC4EC), TextBox (0x802EC5A0..), Window (0x802ED0C4..), Material (huge, deferred) — A — 2026-12-21 22:30. Pane done except ctor, SetColorElement, GetVtxPos (wip/nw4r-*). Branch nw4r/classes in worktree spm-decomp-nw4r; merge via safe_push --root spm-decomp-merge.
 
 ## RESUMED 2026-12-21 (title path only; queue: `notes/boot-path-queue.md`)
