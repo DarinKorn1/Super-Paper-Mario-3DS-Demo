@@ -22,3 +22,10 @@ Not mine: nameent, player control (session C).
 ## 2026-12-23 update
 Done and in boot-path.md 15.8: seq_mapChangeMain and marioReInit-3 hand-reviewed usable; animPoseRefresh, msgWindow_Main, selectWindow_Main exact on master; renderProc-2 (90.27%), msgAnalize (97.52%), msgDisp (95.36%), msgWindow_disp-2 (98.25%), selectWindow_Disp-2 (98.53%) all hand-reviewed usable. Fixes needed before merging the wips: msgAnalize drop its local spsndGetSFXEntry prototype; renderProc shared 2-parameter prototype; mapdrv header hunks merge by hand.
 Open (not started): message-system leftovers? none. Next from boot-path 15.6: priority 3 is session C's (player control). Remaining B candidates: hudDisp/func_8019b0dc (hud), framedrv, cam_road, npcdrv cluster; TEMPORARY placeholders in seq_load_sub.c; dead seq_mapchange_c_string_order helper.
+
+## Cleanup items for when the files are flipped to Matching (user, 2026-12-23)
+1. `seq_load_sub.c`: five TEMPORARY uninitialised definitions from loadMain (028ad96): `lbl_804288a0[7]`, `loadCopySlots`, `loadDataGap_e0`, `loadLoadEvt`, `loadOpenEvt`: give them the real .data contents (slot tables, two evt scripts) or rework.
+2. `seq_mapchange.c` (branch `wip/seq_mapChangeMain`): dead TEMPORARY `seq_mapchange_c_string_order` helper (strings now used by the real function); remove and check the string order still holds.
+3. `mapdrv.c`: temporary `mapdrv_c_string_order` helper (from mapSearchDmdJointSub2): delete before mapdrv is flipped.
+## 2026-12-23: combined branch
+`wip/port-msg-anim` pushed (2976248), row added to boot-path 15.8. msgDispKeyWait-pool-2 (92.44%) left out (C's). Next: hudDisp 3,612, func_8019b0dc 3,496, then framedrv, largest first.
