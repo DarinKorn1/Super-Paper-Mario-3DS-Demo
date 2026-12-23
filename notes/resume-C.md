@@ -8,4 +8,5 @@
   - seqGamePreloadScriptsSpawnedNpcs `-2` 99.46%, seqGameReadConnectedMapNames `-2` 98.14%, seqGamePreloadConnectedMaps `-2` 99.05% (REG_ONLY).
   - mapSetFog, mapSearchAnmObj, mapSearchDmdMaterial, mapReset, mapSetTextureMatrix, mapSetMaterialFogMapObj (`-2` branches).
 - Techniques: pool-order helper (CLAUDE.md), explicit `__assert2` text, `(s32) ptr == -1` for file results, function-pointer cast to avoid bool masking or struct-by-value copy.
-- Next: nameent (func_80182cc8, func_8018385c), then priority-1 functions not in 15.8 or claimed, smallest first.
+- func_8018385c (nameent, 1,876 B): re-applied old wip as `wip/func_8018385c-2`, 97.48% LOGIC by classifier. Differences: float multiply operand order (fmuls/fmadds commuted), local register numbering, three string-pool offsets (strings of func_80182cc8 above it need the pool-order helper). Not usable yet.
+- Next: func_80182cc8 (2,964 B, no wip), then priority-1 functions not in 15.8 or claimed, smallest first.
