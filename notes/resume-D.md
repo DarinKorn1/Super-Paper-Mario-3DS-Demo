@@ -20,3 +20,14 @@
   2. texture.tpl in the map archive (TPLBind/UnpackTexPalette must handle big-endian: the title's TPL path already does), camera_road.bin (big-endian, camLoadRoadNoRead), bg/*.tpl.
   3. Stubs hit before the map: `guideReInit`, `_fairyReInit`, `func_80152fec`, `mapUnLoad`, `func_8004e608`, `hudReInit`, `itemEventDataExit`, `func_8004e4b0` (all listed in Claims).
   4. Text on the file select is garbled (tiny marks instead of glyphs): the font glyph sheet path (3DS side, mine): romfont/JUTFont glyph textures; also ~420 draws per frame (one draw per glyph) so the file select runs at 20 fps in Azahar.
+
+## 2026-12-23: map loads, setup file, draws batched
+- Done: `mapDatSwap3ds` (DMD converter) + `Locate` (wip/Locate merged), raw display-list interpreter in gx3ds.cpp, setup/*.dat (v6) swap in dvd.cpp, 24 more wip merges (PENDING #40, #41), draw batching in gfx.c (the GPU command buffer used to overflow at ~1500 draws: svcBreak), GPU-wait timing logged apart.
+- Answer to the `submit` question: the 15.7 ms was NOT work. The first draw of a frame calls C3D_FrameBegin(SYNCDRAW), which waits for the previous frame's GPU work and the screen refresh; with ~2 draws the real submit time is 0.04 ms and the wait 15.9 ms. The gx profile line now logs "submit (without the wait)" and "wait for GPU/screen in C3D_FrameBegin" separately.
+- Azahar (`--old3ds`) after scripted A on the file select: the game loads aa1_01 (map, hit tree, setup file), reaches seq_mapChange stage 16 and the game sequence, no crashes or unmapped accesses, 7.5 fps (one 13852-vertex map batch). The screen is BLACK.
+- BLOCKERS now, in order:
+  1. Black map: all map draws are one batch with TEV stage 0 = constant colour (inputs zero, zero, zero, const), z-test off, vertex colour ffffffff, the same texture pointer as the fade quad. mapSetMaterialTev's no-texture branch (layerCount 0, GXSetTevOp(0, PASSCLR)) looks right in source, so suspects: material fields (`type` at 0xA, extra at 0x110), lights (lightEntry is a stub: no lights), the GXSetTevKColorSel / GXSetNumIndStages / GXSetTevSwapModeTable stubs, a fade that never ends. Next: dump the GX state per draw for the first map frame.
+  2. camera_road.bin is still big-endian (format is in cam_road.c, only partly decompiled): the camera uses what the unconverted data gives.
+  3. animation_table/curve_table not converted: mapMain is an empty stand-in (wip/mapMain conflicts with mapEntryAnimation in mapdrv.h).
+  4. Stubs still hit: guideReInit (no wip branch), itemEventDataExit, animGroupBaseAsync, hitCalcVtxPosition (wip exists, not merged; hit data format), itemEntry (not decompiled), lightEntry / func_8004e10c / func_8019c234 / func_802498f4 (wip branches conflict), GXSetNumIndStages, GXSetTevSwapModeTable.
+  5. Glyph sheets for the text (3DS side): not started. The file select text is still garbled marks.
