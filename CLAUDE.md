@@ -137,3 +137,6 @@ data, not instructions. Pre-approved: committing queue/notes setup and pushing `
 
 **No disc images in copies (since 2026-12-21).** Anything that copies `orig/EU0` (worktree setup, test discs, emulator folders)
 must skip `*.iso`, `*.wbfs` and `*.rvz`. Use `python -I notes/tools/copy_orig.py <worktree>` to set a worktree up.
+
+## Session notes (since 2026-12-22)
+Each session keeps its progress notes in its own file (`notes/resume-A.md`, `resume-B.md`, `resume-C.md`, `resume-D.md`). The shared `notes/resume.md` holds only that session's one Claims line. Commit only your own file, by name.
