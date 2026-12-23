@@ -12655,6 +12655,21 @@
   },
   "size": 48
  },
+ "msgdrv:msgAnalize": {
+  "builds": 14,
+  "cap": 14,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 14/20: huge text parser; structure, calls, floats and stack layout match (frame 0x380); remaining: GPR allocation (hoisted constants get low regs instead of r26-r31, user vars shifted) and the R-tag 'skip' local not spilled to 0x240; 120+ declaration orders tried via variants",
+   "pct": 97.51765,
+   "ref": "wip/msgAnalize 4cece8a",
+   "time": 1798000613
+  },
+  "size": 6800
+ },
  "msgdrv:msgDispKeyWait": {
   "builds": 6,
   "cap": 6,
