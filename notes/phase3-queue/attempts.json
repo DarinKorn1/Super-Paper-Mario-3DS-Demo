@@ -1338,6 +1338,21 @@
   },
   "size": 212
  },
+ "animdrv:animPoseRefresh": {
+  "builds": 8,
+  "cap": 8,
+  "good_enough": false,
+  "last": "no differing lines",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "testAlloc inlined 3 levels; plain call gave 2, an inline wrapper returning testAlloc gives the original depth; named AnimPose 0x50-0x74 buffers",
+   "pct": 100.0,
+   "ref": "afad34d",
+   "time": 1797997171
+  },
+  "size": 2216
+ },
  "animdrv:animPoseRelease": {
   "builds": 8,
   "cap": 8,
