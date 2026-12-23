@@ -18,3 +18,4 @@
 - dispProc: `wip/dispProc-2`, 98.12% REG_ONLY, in 15.8.
 - Session D's map-path list: `func_800d45dc`, `itemEventDataExit` already exact on master. LANDED `mapUnLoad` (100%, `check_values` clean, `safe_push` merge of c/mu, CONTAINED). In 15.8 as REG_ONLY: `guideReInit-2` 99.60%, `hudReInit-2` 99.49%, `func_8004e608-2` 99.02%, `func_80152fec-2` 99.09%. Not usable: `func_8004e4b0-2` 96.16% (LOGIC: colour constants read from our own object, load order), `_fairyReInit-2` 98.23% (LOGIC: ours reloads `work` address instead of keeping `wp` in r27).
 - dispProc: `materialProc` now takes 2 parameters (header and definition) with `#pragma dont_inline on` (otherwise inlined into dispProc), instead of the cast; animdrv.c still builds, `materialProc` 100%.
+- _animPoseDrawMtx: wip/_animPoseDrawMtx-2 99.98% IDENTICAL by classifier, in 15.8 (kept master's animPoseDrawMtx and inlines, inserted the wip block, removed duplicate inlines and typedefs).
