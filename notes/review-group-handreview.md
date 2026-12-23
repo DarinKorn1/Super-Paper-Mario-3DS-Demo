@@ -119,3 +119,40 @@ Header/caller checks:
 - marioReInit-3 changes only src/mario.c (no header change; branch point = master 6ceae0d). Full build: checksums OK,
   0 exact dropped, only marioReInit changed; `check_matches --unit mario.c` 143 checked, 38 not exact (unchanged set);
   `check_values --unit mario.c` 0 findings.
+
+## Message system and renderProc (2026-12-23)
+
+Same method (tv.py, vals.py, jt.py, classify_diff). tv.py copy `tv2.py` adds two options: several jump tables per
+function (table picked by the address loaded in the block) and `--escwin N` (how far above an address-taken stack
+buffer a call may write; default 0x100, renderProc run with 0x30 = its largest buffer, a Mtx at 0x80).
+msgAnalize and renderProc-2 apply from their own diff; msgDisp and msgWindow_disp-2 conflict with master's msgdrv.c,
+selectWindow_Disp-2 conflicts once the others are in: those three spliced (function, its local types, includes, header).
+All four msgdrv functions were reviewed together in one file.
+
+| Function | Branch | Verdict | classify_diff | Reason |
+|---|---|---|---|---|
+| msgAnalize | wip/msgAnalize (4cece8a, 97.52%) | USABLE | LOGIC (false alarm) | vals: 211 value events each, only diff `msgw` = lbl_805adf18 (all msgPool offsets resolve to the same strings); no jump table (tag strcmp chain). tv: 245 block pairs, flags only in the R-tag block (skip in 0x240 counted as escaped by the call-clobber rule) plus one dead `msgPool@ha` r5; R-tag block checked by hand: skip = 1 for 'R' else 2, same strlen(buf+skip)/2 count, both loops same loads/stores to cell +0/+4/+6/+8/+0xc/+0x10/+0x14, same counter +0x38 |
+| msgDisp | wip/msgDisp (18ff15a, 95.36%) | USABLE | LOGIC (false alarm) | vals: 121 events, diffs = white 0xff bytes and 270.0f loaded at other points, table label; 16-entry jump table OK; tv 48 pairs, flags = dead table r3 and two forms: lineY address `(i<<2)+0x10000-0xfbc` vs `(i+0x3c11)<<2` (both i*4+0xF044), icon y-check `(unkA+scroll)+y` vs `(scroll+y)+unkA` (integer adds, same result) |
+| msgWindow_disp | wip/msgWindow_disp-2 (2cf10e9, 98.25%) | USABLE | LOGIC (false alarm) | vals: 122 events, only the 2 table labels; both jump tables (16, 13 entries) OK; tv2 33 pairs, 3 flags all the dead jump-target r4; fog slot 0x18/0x10 used consistently; no fmadds operand differs |
+| selectWindow_Disp | wip/selectWindow_Disp-2 (18fc9e6, 98.53%) | USABLE | LOGIC (false alarm) | vals 23 events, 0 diffs; only real opcode diff: original has 2 `frsp f2,f2` after an `fmadds` (already single precision, so a no-op) before the stfs/iconDispGxAlpha argument; ItemBox: same r3 0x33, colour copy pointer r4 (slot 0xc vs 0x8, consistent), f1-f4, and the 7th arg in f5 = same constant |
+| renderProc | wip/renderProc-2 (3ec99d9, 90.27%) | USABLE | LOGIC (false alarm) | vals 80 events, 0 diffs; stack shifted by 4 consistently (0xb4->0xb0, 0xb8->0xb4, 0xbc..0xc4 -> 0xb8..0xc0); polyCount orig slot 0xb0 = ours r25 (both loaded from group+0x3c, compared at the two loop ends, never written elsewhere); tv2 --escwin 0x30: 77 pairs, flags = dead GXBegin r6-r10, dead r4/r14, and the unrolled loop; that loop checked by hand: 8 bytes per pass texMap[count-k-1 .. count-k-8] (orig `lbzx base,(count-(k+j))-1`, ours `lbz -1(base+count-(k+j))`), same table/0x16c chain, 8 sth to the FIFO in the same order, k += 8, same remainder loop |
+
+Full build (all five together, one build; clean-master baseline built first: 10216 functions, 3112 exact):
+checksums OK, 0 exact functions dropped, only the 5 functions changed. check_matches msgdrv.c 32 checked / 13 not
+exact and animdrv.c 76 / 16, both unchanged from baseline; check_values msgdrv.c and animdrv.c 0 findings. msgdrv.h is
+included by 8 units, animdrv.h by 33 (covered by the all-function snapshot).
+
+Header and caller findings:
+- `s32 msgDisp(SmartAllocation *, u8, f32, f32)`: original callers are only in msgdrv (msgWindow_disp x9,
+  selectWindow_Disp x1); 8 of them do `mr r29, r3` (keyWait), msgDisp returns 0x2710/0/a value in r3. Right.
+- `msgDispKeyWait(WindowEntry *)`: the original passes the window in r3 and msgDispKeyWait keeps r3 (`mr r31, r3`). Right;
+  master's only C caller is msgWindow_disp.
+- msgAnalize does not compile on current master as is: its local `s32 spsndGetSFXEntry(const char *)` conflicts with
+  master's `void * spsndGetSFXEntry(const char *)` (spmario_snd.h). Reviewed with the local line removed and
+  `(s32)` casts at the two uses (no code change). The branch needs that fix before merging.
+- selectWindow_Disp calls windowDispGX_ItemBox through a 7-argument cast; the original callee never reads f5, so the
+  7th argument is dead there. Port note: the 3DS build can call the 6-argument prototype.
+- `void renderProc(s32 shapeIdx)` is right for renderProc itself (r4 overwritten before any read), but both original
+  callers (dispProc, animPoseDrawShape) set r4 before the call, and wip/dispProc(-2) / wip/animPoseDrawShape declare
+  renderProc with 2 parameters. Merging needs one prototype: a 2-parameter one with an unused second argument
+  leaves renderProc's code unchanged and keeps the callers' r4 setup.

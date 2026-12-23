@@ -18,3 +18,7 @@ Not mine: nameent, player control (session C).
 - attempts.json caps: huge = 20, large = 14; a finished record must be reopened by script (see scratchpad reopen_*.py: move result to previous, set cap, regime 2). Never `python -` (denied).
 - ' M' on a file whose `git diff --quiet` passes is a false line-ending flag.
 - land.py refuses if origin moved; just rerun it.
+
+## 2026-12-23 update
+Done and in boot-path.md 15.8: seq_mapChangeMain and marioReInit-3 hand-reviewed usable; animPoseRefresh, msgWindow_Main, selectWindow_Main exact on master; renderProc-2 (90.27%), msgAnalize (97.52%), msgDisp (95.36%), msgWindow_disp-2 (98.25%), selectWindow_Disp-2 (98.53%) all hand-reviewed usable. Fixes needed before merging the wips: msgAnalize drop its local spsndGetSFXEntry prototype; renderProc shared 2-parameter prototype; mapdrv header hunks merge by hand.
+Open (not started): message-system leftovers? none. Next from boot-path 15.6: priority 3 is session C's (player control). Remaining B candidates: hudDisp/func_8019b0dc (hud), framedrv, cam_road, npcdrv cluster; TEMPORARY placeholders in seq_load_sub.c; dead seq_mapchange_c_string_order helper.
