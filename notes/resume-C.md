@@ -16,3 +16,5 @@
 - `check_values.py --unit msgdrv.c`: 17 exact functions, 0 findings. `msgDispKeyWait` is not exact, so it is not covered by that tool.
 - fairyEntry: `wip/fairyEntry-2`, 56.60% (old wip re-applied on the new FairyEntry header; the original walks `entry += 0xd0` through a pointer where ours indexes; the old "register numbering only" label was wrong). Not usable.
 - dispProc: `wip/dispProc-2`, 98.12% REG_ONLY, in 15.8.
+- Session D's map-path list: `func_800d45dc`, `itemEventDataExit` already exact on master. LANDED `mapUnLoad` (100%, `check_values` clean, `safe_push` merge of c/mu, CONTAINED). In 15.8 as REG_ONLY: `guideReInit-2` 99.60%, `hudReInit-2` 99.49%, `func_8004e608-2` 99.02%, `func_80152fec-2` 99.09%. Not usable: `func_8004e4b0-2` 96.16% (LOGIC: colour constants read from our own object, load order), `_fairyReInit-2` 98.23% (LOGIC: ours reloads `work` address instead of keeping `wp` in r27).
+- dispProc: `materialProc` now takes 2 parameters (header and definition) with `#pragma dont_inline on` (otherwise inlined into dispProc), instead of the cast; animdrv.c still builds, `materialProc` 100%.
