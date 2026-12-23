@@ -85,3 +85,37 @@ _mapDispMapObj-2 renames to `MapObj * curObj`: the two do not compile together; 
 seq_mapchange) test r3. (3) Port note: Tev calls the shadowdrv colour getters through a `GXColor (*)()` cast of a
 `u32` prototype; give them a real GXColor prototype for the 3DS. (4) gx.h GXGetCullMode/GXSetCoPlanar have no other
 users. (5) func_8017e880 carries TEMPORARY data placeholders in seq_load_sub.c (data layout only).
+
+## seq_mapChangeMain and marioReInit-3 (2026-12-22)
+
+Same method (tv.py, vals.py, jt.py, one full build per branch, `snap.py` against a fresh clean-master build: 10216
+functions, 3109 exact). tv.py now also reads original jump tables that sit in a separate data file (`.4byte fn+0xOFF`).
+
+| Function | Branch | Verdict | classify_diff | Reason |
+|---|---|---|---|---|
+| seq_mapChangeMain | wip/seq_mapChangeMain (76347aa, 99.11%) | USABLE | LOGIC (false alarm) | tv with `wp=lbl_805ae0a8`: 113 block pairs, 0 real flags (17-entry switch paired; noise = dead jump-target r4 at case entries, dead r3-r5 at the no-argument getSpmarioDVDRoot call, dead f1 before func_80052734). vals: 188 events each, only diffs `wp` naming, table label, and the unrelocated first word of the `dirs[8]` initializer (original table lbl_803361c0 = "jp","us","uk","ge","fr","sp","it","du", ours same order). Strings mg1-4, title, %s/%s.bin, %s_%02d, setup path, assert, aa4_01, mac, ls4_12, pause.tpl, p_dot_*, p_jyabara, p_slit, OFF_rot equal |
+| marioReInit | wip/marioReInit-3 (0aed2cf, 95.43%) | USABLE | LOGIC (false alarm) | Scale fix is exactly the tested pair (0.8f / 2.0f). tv with `marioWork=lbl_80510458`: 48 block pairs, 3 flags, all noise (dead r3/r4 at the no-argument marioUpdateCharProperties call; dead FP constants at two loop heads). vals: 255 events each, all 32 diffs are marioWork naming plus one lbl_805119c8 reference one position earlier; float constants 0.0/0.1/0.8/1.0/2.0 equal |
+
+The two hunks in seq_mapChangeMain:
+- Cases 14/15 `stage++`: the original has two identical blocks (`addi r0, r5, 1; stw r0, 4(r3)`, r5 = p->stage and
+  r3 = p from the switch head); ours folds them into one block that both table entries 14 and 15 point to (jt.py's
+  "MISMATCH at [15]"). Same field (+4), same value, same registers: no behaviour difference.
+- The extra `lfs` is not lbl_805b306c (both versions load that constant exactly twice: marioOnMapChange, and f7 for
+  func_80052734). It is case 16's `cam->unknown_0x10c = mp->position.y`: the original keeps y in f1 from the
+  `unknown_0x100.y` store, ours reloads `mp->position.y` (+0x60). Between the two loads only camera fields
+  (+0x104/+0x108) are written; the camera entry and MarioWork never overlap, so the value is the same.
+
+Header/caller checks:
+- seq_mapChangeMain branch: `bool mapLoad` (no C caller on master; original callers test r3, see above),
+  `bool func_8004e10c(const char *, s32)` (not decompiled; all 3 original callers, seq_mapchange and relF auto_00 x2,
+  do `cmpwi r3, 0` right after the call), SeqMapChangeWork 0x68/0x6C named msgIdx/loadCnt (only seq_mapchange.c uses
+  the struct). Master has not changed any of the 4 files since the branch point afb5f50: applies without conflict.
+  Full build: checksums OK, 0 exact functions dropped, only seq_mapChangeMain changed; `check_matches --unit
+  seq_mapchange.c` 4 checked, 1 not exact (seq_mapChangeMain); `check_values --unit` 0 findings.
+  wip/mapLoad-3 makes the same `bool mapLoad` line change (identical, merges cleanly).
+- Leftover: the branch keeps the TEMPORARY `seq_mapchange_c_string_order` helper although seq_mapChangeMain now
+  references those strings itself. Harmless (dead code, unit not linked), but remove before linking; whether the pool
+  order still holds without it was not tested.
+- marioReInit-3 changes only src/mario.c (no header change; branch point = master 6ceae0d). Full build: checksums OK,
+  0 exact dropped, only marioReInit changed; `check_matches --unit mario.c` 143 checked, 38 not exact (unchanged set);
+  `check_values --unit mario.c` 0 findings.
