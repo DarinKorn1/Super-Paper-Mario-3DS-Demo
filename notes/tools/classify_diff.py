@@ -100,6 +100,7 @@ def regs(line):
 
 
 COMMUTATIVE = {'add', 'mullw', 'mulhw', 'and', 'or', 'xor', 'nor', 'fadd', 'fadds', 'fmul', 'fmuls', 'cmpw', 'cmplw'}
+FMA_FAMILY = {'fmadd', 'fmadds', 'fmsub', 'fmsubs', 'fnmadd', 'fnmadds', 'fnmsub', 'fnmsubs'}
 
 
 def fshape(line):
@@ -161,7 +162,9 @@ def flow_sig(lines):
             live.add(r[0])
             continue
         nodes = [node_of(x) for x in u]
-        if op.rstrip('.') in COMMUTATIVE:
+        if op.rstrip('.') in FMA_FAMILY and len(nodes) == 3:
+            nodes[:2] = sorted(nodes[:2])  # fmadd fd, a, c, b = a*c+b: the two multiplied operands commute, the added one does not
+        elif op.rstrip('.') in COMMUTATIVE:
             nodes.sort()  # the order of the two operands does not matter
         elif re.fullmatch(r'(l|st)(b|h|w|fs|fd)ux?|(l|st)(b|h|w|fs|fd)x', op) and len(nodes) >= 2:
             nodes[-2:] = sorted(nodes[-2:])  # indexed access: base and index add, so their order does not matter
@@ -477,6 +480,13 @@ SELFTEST = [
     ('ORDER_ONLY', ['li r3, 0x1', 'stw r3, 0x0(r4)', 'li r3, 0x2', 'stw r3, 0x4(r4)'], ['li r3, 0x2', 'stw r3, 0x4(r4)', 'li r3, 0x1', 'stw r3, 0x0(r4)']),
     ('LOGIC', ['mr r5, r3', 'li r3, 0x0', 'bl foo', 'blr'], ['li r3, 0x0', 'bl foo', 'blr']),
     ('REG_ONLY', ['mr r31, r3', 'li r4, 0x1', 'bl foo', 'mr r3, r31', 'blr'], ['li r4, 0x1', 'bl foo', 'blr']),
+    ('REG_ONLY', ['lfs f2, 0x0(r3)', 'lfs f3, 0x4(r3)', 'fmuls f1, f2, f3', 'stfs f1, 0x8(r3)', 'blr'], ['lfs f2, 0x0(r3)', 'lfs f3, 0x4(r3)', 'fmuls f1, f3, f2', 'stfs f1, 0x8(r3)', 'blr']),
+    ('REG_ONLY', ['lfs f2, 0x0(r3)', 'lfs f3, 0x4(r3)', 'lfs f4, 0x8(r3)', 'fmadds f1, f2, f3, f4', 'stfs f1, 0xc(r3)', 'blr'], ['lfs f2, 0x0(r3)', 'lfs f3, 0x4(r3)', 'lfs f4, 0x8(r3)', 'fmadds f1, f3, f2, f4', 'stfs f1, 0xc(r3)', 'blr']),
+    ('REG_ONLY', ['lfs f2, 0x0(r3)', 'lfs f3, 0x4(r3)', 'lfs f4, 0x8(r3)', 'fmsubs f1, f2, f3, f4', 'stfs f1, 0xc(r3)', 'blr'], ['lfs f2, 0x0(r3)', 'lfs f3, 0x4(r3)', 'lfs f4, 0x8(r3)', 'fmsubs f1, f3, f2, f4', 'stfs f1, 0xc(r3)', 'blr']),
+    ('LOGIC', ['lfs f2, 0x0(r3)', 'lfs f3, 0x4(r3)', 'lfs f4, 0x8(r3)', 'fmadds f1, f2, f3, f4', 'stfs f1, 0xc(r3)', 'blr'], ['lfs f2, 0x0(r3)', 'lfs f3, 0x4(r3)', 'lfs f4, 0x8(r3)', 'fmadds f1, f4, f3, f2', 'stfs f1, 0xc(r3)', 'blr']),
+    ('LOGIC', ['lfs f2, 0x0(r3)', 'lfs f3, 0x4(r3)', 'lfs f4, 0x8(r3)', 'fmadds f1, f2, f3, f4', 'stfs f1, 0xc(r3)', 'blr'], ['lfs f2, 0x0(r3)', 'lfs f3, 0x4(r3)', 'lfs f4, 0x8(r3)', 'fmadds f1, f2, f4, f3', 'stfs f1, 0xc(r3)', 'blr']),
+    ('LOGIC', ['lfs f2, 0x0(r3)', 'lfs f3, 0x4(r3)', 'lfs f4, 0x8(r3)', 'fmsubs f1, f2, f3, f4', 'stfs f1, 0xc(r3)', 'blr'], ['lfs f2, 0x0(r3)', 'lfs f3, 0x4(r3)', 'lfs f4, 0x8(r3)', 'fmsubs f1, f4, f3, f2', 'stfs f1, 0xc(r3)', 'blr']),
+    ('LOGIC', ['lfs f2, 0x0(r3)', 'lfs f3, 0x4(r3)', 'fsubs f1, f2, f3', 'stfs f1, 0x8(r3)', 'blr'], ['lfs f2, 0x0(r3)', 'lfs f3, 0x4(r3)', 'fsubs f1, f3, f2', 'stfs f1, 0x8(r3)', 'blr']),
 ]
 
 
