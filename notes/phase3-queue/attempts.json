@@ -12670,6 +12670,21 @@
   },
   "size": 6800
  },
+ "msgdrv:msgDisp": {
+  "builds": 20,
+  "cap": 20,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 20/20: jump-table switch on cell code; FontDrawColor declared by value locally, saved/iconCol as block locals, inline helper for the faded icon colour, line pointer as (s32*)sp + idx + 0x3c11 for lwzux; left: dx/angle FPR swap (f14/f16), white colour stack slot (0x8 + copy), icon y-check add order, line offset form",
+   "pct": 95.35897,
+   "ref": "wip/msgDisp 18ff15a",
+   "time": 1798002684
+  },
+  "size": 3276
+ },
  "msgdrv:msgDispKeyWait": {
   "builds": 6,
   "cap": 6,
