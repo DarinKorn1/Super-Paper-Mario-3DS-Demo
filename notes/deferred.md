@@ -584,6 +584,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | mapLoad | mapdrv.c | 8840 | 99.67%, wip/mapLoad-3 9a452e8 |
 | mapSetMaterial | mapdrv.c | 1800 | 99.99%, wip/mapSetMaterial-2 f1e95c0 |
 | marioReInit | mario.c | 2140 | 95.43%, wip/marioReInit-2 4a731c9 |
+| func_8017e880 | seq_load_sub.c | 9296 | 99.65%, wip/func_8017e880 28f3c43 |
 <!-- retry-end -->
 
 - `seq_game.c`: `loadMapdataBin` is exact only with a made-up helper `seqGameStringPoolPad()` (holds the string "p_wii_" in place). Remove it once the earlier function using that string is decompiled, and before linking the file.

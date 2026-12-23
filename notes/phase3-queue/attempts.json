@@ -19941,6 +19941,21 @@
   },
   "size": 648
  },
+ "seq_load_sub:func_8017e880": {
+  "builds": 18,
+  "cap": 18,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 18/20: full decomp, structure/data/strings match; left: FP register rotation (130.0/ly/w), gradient arg scheduling, copy-angle int->float temp slot parity, 4 commutative operand-order lines",
+   "pct": 99.65103,
+   "ref": "wip/func_8017e880 28f3c43",
+   "time": 1797990721
+  },
+  "size": 9296
+ },
  "seq_load_sub:loadExit": {
   "builds": 3,
   "cap": 3,
