@@ -10487,6 +10487,21 @@
   },
   "size": 12
  },
+ "hud:hudDisp": {
+  "builds": 13,
+  "cap": 13,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 13/20: huge; inline number helper (own Mtx pair+colour per call), per-section float locals, TEMPORARY string-order and rodata-order helpers for pool offsets, iconNumberDispGx colour by value (header); left: wp/pool-base r30/r29 swap, one r3/r4 load, shared colour initializer labels",
+   "pct": 99.37763,
+   "ref": "wip/hudDisp ea7c484",
+   "time": 1798013494
+  },
+  "size": 3612
+ },
  "hud:hudGetPos": {
   "builds": 1,
   "cap": 1,
