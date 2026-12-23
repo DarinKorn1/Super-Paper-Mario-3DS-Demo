@@ -12987,15 +12987,23 @@
   "size": 116
  },
  "msgdrv:msgWindow_disp": {
-  "builds": 8,
-  "cap": 8,
+  "builds": 14,
+  "cap": 14,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "register allocation (window r29 vs r30) and stack layout mismatched",
    "pct": 81.725296,
    "ref": "wip/msgWindow_disp 569a0aa"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 14/14: full body from asm (no m2c draft: jump tables); header msgDisp s32 / msgDispKeyWait(WindowEntry*); left: r29/r30 swap of window vs keyWait, fog/GXColor stack slots (0x10 vs 0x18), fmadds operand order partly fixed by /2.0f",
+   "pct": 98.24901,
+   "ref": "wip/msgWindow_disp-2 2cf10e9",
+   "time": 1798007372
   },
   "size": 2024
  },

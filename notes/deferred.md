@@ -590,6 +590,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | renderProc | animdrv.c | 3420 | 90.27%, wip/renderProc-2 3ec99d9 |
 | msgAnalize | msgdrv.c | 6800 | 97.52%, wip/msgAnalize 4cece8a |
 | msgDisp | msgdrv.c | 3276 | 95.36%, wip/msgDisp 18ff15a |
+| msgWindow_disp | msgdrv.c | 2024 | 98.25%, wip/msgWindow_disp-2 2cf10e9 |
 <!-- retry-end -->
 
 - `seq_game.c`: `loadMapdataBin` is exact only with a made-up helper `seqGameStringPoolPad()` (holds the string "p_wii_" in place). Remove it once the earlier function using that string is decompiled, and before linking the file.
