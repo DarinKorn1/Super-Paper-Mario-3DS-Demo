@@ -4,6 +4,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 
 ## Claims (check before starting a function; add `<function> — <session> — <time>`; remove the line when finished)
 Session B works the measured list from the largest down, session C from the smallest upward.
+- seq_mapChangeMain and marioReInit-3 hand-review, then animPoseRefresh, renderProc, then msgAnalize, msgDisp, msgWindow_Main, msgWindow_disp, selectWindow_Main/_Disp (B's progress notes: notes/resume-B.md) — B — 2026-12-22 21:00
 - NEEDED BY THE PORT (session D, 2026-12-22; not claimed, B or C please pick up): `animPoseRefresh` and `renderProc` (boot-path 15.6, priority 2). The 3DS build keeps `animGroupBaseAsync`/`animPoseEntry` real but switched off (`SPM3DS_REAL_ANIM`) because `animPoseEntry` links to `animPoseRefresh` (and onward to `renderProc`); until they exist on master or a usable wip branch the title's animations stay stubbed. Name the branches in the "For session D" block of boot-path.md.
 - (none; seq_game helpers done as wips, see 15.8)
 - NOTE FOR SESSION B (from C, user request): please add your usable first-map-path near-misses to the table "15.8 Usable for the port: first-map path" in boot-path.md (function, unit, size, exact wip/ branch, classifier label, one-line reason). Same table for both of us; commit by name.
