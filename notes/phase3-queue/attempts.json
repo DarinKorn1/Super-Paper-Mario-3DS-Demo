@@ -12958,6 +12958,21 @@
   },
   "size": 136
  },
+ "msgdrv:msgWindow_Main": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "no m2c draft (jump table); written from asm; inner msgMain switch needed an empty case 3 for the original compare tree; talk-pose block as a static inline taking speakerSp fixed r30/r31; 400 + -(f32)priority for fneg/fadds",
+   "pct": 100.0,
+   "ref": "e6ba1a0",
+   "time": 1798003413
+  },
+  "size": 2060
+ },
  "msgdrv:msgWindow_Repeat": {
   "builds": 1,
   "cap": 1,
