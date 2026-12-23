@@ -13034,15 +13034,23 @@
   "size": 488
  },
  "msgdrv:selectWindow_Disp": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 10,
+  "cap": 10,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "stack slots of GXColor temps and sdata2 consts differ; 5th float arg of ItemBox unknown",
    "pct": 56.260563,
    "ref": "wip/selectWindow_Disp aa8e09c"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 10/10: cap reached; left: stack slots of fog/colour copy (fog 0xc vs 0x10, colour 0x10 vs 0x8) not moved by declaration order; ItemBox called via cast for its 7th float arg 30.0; msgDisp header prototyped; local f32 y for selY lerp",
+   "pct": 98.52817,
+   "ref": "wip/selectWindow_Disp-2 18fc9e6",
+   "time": 1798008314
   },
   "size": 568
  },
