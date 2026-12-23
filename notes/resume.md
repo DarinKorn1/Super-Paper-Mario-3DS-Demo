@@ -5,7 +5,7 @@ Continue: "Read CLAUDE.md and continue the overnight run". Rules and coordinator
 ## Claims (check before starting a function; add `<function> — <session> — <time>`; remove the line when finished)
 Session B works the measured list from the largest down, session C from the smallest upward.
 - NEEDED BY THE PORT (session D, 2026-12-22; not claimed, B or C please pick up): `animPoseRefresh` and `renderProc` (boot-path 15.6, priority 2). The 3DS build keeps `animGroupBaseAsync`/`animPoseEntry` real but switched off (`SPM3DS_REAL_ANIM`) because `animPoseEntry` links to `animPoseRefresh` (and onward to `renderProc`); until they exist on master or a usable wip branch the title's animations stay stubbed. Name the branches in the "For session D" block of boot-path.md.
-- seq_gameInit + its 3 preload/read helpers — C — 2026-12-22 (seq_mapChangeMain is on `wip/seq_mapChangeMain`, 99.11%; _unload landed)
+- (none; seq_game helpers done as wips, see 15.8)
 - NOTE FOR SESSION B (from C, user request): please add your usable first-map-path near-misses to the table "15.8 Usable for the port: first-map path" in boot-path.md (function, unit, size, exact wip/ branch, classifier label, one-line reason). Same table for both of us; commit by name.
 - marioReInit (mario.c; revive parked wip on current master; running now), then hand-review of the revived mapdrv versions — B — 2026-12-22 16:00
 - FILE SELECT (seq_load_sub.c, milestone blocker; first in B's queue, before seq_logoDisp): func_8017e880 9,296 B (next), then hand-review of func_8017e320 (99.78% on wip/) — B — 2026-12-22 17:00. DONE: loadMain exact (028ad96, 15 builds; landing); func_8017e5f8 already exact.
