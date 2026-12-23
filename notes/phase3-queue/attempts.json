@@ -1950,17 +1950,24 @@
   "size": 1384
  },
  "animdrv:renderProc": {
-  "builds": 14,
-  "cap": 14,
+  "builds": 18,
+  "cap": 18,
   "good_enough": false,
   "last": "differs",
-  "regime": 2,
-  "result": {
+  "previous": {
    "logged": true,
    "note": "gave up at 14/20: Structure, calls and GX fifo writes match (u16 index pointers +1, fixed-address fifo variable so wp hoists, 8 texcoord arrays). Left: register allocation driven by the unrolled inner texcoord loop, where the original computes texMap[count-k-1] indices as values (lbzx) while ours folds -1 into lbz; this leaves polyCount unspilled and shifts spill slots by 4",
    "pct": 89.74152,
    "ref": "wip/renderProc 7bc0fad",
    "time": 1797998224
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 18/20: Second pass: tried a u32 index cast, a separate idx local, a 1-based k loop and texCount + ~k to make texMap[count-k-1] use lbzx like the original. None matched (u32 and ~k give lbzx but with a different index computation and frame; 1-based is worse). Kept the 426-line state; register allocation still differs",
+   "pct": 90.26784,
+   "ref": "wip/renderProc-2 3ec99d9",
+   "time": 1797998797
   },
   "size": 3420
  },
