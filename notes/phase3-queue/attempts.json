@@ -10461,6 +10461,21 @@
   },
   "size": 300
  },
+ "hud:func_8019b0dc": {
+  "builds": 16,
+  "cap": 16,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 16/20: near-miss, register-only left: fade/width get f22/f23 instead of f18/f19 in the two button-guide blocks (decl order, inline wrappers, var reuse all tried), block-3 temp regs, plus sousa_ string pool offset (goes away on top of wip/hudDisp's hud_c_string_order). Fixed by: case 0 in the box switch, inline GXColor wrappers (stack order), explicit off counter, /2.0f, split sw/sh",
+   "pct": 98.86957,
+   "ref": "wip/func_8019b0dc c8a1919",
+   "time": 1798016224
+  },
+  "size": 3496
+ },
  "hud:func_8019be84": {
   "builds": 1,
   "cap": 1,
