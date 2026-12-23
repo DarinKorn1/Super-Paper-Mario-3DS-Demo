@@ -55,3 +55,33 @@ parse.h check for parseGet1Next (branch: returns s32, parseTagGet1 does `!= 0`):
   name-only diff again (same as master) and leaves parseGet1Next unchanged. All 42 parseTagGet1 call sites (evt_sub,
   treasuremap, relF dan/relf_02/auto_00) overwrite r3 right after the call, so the return type change affects no caller.
   Not committed; the full build with this fix was not re-run.
+
+## File select and mapdrv (2026-12-22)
+
+Same method, plus a new scratch checker `tv.py` (translation validation): walks both control-flow graphs in parallel
+block by block, executes each block symbolically (registers, stack slots, constant memory resolved to bytes, 64-bit
+returns), and requires every call argument, non-stack store, branch condition, switch table and return to be equal under
+a register/stack-slot renaming re-derived at every edge (a value may sit in a register on one side and a stack slot on
+the other). Known noise: unused argument registers at calls (it does not know arities). Mutation tests (one changed
+immediate, one changed compare constant, one fmuls->fsubs) were all caught. Branches 1, 2, 7 apply from their own diff
+(2 spliced onto current master); 3, 5, 6 conflict with master's mapdrv.h, header hunks merged by hand.
+
+| Function | Branch | Verdict | classify_diff | Reason |
+|---|---|---|---|---|
+| func_8017e880 | wip/func_8017e880 (28f3c43, 99.65%) | USABLE | LOGIC (false alarm) | tv: 61 block pairs, 0 real flags; all 283 value refs equal (3 float loads reordered); FP rotation consistent (the rotated regs hold the same constants); the 4 operand-swapped lines are fmuls/fnmsubs multiplicands (commutative) and two `fcmpu`+`bne` (equality, symmetric); swapped int-to-float temp slots used consistently |
+| func_8017e320 | wip/func_8017e320 (0498a08, 99.78%) | USABLE | REG_ONLY | Labels plus fmuls operand order; 36 value refs equal; tv 0 flags. Needs its prototype before the definition on current master |
+| mapSetMaterialTev | wip/mapSetMaterialTev-2 (de31459, 98.33%) | USABLE | LOGIC (false alarm) | tv: 59 block pairs, 0 flags (13-case switch table paired); texMtxTable at another rodata offset but same 10 entries; one `lbz` of a constant byte vs `li` of the same value; stage/coord counter increments scheduled after the calls; the 4 shadowdrv colour getters: r3 used as packed RGBA identically at all call sites |
+| mapLoad | wip/mapLoad-3 (9a452e8, 99.67%) | USABLE | LOGIC (false alarm) | tv: 554 block pairs, 0 flags; value diffs are only `wp` = lbl_805adff0 and lbl_805adff4+N = lbl_805adff5.. |
+| mapSetMaterial | wip/mapSetMaterial-2 (f1e95c0, 99.99%) | USABLE | LOGIC (false alarm) | 80 value refs equal; tv 1 flag = dead r5/r6 at a loop head (TPLGet takes 2 args) |
+| _mapDispMapObj | wip/_mapDispMapObj-2 (7740e3c, 99.88%) | USABLE | POOL_ONLY | tv 0 flags: mapTestXLU args, cull table {1,2,3,0} (first 16 bytes equal), assert string equal up to its NUL, assert line equal; r27/r31 swap consistent |
+| marioReInit | wip/marioReInit-2 (4a731c9, 95.43%) | KEEP IN QUEUE (one-line fix known) | LOGIC | Real value bug: the effect loop's flag-0x2000000 scale pair is the one from the similar loop in marioInit (mario.c ~line 876 on the branch), but the original loads the pair that mario.c:1157-1158 returns. With that pair (tested by one compile, not committed) values are all equal and tv has only noise (dead FP regs at loop heads, void call). Memory-vs-register: orig regs r14/r28 = ours stack slots consistently, same values written to the same fields; effect-loop order equal |
+
+Header checks (one full build per group, `snap.py` comparison of every function in report.json against clean master,
+3109 exact): mapdrv group (branches 3-6 together): checksums OK, 0 exact functions dropped, only the 4 functions changed;
+`check_matches --unit mapdrv.c` 109 checked, 44 not exact (same set as before, the 4 former stubs now 98-99.99%).
+marioReInit-2: checksums OK, 0 dropped. Findings: (1) mapSetMaterialTev-2 reads `wp->unknown_0x6a4`, which
+_mapDispMapObj-2 renames to `MapObj * curObj`: the two do not compile together; with `(TevCbHolder *) wp->curObj` /
+`(void *) wp->curObj` the code is unchanged. (2) `bool mapLoad` is right: original callers (seq_gameover x3,
+seq_mapchange) test r3. (3) Port note: Tev calls the shadowdrv colour getters through a `GXColor (*)()` cast of a
+`u32` prototype; give them a real GXColor prototype for the 3DS. (4) gx.h GXGetCullMode/GXSetCoPlanar have no other
+users. (5) func_8017e880 carries TEMPORARY data placeholders in seq_load_sub.c (data layout only).
