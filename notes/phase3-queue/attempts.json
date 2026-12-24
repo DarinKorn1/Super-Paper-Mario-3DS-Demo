@@ -10630,17 +10630,17 @@
  },
  "hud:func_8019b0dc": {
   "builds": 16,
-  "cap": 16,
+  "cap": 26,
   "good_enough": false,
   "last": "differs",
-  "regime": 2,
-  "result": {
+  "previous": {
    "logged": true,
    "note": "gave up at 16/20: near-miss, register-only left: fade/width get f22/f23 instead of f18/f19 in the two button-guide blocks (decl order, inline wrappers, var reuse all tried), block-3 temp regs, plus sousa_ string pool offset (goes away on top of wip/hudDisp's hud_c_string_order). Fixed by: case 0 in the box switch, inline GXColor wrappers (stack order), explicit off counter, /2.0f, split sw/sh",
    "pct": 98.86957,
    "ref": "wip/func_8019b0dc c8a1919",
    "time": 1798016224
   },
+  "regime": 2,
   "size": 3496
  },
  "hud:func_8019be84": {
@@ -10671,17 +10671,17 @@
  },
  "hud:hudDisp": {
   "builds": 13,
-  "cap": 13,
+  "cap": 23,
   "good_enough": false,
   "last": "differs",
-  "regime": 2,
-  "result": {
+  "previous": {
    "logged": true,
    "note": "gave up at 13/20: huge; inline number helper (own Mtx pair+colour per call), per-section float locals, TEMPORARY string-order and rodata-order helpers for pool offsets, iconNumberDispGx colour by value (header); left: wp/pool-base r30/r29 swap, one r3/r4 load, shared colour initializer labels",
    "pct": 99.37763,
    "ref": "wip/hudDisp ea7c484",
    "time": 1798013494
   },
+  "regime": 2,
   "size": 3612
  },
  "hud:hudGetPos": {
@@ -20513,16 +20513,17 @@
  },
  "seq_load_sub:func_8017e320": {
   "builds": 4,
-  "cap": 4,
-  "good_enough": true,
+  "cap": 20,
+  "good_enough": false,
   "last": "only numbering/labels/pool",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "w/h assigned then *=4.0f separately fixed conversion order; remaining: pool labels and fmuls operand order on the half-size products (try constant order e.g. 0.5f*w vs w*0.5f)",
    "pct": 99.78022,
    "ref": "wip/func_8017e320 0498a08",
    "time": 1796744856
   },
+  "regime": 2,
   "size": 728
  },
  "seq_load_sub:func_8017e5f8": {
@@ -20540,17 +20541,24 @@
   "size": 648
  },
  "seq_load_sub:func_8017e880": {
-  "builds": 18,
-  "cap": 18,
+  "builds": 27,
+  "cap": 27,
   "good_enough": false,
   "last": "differs",
-  "regime": 2,
-  "result": {
+  "previous": {
    "logged": true,
    "note": "gave up at 18/20: full decomp, structure/data/strings match; left: FP register rotation (130.0/ly/w), gradient arg scheduling, copy-angle int->float temp slot parity, 4 commutative operand-order lines",
    "pct": 99.65103,
    "ref": "wip/func_8017e880 28f3c43",
    "time": 1797990721
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "FP order: x/2 not x*0.5, *= 0.75f, ly/y assigned inside call args, inline scale*width temp, separate w per use, 130.0f as variable, dead dstCol conversion",
+   "pct": 100.0,
+   "ref": "96f005a",
+   "time": 1798129852
   },
   "size": 9296
  },

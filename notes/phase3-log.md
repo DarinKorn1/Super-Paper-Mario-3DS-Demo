@@ -2047,3 +2047,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2893 | framedrv.c | func_8006a3ac | large | 2544 | yes | 100 | 24 | 08fb534 | mapName r23 vs r24 fixed: separate loop counter k for the draw loop, plus declaration order count, mapName, j, cam, k, i, positions, line |
 | 2894 | framedrv.c | func_8006a1b0 | medium | 508 | yes | 100 | 12 | ac49ac6 | shadow GXColor passed as a compound literal (like the white one) instead of a named local: fixes the 0x10/0x14 stack slot swap |
 | 2895 | framedrv.c | func_800680a4 | medium | 432 | yes | 100 | 8 | 2873e89 | store height straight into the field and compute x58 before y5c (no f64 temp) |
+| 2896 | seq_load_sub.c | func_8017e880 | large | 9296 | yes | 100 | 27 | 96f005a | FP order: x/2 not x*0.5, *= 0.75f, ly/y assigned inside call args, inline scale*width temp, separate w per use, 130.0f as variable, dead dstCol conversion |
