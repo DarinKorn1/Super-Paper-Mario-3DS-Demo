@@ -175,3 +175,9 @@ Still stubbed in npcdrv: 102 functions (largest: func_801cf16c done; next by siz
 ## cam_road result (2026-12-25, B): ALL 19 functions exact on master
 func_800513d0 (26 builds), func_80050684 (26), func_80052158 (10), func_80053d1c (4), func_8004fa9c, func_80052734, func_800533cc (+12 earlier). The old wip branches wip/func_800513d0, func_80050684, func_80052158, func_80053d1c are SUPERSEDED; do not splice.
 Cleanup before cam_road is flipped to Matching: temporary helpers `cam_road_c_string_order` and `cam_road_c_rodata_order` (filler before func_8004fa9c) in cam_road.c. The `zero`/`dzero` locals in func_80050684 are still needed (keep).
+
+## Near-misses finished exact on master with the --variants method (2026-12-25, B)
+mapdrv: mapSetMaterial, _mapDispMapObj, mapSetMaterialTev (wip branches SUPERSEDED). mapLoad stays a near-miss: 99.79% on `wip/mapLoad-4` (ff79e24; 77 register-only lines: ctx r26 vs r29 in the six chunk searches, size/obj regs around inlined mapEntrySub; original probably inlines all six searches) - use -4, not -3.
+framedrv: func_8006a3ac, func_8006a1b0, func_800680a4 (superseded). seq_load_sub: func_8017e880, func_8017e320 (superseded; unit 6/6 exact).
+hudDisp stays a near-miss: 99.38% on `wip/hudDisp` (ea7c484; -2 31d9873 identical); ~70 variants gave nothing: w=r30/.rodata base r29 swapped, one load in r4 vs r3, one white-colour constant label per number call. Untested: splitting the hp/xp/coin/time/token sections into inlines taking w, x, y.
+Cleanup additions before units are flipped/linked: mapdrv.c `mapdrv_c_rodata_order` (+ `mapdrv_c_string_order`); cam_road.c `cam_road_c_rodata_order` + `cam_road_c_string_order`; seq_load_sub.c: five loadMain placeholders plus the layout/string/rodata helpers added by func_8017e880/func_8017e320 (read the file header comments).
