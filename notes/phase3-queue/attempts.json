@@ -10077,8 +10077,8 @@
   "size": 508
  },
  "framedrv:func_8006a3ac": {
-  "builds": 19,
-  "cap": 29,
+  "builds": 24,
+  "cap": 24,
   "good_enough": false,
   "last": "differs",
   "previous": {
@@ -10089,6 +10089,13 @@
    "time": 1798092559
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "mapName r23 vs r24 fixed: separate loop counter k for the draw loop, plus declaration order count, mapName, j, cam, k, i, positions, line",
+   "pct": 100.0,
+   "ref": "08fb534",
+   "time": 1798127257
+  },
   "size": 2544
  },
  "framedrv:func_8006ad9c": {
