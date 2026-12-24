@@ -162,3 +162,7 @@ X clamp: only when is3d == 0, camera 0xB has flag 0x10000000, and the area has b
 Status: func_800533cc exact on master (b4bb2c2), master's CamRoadArea now covers the full 0xB8 layout (existing offsets unchanged), plus CamRoadGroup/Face/Sub/File/Hit typedefs after func_80053384. cam_road now has 14 exact functions on master; remaining near-misses on wip/: func_800513d0, func_80050684, func_80052158, func_80053d1c.
 ## Cleanup list addition
 cam_road.c: TEMPORARY `cam_road_c_string_order` helper (two debug strings "%scam = %d\n" / "%scurve = %d\n"): remove before cam_road is flipped to Matching.
+
+## Cleanup list addition (2026-12-24)
+npcdrv.c: three TEMPORARY functions `npcdrv_c_const_order0/1/2` at the top (reproduce the original constant-pool offsets for npcEntry): remove before npcdrv is flipped to Matching. npcdrv.h padding was split into named fields (NPCPart.cmdTable 0x50, NPCAnim hitMtxFrame/hitMtx/hitPos 0x104/0x108/0x138, NPCEntry 0x300-0x330 on wip), so splicing the npcdrv wip branches (func_801b84d4 99.55, func_801ba124 99.91, func_801cdb84 99.94, func_801b0ed4 99.99) needs duplicate definitions merged by hand (use master's).
+npcdrv exact on master this run: mtx_setup, func_801b4514, npcEntry (19 builds).
