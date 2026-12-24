@@ -52,10 +52,15 @@ if not a.no_build:
 
 tmp = Path(tempfile.gettempdir()) / 'decomp-matcher'
 tmp.mkdir(exist_ok=True)
-ours_s = tmp / f'{unit}.ours.s'
+# two places: <unit>.ours.s is shared by every session (the last fdiff run wins, so another session can overwrite it between
+# your fdiff and your classify_diff: "missing in ours"); <checkout folder>/<unit>.ours.s is private to this checkout
+(tmp / root.name).mkdir(exist_ok=True)
+ours_s = tmp / root.name / f'{unit}.ours.s'
 r = run([str(root / 'build/tools/dtk.exe'), 'elf', 'disasm', obj, str(ours_s)])
 if r.returncode:
     fail(r, 'disassemble')
+import shutil
+shutil.copyfile(ours_s, tmp / f'{unit}.ours.s')
 
 
 def functions(path):

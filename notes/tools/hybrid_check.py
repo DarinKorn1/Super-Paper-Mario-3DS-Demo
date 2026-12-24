@@ -1,6 +1,8 @@
 """Check a hybrid unit's C functions against the original: data VALUES, not just labels, and duplicated variables.
 
-usage: python -I notes/tools/hybrid_check.py <file.c> [--root spm-decomp-test] [--funcs a,b,...]
+usage: python -I notes/tools/hybrid_check.py <file.c> [--root spm-decomp-test] [--funcs a,b,...] [--positional]
+(near-misses: when the relocations of a function are not at the same offsets as the original's, or differ at the same offsets,
+they are matched as a bag: every C reference needs an equal original one and vice versa; --positional pairs strictly by position)
 
 Compares every relocation in each C function of build/EU0/src/<stem>.o with the same relocation in the original split
 object build/EU0/obj/<stem>.o (paired by offset; by order for near-misses whose relocation offsets differ). For each pair:
@@ -25,6 +27,7 @@ f = args[0]
 stem = Path(f).with_suffix('').as_posix()
 t = root / (args[args.index('--root') + 1] if '--root' in args else 'spm-decomp-test')
 only = set(__import__('re').split(r',(?![^<]*>)', args[args.index('--funcs') + 1])) if '--funcs' in args else None
+POSITIONAL = '--positional' in args  # pair relocations strictly by position (old behaviour), no bag matching
 RELF = '--rel' in args  # a relF unit: original = build/EU0/relF/obj/<unit>.o, symbols = config/EU0/relF/symbols.txt, values read from that object
 WRITABLE = ('.bss', '.sbss', '.data', '.sdata', '.sbss2')
 CONST = ('.rodata', '.sdata2')
@@ -286,6 +289,53 @@ def compare(fn, cr, orr, text):
         note('ALIGN', fn, f'{cname} in {csec} aligned {al}, original {oname} at {oaddr + oa:#x} needs {need}')
 
 
+
+BAD = ('VALUE', 'CALL', 'EXTERN')
+
+
+def pair_ok(fn, a, b, text):
+    """True if comparing C relocation a with original relocation b finds no wrong value/call/extern (notes about
+    duplicated variables and alignment are kept). Findings of a failed trial are discarded."""
+    n0 = len(lines)
+    saved = dict(counts)
+    compare(fn, a, b, text)
+    new = lines[n0:]
+    if any(x.split(' ')[0] in BAD for x in new):
+        del lines[n0:]
+        counts.clear()
+        counts.update(saved)
+        return False
+    return True
+
+
+def bag_compare(fn, cr, orr, text):
+    """Near-misses schedule instructions differently, so relocation k of C is not relocation k of the original.
+    Match each C relocation to some unmatched original relocation it agrees with (same call target, same value);
+    whatever stays unmatched is reported. Pairs at the same position are tried first."""
+    if len(cr) > 600:
+        for a, b in zip(cr, orr):
+            compare(fn, a, b, text)
+        return
+    free = list(range(len(orr)))
+    left = []
+    for i, a in enumerate(cr):
+        order = ([i] if i in free else []) + [j for j in free if j != i]
+        for j in order:
+            if pair_ok(fn, a, orr[j], text):
+                free.remove(j)
+                break
+        else:
+            left.append(i)
+    # leftovers: a reference may be made one time more or less (an address built as lis+addi vs lis+lbz@l, a value loaded
+    # again), so a leftover is fine when an equal one exists on the other side; otherwise it is a real difference
+    for i in left:
+        if not any(pair_ok(fn, cr[i], orr[j], text) for j in range(len(orr))):
+            note('VALUE', fn, f'C refers to {cr[i][2]["name"] or "a section"}+{cr[i][3]:#x}, nothing like it in the original')
+    for j in free:
+        if not any(pair_ok(fn, cr[i], orr[j], text) for i in range(len(cr))):
+            note('VALUE', fn, f'the original refers to {orr[j][2]["name"] or "a section"}+{orr[j][3]:#x}, nothing like it in C')
+
+
 checked = 0
 for fn, s in sorted(cf.items(), key=lambda kv: kv[1]['value']):
     if only and fn not in only:
@@ -297,9 +347,23 @@ for fn, s in sorted(cf.items(), key=lambda kv: kv[1]['value']):
     cr = [r for r in c.rela.get(s['shndx'], []) if s['value'] <= r[0] < s['value'] + s['size']]
     orr = [r for r in o.rela.get(so['shndx'], []) if so['value'] <= r[0] < so['value'] + so['size']]
     if [r[0] - s['value'] for r in cr] != [r[0] - so['value'] for r in orr]:
-        note('LAYOUT', fn, f'{len(cr)} relocations in C, {len(orr)} in original at different offsets: paired by order')
-    for a, b in zip(cr, orr):
-        compare(fn, a, b, s['shndx'])
+        note('LAYOUT', fn, f'{len(cr)} relocations in C, {len(orr)} in original at different offsets: matched as a bag (order ignored)')
+        if POSITIONAL:
+            for a, b in zip(cr, orr):
+                compare(fn, a, b, s['shndx'])
+        else:
+            bag_compare(fn, cr, orr, s['shndx'])
+    else:
+        n0, saved, dsaved = len(lines), dict(counts), dict(dups)
+        for a, b in zip(cr, orr):
+            compare(fn, a, b, s['shndx'])
+        if not POSITIONAL and any(x.split(' ')[0] in BAD for x in lines[n0:]):  # same offsets but a difference: maybe only a permuted pool or schedule
+            del lines[n0:]
+            counts.clear()
+            counts.update(saved)
+            dups.clear()
+            dups.update(dsaved)
+            bag_compare(fn, cr, orr, s['shndx'])
     checked += 1
 
 # data defined by C that no C function maps to an original symbol (C-only copies, e.g. tables used only by asm)

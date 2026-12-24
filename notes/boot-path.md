@@ -1055,3 +1055,37 @@ Same meaning as section 14: a function that is not exact but whose only differen
 | `renderProc` | animdrv | 3420 | `wip/renderProc-2` (3ec99d9, 90.27%) | LOGIC (false alarm), hand-reviewed same behaviour | 80 value events, 0 diffs; unrolled texture-coordinate loop reads texMap[count-k-1..-8] (lbzx vs lbz -1: same addresses) and writes 8 `sth` to the FIFO in the same order; polyCount in r25 instead of the 0xb0 slot. **Prototype:** `renderProc` never reads r4, but both original callers (dispProc, animPoseDrawShape) set r4 and their wips declare 2 parameters: use one shared 2-parameter prototype (second unused) instead of the branch's `renderProc(s32 shapeIdx)`. |
 | Exact on master (B, 2026-12-22/23) | animdrv, msgdrv, seq_load_sub, mapdrv | | `animPoseRefresh` (afad34d), `msgWindow_Main` (e6ba1a0), `selectWindow_Main` (06d8c34), `loadMain` (028ad96), `mapSearchDmdJointSub2` (c45f44b) | exact | No branch needed. `animPoseRefresh` named the AnimPose buffer fields 0x50-0x74 `unknown_0x50`..`unknown_0x74` in animdrv.h: may clash with names on `wip/animPoseEntry` when that branch is merged. |
 | **COMBINED BRANCH FOR SESSION D** | msgdrv, animdrv | | **`wip/port-msg-anim`** (2976248, from master 06d8c34) | all five hand-reviewed usable | **Use this branch for the message system and `renderProc`.** Holds `msgAnalize` 97.52 (with the `spsndGetSFXEntry` fix), `msgDisp` 95.36, `msgWindow_disp` 98.25, `selectWindow_Disp` 98.53, `renderProc` 90.27 with merged `msgdrv.h` and one shared `void renderProc(s32 shapeIdx, s32 unused)` (the definition leaves the second parameter unnamed). Full build: both checksums OK, 0 exact functions dropped of 3112, `check_matches` same as baseline, `check_values` 0 findings in msgdrv.c and animdrv.c. `renderProc` has `#pragma dont_inline on/reset` around it, otherwise `dispProc` swallows a copy of it and scores 0%. **Not in it:** `msgDispKeyWait` (`wip/msgDispKeyWait-pool-2`, 92.44%, COSMETIC_MIX by hand review: below the 95% bar for this branch; session C claimed it), `animPoseEntry` (names differ: its branch still has the old byte array at 0x50-0x88 and uses local names `buf50`..`buf74` where master has `unknown_0x50`..`unknown_0x74`, plus many fields master does not name; merging means renaming to master's names), `dispProc` and `animPoseDrawShape`. Tested on top of it (scratch only): `dispProc` (`wip/dispProc-2`) 98.12% needs `materialProc` with two parameters, its four local types and its `dont_inline` around `materialProc`; `animPoseDrawShape` (`wip/animPoseDrawShape`) 98.80% needs `(s32)` at its `renderProc` call and its own header changes (AnimWork fields at 0x18 `curPose`, `curAnimData`, `curPoseData`, and the prototype). Both build with no exact function dropped. |
+
+### 12.5 Value check for `wip/` near-misses (2026-12-23, session A)
+
+`python -I notes/tools/check_values.py --wip-table` checks every function in table 15.8 and section 14 that lives on a `wip/`
+branch (newest `-N` revision first): it detaches `spm-decomp-nw4r` at `origin/master`, takes the branch's unit source and headers,
+compiles, runs `hybrid_check.py` (constants, calls, data symbols) and restores the tree. `--wip <branch> --unit <u> --funcs a,b`
+checks one branch. Results: `notes/phase3-queue/value-check-wip.txt` (one line each) and `value-check-wip-detail.txt` (every finding).
+`hybrid_check.py` now matches a near-miss's relocations as a bag (order ignored; each C reference needs an equal original one and the
+other way round; `--positional` restores strict pairing). This removed the false alarms from reordered code and permuted pools
+(`func_8017e880`, `mapSetMaterialTev`, `func_80ca8fc4`, `func_80ca8bd8`, `msgDisp`, `func_80182cc8` are now clean or NOTE).
+Not covered: a wrong immediate (such as a string offset in an `addi`) is not a relocation; the classifier covers it.
+
+Run of 88 functions: 25 CLEAN, 38 NOTE (only own copies of `camPtrTbl`, `msgw`, `wp`, `work`...), 3 WRONG, 0 not compiling.
+`dispProc` is CLEAN for values.
+
+**Reads a wrong value (do not use as is):**
+- `msgDispKeyWait` (`wip/msgDispKeyWait-pool-2`): C has 20.0, 30.0, 10.0, 1.0 where the original reads 52.0 (`lbl_805af71c`),
+  31.0 (`lbl_805af720`), 40.0 (`lbl_805af6e4`), 180.0 (`lbl_805af724`), and the `keyWaitColA/B` bytes differ. The key-wait
+  arrow is drawn at the wrong place or size. The earlier hand review ("label names only") missed this.
+- `func_80055ce0` (camdrv): the original reads 0.4363323 (25 degrees, `lbl_80326f90`); C has no such constant (it has the int-to-float
+  constant 4503599627370496.0 instead). A camera angle is wrong or missing.
+- `func_8019b0dc` (hud): the original reads `lbl_80337528` (a data table); C calls `msgSearch` instead. Different code path.
+
+`func_80182cc8-2` is CLEAN for data but saves 9 registers where the original saves 8 (`_savegpr_25` vs `_savegpr_24`): a code shape
+difference, not a value.
+
+### 12.6 Classifier and tool fixes (2026-12-23, session A)
+- Commuted float multiplies (`fmuls`, `fmadds`/`fmsubs` multiplied operands) were already accepted by `192e603` (`flow_sig`
+  COMMUTATIVE/FMA_FAMILY); swapping the added operand stays LOGIC. Selftest all ok; validation set and mutants rerun: unchanged
+  (mutants 20, LOGIC 14, none missed).
+- `msgDispKeyWait` "missing in ours": the classifier read `%TEMP%\decomp-matcher\<unit>.ours.s`, which every session overwrites with its
+  own last fdiff run. `fdiff.py` now also writes `%TEMP%\decomp-matcher\<checkout folder>\<unit>.ours.s` (private copy), and the
+  error message names the file, how many functions it holds and the likely cause. With the right file the function classifies as
+  LOGIC (correct: the constants really differ, see 12.5).

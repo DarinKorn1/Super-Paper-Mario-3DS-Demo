@@ -510,7 +510,16 @@ def main():
         ap.error('give --orig-asm, --ours-asm and --function (or --selftest)')
     o, m = functions(a.orig_asm), functions(a.ours_asm)
     if a.function not in o or a.function not in m:
-        sys.exit(f'{a.function} missing in {"orig" if a.function not in o else "ours"}')
+        side = 'orig' if a.function not in o else 'ours'
+        path = a.orig_asm if side == 'orig' else a.ours_asm
+        have = sorted((o if side == 'orig' else m))
+        near = [n for n in have if a.function.lower() in n.lower() or n.lower() in a.function.lower()][:5]
+        hint = ''
+        if side == 'ours':
+            hint = ('. Usual cause: the file %TEMP%\\decomp-matcher\\<unit>.ours.s is shared by every session and was overwritten '
+                    'by another session\'s fdiff run (another branch or another unit state). Run fdiff again and classify at once, or '
+                    'use the per-checkout copy %TEMP%\\decomp-matcher\\<checkout folder>\\<unit>.ours.s that fdiff now also writes')
+        sys.exit(f'{a.function} missing in {side}: {path} holds {len(have)} functions' + (f' (similar names: {", ".join(near)})' if near else '') + hint)
     sd = string_differences(o[a.function], a.orig_obj, m[a.function], a.ours_obj) if a.orig_obj and a.ours_obj else None
     verdict, why = classify(o[a.function], m[a.function], sd)
     print(f'{a.function}: {verdict}' + (' | ' + '; '.join(map(str, why)) if why else ''))
