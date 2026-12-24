@@ -16158,6 +16158,21 @@
   },
   "size": 188
  },
+ "npcdrv:npcMain": {
+  "builds": 11,
+  "cap": 11,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "inline helpers for the delete loop and the camera check, local gp copy for one of three uses, block-scope locals fixed the register order",
+   "pct": 100.0,
+   "ref": "ad72d9f",
+   "time": 1798120269
+  },
+  "size": 4972
+ },
  "npcdrv:npcNameToPtr": {
   "builds": 6,
   "cap": 6,

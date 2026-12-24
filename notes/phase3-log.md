@@ -2027,3 +2027,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2873 | npcdrv.c | npcHitMain | large | 8628 | yes | 100 | 10 | 2379e6a | m2c draft + shared part/height/defense inlines; fixed by local declaration order, ternary timer check, objs[j] indexing, wrapper inlines for height by part id and self hit; const-pool helper moved below the function |
 | 2874 | npcdrv.c | func_801c65e8 | large | 6528 | yes | 100 | 3 | f1cf888 | param/local declaration order, npc->name in the shared defense inline, chance added in two statements |
 | 2875 | npcdrv.c | func_801c5140 | large | 5288 | yes | 100 | 6 | 148fcb9 | part box locals shared at function scope fixed the float registers; const_order3 filler fixes the pool offset |
+| 2876 | npcdrv.c | npcMain | large | 4972 | yes | 100 | 11 | ad72d9f | inline helpers for the delete loop and the camera check, local gp copy for one of three uses, block-scope locals fixed the register order |
