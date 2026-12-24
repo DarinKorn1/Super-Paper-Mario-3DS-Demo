@@ -14482,6 +14482,21 @@
   },
   "size": 1604
  },
+ "npcdrv:func_801c65e8": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "param/local declaration order, npc->name in the shared defense inline, chance added in two statements",
+   "pct": 100.0,
+   "ref": "f1cf888",
+   "time": 1798118997
+  },
+  "size": 6528
+ },
  "npcdrv:func_801c7f68": {
   "builds": 1,
   "cap": 1,
