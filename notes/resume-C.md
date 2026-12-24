@@ -23,3 +23,5 @@
 - Check 2026-12-23: the two notes commits (25a508e and its predecessor for func_80182cc8) are in the OUTER repo (SPM_N3DS_XL, master, in sync with origin/master), not in spm-decomp. Nothing to move.
 - The 500 s build of `nameent`: no process of mine was left (only other sessions' framedrv `finish.py`, azahar, `check_values --wip-table` and one ninja/objdiff were running). Cause: several builds at once; mine waited on a busy ninja, not a hang of its own.
 - `classify_diff.py` on func_80182cc8 (93.39%): LOGIC. Opcode counts differ (li 89/87, add 7/6, addi 59/57, lwz 87/88, b 64/62, bge 34/32), call sequence differs, so the switch/loop structure is not the original's yet.
+- _fairyReInit: two more attempts (inline `work.` instead of `wp`: 90.46%; `wp = &work` assigned later: 94.14%). Both worse than wip/_fairyReInit-2 (98.23%, LOGIC). Not usable.
+- itemEntry: `wip/itemEntry-3` 99.94% REG_ONLY, in 15.8 (old wip's whole-file cherry-pick conflicted, took only the function; headers changed as noted in the row).
