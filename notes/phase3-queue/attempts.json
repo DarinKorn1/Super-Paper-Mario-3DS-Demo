@@ -12910,8 +12910,8 @@
   "size": 6800
  },
  "msgdrv:msgDisp": {
-  "builds": 20,
-  "cap": 30,
+  "builds": 25,
+  "cap": 25,
   "good_enough": false,
   "last": "differs",
   "previous": {
@@ -12922,6 +12922,13 @@
    "time": 1798002684
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "fixed by: white GXColor from an inline helper at function top, block-scoped angle/nx locals, dx declared before dy, &((s32 *) sp)[idx] + 0x3c11 for lwzux, scroll + y + unkA order, compound literal for the icon colour",
+   "pct": 100.0,
+   "ref": "4a0b5d0",
+   "time": 1798133777
+  },
   "size": 3276
  },
  "msgdrv:msgDispKeyWait": {
