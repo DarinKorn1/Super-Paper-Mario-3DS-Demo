@@ -2346,6 +2346,21 @@
   },
   "size": 612
  },
+ "cam_road:func_80052734": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "field-by-field operator= on the 0x60-byte state (chained in the last branch), x /= 10 before the evaluator call, truthiness tests on area and its 0x7C float",
+   "pct": 100.0,
+   "ref": "0ee5ccf",
+   "time": 1798112700
+  },
+  "size": 2660
+ },
  "cam_road:func_80053198": {
   "builds": 2,
   "cap": 2,
