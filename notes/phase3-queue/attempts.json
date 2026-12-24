@@ -16322,6 +16322,21 @@
   },
   "size": 8628
  },
+ "npcdrv:npcHitboxDisp": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "line ends are Vec3 literals passed by address, colour by value; void * param with local part fixes registers; / 2.0f fixes fmuls order",
+   "pct": 100.0,
+   "ref": "64ee5c4",
+   "time": 1798137332
+  },
+  "size": 2876
+ },
  "npcdrv:npcIdToPtr": {
   "builds": 1,
   "cap": 1,
