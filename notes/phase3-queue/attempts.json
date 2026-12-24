@@ -14127,6 +14127,21 @@
   },
   "size": 128
  },
+ "npcdrv:func_801c25d8": {
+  "builds": 10,
+  "cap": 10,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "bits as expressions (not locals) fix saved registers; fabs through an f64 inline; round-hitbox test inline with base local + caller's work vector copied as ints; dz/dy/dx and k/j/i declaration order",
+   "pct": 100.0,
+   "ref": "ec55ddb",
+   "time": 1798117310
+  },
+  "size": 2680
+ },
  "npcdrv:func_801c3050": {
   "builds": 8,
   "cap": 8,
