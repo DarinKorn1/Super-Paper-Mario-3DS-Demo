@@ -30,3 +30,4 @@
 - itemNameToPtr: wip/itemNameToPtr-2 99.09% REG_ONLY, in 15.8.
 - LANDED (CONTAINED, lost 0, check_values 0 findings): func_80055c10 and func_80056948 (camdrv, no helper), mobjSetPosition (mobjdrv, with `mobjdrv_c_string_order` helper of 19 identifier/debug strings).
 - FontDrawStart_alpha: `wip/FontDrawStart_alpha-2` 77.89%, not usable (original keeps only r31 saved; struct copy via stack differs).
+- LANDED effEntryType (effdrv, 100%; fix: releaseType = gp->unknown_0xc4 != 0, locals declared stats, i, count, entry). First safe_push run was REFUSED because another session's change was in flight (changed 4, not 2); the retry went through.
