@@ -34,3 +34,102 @@ Open (not started): message-system leftovers? none. Next from boot-path 15.6: pr
 hud and framedrv done: hudDisp 99.38, func_8019b0dc 98.87, func_8006a3ac 99.98, func_80067c94-2 96.22, func_8006a1b0-2 99.96, func_800680a4-2 99.12, func_80069a48-2 79.67 (all hand-reviewed usable, rows in boot-path 15.8); func_80069b8c exact on master.
 More cleanup for when units are flipped to Matching: hud.c TEMPORARY helpers hud_c_string_order, hud_c_rodata_order1/2 (on wip/hudDisp only); framedrv.c TEMPORARY framedrv_c_string_order (ON MASTER, from func_80069b8c); func_80067c94 local FrameOv view vs FrameEntry (0x70/0x74 destLength/destHeight).
 Not yet merged anywhere (wips only): hudDisp, func_8019b0dc, func_8006a3ac, func_80067c94-2, func_8006a1b0-2, func_800680a4-2, func_80069a48-2. A combined port branch like wip/port-msg-anim could be made on request (splice by hand: typedefs/macros are not copied by splice_fn.py).
+
+## camera_road.bin layout (for session D, 2026-12-24)
+Worked out read-only from the code (cam_road.c on master, wip/func_80053d1c, wip/func_80052158, cam_road.s field accesses, camdrv.c loader)
+and checked against every camera_road.bin on the disc copy in `NewSuperPaperBros/Disc` (379 of 382 map archives have one; a different
+region than EU0, but the format is the code's and all files say version "1.02"). "verified" = holds in all 379 files.
+Existing prototype reader: `spm3ds-demo/tools/convert_cam.py` (its header comment matches this; this section supersedes its "not decoded" list).
+
+**Loading (certain).** `camLoadRoadAsync(map)` (camdrv.c) reads `<mapdata root>/<map>/camera_road.bin` with fileAsyncf/fileAllocf,
+copies it into `__memAlloc(1, (size+31)&~31)` (CamEntry 3D `cameraRoad`), frees the file, then calls `func_8004f724(buf)`.
+`camLoadRoadNoRead(buf)` does the same for an already-loaded buffer; `camUnloadRoad` frees and calls `func_8004f724(NULL)`.
+`func_8004f724` = cam_road init: clears the 0x210-byte work struct (`lbl_805adf68`, `func_8004f654`), stores the buffer pointer at work+0x0,
+**relocates in place**: if header word 0xE8 < buffer address, adds the buffer address to all 9 offset words 0xE8..0x108 (offsets are
+relative to the file start; nothing inside the tables is relocated, tables use indices). Then sets work+0x1D0 from the version string:
+"1.02" -> 0x66, "1.01" -> 0x65, else 0x64. Several features (area disable flags, 2D/3D skip flags) only run when it is 0x66.
+Whole file is **big-endian** (u32/s32/f32). Port: byte-swap every word except the strings; relocate (or keep indices) the same way.
+
+**Header (0x10C bytes)**
+| Off | Type | Meaning | Conf. |
+|---|---|---|---|
+| 0x00 | u32 | file size in bytes | verified |
+| 0x04 | char[0x40] | magic "SPMario_CameraRoadExport" | verified |
+| 0x44 | char[0x40] | version string ("1.02"), strcmp'd by func_8004f724 | certain |
+| 0x84 | char[0x40] | export date text (not read by code) | likely |
+| 0xC4 | s32[9] | count[i] for table i | verified |
+| 0xE8 | u32[9] | offset[i] of table i (file-relative; pointer after load) | certain |
+Tables follow each other with no padding, in order 0..8, from 0x10C to the file end (verified). An offset whose count is 0 can hold a
+junk word: never follow it.
+
+**Tables**
+| i | Hdr off | Entry | What | Conf. |
+|---|---|---|---|---|
+| 0 | 0xE8 | 12 B | one Vec3-like triple (count always 1); func_8004f88c copies it into the default view's first Vec3; values look like fovY/near/far | count verified, meaning likely |
+| 1 | 0xEC | 0xB8 | **camera areas** ("roads", CamRoadArea); count at 0xC8 is what func_80053214..80053384/80053d1c loop over | certain |
+| 2 | 0xF0 | 0x68 | **floor groups** (polygon sets that decide which area the player is in) | certain |
+| 3 | 0xF4 | 8 | **faces**: s32 indexStart, s32 indexCount (always 4 = quads) | verified |
+| 4 | 0xF8 | 12 | **road knots** (Vec3), per area a run of N entries (N even: 12, 10 or 8) | verified sums |
+| 5 | 0xFC | 12 | **floor vertices** (Vec3) | certain |
+| 6 | 0x100 | 4 | **indices** (s32, local to the group's vertexStart) | verified |
+| 7 | 0x104 | 0x68 | sub-roads: alternative knot runs (s32 knotStart at +0x60, knotCount at +0x64), picked by area +0xB0/+0xB4; count 0 in every file | code certain, unused |
+| 8 | 0x108 | ? | never read by any cam_road function; count 0 in every file | unused |
+Index chains are sequential (area i's knots/groups start where i-1's ended; same for group vertices/faces and face indices): verified.
+
+**Area record (0xB8 bytes)**
+| Off | Type | Meaning | Conf. |
+|---|---|---|---|
+| 0x00 | char[0x28] | full name, a path-like id whose last part is e.g. C2D_01 / C3D_01 (24-31 chars); func_80053214/800532a8 strcmp it | certain |
+| 0x28 | s32 | 1 = skip this area while the 3D camera is active (2D area) | certain (code), verified one-of-two |
+| 0x2C | s32 | 1 = skip while in 2D (3D area) | certain |
+| 0x30 | s32 | disabled flag, 0 in file; set/cleared at run time by func_80053214/800532a8/8005333c/80053384 (evt_cam) | certain |
+| 0x34 | 12 B | always zero | verified |
+| 0x40, 0x44 | s32, s32 | first and last "inner" knot index (relative to the area's knot run; usually 2 and N/2-3) | likely |
+| 0x48, 0x4C | f32, f32 | two distances used by func_80050684 (often equal or 0) | unknown meaning |
+| 0x50, 0x54 | f32, f32 | knot parameter t at knots 0x40/0x44 (equal in 987/996 areas) | likely |
+| 0x58 | f32 | camera distance from target (copied to state +0x40) | likely |
+| 0x64 | f32 | camera pitch, degrees (state +0x44) | likely |
+| 0x70 | f32 | a second angle in degrees (state +0x48, compared like the pitch in func_80052158) | guess |
+| 0x7C | f32 | read by func_800513d0, meaning unknown | unknown |
+| 0x84 | s32 | always 1; func_80050684 keeps it as a flag | unknown |
+| 0x88, 0x94 | Vec3, Vec3 | two reference points of the road (in 43% of areas = knot 1 and knot N/2-2); 0x8C (first point's y) is used as the floor height when the area has no floor groups | likely |
+| 0xA0, 0xA4 | s32, s32 | knotStart, knotCount into table 4 | verified |
+| 0xA8, 0xAC | s32, s32 | groupStart, groupCount into table 2 | verified |
+| 0xB0, 0xB4 | s32, s32 | sub-road index into table 7, has-sub-road flag (0 everywhere) | certain (code) |
+Other words in 0x58..0x84 are zero in all files (0x5C, 0x60, 0x68, 0x6C, 0x74, 0x78; 0x80 nearly always): probably the unused y/z of Vec3-sized slots.
+
+**Knot run (table 4, N entries per area)**: first N/2 entries = positions of the path the camera target follows (a polyline; the first
+and last are far extension points); second N/2 entries = per-knot (dirX, t, dirZ): dirX/dirZ a unit XZ direction (from target toward the
+camera, as in func_8004f88c: pos = target + (dx*d*cos(pitch), d*sin(pitch), dz*d*cos(pitch))), t a rising path parameter. func_80050684
+reads the middle entry `knotStart + N/2` as the start of the second half. Conf.: structure verified (t monotonic, |dir| = 1 in all), meanings likely.
+
+**Floor group (0x68 bytes)**: 0x00 name (char, < 0x40); 0x40 Vec3 bbox min; 0x4C Vec3 bbox max (verified in 335/344 sampled);
+0x58 vertexStart, 0x5C vertexCount (table 5); 0x60 faceStart, 0x64 faceCount (table 3). Conf. certain/verified.
+
+**Per frame (certain where code is decompiled).** cam3dMain calls `func_80053d1c(x,y,z)`: divides the world position by 10.0 (road units =
+world/10), skips disabled areas and areas of the other camera dimension, then for each of the area's groups/faces tests the triangle fan
+(idx0, idx m, idx m+1) with `func_8004fa9c` (point over triangle, returns height); the highest floor below the point wins; returns the area.
+`func_80052734` (cam3dMain, seq_mapChangeMain) runs the road camera: `func_800513d0` evaluates the target point/direction on the area's knots
+(calls func_80050684 per segment, func_800512e8, func_8004fa9c), `func_80052158` decides whether to blend between the old and new state,
+`func_800524d0` blends (cosine ease). `func_800533cc` (evt_cam, evt_door, mario_status) / `func_80053cc8` give the road direction at a point.
+Runtime state (CamRoadState, not in the file): +0x24 area ptr, +0x28 target Vec3, +0x34 direction, +0x40 distance, +0x44 pitch, +0x48 angle, +0x4C knot index.
+
+**C sketch (file side, after byte-swap)**
+```c
+typedef struct { u32 size; char magic[0x40]; char version[0x40]; char date[0x40];
+                 s32 count[9]; u32 offset[9]; } CamRoadFileHeader;          /* 0x10C */
+typedef struct { char name[0x28]; s32 no3d, no2d, disabled; u8 pad34[0xC];
+                 s32 knotFirst, knotLast; f32 dist48, dist4c; f32 tFirst, tLast;
+                 f32 distance; u8 pad5c[8]; f32 pitchDeg; u8 pad68[8]; f32 angle70;
+                 u8 pad74[8]; f32 unk7c; u8 pad80[4]; s32 unk84; Vec3 ref0, ref1;
+                 s32 knotStart, knotCount, groupStart, groupCount, subRoad, hasSubRoad; } CamRoadArea; /* 0xB8 */
+typedef struct { char name[0x40]; Vec3 bboxMin, bboxMax;
+                 s32 vertexStart, vertexCount, faceStart, faceCount; } CamRoadGroup;   /* 0x68 */
+typedef struct { s32 indexStart, indexCount; } CamRoadFace;                         /* 8 */
+```
+**Unknown:** area 0x48/0x4C, 0x70, 0x7C, 0x84 meanings; exact use of knot t and of the first/last extension knots (inside the huge
+func_800513d0/func_80050684); table 0's real use; table 8's entry size. Exact meaning needs func_800513d0 decompiled.
+**Function status (report.json 2026-12-24, EU0):** exact: func_8004f654, func_8004f724, func_8004f88c, func_800512e8, func_800524d0,
+func_80053198, func_800531a0, func_80053214, func_800532a8, func_8005333c, func_80053384, func_80053cc8. Near-miss wips: func_80052158
+99.05% (origin/wip/func_80052158), func_80053d1c 98.26% (origin/wip/func_80053d1c). Stubs (huge, deferred): func_8004fa9c 3,048,
+func_80050684 3,172, func_800513d0 3,464, func_80052734 2,660, func_800533cc 2,300.
