@@ -2445,6 +2445,21 @@
   },
   "size": 72
  },
+ "cam_road:func_800533cc": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "in-loop shape from func_80053d1c; fixed by statement/declaration order variants (margin at function scope, knots declared mid-block, before/after ahead of x), string order helper for pool offset",
+   "pct": 100.0,
+   "ref": "b4bb2c2",
+   "time": 1798113254
+  },
+  "size": 2300
+ },
  "cam_road:func_80053cc8": {
   "builds": 3,
   "cap": 3,
