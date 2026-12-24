@@ -20512,10 +20512,10 @@
   "size": 1248
  },
  "seq_load_sub:func_8017e320": {
-  "builds": 4,
-  "cap": 20,
+  "builds": 7,
+  "cap": 7,
   "good_enough": false,
-  "last": "only numbering/labels/pool",
+  "last": "differs",
   "previous": {
    "logged": true,
    "note": "w/h assigned then *=4.0f separately fixed conversion order; remaining: pool labels and fmuls operand order on the half-size products (try constant order e.g. 0.5f*w vs w*0.5f)",
@@ -20524,6 +20524,13 @@
    "time": 1796744856
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "corner coordinates written as w / 2.0f (not * 0.5f) fixed the register order; .rodata head definition moved above it, order helper removed",
+   "pct": 100.0,
+   "ref": "6893ebe",
+   "time": 1798130118
+  },
   "size": 728
  },
  "seq_load_sub:func_8017e5f8": {
