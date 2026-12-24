@@ -2273,6 +2273,21 @@
   },
   "size": 232
  },
+ "cam_road:func_800513d0": {
+  "builds": 18,
+  "cap": 18,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 18/20: huge camera-road evaluator; m2c draft then variants: loop counters as function-scope locals in set order, m < end - 1 with end = face->count, speed via inline helper (rate as param), negZ local, store-order tweaks; left: volatile fp temp numbering and two scheduling spots in the zoom-offset blocks and found-path normalisation",
+   "pct": 98.49885,
+   "ref": "wip/func_800513d0 2afe24a",
+   "time": 1798101801
+  },
+  "size": 3464
+ },
  "cam_road:func_80052158": {
   "builds": 6,
   "cap": 6,
