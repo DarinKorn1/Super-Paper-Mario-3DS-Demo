@@ -20,3 +20,6 @@
 - dispProc: `materialProc` now takes 2 parameters (header and definition) with `#pragma dont_inline on` (otherwise inlined into dispProc), instead of the cast; animdrv.c still builds, `materialProc` 100%.
 - _animPoseDrawMtx: wip/_animPoseDrawMtx-2 99.98% IDENTICAL by classifier, in 15.8 (kept master's animPoseDrawMtx and inlines, inserted the wip block, removed duplicate inlines and typedefs).
 - func_80182cc8 (nameent, 2,964 B): written from the assembly, wip/func_80182cc8-2 at 93.39% (first build 91.76%; JP glyph copy as u16, table base in a local). Not usable. Remaining: saved-register count (original uses r24..r31), wp reloaded versus cached, fade colour byte load order.
+- Check 2026-12-23: the two notes commits (25a508e and its predecessor for func_80182cc8) are in the OUTER repo (SPM_N3DS_XL, master, in sync with origin/master), not in spm-decomp. Nothing to move.
+- The 500 s build of `nameent`: no process of mine was left (only other sessions' framedrv `finish.py`, azahar, `check_values --wip-table` and one ninja/objdiff were running). Cause: several builds at once; mine waited on a busy ninja, not a hang of its own.
+- `classify_diff.py` on func_80182cc8 (93.39%): LOGIC. Opcode counts differ (li 89/87, add 7/6, addi 59/57, lwz 87/88, b 64/62, bge 34/32), call sequence differs, so the switch/loop structure is not the original's yet.
