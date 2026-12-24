@@ -2276,17 +2276,17 @@
  },
  "cam_road:func_80050684": {
   "builds": 20,
-  "cap": 20,
+  "cap": 30,
   "good_enough": false,
   "last": "differs",
-  "regime": 2,
-  "result": {
+  "previous": {
    "logged": true,
    "note": "gave up at 20/20: huge; flat f32 knot indexing with byte-offset end-knot access, strength reduction off, zero/dzero locals, declaration order; left: temp GPR numbering, low FPRs and two stack reloads in the straight-segment branch, 1.0000001 compare",
    "pct": 98.306435,
    "ref": "wip/func_80050684 f4ef8b3",
    "time": 1798111302
   },
+  "regime": 2,
   "size": 3172
  },
  "cam_road:func_800512e8": {
@@ -2304,32 +2304,40 @@
   "size": 232
  },
  "cam_road:func_800513d0": {
-  "builds": 18,
-  "cap": 18,
+  "builds": 26,
+  "cap": 26,
   "good_enough": false,
   "last": "differs",
-  "regime": 2,
-  "result": {
+  "previous": {
    "logged": true,
    "note": "gave up at 18/20: huge camera-road evaluator; m2c draft then variants: loop counters as function-scope locals in set order, m < end - 1 with end = face->count, speed via inline helper (rate as param), negZ local, store-order tweaks; left: volatile fp temp numbering and two scheduling spots in the zoom-offset blocks and found-path normalisation",
    "pct": 98.49885,
    "ref": "wip/func_800513d0 2afe24a",
    "time": 1798101801
   },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "huge road evaluator: fixed by dir copied then quarter-turned in place (t = dir.x; dir.x = -dir.z; dir.z = t), zoom offsets as named x/z products before the -1e6 stores, hit dir zeroed z,y,x, fov/2, flags |= hit.flags",
+   "pct": 100.0,
+   "ref": "f65cd72",
+   "time": 1798123957
+  },
   "size": 3464
  },
  "cam_road:func_80052158": {
   "builds": 6,
-  "cap": 6,
-  "good_enough": true,
+  "cap": 20,
+  "good_enough": false,
   "last": "only numbering/labels/pool",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "register/label differences only; __fabsf removed extra frsp, inline helpers for near and distance, segment locals",
    "pct": 99.054054,
    "ref": "wip/func_80052158 00eac66",
    "time": 1796719030
   },
+  "regime": 2,
   "size": 888
  },
  "cam_road:func_800524d0": {
@@ -2476,16 +2484,17 @@
  },
  "cam_road:func_80053d1c": {
   "builds": 3,
-  "cap": 3,
-  "good_enough": true,
+  "cap": 20,
+  "good_enough": false,
   "last": "only numbering/labels/pool",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "functionally complete: only register numbering differs; Vec3 by-value args, divide params in place, hit struct 0x30",
    "pct": 98.25521,
    "ref": "wip/func_80053d1c 7667a9d",
    "time": 1796718851
   },
+  "regime": 2,
   "size": 768
  },
  "cam_shift:func_8005401c": {
