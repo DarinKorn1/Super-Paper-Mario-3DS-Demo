@@ -13494,6 +13494,21 @@
   },
   "size": 1324
  },
+ "npcdrv:func_801af4fc": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "m2c draft plus 64-bit OSTime overlay structs; writing 1000 / gp->fps twice (CSE) instead of a local fixed the last registers",
+   "pct": 100.0,
+   "ref": "2b9cb3f",
+   "time": 1798138450
+  },
+  "size": 2560
+ },
  "npcdrv:func_801afefc": {
   "builds": 4,
   "cap": 4,
