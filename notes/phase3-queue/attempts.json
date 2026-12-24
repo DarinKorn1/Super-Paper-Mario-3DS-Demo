@@ -13704,10 +13704,10 @@
   "size": 1136
  },
  "npcdrv:func_801b84d4": {
-  "builds": 7,
-  "cap": 20,
+  "builds": 11,
+  "cap": 11,
   "good_enough": false,
-  "last": "only numbering/labels/pool",
+  "last": "differs",
   "previous": {
    "logged": true,
    "note": "typed inlines (part anim pos, hit size, cmd table, defense) fixed structure and stack; left: r15/r16 swap of hitPart vs inline temps, f28-f31 order of hoisted constants",
@@ -13716,6 +13716,13 @@
    "time": 1798113883
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "hit size helper built from npcPartHitWidth/npcPartHitHeight fixed the float constant order; declaring 'safe' last fixed hitPart/safe registers",
+   "pct": 100.0,
+   "ref": "62a6c56",
+   "time": 1798123389
+  },
   "size": 7248
  },
  "npcdrv:func_801ba124": {

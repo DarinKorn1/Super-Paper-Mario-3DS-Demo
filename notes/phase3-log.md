@@ -2035,3 +2035,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2881 | npcdrv.c | func_801cdb84 | large | 3972 | yes | 100 | 8 | 136f8b6 | fixed the frsp register hunk: distance computed first through the inline npcAbs (f64) helper, then h |
 | 2882 | npcdrv.c | func_801cf16c | large | 4364 | yes | 100 | 9 | be1cf46 | f26/f27 swap: second PSVecMag(delta) in its own local, and a step local (25.0) assigned inside the loop, declared after max |
 | 2883 | npcdrv.c | func_801ba124 | large | 5592 | yes | 100 | 8 | 7a9c417 | f2/f3 swap fixed by a second height helper with h declared before v, used only in the final gravity switch |
+| 2884 | npcdrv.c | func_801b84d4 | large | 7248 | yes | 100 | 11 | 62a6c56 | hit size helper built from npcPartHitWidth/npcPartHitHeight fixed the float constant order; declaring 'safe' last fixed hitPart/safe registers |
