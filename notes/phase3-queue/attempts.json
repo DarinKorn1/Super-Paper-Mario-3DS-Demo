@@ -10018,8 +10018,8 @@
   "size": 412
  },
  "framedrv:func_80069a48": {
-  "builds": 10,
-  "cap": 20,
+  "builds": 18,
+  "cap": 18,
   "good_enough": false,
   "last": "differs",
   "previous": {
@@ -10030,6 +10030,13 @@
    "time": 1798095527
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "projection array is f32 p[7] (stack at 0x14), divisor kept in its own local wc, one-expression depth",
+   "pct": 100.0,
+   "ref": "b37531e",
+   "time": 1798134648
+  },
   "size": 324
  },
  "framedrv:func_80069b8c": {
