@@ -1951,24 +1951,17 @@
  },
  "animdrv:renderProc": {
   "builds": 18,
-  "cap": 18,
+  "cap": 28,
   "good_enough": false,
   "last": "differs",
   "previous": {
-   "logged": true,
-   "note": "gave up at 14/20: Structure, calls and GX fifo writes match (u16 index pointers +1, fixed-address fifo variable so wp hoists, 8 texcoord arrays). Left: register allocation driven by the unrolled inner texcoord loop, where the original computes texMap[count-k-1] indices as values (lbzx) while ours folds -1 into lbz; this leaves polyCount unspilled and shifts spill slots by 4",
-   "pct": 89.74152,
-   "ref": "wip/renderProc 7bc0fad",
-   "time": 1797998224
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "gave up at 18/20: Second pass: tried a u32 index cast, a separate idx local, a 1-based k loop and texCount + ~k to make texMap[count-k-1] use lbzx like the original. None matched (u32 and ~k give lbzx but with a different index computation and frame; 1-based is worse). Kept the 426-line state; register allocation still differs",
    "pct": 90.26784,
    "ref": "wip/renderProc-2 3ec99d9",
    "time": 1797998797
   },
+  "regime": 2,
   "size": 3420
  },
  "animdrv:testAlloc": {
@@ -9743,24 +9736,24 @@
   "size": 24
  },
  "framedrv:func_80067c94": {
-  "builds": 14,
-  "cap": 14,
+  "builds": 21,
+  "cap": 21,
   "good_enough": false,
-  "last": "build failed",
+  "last": "differs",
   "previous": {
-   "logged": true,
-   "note": "gave up at 8/8: frame 0x10 short, flag-clear regs; fake EvtEntry args; switch needs case 3",
-   "pct": 83.83462,
-   "ref": "wip/func_80067c94 3708191",
-   "time": 1797075970
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "revived parked wip: args arrays are [10], args/evt declaration order, inlined frame lookup (locals wp,n,i,fp), float-to-int order h,l,y,x; left: int temp register numbering in the two evt_img_alloc_capture arg blocks and case-0 flag register",
    "pct": 96.223076,
    "ref": "wip/func_80067c94-2 d905802",
    "time": 1798093996
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "case 0: both flag clears before the timer store; capture args: y computed as 0xF0 - y in its local, x+0x130 at use; locals ordered ix,il,ih,iy, with a second set for the second capture (second commit only removes unused test helpers)",
+   "pct": 100.0,
+   "ref": "a3b4d6f",
+   "time": 1798134317
   },
   "size": 1040
  },
@@ -10026,24 +10019,17 @@
  },
  "framedrv:func_80069a48": {
   "builds": 10,
-  "cap": 10,
+  "cap": 20,
   "good_enough": false,
   "last": "differs",
   "previous": {
-   "logged": true,
-   "note": "frame 0x90-0x100 too big unexplained; dead Vec3 stores; 1.0f/1.0f quirk",
-   "pct": 79.48148,
-   "ref": "wip/func_80069a48 854860f",
-   "time": 1797074401
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "gave up at 10/10: revived wip onto master; f32 p[6] array fixed frame size (0xc0->0x58); remaining float register allocation/scheduling in both depth computations; cap hit (7 builds pre-used by old record)",
    "pct": 79.666664,
    "ref": "wip/func_80069a48-2 ce22d23",
    "time": 1798095527
   },
+  "regime": 2,
   "size": 324
  },
  "framedrv:func_80069b8c": {
@@ -12241,24 +12227,17 @@
  },
  "mario:marioReInit": {
   "builds": 18,
-  "cap": 18,
+  "cap": 28,
   "good_enough": false,
   "last": "differs",
   "previous": {
-   "logged": true,
-   "note": "gave up at 17/20: revived 73f4f40 on current master: struct moved up, u32 flag args, s32 extsb locals, marioWork.* in effect loop, restore order, no CSE of wp+0xd0c, id0 declared first; left: spill choice (save18/id7 vs id1/id2) and loop register order",
-   "pct": 95.42804,
-   "ref": "wip/marioReInit-2 4a731c9",
-   "time": 1797970788
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "gave up at 18/20: scale pair fixed to 0.8f/2.0f",
    "pct": 95.42804,
    "ref": "wip/marioReInit-3 0aed2cf",
    "time": 1797994528
   },
+  "regime": 2,
   "size": 2140
  },
  "mario_hit:func_80131ee8": {
