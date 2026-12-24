@@ -12233,8 +12233,8 @@
   "size": 788
  },
  "mario:marioReInit": {
-  "builds": 18,
-  "cap": 28,
+  "builds": 24,
+  "cap": 24,
   "good_enough": false,
   "last": "differs",
   "previous": {
@@ -12245,6 +12245,13 @@
    "time": 1797994528
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "declaration order from original registers (id0, wp, ids, rest), id2 read last, loop via second work pointer, rodata order helpers",
+   "pct": 100.0,
+   "ref": "a5f5b94",
+   "time": 1798135079
+  },
   "size": 2140
  },
  "mario_hit:func_80131ee8": {
