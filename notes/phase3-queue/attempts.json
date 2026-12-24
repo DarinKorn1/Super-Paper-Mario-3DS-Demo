@@ -10677,24 +10677,24 @@
   "size": 12
  },
  "hud:hudDisp": {
-  "builds": 23,
-  "cap": 23,
+  "builds": 33,
+  "cap": 33,
   "good_enough": false,
   "last": "build failed",
   "previous": {
-   "logged": true,
-   "note": "gave up at 13/20: huge; inline number helper (own Mtx pair+colour per call), per-section float locals, TEMPORARY string-order and rodata-order helpers for pool offsets, iconNumberDispGx colour by value (header); left: wp/pool-base r30/r29 swap, one r3/r4 load, shared colour initializer labels",
-   "pct": 99.37763,
-   "ref": "wip/hudDisp ea7c484",
-   "time": 1798013494
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "gave up at 23/23: same source as wip/hudDisp; ~70 variants (decl order, w aliases/ref/getter, number helper as macro/inline forms, file-scope tables, inlined pinch block, scopes) none moved the wp(r30)/rodata base(r29) swap; also left: r3/r4 load of wp at unknown_0x188; last build (section inlines) failed to compile, untested",
    "pct": 99.37763,
    "ref": "wip/hudDisp-2 31d9873",
    "time": 1798130620
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 33/33: near-miss 33/33: only the register swap w(r30)/rodata base(r29) left. Fixed: separate white constant per number call (GXColor literal inside the inline number helper), wp->0x188 load r3/schedule (block locals tx,ty in the token section). Swap not moved by ~75 more variants (w as param/struct/array/multi-def, tables, dead Vec3, section inlines, pragmas)",
+   "pct": 99.61019,
+   "ref": "wip/hudDisp-3 d385e2f",
+   "time": 1798131710
   },
   "size": 3612
  },
