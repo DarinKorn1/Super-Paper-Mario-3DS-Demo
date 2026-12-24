@@ -15659,6 +15659,21 @@
   },
   "size": 60
  },
+ "npcdrv:mtx_setup": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "3172 B; compound-literal Vec3 zeros, matrices declared in stack order; exact on first build",
+   "pct": 100.0,
+   "ref": "1a6a269",
+   "time": 1798115035
+  },
+  "size": 3172
+ },
  "npcdrv:npcAddPart": {
   "builds": 6,
   "cap": 6,
