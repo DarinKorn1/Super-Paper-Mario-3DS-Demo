@@ -28,3 +28,5 @@
 - func_8004e4b0 (bgdrv): tried reading the two colours and the 0.0f from the original sdata2 labels (extern GXColor / u8 per byte / hoisted f32): official % fell from 96.16% to 80-82%, because `lbl+0x1` is not `lbl_805afabd` in the asm text, and per-byte externs lose the dead stack copy the original has. Kept wip/func_8004e4b0-2 (96.16%, LOGIC). Not usable.
 - LANDED on master (safe_push --merge, CONTAINED, lost 0): func_8004f5f0 (bgdrv, with `bgdrv_c_string_order` helper for the 3 strings of func_8004ec64), func_80074fe8 (icondrv, with `icondrv_c_string_order` helper, 7 debug/assert strings), FontDrawColorIDX (fontmgr, declaration order a,b,g,r then assigned a,r,g,b). check_values on each unit: 0 findings.
 - itemNameToPtr: wip/itemNameToPtr-2 99.09% REG_ONLY, in 15.8.
+- LANDED (CONTAINED, lost 0, check_values 0 findings): func_80055c10 and func_80056948 (camdrv, no helper), mobjSetPosition (mobjdrv, with `mobjdrv_c_string_order` helper of 19 identifier/debug strings).
+- FontDrawStart_alpha: `wip/FontDrawStart_alpha-2` 77.89%, not usable (original keeps only r31 saved; struct copy via stack differs).
