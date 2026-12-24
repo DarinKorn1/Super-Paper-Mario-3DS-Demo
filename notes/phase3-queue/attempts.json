@@ -16087,6 +16087,21 @@
   },
   "size": 352
  },
+ "npcdrv:npcHitMain": {
+  "builds": 10,
+  "cap": 10,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "m2c draft + shared part/height/defense inlines; fixed by local declaration order, ternary timer check, objs[j] indexing, wrapper inlines for height by part id and self hit; const-pool helper moved below the function",
+   "pct": 100.0,
+   "ref": "2379e6a",
+   "time": 1798118523
+  },
+  "size": 8628
+ },
  "npcdrv:npcIdToPtr": {
   "builds": 1,
   "cap": 1,
