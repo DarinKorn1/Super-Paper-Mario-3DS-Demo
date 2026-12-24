@@ -13562,6 +13562,21 @@
   },
   "size": 204
  },
+ "npcdrv:func_801b2928": {
+  "builds": 9,
+  "cap": 9,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "needed the 14x14 attack type table defined as static const in the unit (filler shrunk to 0x240), /2.0f for the midpoint, zero/speed locals for the float compare",
+   "pct": 100.0,
+   "ref": "3af6cf6",
+   "time": 1798117747
+  },
+  "size": 2680
+ },
  "npcdrv:func_801b33a0": {
   "builds": 6,
   "cap": 6,

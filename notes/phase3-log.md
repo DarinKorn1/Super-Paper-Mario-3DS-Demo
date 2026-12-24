@@ -2023,3 +2023,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2869 | npcdrv.c | func_801b4514 | large | 2744 | yes | 100 | 3 | d5dbe74 | same structure as mtx_setup; hitPos copy needed locals declared z,y,x |
 | 2870 | npcdrv.c | npcEntry | large | 2740 | yes | 100 | 19 | e7582d6 | wp/num registers fixed by an inline num getter; tribe loop uses npcGetTribe(i); temporary const-order helpers give the original rodata offsets |
 | 2871 | npcdrv.c | func_801c25d8 | large | 2680 | yes | 100 | 10 | ec55ddb | bits as expressions (not locals) fix saved registers; fabs through an f64 inline; round-hitbox test inline with base local + caller's work vector copied as ints; dz/dy/dx and k/j/i declaration order |
+| 2872 | npcdrv.c | func_801b2928 | large | 2680 | yes | 100 | 9 | 3af6cf6 | needed the 14x14 attack type table defined as static const in the unit (filler shrunk to 0x240), /2.0f for the midpoint, zero/speed locals for the float compare |
