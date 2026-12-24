@@ -9765,10 +9765,10 @@
   "size": 1040
  },
  "framedrv:func_800680a4": {
-  "builds": 6,
-  "cap": 20,
+  "builds": 8,
+  "cap": 8,
   "good_enough": false,
-  "last": "only numbering/labels/pool",
+  "last": "differs",
   "previous": {
    "logged": true,
    "note": "revived parked wip onto current master; new header fields x68/y6c/animState/animTimer; left: float register swap (frsp f0 vs f4) in case 10",
@@ -9777,6 +9777,13 @@
    "time": 1798095049
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "store height straight into the field and compute x58 before y5c (no f64 temp)",
+   "pct": 100.0,
+   "ref": "2873e89",
+   "time": 1798129153
+  },
   "size": 432
  },
  "framedrv:func_80068254": {

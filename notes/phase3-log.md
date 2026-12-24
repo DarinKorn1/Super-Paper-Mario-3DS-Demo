@@ -2046,3 +2046,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2892 | mapdrv.c | mapSetMaterialTev | large | 10212 | yes | 100 | 17 | 89a03f1 | fixed by: tex is the parameter itself, u32 coord, texMtxIds[tex] written out at each use, case-local stg/tex/coord temporaries in the two-texture cases, compound literals for colours, /2.0f |
 | 2893 | framedrv.c | func_8006a3ac | large | 2544 | yes | 100 | 24 | 08fb534 | mapName r23 vs r24 fixed: separate loop counter k for the draw loop, plus declaration order count, mapName, j, cam, k, i, positions, line |
 | 2894 | framedrv.c | func_8006a1b0 | medium | 508 | yes | 100 | 12 | ac49ac6 | shadow GXColor passed as a compound literal (like the white one) instead of a named local: fixes the 0x10/0x14 stack slot swap |
+| 2895 | framedrv.c | func_800680a4 | medium | 432 | yes | 100 | 8 | 2873e89 | store height straight into the field and compute x58 before y5c (no f64 temp) |
