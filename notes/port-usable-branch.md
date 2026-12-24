@@ -3,48 +3,54 @@
 Cumulative branch of hand-reviewed "usable for the port" near-misses (rules: CLAUDE.md, "Integration branch for the port").
 Never merged into master. Session D takes everything from it.
 
-- Created: 2026-12-24 (session B)
-- Base master commit: 3c25d50
-- Branch head: 6707829 (pushed 2026-12-24; check `git log -1 origin/wip/port-usable` after later rebases)
-- Last full build: checksums main.dol OK, relF.rel OK; 0 exact functions dropped against the clean-master snapshot
+- Created: 2026-12-24 (session B); rebuilt 2026-12-24 on the current master
+- Base master commit: 59e33f9
+- Branch head: 474d759 (check `git log -1 origin/wip/port-usable` after later updates)
+- Last full build: checksums main.dol OK, relF.rel OK; 0 exact functions dropped against the clean-master snapshot (3,162 exact);
+  `check_values.py --unit` 0 findings on hud, mapdrv, seq_mapchange, parse, animdrv, evt_sub, treasuremap
 
 ## Functions
 
 | Function | Unit | Measured % | Source branch | Status |
 |---|---|---|---|---|
-| msgAnalize | msgdrv | 97.52 | wip/msgAnalize (via wip/port-msg-anim) | USABLE, hand-reviewed |
-| msgDisp | msgdrv | 95.36 | wip/msgDisp (via wip/port-msg-anim) | USABLE, hand-reviewed |
-| msgWindow_disp | msgdrv | 98.25 | wip/msgWindow_disp-2 (via wip/port-msg-anim) | USABLE, hand-reviewed |
-| selectWindow_Disp | msgdrv | 98.53 | wip/selectWindow_Disp-2 (via wip/port-msg-anim) | USABLE, hand-reviewed |
-| renderProc | animdrv | 90.27 | wip/renderProc-2 (via wip/port-msg-anim) | USABLE, hand-reviewed |
-| hudDisp | hud | 99.38 | wip/hudDisp (ea7c484) | USABLE, hand-reviewed |
-| func_8019b0dc | hud | 98.83 | wip/func_8019b0dc (c8a1919) | USABLE, hand-reviewed |
-| func_8006a3ac | framedrv | 99.98 | wip/func_8006a3ac (d237b80) | USABLE, hand-reviewed |
-| func_80067c94 | framedrv | 96.22 | wip/func_80067c94-2 (d905802) | USABLE, hand-reviewed |
-| func_8006a1b0 | framedrv | 99.96 | wip/func_8006a1b0-2 (08c2e5b) | USABLE, hand-reviewed |
-| func_800680a4 | framedrv | 99.12 | wip/func_800680a4-2 (01b9519) | USABLE, hand-reviewed |
-| func_80069a48 | framedrv | 79.67 | wip/func_80069a48-2 (ce22d23) | USABLE, hand-reviewed (checked op by op) |
+| hudDisp | hud | 99.61 | wip/hudDisp-3 (d385e2f) | USABLE, hand-reviewed |
+| mapLoad | mapdrv | 99.79 | wip/mapLoad-4 (ff79e24) | USABLE, hand-reviewed |
+| seq_mapChangeMain | seq_mapchange | 99.11 | wip/seq_mapChangeMain (76347aa) | USABLE, hand-reviewed |
+| getTag | parse | 99.55 | wip/getTag-2 (74a5848) | USABLE, hand-reviewed |
+| parseGet1Next | parse | 99.71 | wip/parseGet1Next-3 (0e926bf) | USABLE, hand-reviewed |
+| animGroupBaseAsync | animdrv | 99.68 | wip/animGroupBaseAsync-2 (795f2f9) | USABLE, hand-reviewed |
 
-wip/port-msg-anim (2976248) came in with its two commits unchanged. Not included: msgDispKeyWait
-(wip/msgDispKeyWait-pool-2, 92.44%), left out there already. renderProc prototype is `renderProc(s32 shapeIdx, s32)`
-(second argument unused, keeps dispProc/animPoseDrawShape callers' r4 setup).
+All earlier members are now exact on master, so they come from master and are no longer spliced here: msgAnalize, msgDisp,
+msgWindow_disp, selectWindow_Disp, renderProc, func_8019b0dc, func_8006a3ac, func_80067c94, func_8006a1b0, func_800680a4,
+func_80069a48. Not included: msgDispKeyWait (below the bar, session C's).
+
+Header changes that differ from master: `mapLoad` returns `bool`; `parseGet1Next` and `parseTagGet1` return `s32` (with `bool`,
+`parseTagGet1` drops from 100% to 88.46%); prototypes for `lightEntry` and `func_8004e10c`; `iconNumberDispGx` takes a
+`GXColor`; `SeqMapChangeWork` has `msgIdx` and `loadCnt` at 0x68 and 0x6C.
 
 ## TEMPORARY helpers in the branch (remove before a unit is flipped to Matching)
 
-- hud.c: `hud_c_string_order`, `hud_c_rodata_order1`, `hud_c_rodata_order2`
-- framedrv.c: `framedrv_c_string_order` (already on master)
-- framedrv.c: local `FrameOv` overlay for func_80067c94 (reconcile with FrameEntry when framedrv is cleaned up)
+- hud.c: `hud_c_string_order` (also on master), `hud_c_rodata_order1`, `hud_c_rodata_order2` (branch only)
+- mapdrv.c: `mapdrv_c_string_order`, `mapdrv_c_rodata_order` (also on master)
+- seq_mapchange.c: `seq_mapchange_c_string_order` (also on master)
+- framedrv.c: `framedrv_c_string_order` (also on master)
 
-## Rebase procedure (whenever master moves)
+## Updating the branch (whenever master moves)
+
+CLAUDE.md rule 9 forbids force-pushes, so merge master in instead of rebasing. The 2026-12-24 rebuild was pushed the same way:
+commit 474d759 is an `-s ours` merge that keeps the old head 6707829 as a parent (its tree is exactly the rebuilt one).
 
 ```
-git switch wip/port-usable
 git fetch
-git rebase origin/master
+git switch wip/port-usable
+git merge origin/master
+(conflict in a function that is now exact on master: take master's version and remove its row above)
 (rebuild: python -I notes/tools/fdiff.py <unit> <function> --score)
 (check: both checksums OK; snapshot vs clean-master: 0 exact dropped; check_values.py --unit on touched units)
-git push --force-with-lease origin wip/port-usable
+git push origin wip/port-usable
 ```
+
+To see only what the branch adds: `git diff origin/master origin/wip/port-usable` (two arguments, no dots).
 
 ## Adding a function
 
