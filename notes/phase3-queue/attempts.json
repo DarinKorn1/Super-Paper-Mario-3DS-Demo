@@ -15844,6 +15844,21 @@
   },
   "size": 28
  },
+ "npcdrv:npcDispMain": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "structure exact after build 6 (inlines for flip check, shadow clamp, screen depth); only r15/r16/r18/r19 numbering left (npc r16 is r18 in ours)",
+   "pct": 98.977715,
+   "ref": "wip/npcDispMain a9a94d7",
+   "time": 1798121042
+  },
+  "size": 4128
+ },
  "npcdrv:npcDispSub": {
   "builds": 8,
   "cap": 8,
