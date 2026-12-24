@@ -40,7 +40,6 @@ msgSearchNoFallback  wip/msgSearchNoFallback-pool  CONLY  -: C defines languageD
 msgLoad  wip/msgLoad-pool  DUP    msgLoad: C defines its own msgw (.sbss, 0x4 bytes); the original code uses lbl_805adf18 (.sdata 0x805adf18) - two variables
 msgLoad  wip/msgLoad-pool  DUP    msgLoad: C defines its own languageDir (.data, 0x20 bytes); the original code uses lbl_80405e50 (.data 0x80405e50) - two variables
 msgLoad  wip/msgLoad-pool  DUP    msgLoad: C defines its own msgSortBase (.sbss, 0x4 bytes); the original code uses lbl_805ae788 (.sbss 0x805ae788) - two variables
-mapSetMaterialTev  wip/mapSetMaterialTev-2  VALUE  mapSetMaterialTev: the original has a reference to func_802498f4+0x0 that C does not make
 mapSetMaterialTev  wip/mapSetMaterialTev-2  CONLY  -: C defines work (.bss, 0x6ac bytes) that no compared function maps to an original variable: check it by hand
 mapSetMaterialTev  wip/mapSetMaterialTev-2  CONLY  -: C defines wp (.sdata, 0x4 bytes) that no compared function maps to an original variable: check it by hand
 mapSetMaterialTev  wip/mapSetMaterialTev-2  CONLY  -: C defines errors (.bss, 0x580 bytes) that no compared function maps to an original variable: check it by hand
@@ -62,28 +61,18 @@ msgAnalize  wip/msgAnalize  CONLY  -: C defines languageDir (.data, 0x20 bytes) 
 hudDisp  wip/hudDisp  DUP    hudDisp: C defines its own wp (.sdata, 0x4 bytes); the original code uses lbl_805ae100 (.sdata 0x805ae100) - two variables; the original starts as lbl_80513c90, C starts at 0
 hudDisp  wip/hudDisp  CONLY  -: C defines work (.bss, 0x190 bytes) that no compared function maps to an original variable: check it by hand
 func_8019b0dc  wip/func_8019b0dc  DUP    func_8019b0dc: C defines its own wp (.sdata, 0x4 bytes); the original code uses lbl_805ae100 (.sdata 0x805ae100) - two variables; the original starts as lbl_80513c90, C starts at 0
-func_8019b0dc  wip/func_8019b0dc  EXTERN func_8019b0dc: C uses msgSearch+0x0, original uses lbl_80337528+0x0
-func_8019b0dc  wip/func_8019b0dc  EXTERN func_8019b0dc: C uses FontGetMessageWidth+0x0, original uses lbl_80337528+0x0
-func_8019b0dc  wip/func_8019b0dc  EXTERN func_8019b0dc: C uses PSMTXTrans+0x0, original uses lbl_80337528+0x0
-func_8019b0dc  wip/func_8019b0dc  EXTERN func_8019b0dc: C uses PSMTXScale+0x0, original uses lbl_80337528+0x0
+func_8019b0dc  wip/func_8019b0dc  VALUE  func_8019b0dc: the original refers to lbl_80337528+0x0, nothing like it in C
 func_8019b0dc  wip/func_8019b0dc  CONLY  -: C defines work (.bss, 0x190 bytes) that no compared function maps to an original variable: check it by hand
 renderProc  wip/renderProc-2  CONLY  -: C defines work (.bss, 0x110 bytes) that no compared function maps to an original variable: check it by hand
 renderProc  wip/renderProc-2  CONLY  -: C defines wp (.sdata, 0x4 bytes) that no compared function maps to an original variable: check it by hand
-msgDisp  wip/msgDisp  EXTERN msgDisp: C uses GXSetTevColor+0x0, original uses lbl_803241e0+0x0
-msgDisp  wip/msgDisp  EXTERN msgDisp: C uses FontDrawColor+0x0, original uses lbl_805af6dc+0x0
 msgDisp  wip/msgDisp  CONLY  -: C defines msgw (.sbss, 0x4 bytes) that no compared function maps to an original variable: check it by hand
 msgDisp  wip/msgDisp  CONLY  -: C defines languageDir (.data, 0x20 bytes) that no compared function maps to an original variable: check it by hand
-func_80055ce0  wip/func_80055ce0  VALUE  func_80055ce0: ...rodata.0+0x0 = 4503599627370496.0 but original lbl_80326f90+0x0 = 0.4363323152065277
+func_80055ce0  wip/func_80055ce0  VALUE  func_80055ce0: the original refers to lbl_80326f90+0x0, nothing like it in C
 func_80055ce0  wip/func_80055ce0  CONLY  -: C defines camPtrTbl (.bss, 0x3c bytes) that no compared function maps to an original variable: check it by hand
 func_80182cc8  wip/func_80182cc8-2  DUP    func_80182cc8: C defines its own wp (.sbss, 0x4 bytes); the original code uses lbl_805ae0e8 (.sdata 0x805ae0e8) - two variables
-func_80182cc8  wip/func_80182cc8-2  EXTERN func_80182cc8: C uses func_8018385c+0x0, original uses lbl_80336948+0x0
-func_80182cc8  wip/func_80182cc8-2  CALL   func_80182cc8: C calls dispEntry, original calls _restgpr_24
-func_80182cc8  wip/func_80182cc8-2  VALUE  func_80182cc8: C has a relocation to _restgpr_25+0x0 with no counterpart in the original
 seq_mapChangeMain  wip/seq_mapChangeMain  DUP    seq_mapChangeMain: C defines its own wp (.sdata, 0x4 bytes); the original code uses lbl_805ae0a8 (.sdata 0x805ae0a8) - two variables
 seq_mapChangeMain  wip/seq_mapChangeMain  CONLY  -: C defines work (.bss, 0x74 bytes) that no compared function maps to an original variable: check it by hand
 func_80c46554  wip/func_80c46554-2  CONLY  -: C defines lbl_80f64340 (.bss, 0x4 bytes) that no compared function maps to an original variable: check it by hand
-func_80ca8fc4  wip/func_80ca8fc4  VALUE  func_80ca8fc4: C has a relocation to lbl_80cf4b20+0x0 with no counterpart in the original
-func_80ca8bd8  wip/func_80ca8bd8  VALUE  func_80ca8bd8: C has a relocation to lbl_80f65bf0+0x0 with no counterpart in the original
 mapSetFog  wip/mapSetFog-2  CONLY  -: C defines work (.bss, 0x6ac bytes) that no compared function maps to an original variable: check it by hand
 mapSetFog  wip/mapSetFog-2  CONLY  -: C defines wp (.sdata, 0x4 bytes) that no compared function maps to an original variable: check it by hand
 mapSetFog  wip/mapSetFog-2  CONLY  -: C defines errors (.bss, 0x580 bytes) that no compared function maps to an original variable: check it by hand
@@ -134,17 +123,9 @@ mapSetMaterialFogMapObj  wip/mapSetMaterialFogMapObj-2  CONLY  -: C defines fogT
 mapSetMaterialFogMapObj  wip/mapSetMaterialFogMapObj-2  CONLY  -: C defines zero$2068 (.sbss2, 0x4 bytes) that no compared function maps to an original variable: check it by hand
 msgDispKeyWait  wip/msgDispKeyWait-pool-2  DUP    msgDispKeyWait: C defines its own keyWaitInit (.sbss, 0x2 bytes); the original code uses lbl_805ae784 (.sbss 0x805ae784) - two variables
 msgDispKeyWait  wip/msgDispKeyWait-pool-2  DUP    msgDispKeyWait: C defines its own msgw (.sbss, 0x4 bytes); the original code uses lbl_805adf18 (.sdata 0x805adf18) - two variables
-msgDispKeyWait  wip/msgDispKeyWait-pool-2  EXTERN msgDispKeyWait: C uses PSMTXTrans+0x0, original uses lbl_805af71c+0x0
-msgDispKeyWait  wip/msgDispKeyWait-pool-2  EXTERN msgDispKeyWait: C uses PSMTXScale+0x0, original uses lbl_805af715+0x0
-msgDispKeyWait  wip/msgDispKeyWait-pool-2  EXTERN msgDispKeyWait: C uses PSMTXConcat+0x0, original uses lbl_805af716+0x0
-msgDispKeyWait  wip/msgDispKeyWait-pool-2  VALUE  msgDispKeyWait: keyWaitColB+0x1 = 1 bytes but original lbl_805af71c+0x0 = 'B'
-msgDispKeyWait  wip/msgDispKeyWait-pool-2  EXTERN msgDispKeyWait: C uses iconDispGxCol+0x0, original uses lbl_805af6e4+0x0
-msgDispKeyWait  wip/msgDispKeyWait-pool-2  EXTERN msgDispKeyWait: C uses animPoseMain+0x0, original uses lbl_805af719+0x0
-msgDispKeyWait  wip/msgDispKeyWait-pool-2  VALUE  msgDispKeyWait: @2430+0x0 = 20.0f/0x41a00000 but original lbl_805af71a+0x0 = nanf/0xffff4250
-msgDispKeyWait  wip/msgDispKeyWait-pool-2  VALUE  msgDispKeyWait: @2431+0x0 = 30.0f/0x41f00000 but original lbl_805af71c+0x0 = 52.0f/0x42500000
-msgDispKeyWait  wip/msgDispKeyWait-pool-2  VALUE  msgDispKeyWait: @2433+0x0 = 1.0f/0x3f800000 but original lbl_805af720+0x0 = 31.0f/0x41f80000
-msgDispKeyWait  wip/msgDispKeyWait-pool-2  EXTERN msgDispKeyWait: C uses animPoseDraw+0x0, original uses lbl_805af724+0x0
-msgDispKeyWait  wip/msgDispKeyWait-pool-2  VALUE  msgDispKeyWait: the original has a reference to lbl_805af728+0x0 that C does not make
+msgDispKeyWait  wip/msgDispKeyWait-pool-2  VALUE  msgDispKeyWait: the original refers to lbl_805af71c+0x0, nothing like it in C
+msgDispKeyWait  wip/msgDispKeyWait-pool-2  VALUE  msgDispKeyWait: the original refers to lbl_805af6e4+0x0, nothing like it in C
+msgDispKeyWait  wip/msgDispKeyWait-pool-2  VALUE  msgDispKeyWait: the original refers to lbl_805af724+0x0, nothing like it in C
 msgDispKeyWait  wip/msgDispKeyWait-pool-2  CONLY  -: C defines languageDir (.data, 0x20 bytes) that no compared function maps to an original variable: check it by hand
 dispProc  wip/dispProc-2  CONLY  -: C defines work (.bss, 0x110 bytes) that no compared function maps to an original variable: check it by hand
 dispProc  wip/dispProc-2  CONLY  -: C defines wp (.sdata, 0x4 bytes) that no compared function maps to an original variable: check it by hand
@@ -154,12 +135,6 @@ hudReInit  wip/hudReInit-2  CONLY  -: C defines work (.bss, 0x190 bytes) that no
 _animPoseDrawMtx  wip/_animPoseDrawMtx-2  CONLY  -: C defines work (.bss, 0x110 bytes) that no compared function maps to an original variable: check it by hand
 _animPoseDrawMtx  wip/_animPoseDrawMtx-2  CONLY  -: C defines wp (.sdata, 0x4 bytes) that no compared function maps to an original variable: check it by hand
 func_8017e880  wip/func_8017e880  DUP    func_8017e880: C defines its own ...bss.0 (.bss, 0x0 bytes); the original code uses lbl_804288a0 (.data 0x804288a0) - two variables
-func_8017e880  wip/func_8017e880  VALUE  func_8017e880: @3456+0x0 = 4.0f/0x40800000 but original lbl_805b3174+0x0 = 110.0f/0x42dc0000
-func_8017e880  wip/func_8017e880  VALUE  func_8017e880: @3455+0x0 = 110.0f/0x42dc0000 but original lbl_805b3104+0x0 = 4.0f/0x40800000
-func_8017e880  wip/func_8017e880  VALUE  func_8017e880: @3462+0x0 = 130.0f/0x43020000 but original lbl_805b3144+0x0 = 0.75f/0x3f400000
-func_8017e880  wip/func_8017e880  VALUE  func_8017e880: @3443+0x0 = 0.75f/0x3f400000 but original lbl_805b315c+0x0 = 28.0f/0x41e00000
-func_8017e880  wip/func_8017e880  VALUE  func_8017e880: @3449+0x0 = 28.0f/0x41e00000 but original lbl_805b3160+0x0 = 55.0f/0x425c0000
-func_8017e880  wip/func_8017e880  VALUE  func_8017e880: @3450+0x0 = 55.0f/0x425c0000 but original lbl_805b318c+0x0 = 130.0f/0x43020000
 func_8017e880  wip/func_8017e880  CONLY  -: C defines lbl_804288a0 (.bss, 0x70 bytes) that no compared function maps to an original variable: check it by hand
 func_8017e880  wip/func_8017e880  CONLY  -: C defines loadCopySlots (.bss, 0x70 bytes) that no compared function maps to an original variable: check it by hand
 func_8017e880  wip/func_8017e880  CONLY  -: C defines loadSlotColors (.bss, 0x30 bytes) that no compared function maps to an original variable: check it by hand
