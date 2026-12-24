@@ -14482,6 +14482,21 @@
   },
   "size": 1604
  },
+ "npcdrv:func_801c5140": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "part box locals shared at function scope fixed the float registers; const_order3 filler fixes the pool offset",
+   "pct": 100.0,
+   "ref": "148fcb9",
+   "time": 1798119419
+  },
+  "size": 5288
+ },
  "npcdrv:func_801c65e8": {
   "builds": 3,
   "cap": 3,
