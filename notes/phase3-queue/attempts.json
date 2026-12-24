@@ -13651,6 +13651,21 @@
   },
   "size": 1136
  },
+ "npcdrv:func_801b84d4": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "typed inlines (part anim pos, hit size, cmd table, defense) fixed structure and stack; left: r15/r16 swap of hitPart vs inline temps, f28-f31 order of hoisted constants",
+   "pct": 99.54746,
+   "ref": "wip/func_801b84d4 0f5af72",
+   "time": 1798113883
+  },
+  "size": 7248
+ },
  "npcdrv:func_801bb6fc": {
   "builds": 8,
   "cap": 8,
