@@ -2028,3 +2028,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2874 | npcdrv.c | func_801c65e8 | large | 6528 | yes | 100 | 3 | f1cf888 | param/local declaration order, npc->name in the shared defense inline, chance added in two statements |
 | 2875 | npcdrv.c | func_801c5140 | large | 5288 | yes | 100 | 6 | 148fcb9 | part box locals shared at function scope fixed the float registers; const_order3 filler fixes the pool offset |
 | 2876 | npcdrv.c | npcMain | large | 4972 | yes | 100 | 11 | ad72d9f | inline helpers for the delete loop and the camera check, local gp copy for one of three uses, block-scope locals fixed the register order |
+| 2877 | npcdrv.c | func_801cf16c | large | 4364 | functionally complete | 99.96 | 5 | wip/func_801cf16c e52a930 | gave up at 5/5: by-value Vec3 inline (npcOfsPos) for the height probes, do/while(0) breaks, height computed before the distance store; left: f26/f27 swapped (len+25.0 constant vs max) |

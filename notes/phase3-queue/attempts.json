@@ -15398,6 +15398,21 @@
   },
   "size": 204
  },
+ "npcdrv:func_801cf16c": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 5/5: by-value Vec3 inline (npcOfsPos) for the height probes, do/while(0) breaks, height computed before the distance store; left: f26/f27 swapped (len+25.0 constant vs max)",
+   "pct": 99.96333,
+   "ref": "wip/func_801cf16c e52a930",
+   "time": 1798120660
+  },
+  "size": 4364
+ },
  "npcdrv:func_801d0278": {
   "builds": 1,
   "cap": 1,
