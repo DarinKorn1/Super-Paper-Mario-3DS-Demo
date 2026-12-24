@@ -13267,8 +13267,8 @@
   "size": 488
  },
  "msgdrv:selectWindow_Disp": {
-  "builds": 10,
-  "cap": 20,
+  "builds": 12,
+  "cap": 12,
   "good_enough": false,
   "last": "differs",
   "previous": {
@@ -13279,6 +13279,13 @@
    "time": 1798008314
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "compound GXColor literals (constant colour bytes) fixed the stack slots; selY stored then re-read",
+   "pct": 100.0,
+   "ref": "1b8ea8c",
+   "time": 1798132303
+  },
   "size": 568
  },
  "msgdrv:selectWindow_Main": {
