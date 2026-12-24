@@ -26,3 +26,5 @@
 - _fairyReInit: two more attempts (inline `work.` instead of `wp`: 90.46%; `wp = &work` assigned later: 94.14%). Both worse than wip/_fairyReInit-2 (98.23%, LOGIC). Not usable.
 - itemEntry: `wip/itemEntry-3` 99.94% REG_ONLY, in 15.8 (old wip's whole-file cherry-pick conflicted, took only the function; headers changed as noted in the row).
 - func_8004e4b0 (bgdrv): tried reading the two colours and the 0.0f from the original sdata2 labels (extern GXColor / u8 per byte / hoisted f32): official % fell from 96.16% to 80-82%, because `lbl+0x1` is not `lbl_805afabd` in the asm text, and per-byte externs lose the dead stack copy the original has. Kept wip/func_8004e4b0-2 (96.16%, LOGIC). Not usable.
+- LANDED on master (safe_push --merge, CONTAINED, lost 0): func_8004f5f0 (bgdrv, with `bgdrv_c_string_order` helper for the 3 strings of func_8004ec64), func_80074fe8 (icondrv, with `icondrv_c_string_order` helper, 7 debug/assert strings), FontDrawColorIDX (fontmgr, declaration order a,b,g,r then assigned a,r,g,b). check_values on each unit: 0 findings.
+- itemNameToPtr: wip/itemNameToPtr-2 99.09% REG_ONLY, in 15.8.
