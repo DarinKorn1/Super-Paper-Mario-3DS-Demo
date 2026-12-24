@@ -15151,6 +15151,21 @@
   },
   "size": 1248
  },
+ "npcdrv:func_801cb754": {
+  "builds": 11,
+  "cap": 11,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "shift loop j >= 1 from a separate counter gives the x8 unroll; temp assigned not initialised; slot/counter/prev/saves declared first and last loop locals in register order",
+   "pct": 100.0,
+   "ref": "5d94f30",
+   "time": 1798139338
+  },
+  "size": 2096
+ },
  "npcdrv:func_801cbf84": {
   "builds": 1,
   "cap": 1,

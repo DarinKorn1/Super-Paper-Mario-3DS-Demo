@@ -2068,3 +2068,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2914 | npcdrv.c | func_801d0640 | large | 2584 | yes | 100 | 5 | 2ee5924 | separate counter k and local copy of best in the insertion loop; partMin = partMax = pos copy gives the frsp; box corners are by-value Vec3 |
 | 2915 | npcdrv.c | func_801af4fc | large | 2560 | yes | 100 | 3 | 2b9cb3f | m2c draft plus 64-bit OSTime overlay structs; writing 1000 / gp->fps twice (CSE) instead of a local fixed the last registers |
 | 2916 | npcdrv.c | func_801b0480 | large | 2192 | yes | 100 | 4 | d9a94fe | m2c draft plus npcHeight inline (stops fmadds) and calls to npcFreezeAll/func_801d2384, which the compiler inlines, for the two flag loops |
+| 2917 | npcdrv.c | func_801cb754 | large | 2096 | yes | 100 | 11 | 5d94f30 | shift loop j >= 1 from a separate counter gives the x8 unroll; temp assigned not initialised; slot/counter/prev/saves declared first and last loop locals in register order |
