@@ -13666,6 +13666,21 @@
   },
   "size": 7248
  },
+ "npcdrv:func_801ba124": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "structure exact; loop switch needs 'case 1: default:' (not case 0), separate count temp, partP local before the reach call; left: f2/f3 swap (height vs table value) in the 4 inlined npcPartHeight calls at the end",
+   "pct": 99.91416,
+   "ref": "wip/func_801ba124 dc8997c",
+   "time": 1798114290
+  },
+  "size": 5592
+ },
  "npcdrv:func_801bb6fc": {
   "builds": 8,
   "cap": 8,
