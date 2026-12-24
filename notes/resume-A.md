@@ -16,3 +16,4 @@ Updated 2026-12-23. Session A = classifier/tools, relF, value checks, NW4R.
 - Task 1 DONE: `check_values.py --wip-table` / `--wip`, `hybrid_check.py` bag matching. Results in boot-path.md 12.5. Wrong values: `msgDispKeyWait`, `func_80055ce0`, `func_8019b0dc`.
 - Task 2 DONE: commuted fmuls already in; `msgDispKeyWait` missing-in-ours = shared ours.s overwritten, fixed in fdiff/classify_diff; recorded in 12.6.
 - Task 3 next: read 15.7 and Claims, claim largest unclaimed stage-3 function. Task 4 after.
+- 2026-12-24: func_8005c47c (eff_sub, 11.5 KB) released (m2c_draft.py now handles its jump tables, `--full`); evt_npc_glide_to done as near-miss `wip/evt_npc_glide_to` (value check CLEAN, boot-path 15.8 row). Next: evt_read_setup_file (916 B), func_800fe92c (324), evt_npc_flip (100) in evt_npc, then evt_shop_set_defs.
