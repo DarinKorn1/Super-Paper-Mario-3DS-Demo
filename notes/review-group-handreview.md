@@ -156,3 +156,43 @@ Header and caller findings:
   callers (dispProc, animPoseDrawShape) set r4 before the call, and wip/dispProc(-2) / wip/animPoseDrawShape declare
   renderProc with 2 parameters. Merging needs one prototype: a 2-parameter one with an unused second argument
   leaves renderProc's code unchanged and keeps the callers' r4 setup.
+
+## hud and framedrv (2026-12-24)
+
+Same method (tv2.py, vals.py, labelval.py, classify_diff). Clean-master baseline 0b94464 built first (10216 functions,
+3114 exact). hud: hudDisp branch files taken as is (master has not changed hud.c/icondrv.h since its base), then
+func_8019b0dc spliced in (plus its HudFlipBox/HudWorkBoxes typedefs and HBOX/HS32 macros, which splice_fn.py does not
+copy). framedrv: all five spliced into master's framedrv.c (FrameOv typedef added by hand; master's framePosition3f32
+and string-order helper are identical to func_8006a3ac's), framedrv.h fields merged by hand into one header.
+
+| Function | Branch | Verdict | classify_diff | Reason |
+|---|---|---|---|---|
+| hudDisp | wip/hudDisp (ea7c484, 99.38%) | USABLE | LOGIC (false alarm) | vals 315 events each, only diffs `wp` = lbl_805ae100 naming; tv2 (--alias wp=lbl_805ae100) 56 block pairs, 0 flags (42 stack pairs incl. the number-colour copies) |
+| func_8019b0dc | wip/func_8019b0dc (c8a1919, 98.87%; 98.83% combined) | USABLE | LOGIC (false alarm) | vals 215 events, only wp naming and 205.0f loaded one position earlier; 'sousa_02' (first guide block) and 'sousa_01' (second) resolve to the same bytes in the same calls (msgSearch -> FontGetMessageWidth -> FontDrawMessageMtx); tv2 108 pairs, 1 flag = dead volatile f4-f8 at a PSMTXTrans call (f1-f3 equal) |
+| func_8006a3ac | wip/func_8006a3ac (d237b80, 99.98%) | USABLE | LOGIC (false alarm) | vals 80 events, 0 diffs; tv2 70 pairs, 0 flags |
+| func_80067c94 | wip/func_80067c94-2 (d905802, 96.22%) | USABLE | LOGIC (false alarm) | vals 28 events, only framedrv_wp = lbl_805adfc8; tv2 39 pairs, 4 flags all noise: r5-r10 temps at the two evt_img_alloc_capture calls (a 2-arg user func, r3/r4 equal) and li r0/r3 0x1e at entry; both args arrays checked by hand: same values to 0x30..0x4c / 0x8..0x2c and 0x214 / 0x6c, same case-0 flag masks and 0x8c store |
+| func_8006a1b0 | wip/func_8006a1b0-2 (08c2e5b, 99.96%) | USABLE | LOGIC (false alarm) | vals 30 events, 0 diffs; tv2 5 pairs, 0 flags (iconDispGxCol colour pointer: slot 0x10/0x14 swap is consistent) |
+| func_800680a4 | wip/func_800680a4-2 (01b9519, 99.12%) | USABLE | LOGIC (false alarm) | vals 13 events, 0 diffs; tv2 1 flag in case 10: orig `stfs f1` of intplGetValue's f32 result, ours stores the `frsp` copy (same single value); by hand same expressions [0x74]-v, [0x6c]-([0x74]-v) -> 0x5c, [0x68]+([0x70]-[0x60]) -> 0x58 |
+| func_80069a48 | wip/func_80069a48-2 (ce22d23, 79.67%) | USABLE | LOGIC | Checked op by op. Depth 1 same in both: t = (1.0f / -z) * (bc*z + c0) (fmadds), f31 = fmadds(([0x34]-[0x30]), t, [0x34]). Depth 2: the original computes (1.0f/1.0f) * (bc*z2 + c0) before the fmadds, ours uses (bc*z2 + c0) directly: 1.0f/1.0f = 1.0 exactly and 1.0*x = x exactly (NaN/inf/-0 too), so the fmadds and the final f0/f31 get the same values. Same branch (cam5+0x158 == 0 -> return 1.0f), same calls. The 6 unused loads stored to the dead `p[6]` stack array sit 4 bytes higher in ours (consistent) |
+
+Full builds (one per group): checksums OK both times, 0 exact functions dropped, only the reviewed functions changed.
+check_matches hud.c 23 checked / 6 not exact, framedrv.c 27 / 21 (the new near-misses plus remaining stubs);
+check_values hud.c (17 exact) and framedrv.c (6 exact) 0 findings. icondrv.h is included by 12 units, framedrv.h by 6
+(evt_fairy, evt_frame, framedrv, item_event_data, seq_mapchange, spmario): covered by the all-function snapshot.
+
+Header and caller findings:
+- `iconNumberDispGx(..., GXColor color, ...)` (hudDisp branch): CodeWarrior passes the struct as a pointer to a copy in r7;
+  the original iconNumberDispGx does `mr r28, r7` then `lbz 0..3(r28)`, and the original caller in ac_shake_timing
+  builds the copy at sp+0xc and passes `addi r7, r1, 0xc`. Consistent; no other C caller on master.
+- framedrv.h: the three branches' fields do not overlap (0x68 x68, 0x6C y6c, 0x88 animState, 0x8C animTimer, 0x98 alpha98,
+  0xDC scale, 0xFC lines, 0x100 lineCount, FrameLine 0x14) and fit master's evtLineWidth at 0x9C; merge them by hand.
+  func_8006a1b0/func_8006a3ac `(s32 camId, FrameEntry *)` match their original use as dispEntry callbacks; master's
+  frameMain casts func_8006a3ac to DispCallback, still compiles.
+- func_80067c94 uses a local FrameOv overlay (name inline at 0x4, 0x70/0x74 as destLength/destHeight where master says
+  x70/y74): harmless now, but the overlay and FrameEntry should be reconciled when framedrv is cleaned up.
+- Fixes before merging: none in code. func_8006a3ac's branch is from the old base de43c8e and conflicts with master's
+  framedrv.c/framedrv.h (func_80069b8c): splice it. Both hud branches add the same iconGetWidthHight declaration and
+  overlapping include lines: merge by hand. The TEMPORARY helpers (hud_c_string_order, hud_c_rodata_order1/2, the
+  existing framedrv_c_string_order) must go before either unit is flipped to Matching.
+- Port note, func_80069a48: no code change needed; if a matcher retries it, the original's extra `1.0f/1.0f *` is an
+  exact identity (perhaps a divide by a w of 1.0f) and does not change values.

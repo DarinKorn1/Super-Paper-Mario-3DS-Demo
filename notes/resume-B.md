@@ -29,3 +29,8 @@ Open (not started): message-system leftovers? none. Next from boot-path 15.6: pr
 3. `mapdrv.c`: temporary `mapdrv_c_string_order` helper (from mapSearchDmdJointSub2): delete before mapdrv is flipped.
 ## 2026-12-23: combined branch
 `wip/port-msg-anim` pushed (2976248), row added to boot-path 15.8. msgDispKeyWait-pool-2 (92.44%) left out (C's). Next: hudDisp 3,612, func_8019b0dc 3,496, then framedrv, largest first.
+
+## 2026-12-24 update
+hud and framedrv done: hudDisp 99.38, func_8019b0dc 98.87, func_8006a3ac 99.98, func_80067c94-2 96.22, func_8006a1b0-2 99.96, func_800680a4-2 99.12, func_80069a48-2 79.67 (all hand-reviewed usable, rows in boot-path 15.8); func_80069b8c exact on master.
+More cleanup for when units are flipped to Matching: hud.c TEMPORARY helpers hud_c_string_order, hud_c_rodata_order1/2 (on wip/hudDisp only); framedrv.c TEMPORARY framedrv_c_string_order (ON MASTER, from func_80069b8c); func_80067c94 local FrameOv view vs FrameEntry (0x70/0x74 destLength/destHeight).
+Not yet merged anywhere (wips only): hudDisp, func_8019b0dc, func_8006a3ac, func_80067c94-2, func_8006a1b0-2, func_800680a4-2, func_80069a48-2. A combined port branch like wip/port-msg-anim could be made on request (splice by hand: typedefs/macros are not copied by splice_fn.py).
