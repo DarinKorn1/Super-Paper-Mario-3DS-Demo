@@ -12168,8 +12168,8 @@
   "size": 1800
  },
  "mapdrv:mapSetMaterialTev": {
-  "builds": 8,
-  "cap": 20,
+  "builds": 17,
+  "cap": 17,
   "good_enough": false,
   "last": "differs",
   "previous": {
@@ -12180,6 +12180,13 @@
    "time": 1797965555
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "fixed by: tex is the parameter itself, u32 coord, texMtxIds[tex] written out at each use, case-local stg/tex/coord temporaries in the two-texture cases, compound literals for colours, /2.0f",
+   "pct": 100.0,
+   "ref": "89a03f1",
+   "time": 1798126902
+  },
   "size": 10212
  },
  "mario:marioInit": {
