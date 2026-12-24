@@ -13457,18 +13457,18 @@
   "size": 452
  },
  "npcdrv:func_801b0ed4": {
-  "builds": 7,
-  "cap": 7,
+  "builds": 8,
+  "cap": 8,
   "good_enough": true,
   "last": "only numbering/labels/pool",
-  "regime": 2,
-  "result": {
+  "previous": {
    "logged": true,
    "note": "inline helpers for hit width/height/depth and anim position, saved registers by declaration order; left: one fmuls operand order in the 0.25f line, untested idea: write it as / 4.0f",
    "pct": 99.98588,
    "ref": "wip/func_801b0ed4 967289a",
    "time": 1798115399
   },
+  "regime": 2,
   "size": 2832
  },
  "npcdrv:func_801b19e4": {
@@ -13587,6 +13587,21 @@
    "ref": "468fc26"
   },
   "size": 80
+ },
+ "npcdrv:func_801b4514": {
+  "builds": 3,
+  "cap": 3,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "same structure as mtx_setup; hitPos copy needed locals declared z,y,x",
+   "pct": 100.0,
+   "ref": "d5dbe74",
+   "time": 1798115871
+  },
+  "size": 2744
  },
  "npcdrv:func_801b4fcc": {
   "builds": 3,
