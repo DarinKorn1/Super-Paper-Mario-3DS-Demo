@@ -9766,24 +9766,17 @@
  },
  "framedrv:func_800680a4": {
   "builds": 6,
-  "cap": 6,
-  "good_enough": true,
+  "cap": 20,
+  "good_enough": false,
   "last": "only numbering/labels/pool",
   "previous": {
-   "logged": true,
-   "note": "int-to-float const needed local; case 10 float scheduling differs",
-   "pct": 99.12037,
-   "ref": "wip/func_800680a4 3db9bbd",
-   "time": 1797075116
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "revived parked wip onto current master; new header fields x68/y6c/animState/animTimer; left: float register swap (frsp f0 vs f4) in case 10",
    "pct": 99.12037,
    "ref": "wip/func_800680a4-2 01b9519",
    "time": 1798095049
   },
+  "regime": 2,
   "size": 432
  },
  "framedrv:func_80068254": {
@@ -10070,39 +10063,32 @@
  },
  "framedrv:func_8006a1b0": {
   "builds": 10,
-  "cap": 10,
+  "cap": 20,
   "good_enough": false,
   "last": "differs",
   "previous": {
-   "logged": true,
-   "note": "color temp struct layout/pool of white bytes not matched",
-   "pct": 83.13386,
-   "ref": "wip/func_8006a1b0 ba8b523",
-   "time": 1797075342
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "gave up at 10/10: revived onto current master (alpha98 at 0x98); only the shadow GXColor stack slot vs its by-value copy is swapped (0x10/0x14), compound literal fixed the white colour",
    "pct": 99.96063,
    "ref": "wip/func_8006a1b0-2 08c2e5b",
    "time": 1798094624
   },
+  "regime": 2,
   "size": 508
  },
  "framedrv:func_8006a3ac": {
   "builds": 19,
-  "cap": 19,
+  "cap": 29,
   "good_enough": false,
   "last": "differs",
-  "regime": 2,
-  "result": {
+  "previous": {
    "logged": true,
    "note": "gave up at 19/20: huge wire-frame draw; FrameLine struct + header fields; string-order helper for pool; GXColor compound literal by value; block-scoped p/q; clamp maxima as variables (m1/m2), decl order width,m2,speed,m1 fixed float regs; only mapName r23 vs r24 left (tried decl orders, block decl, inline, char*)",
    "pct": 99.97642,
    "ref": "wip/func_8006a3ac d237b80",
    "time": 1798092559
   },
+  "regime": 2,
   "size": 2544
  },
  "framedrv:func_8006ad9c": {
@@ -12102,39 +12088,32 @@
  },
  "mapdrv:_mapDispMapObj": {
   "builds": 4,
-  "cap": 4,
-  "good_enough": true,
+  "cap": 20,
+  "good_enough": false,
   "last": "only numbering/labels/pool",
-  "regime": 2,
-  "result": {
+  "previous": {
    "logged": true,
    "note": "revived on current master; mapTestXLU really takes 3 alpha bytes (cast at call), if/else for isOpaque; remaining r27/r31 swap in the 0x80 loop + pool offset",
    "pct": 99.881615,
    "ref": "wip/_mapDispMapObj-2 7740e3c",
    "time": 1797969650
   },
+  "regime": 2,
   "size": 1588
  },
  "mapdrv:mapLoad": {
   "builds": 20,
-  "cap": 20,
+  "cap": 30,
   "good_enough": false,
   "last": "differs",
   "previous": {
-   "logged": true,
-   "note": "gave up at 2/20: revived parked 11f7d44 onto master: lightEntry/mapLoad/Sub2 header decls, wii/arc.h types + local ARCOpen decl; 71% not 93.5% because mapSearchDmdJointSub2 is still a stub on master so MWCC cannot inline its 16 copies (parked branch defined it); decompile Sub2 on master first, then rebuild",
-   "pct": 71.34887,
-   "ref": "wip/mapLoad-2 6ee81da",
-   "time": 1797966129
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "Recursive Sub/Sub2/GetJointsSub/EntrySub copies come from MWCC inlining automatically; fixed by inline mapSearchDmdJoint wrapper (Sub2 path-buffer stack order), inline paper-amb reset (GXColor copy from global), 2nd switch case 20 for the stage check, first 4 chunk searches as inline fn (last 2 macro: all 6 inline exceeds MWCC inline limit and disables all inlining). Left: register numbering around ARC handle/fileInfo, sdata symbol names (+N addends), pool labels.",
    "pct": 99.669685,
    "ref": "wip/mapLoad-3 9a452e8",
    "time": 1797968246
   },
+  "regime": 2,
   "size": 8840
  },
  "mapdrv:mapSearchDmdJointSub2": {
@@ -12153,33 +12132,40 @@
   "size": 1040
  },
  "mapdrv:mapSetMaterial": {
-  "builds": 13,
-  "cap": 13,
+  "builds": 15,
+  "cap": 15,
   "good_enough": false,
   "last": "differs",
-  "regime": 2,
-  "result": {
+  "previous": {
    "logged": true,
    "note": "gave up at 13/14: revived parked body on current master: GXInitTexObjLOD arg order, inline texNameToId helper, TPLGet entry kept, no light/entry/table/name locals + decl order via variants; only .rodata offsets remain (wrapTbl/lightIds/dir sit in the lbl_80328d08 block after statics of undecompiled mapSetMaterialTev etc. and before mapSetMaterialLight's statics, which master reads via extern lbl_80328d98)",
    "pct": 99.98889,
    "ref": "wip/mapSetMaterial-2 f1e95c0",
    "time": 1797969248
   },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "only .rodata offsets were wrong: tables moved to file scope plus temporary mapdrv_c_rodata_order helper reproduce the original .rodata layout",
+   "pct": 100.0,
+   "ref": "59393c1",
+   "time": 1798125222
+  },
   "size": 1800
  },
  "mapdrv:mapSetMaterialTev": {
   "builds": 8,
-  "cap": 8,
+  "cap": 20,
   "good_enough": false,
   "last": "differs",
-  "regime": 2,
-  "result": {
+  "previous": {
    "logged": true,
    "note": "gave up at 8/20: Revived parked wip/mapSetMaterialTev on current master (same 98.33%): real header signature, shadowdrv u32/f32* results cast at call (GXColor via fn-pointer cast), u32 casts for GX args; rest is register allocation shifted by one, rodata table offset 0x20 vs 0x58, stack temps 4 bytes off",
    "pct": 98.3349,
    "ref": "wip/mapSetMaterialTev-2 de31459",
    "time": 1797965555
   },
+  "regime": 2,
   "size": 10212
  },
  "mario:marioInit": {
