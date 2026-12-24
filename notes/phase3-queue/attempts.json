@@ -9920,16 +9920,24 @@
   "size": 412
  },
  "framedrv:func_80069a48": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 10,
+  "cap": 10,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "frame 0x90-0x100 too big unexplained; dead Vec3 stores; 1.0f/1.0f quirk",
    "pct": 79.48148,
    "ref": "wip/func_80069a48 854860f",
    "time": 1797074401
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 10/10: revived wip onto master; f32 p[6] array fixed frame size (0xc0->0x58); remaining float register allocation/scheduling in both depth computations; cap hit (7 builds pre-used by old record)",
+   "pct": 79.666664,
+   "ref": "wip/func_80069a48-2 ce22d23",
+   "time": 1798095527
   },
   "size": 324
  },
