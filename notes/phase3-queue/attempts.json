@@ -10629,8 +10629,8 @@
   "size": 300
  },
  "hud:func_8019b0dc": {
-  "builds": 16,
-  "cap": 26,
+  "builds": 21,
+  "cap": 21,
   "good_enough": false,
   "last": "differs",
   "previous": {
@@ -10641,6 +10641,13 @@
    "time": 1798016224
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "loop locals bx,by,x,y at function scope before w,fade fixed f18/f19; icon block: sw,sh with wp->0x80 read directly, then bx,by; string order helper extended by 3 strings",
+   "pct": 100.0,
+   "ref": "62433c5",
+   "time": 1798131048
+  },
   "size": 3496
  },
  "hud:func_8019be84": {
