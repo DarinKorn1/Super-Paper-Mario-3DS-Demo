@@ -13456,6 +13456,21 @@
   },
   "size": 452
  },
+ "npcdrv:func_801b0ed4": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "inline helpers for hit width/height/depth and anim position, saved registers by declaration order; left: one fmuls operand order in the 0.25f line, untested idea: write it as / 4.0f",
+   "pct": 99.98588,
+   "ref": "wip/func_801b0ed4 967289a",
+   "time": 1798115399
+  },
+  "size": 2832
+ },
  "npcdrv:func_801b19e4": {
   "builds": 8,
   "cap": 8,
