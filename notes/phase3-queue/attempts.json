@@ -13440,6 +13440,21 @@
   },
   "size": 252
  },
+ "npcdrv:func_801ad058": {
+  "builds": 6,
+  "cap": 6,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "m2c structure with goto done; moveMode=0x10 stored before the reason (hoisted constant); tail (sounds + template callback) as a static inline fixed all register numbering",
+   "pct": 100.0,
+   "ref": "0dd6793",
+   "time": 1798136512
+  },
+  "size": 3404
+ },
  "npcdrv:func_801adda4": {
   "builds": 5,
   "cap": 5,
