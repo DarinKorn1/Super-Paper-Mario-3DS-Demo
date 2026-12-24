@@ -13457,10 +13457,10 @@
   "size": 452
  },
  "npcdrv:func_801b0ed4": {
-  "builds": 8,
-  "cap": 8,
-  "good_enough": true,
-  "last": "only numbering/labels/pool",
+  "builds": 10,
+  "cap": 10,
+  "good_enough": false,
+  "last": "differs",
   "previous": {
    "logged": true,
    "note": "inline helpers for hit width/height/depth and anim position, saved registers by declaration order; left: one fmuls operand order in the 0.25f line, untested idea: write it as / 4.0f",
@@ -13469,6 +13469,13 @@
    "time": 1798115399
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "/ 4.0f instead of * 0.25f fixes the last fmuls operand order; shared inlines npcPartHitPos/npcPartHitHeight",
+   "pct": 100.0,
+   "ref": "7f9b9e2",
+   "time": 1798121969
+  },
   "size": 2832
  },
  "npcdrv:func_801b19e4": {
@@ -13698,32 +13705,32 @@
  },
  "npcdrv:func_801b84d4": {
   "builds": 7,
-  "cap": 7,
-  "good_enough": true,
+  "cap": 20,
+  "good_enough": false,
   "last": "only numbering/labels/pool",
-  "regime": 2,
-  "result": {
+  "previous": {
    "logged": true,
    "note": "typed inlines (part anim pos, hit size, cmd table, defense) fixed structure and stack; left: r15/r16 swap of hitPart vs inline temps, f28-f31 order of hoisted constants",
    "pct": 99.54746,
    "ref": "wip/func_801b84d4 0f5af72",
    "time": 1798113883
   },
+  "regime": 2,
   "size": 7248
  },
  "npcdrv:func_801ba124": {
   "builds": 6,
-  "cap": 6,
-  "good_enough": true,
+  "cap": 20,
+  "good_enough": false,
   "last": "only numbering/labels/pool",
-  "regime": 2,
-  "result": {
+  "previous": {
    "logged": true,
    "note": "structure exact; loop switch needs 'case 1: default:' (not case 0), separate count temp, partP local before the reach call; left: f2/f3 swap (height vs table value) in the 4 inlined npcPartHeight calls at the end",
    "pct": 99.91416,
    "ref": "wip/func_801ba124 dc8997c",
    "time": 1798114290
   },
+  "regime": 2,
   "size": 5592
  },
  "npcdrv:func_801bb6fc": {
@@ -15346,17 +15353,17 @@
  },
  "npcdrv:func_801cdb84": {
   "builds": 3,
-  "cap": 3,
-  "good_enough": true,
+  "cap": 20,
+  "good_enough": false,
   "last": "only numbering/labels/pool",
-  "regime": 2,
-  "result": {
+  "previous": {
    "logged": true,
    "note": "inline helpers (offset turned by gravity angle, landing hit, npcHeight) and Vec3 compound literals gave the structure; left: one float-register hunk in the ceiling height calculation",
    "pct": 99.939575,
    "ref": "wip/func_801cdb84 d762bc7",
    "time": 1798114710
   },
+  "regime": 2,
   "size": 3972
  },
  "npcdrv:func_801ceb08": {
@@ -15400,17 +15407,17 @@
  },
  "npcdrv:func_801cf16c": {
   "builds": 5,
-  "cap": 5,
-  "good_enough": true,
+  "cap": 20,
+  "good_enough": false,
   "last": "only numbering/labels/pool",
-  "regime": 2,
-  "result": {
+  "previous": {
    "logged": true,
    "note": "gave up at 5/5: by-value Vec3 inline (npcOfsPos) for the height probes, do/while(0) breaks, height computed before the distance store; left: f26/f27 swapped (len+25.0 constant vs max)",
    "pct": 99.96333,
    "ref": "wip/func_801cf16c e52a930",
    "time": 1798120660
   },
+  "regime": 2,
   "size": 4364
  },
  "npcdrv:func_801d0278": {
