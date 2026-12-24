@@ -1,0 +1,92 @@
+91 wip functions checked
+camMain  wip/camMain  NOTE 1: DUP    camMain: C defines its own camPtrTbl (.bss, 0x3c bytes); the original code uses camPtrTbl (.bss 0x8050b
+func_8019beb4  wip/func_8019beb4  NOCOMPILE
+camInit  wip/camInit  NOTE 1: DUP    camInit: C defines its own camPtrTbl (.bss, 0x3c bytes); the original code uses camPtrTbl (.bss 0x8050b
+gxsubDrawQuadGradient  wip/gxsubDrawQuadGradient  CLEAN
+msg_compare  wip/msg_compare  NOTE 2: DUP    msg_compare: C defines its own msgStrings (.sbss, 0x4 bytes); the original code uses lbl_805ae788 (.sbs || CONLY  -: C defines msgw (.sbss, 0x4 bytes) that no compared function maps to an original variable: check it b
+func_80131ee8  wip/func_80131ee8-3  CLEAN
+spmarioInit  wip/spmarioInit  NOTE 15: CONLY  -: C defines DVDCheckThread (.bss, 0x318 bytes) that no compared function maps to an original variable: || CONLY  -: C defines dvdCheckStack (.bss, 0x1000 bytes) that no compared function maps to an original variable: || CONLY  -: C defines lbl_80528370 (.bss, 0x10 bytes) that no compared function maps to an original variable: ch
+lightInit  wip/lightInit-cleanup2  NOTE 3: DUP    lightInit: C defines its own lbl_805adfe8 (.sbss, 0x4 bytes); the original code uses lbl_805adfe8 (.sda || DUP    lightInit: C defines its own lbl_8050bb60 (.bss, 0x60 bytes); the original code uses lbl_8050bb60 (.bss || DUP    lightInit: C defines its own lbl_8050bbc0 (.bss, 0x60 bytes); the original code uses lbl_8050bbc0 (.bss
+msgWindow_Entry  wip/msgWindow_Entry-pool  NOTE 2: CONLY  -: C defines msgw (.sbss, 0x4 bytes) that no compared function maps to an original variable: check it b || CONLY  -: C defines languageDir (.data, 0x20 bytes) that no compared function maps to an original variable: ch
+msgWindow_Clear_Main  wip/msgWindow_Clear_Main-pool  NOTE 2: CONLY  -: C defines msgw (.sbss, 0x4 bytes) that no compared function maps to an original variable: check it b || CONLY  -: C defines languageDir (.data, 0x20 bytes) that no compared function maps to an original variable: ch
+marioInit  wip/marioInit-3  NOTE 3: CONLY  -: C defines marioWork (.bss, 0x156c bytes) that no compared function maps to an original variable: che || CONLY  -: C defines lbl_805ae8e8 (.sbss, 0x4 bytes) that no compared function maps to an original variable: ch || CONLY  -: C defines lbl_805ae8ec (.sbss, 0x4 bytes) that no compared function maps to an original variable: ch
+msgMain  wip/msgMain-pool2  NOTE 3: DUP    msgMain: C defines its own msgTalkSfxPlayed (.sbss, 0x4 bytes); the original code uses lbl_805ae780 (.s || CONLY  -: C defines msgw (.sbss, 0x4 bytes) that no compared function maps to an original variable: check it b || CONLY  -: C defines languageDir (.data, 0x20 bytes) that no compared function maps to an original variable: ch
+msgdrvMain  wip/msgdrvMain-pool  NOTE 3: DUP    msgdrvMain: C defines its own msgw (.sbss, 0x4 bytes); the original code uses lbl_805adf18 (.sdata 0x80 || DUP    msgdrvMain: C defines its own msgSortBase (.sbss, 0x4 bytes); the original code uses lbl_805ae788 (.sbs || CONLY  -: C defines languageDir (.data, 0x20 bytes) that no compared function maps to an original variable: ch
+msgSearch  wip/msgSearch-pool  NOTE 2: DUP    msgSearch: C defines its own msgw (.sbss, 0x4 bytes); the original code uses lbl_805adf18 (.sdata 0x805 || CONLY  -: C defines languageDir (.data, 0x20 bytes) that no compared function maps to an original variable: ch
+msgSearchNoFallback  wip/msgSearchNoFallback-pool  NOTE 2: DUP    msgSearchNoFallback: C defines its own msgw (.sbss, 0x4 bytes); the original code uses lbl_805adf18 (.s || CONLY  -: C defines languageDir (.data, 0x20 bytes) that no compared function maps to an original variable: ch
+msgLoad  wip/msgLoad-pool  NOTE 3: DUP    msgLoad: C defines its own msgw (.sbss, 0x4 bytes); the original code uses lbl_805adf18 (.sdata 0x805ad || DUP    msgLoad: C defines its own languageDir (.data, 0x20 bytes); the original code uses lbl_80405e50 (.data  || DUP    msgLoad: C defines its own msgSortBase (.sbss, 0x4 bytes); the original code uses lbl_805ae788 (.sbss 0
+GetLayoutRect  None  NOBRANCH
+CreateAnimTransform  None  NOBRANCH
+BuildPaneObj  None  NOBRANCH
+func_8005c47c  None  NOBRANCH
+mapSetMaterialTev  wip/mapSetMaterialTev  WRONG 11: CALL   mapSetMaterialTev: C calls GXSetTevKColorSel, original calls GXSetTevKColor || CALL   mapSetMaterialTev: C calls GXSetNumTexGens, original calls func_802498f4 || CALL   mapSetMaterialTev: C calls GXSetNumTevStages, original calls GXSetNumTexGens
+mapLoad  wip/mapLoad  WRONG 34: CALL   mapLoad: C calls fileAllocf, original calls CXGetCompressionHeader || CALL   mapLoad: C calls CXGetCompressionHeader, original calls __memAlloc || CALL   mapLoad: C calls __memAlloc, original calls CXUncompressLZ
+func_801b84d4  None  NOBRANCH
+msgAnalize  wip/msgAnalize  NOTE 2: DUP    msgAnalize: C defines its own msgw (.sbss, 0x4 bytes); the original code uses lbl_805adf18 (.sdata 0x80 || CONLY  -: C defines languageDir (.data, 0x20 bytes) that no compared function maps to an original variable: ch
+func_800c4160  None  NOBRANCH
+func_801ba124  None  NOBRANCH
+func_80138b38  wip/func_80138b38  CLEAN
+animPoseDisp_MakeExtTexture  None  NOBRANCH
+func_801cdb84  None  NOBRANCH
+func_800e47a8  None  NOBRANCH
+mobjHitEntry  None  NOBRANCH
+func_800d6674  None  NOBRANCH
+hudDisp  wip/hudDisp  NOTE 2: DUP    hudDisp: C defines its own wp (.sdata, 0x4 bytes); the original code uses lbl_805ae100 (.sdata 0x805ae1 || CONLY  -: C defines work (.bss, 0x190 bytes) that no compared function maps to an original variable: check it 
+func_8019b0dc  wip/func_8019b0dc  WRONG 5: DUP    func_8019b0dc: C defines its own wp (.sdata, 0x4 bytes); the original code uses lbl_805ae100 (.sdata 0x || VALUE  func_8019b0dc: @stringBase0+0x0 = 'sousa_02' but original lbl_80337528+0x0 = 'SFX_SYS_100DAN_COUNT30' || VALUE  func_8019b0dc: @3044+0x0 = 205.0f/0x434d0000 but original lbl_805b3c24+0x0 = 132.0f/0x43040000
+func_800513d0  None  NOBRANCH
+renderProc  wip/renderProc  NOTE 2: CONLY  -: C defines work (.bss, 0x110 bytes) that no compared function maps to an original variable: check it  || CONLY  -: C defines wp (.sdata, 0x4 bytes) that no compared function maps to an original variable: check it by
+msgDisp  wip/msgDisp  WRONG 42: VALUE  msgDisp: @2797+0x0 = 'C' but original lbl_805af6b4+0x0 = 1 bytes || VALUE  msgDisp: @2778+0x0 = 270.0f/0x43870000 but original lbl_803241e0+0x0 = 176.0f/0x43300000 || VALUE  msgDisp: @2788+0x0 = 0.5f/0x3f000000 but original lbl_805af6b5+0x0 = nanf/0xffffff3e
+func_80055ce0  wip/func_80055ce0  WRONG 2: VALUE  func_80055ce0: ...rodata.0+0x0 = 4503599627370496.0 but original lbl_80326f90+0x0 = 0.4363323152065277 || CONLY  -: C defines camPtrTbl (.bss, 0x3c bytes) that no compared function maps to an original variable: check
+func_80050684  None  NOBRANCH
+mtx_setup  None  NOBRANCH
+func_8004fa9c  None  NOBRANCH
+func_80182cc8  wip/func_80182cc8-2  WRONG 16: CALL   func_80182cc8: C calls _savegpr_25, original calls _savegpr_24 || DUP    func_80182cc8: C defines its own wp (.sbss, 0x4 bytes); the original code uses lbl_805ae0e8 (.sdata 0x8 || VALUE  func_80182cc8: @1082+0x1c points at @1081+0x0, original lbl_80336948+0x1c points at lbl_805b372c
+seq_mapChangeMain  wip/seq_mapChangeMain  NOTE 2: DUP    seq_mapChangeMain: C defines its own wp (.sdata, 0x4 bytes); the original code uses lbl_805ae0a8 (.sdat || CONLY  -: C defines work (.bss, 0x74 bytes) that no compared function maps to an original variable: check it b
+func_8009b1b8  None  NOBRANCH
+func_801b0ed4  None  NOBRANCH
+func_801b4514  None  NOBRANCH
+npcEntry  None  NOBRANCH
+func_801c25d8  None  NOBRANCH
+func_801b2928  None  NOBRANCH
+evt_machi_set_elv_descs  wip/evt_machi_set_elv_descs  CLEAN
+func_80c4c7b0  wip/func_80c4c7b0  CLEAN
+func_80c4b15c  wip/func_80c4b15c  CLEAN
+func_80c4ad58  wip/func_80c4ad58  CLEAN
+func_80c4c1dc  wip/func_80c4c1dc  CLEAN
+func_80c7ea0c  wip/func_80c7ea0c  CLEAN
+func_80c80154  wip/func_80c80154  CLEAN
+func_80c80280  wip/func_80c80280  CLEAN
+func_80c803c0  wip/func_80c803c0  CLEAN
+func_80c7f9b4  wip/func_80c7f9b4  CLEAN
+func_80c80790  wip/func_80c80790  CLEAN
+func_80c7fbac  wip/func_80c7fbac  WRONG 3: CALL   func_80c7fbac: C refers to lbl_80cef288, original refers to extGetPosePtr || EXTERN func_80c7fbac: C uses extGetPosePtr+0x0, original uses its own lbl_80ceeab0+0x0 || VALUE  func_80c7fbac: @2752+0x0 = 4503601774854144.0 but original lbl_80cef288+0x0 = 5.304989477e-315
+func_80c46554  wip/func_80c46554-2  NOTE 1: CONLY  -: C defines lbl_80f64340 (.bss, 0x4 bytes) that no compared function maps to an original variable: che
+func_80ca8fc4  wip/func_80ca8fc4  WRONG 8: CALL   func_80ca8fc4: C refers to lbl_80cf4b20, original refers to animPoseSetFlagF0On || CALL   func_80ca8fc4: C refers to animPoseSetFlagF0On, original refers to animPoseSetMaterialEvtColor || CALL   func_80ca8fc4: C refers to animPoseSetMaterialEvtColor, original refers to animPoseMain
+func_80ca8bd8  wip/func_80ca8bd8  WRONG 24: CALL   func_80ca8bd8: C refers to lbl_80cf4adc, original refers to GXSetChanMatColor || CALL   func_80ca8bd8: C refers to GXSetChanMatColor, original refers to GXSetNumTevStages || CALL   func_80ca8bd8: C refers to GXSetNumTevStages, original refers to GXSetTevOrder
+mapSetFog  wip/mapSetFog-2  NOTE 8: CONLY  -: C defines work (.bss, 0x6ac bytes) that no compared function maps to an original variable: check it  || CONLY  -: C defines wp (.sdata, 0x4 bytes) that no compared function maps to an original variable: check it by || CONLY  -: C defines errors (.bss, 0x580 bytes) that no compared function maps to an original variable: check i
+mapSearchAnmObj  wip/mapSearchAnmObj-2  NOTE 8: CONLY  -: C defines work (.bss, 0x6ac bytes) that no compared function maps to an original variable: check it  || CONLY  -: C defines wp (.sdata, 0x4 bytes) that no compared function maps to an original variable: check it by || CONLY  -: C defines errors (.bss, 0x580 bytes) that no compared function maps to an original variable: check i
+mapSearchDmdMaterial  wip/mapSearchDmdMaterial-2  NOTE 8: CONLY  -: C defines work (.bss, 0x6ac bytes) that no compared function maps to an original variable: check it  || CONLY  -: C defines wp (.sdata, 0x4 bytes) that no compared function maps to an original variable: check it by || CONLY  -: C defines errors (.bss, 0x580 bytes) that no compared function maps to an original variable: check i
+mapReset  wip/mapReset-2  NOTE 8: CONLY  -: C defines work (.bss, 0x6ac bytes) that no compared function maps to an original variable: check it  || CONLY  -: C defines wp (.sdata, 0x4 bytes) that no compared function maps to an original variable: check it by || CONLY  -: C defines errors (.bss, 0x580 bytes) that no compared function maps to an original variable: check i
+mapSetTextureMatrix  wip/mapSetTextureMatrix-2  NOTE 8: CONLY  -: C defines work (.bss, 0x6ac bytes) that no compared function maps to an original variable: check it  || CONLY  -: C defines wp (.sdata, 0x4 bytes) that no compared function maps to an original variable: check it by || CONLY  -: C defines errors (.bss, 0x580 bytes) that no compared function maps to an original variable: check i
+mapSetMaterialFogMapObj  wip/mapSetMaterialFogMapObj-2  NOTE 8: CONLY  -: C defines work (.bss, 0x6ac bytes) that no compared function maps to an original variable: check it  || CONLY  -: C defines wp (.sdata, 0x4 bytes) that no compared function maps to an original variable: check it by || CONLY  -: C defines errors (.bss, 0x580 bytes) that no compared function maps to an original variable: check i
+seq_gameInit  wip/seq_gameInit-2  CLEAN
+seqGamePreloadScriptsSpawnedNpcs  wip/seqGamePreloadScriptsSpawnedNpcs-2  CLEAN
+seqGameReadConnectedMapNames  wip/seqGameReadConnectedMapNames-2  CLEAN
+seqGamePreloadConnectedMaps  wip/seqGamePreloadConnectedMaps-2  CLEAN
+msgDispKeyWait  wip/msgDispKeyWait-pool-2  WRONG 12: DUP    msgDispKeyWait: C defines its own keyWaitInit (.sbss, 0x2 bytes); the original code uses lbl_805ae784 ( || DUP    msgDispKeyWait: C defines its own msgw (.sbss, 0x4 bytes); the original code uses lbl_805adf18 (.sdata  || VALUE  msgDispKeyWait: @2430+0x0 = 20.0f/0x41a00000 but original lbl_805af71c+0x0 = 52.0f/0x42500000
+dispProc  wip/dispProc-2  NOTE 2: CONLY  -: C defines work (.bss, 0x110 bytes) that no compared function maps to an original variable: check it  || CONLY  -: C defines wp (.sdata, 0x4 bytes) that no compared function maps to an original variable: check it by
+guideReInit  wip/guideReInit-2  NOTE 1: CONLY  -: C defines work (.bss, 0xb4 bytes) that no compared function maps to an original variable: check it b
+hudReInit  wip/hudReInit-2  NOTE 2: DUP    hudReInit: C defines its own wp (.sdata, 0x4 bytes); the original code uses lbl_805ae100 (.sdata 0x805a || CONLY  -: C defines work (.bss, 0x190 bytes) that no compared function maps to an original variable: check it 
+func_8004e608  wip/func_8004e608-2  CLEAN
+func_80152fec  wip/func_80152fec-2  CLEAN
+_animPoseDrawMtx  wip/_animPoseDrawMtx-2  NOTE 2: CONLY  -: C defines work (.bss, 0x110 bytes) that no compared function maps to an original variable: check it  || CONLY  -: C defines wp (.sdata, 0x4 bytes) that no compared function maps to an original variable: check it by
+func_8017e880  wip/func_8017e880  WRONG 16: DUP    func_8017e880: C defines its own ...bss.0 (.bss, 0x0 bytes); the original code uses lbl_804288a0 (.data || VALUE  func_8017e880: @3456+0x0 = 4.0f/0x40800000 but original lbl_805b3174+0x0 = 110.0f/0x42dc0000 || VALUE  func_8017e880: @3455+0x0 = 110.0f/0x42dc0000 but original lbl_805b3104+0x0 = 4.0f/0x40800000
+func_8017e320  wip/func_8017e320  CLEAN
+mapSetMaterialTev  wip/mapSetMaterialTev-2  WRONG 9: VALUE  mapSetMaterialTev: the original has a reference to func_802498f4+0x0 that C does not make || CONLY  -: C defines work (.bss, 0x6ac bytes) that no compared function maps to an original variable: check it  || CONLY  -: C defines wp (.sdata, 0x4 bytes) that no compared function maps to an original variable: check it by
+mapLoad  wip/mapLoad-3  NOTE 8: CONLY  -: C defines work (.bss, 0x6ac bytes) that no compared function maps to an original variable: check it  || CONLY  -: C defines wp (.sdata, 0x4 bytes) that no compared function maps to an original variable: check it by || CONLY  -: C defines errors (.bss, 0x580 bytes) that no compared function maps to an original variable: check i
+mapSetMaterial  wip/mapSetMaterial-2  NOTE 8: CONLY  -: C defines work (.bss, 0x6ac bytes) that no compared function maps to an original variable: check it  || CONLY  -: C defines wp (.sdata, 0x4 bytes) that no compared function maps to an original variable: check it by || CONLY  -: C defines errors (.bss, 0x580 bytes) that no compared function maps to an original variable: check i
+_mapDispMapObj  wip/_mapDispMapObj-2  NOTE 8: CONLY  -: C defines work (.bss, 0x6ac bytes) that no compared function maps to an original variable: check it  || CONLY  -: C defines wp (.sdata, 0x4 bytes) that no compared function maps to an original variable: check it by || CONLY  -: C defines errors (.bss, 0x580 bytes) that no compared function maps to an original variable: check i
+marioReInit  wip/marioReInit-3  NOTE 3: CONLY  -: C defines marioWork (.bss, 0x156c bytes) that no compared function maps to an original variable: che || CONLY  -: C defines lbl_805ae8e8 (.sbss, 0x4 bytes) that no compared function maps to an original variable: ch || CONLY  -: C defines lbl_805ae8ec (.sbss, 0x4 bytes) that no compared function maps to an original variable: ch
+msgWindow_disp  wip/msgWindow_disp-2  NOTE 2: CONLY  -: C defines msgw (.sbss, 0x4 bytes) that no compared function maps to an original variable: check it b || CONLY  -: C defines languageDir (.data, 0x20 bytes) that no compared function maps to an original variable: ch
+selectWindow_Disp  wip/selectWindow_Disp-2  NOTE 2: CONLY  -: C defines msgw (.sbss, 0x4 bytes) that no compared function maps to an original variable: check it b || CONLY  -: C defines languageDir (.data, 0x20 bytes) that no compared function maps to an original variable: ch
+renderProc  wip/renderProc-2  NOTE 2: CONLY  -: C defines work (.bss, 0x110 bytes) that no compared function maps to an original variable: check it  || CONLY  -: C defines wp (.sdata, 0x4 bytes) that no compared function maps to an original variable: check it by

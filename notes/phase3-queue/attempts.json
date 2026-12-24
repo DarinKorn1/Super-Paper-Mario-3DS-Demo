@@ -9945,6 +9945,21 @@
   },
   "size": 508
  },
+ "framedrv:func_8006a3ac": {
+  "builds": 19,
+  "cap": 19,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 19/20: huge wire-frame draw; FrameLine struct + header fields; string-order helper for pool; GXColor compound literal by value; block-scoped p/q; clamp maxima as variables (m1/m2), decl order width,m2,speed,m1 fixed float regs; only mapName r23 vs r24 left (tried decl orders, block decl, inline, char*)",
+   "pct": 99.97642,
+   "ref": "wip/func_8006a3ac d237b80",
+   "time": 1798092559
+  },
+  "size": 2544
+ },
  "framedrv:func_8006ad9c": {
   "builds": 4,
   "cap": 4,
