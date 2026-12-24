@@ -2259,6 +2259,36 @@
   },
   "size": 528
  },
+ "cam_road:func_8004fa9c": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "by-value Vec3 inline helpers (sub/cross/dot/add/scale); edges and normal assigned after declaration, not initialised",
+   "pct": 100.0,
+   "ref": "525353f",
+   "time": 1798111787
+  },
+  "size": 3048
+ },
+ "cam_road:func_80050684": {
+  "builds": 20,
+  "cap": 20,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 20/20: huge; flat f32 knot indexing with byte-offset end-knot access, strength reduction off, zero/dzero locals, declaration order; left: temp GPR numbering, low FPRs and two stack reloads in the straight-segment branch, 1.0000001 compare",
+   "pct": 98.306435,
+   "ref": "wip/func_80050684 f4ef8b3",
+   "time": 1798111302
+  },
+  "size": 3172
+ },
  "cam_road:func_800512e8": {
   "builds": 1,
   "cap": 1,
