@@ -2275,8 +2275,8 @@
   "size": 3048
  },
  "cam_road:func_80050684": {
-  "builds": 20,
-  "cap": 30,
+  "builds": 26,
+  "cap": 26,
   "good_enough": false,
   "last": "differs",
   "previous": {
@@ -2287,6 +2287,13 @@
    "time": 1798111302
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "no strength-reduction pragma: j = i * 3 inside the loop, a.x/a.z cached in locals after filling a, second lerp end in its own local, position sums written knot + off * normal, 0.0/0.0f as locals; temporary int-to-float filler fixes the .rodata offset",
+   "pct": 100.0,
+   "ref": "81dbdee",
+   "time": 1798124386
+  },
   "size": 3172
  },
  "cam_road:func_800512e8": {
