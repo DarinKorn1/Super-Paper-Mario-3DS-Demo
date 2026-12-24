@@ -2333,10 +2333,10 @@
   "size": 3464
  },
  "cam_road:func_80052158": {
-  "builds": 6,
-  "cap": 20,
+  "builds": 10,
+  "cap": 10,
   "good_enough": false,
-  "last": "only numbering/labels/pool",
+  "last": "differs",
   "previous": {
    "logged": true,
    "note": "register/label differences only; __fabsf removed extra frsp, inline helpers for near and distance, segment locals",
@@ -2345,6 +2345,13 @@
    "time": 1796719030
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "one shared angle variable that also holds the arc length, value *= weight as its own step, squared distance summed with += in an inline helper",
+   "pct": 100.0,
+   "ref": "b85dc52",
+   "time": 1798124675
+  },
   "size": 888
  },
  "cam_road:func_800524d0": {
