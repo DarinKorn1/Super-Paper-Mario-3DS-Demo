@@ -9918,16 +9918,24 @@
   "size": 324
  },
  "framedrv:func_80069b8c": {
-  "builds": 8,
-  "cap": 8,
-  "good_enough": false,
-  "last": "differs",
-  "result": {
+  "builds": 14,
+  "cap": 14,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "previous": {
    "logged": true,
    "note": "gave up at 8/8: frame 0x10 too big and savegpr_24 vs r28-r31; Vec3 up const copy unresolved",
    "pct": 81.68957,
    "ref": "wip/func_80069b8c 03b6c6b",
    "time": 1797076410
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "revived from 81.69% wip; fixed: GXColor/Vec3 by-value inline wrappers (frees regs, word copies), decl order for stack slots, x/2.0f for fmadds operand order, up via temp init after tan, mapName read after color, TEMPORARY framedrv_c_string_order helper (copied from wip/func_8006a3ac) for pool offsets, header fields x58/y5c/x70/y74/evtLineWidth(0x9C)",
+   "pct": 100.0,
+   "ref": "0b94464",
+   "time": 1798093264
   },
   "size": 1572
  },
