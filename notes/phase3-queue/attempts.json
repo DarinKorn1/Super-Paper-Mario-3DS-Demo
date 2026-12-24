@@ -15413,10 +15413,10 @@
   "size": 204
  },
  "npcdrv:func_801cf16c": {
-  "builds": 5,
-  "cap": 20,
+  "builds": 9,
+  "cap": 9,
   "good_enough": false,
-  "last": "only numbering/labels/pool",
+  "last": "differs",
   "previous": {
    "logged": true,
    "note": "gave up at 5/5: by-value Vec3 inline (npcOfsPos) for the height probes, do/while(0) breaks, height computed before the distance store; left: f26/f27 swapped (len+25.0 constant vs max)",
@@ -15425,6 +15425,13 @@
    "time": 1798120660
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "f26/f27 swap: second PSVecMag(delta) in its own local, and a step local (25.0) assigned inside the loop, declared after max",
+   "pct": 100.0,
+   "ref": "be1cf46",
+   "time": 1798122723
+  },
   "size": 4364
  },
  "npcdrv:func_801d0278": {
