@@ -12888,33 +12888,40 @@
   "size": 48
  },
  "msgdrv:msgAnalize": {
-  "builds": 14,
-  "cap": 14,
+  "builds": 24,
+  "cap": 24,
   "good_enough": false,
-  "last": "differs",
-  "regime": 2,
-  "result": {
+  "last": "build failed",
+  "previous": {
    "logged": true,
    "note": "gave up at 14/20: huge text parser; structure, calls, floats and stack layout match (frame 0x380); remaining: GPR allocation (hoisted constants get low regs instead of r26-r31, user vars shifted) and the R-tag 'skip' local not spilled to 0x240; 120+ declaration orders tried via variants",
    "pct": 97.51765,
    "ref": "wip/msgAnalize 4cece8a",
    "time": 1798000613
   },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "instruction shape now identical, only saved-register numbering left; u16 total with implicit float narrowing (-=) forces the skip spill",
+   "pct": 99.53529,
+   "ref": "wip/msgAnalize-2 8dfac14",
+   "time": 1798133074
+  },
   "size": 6800
  },
  "msgdrv:msgDisp": {
   "builds": 20,
-  "cap": 20,
+  "cap": 30,
   "good_enough": false,
   "last": "differs",
-  "regime": 2,
-  "result": {
+  "previous": {
    "logged": true,
    "note": "gave up at 20/20: jump-table switch on cell code; FontDrawColor declared by value locally, saved/iconCol as block locals, inline helper for the faded icon colour, line pointer as (s32*)sp + idx + 0x3c11 for lwzux; left: dx/angle FPR swap (f14/f16), white colour stack slot (0x8 + copy), icon y-check add order, line offset form",
    "pct": 95.35897,
    "ref": "wip/msgDisp 18ff15a",
    "time": 1798002684
   },
+  "regime": 2,
   "size": 3276
  },
  "msgdrv:msgDispKeyWait": {
