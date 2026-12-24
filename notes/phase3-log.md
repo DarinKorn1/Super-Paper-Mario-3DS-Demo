@@ -2055,3 +2055,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2901 | msgdrv.c | msgWindow_disp | large | 2024 | yes | 100 | 19 | c78ef38 | void * param copied to a local, separate height local per case, compound-literal GXColors |
 | 2902 | msgdrv.c | selectWindow_Disp | medium | 568 | yes | 100 | 12 | 1b8ea8c | compound GXColor literals (constant colour bytes) fixed the stack slots; selY stored then re-read |
 | 2903 | msgdrv.c | msgAnalize | large | 6800 | incomplete | 99.54 | 24 | wip/msgAnalize-2 8dfac14 | instruction shape now identical, only saved-register numbering left; u16 total with implicit float narrowing (-=) forces the skip spill |
+| 2904 | msgdrv.c | msgAnalize | large | 6800 | yes | 100 | 27 | 5fc4af1 | u16 total with -= (implicit narrowing), str[j] indexing, separate loop counter and code variables, str declared after flags, if/else for the language check |

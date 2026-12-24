@@ -12888,24 +12888,24 @@
   "size": 48
  },
  "msgdrv:msgAnalize": {
-  "builds": 24,
-  "cap": 24,
+  "builds": 27,
+  "cap": 27,
   "good_enough": false,
-  "last": "build failed",
+  "last": "differs",
   "previous": {
-   "logged": true,
-   "note": "gave up at 14/20: huge text parser; structure, calls, floats and stack layout match (frame 0x380); remaining: GPR allocation (hoisted constants get low regs instead of r26-r31, user vars shifted) and the R-tag 'skip' local not spilled to 0x240; 120+ declaration orders tried via variants",
-   "pct": 97.51765,
-   "ref": "wip/msgAnalize 4cece8a",
-   "time": 1798000613
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "instruction shape now identical, only saved-register numbering left; u16 total with implicit float narrowing (-=) forces the skip spill",
    "pct": 99.53529,
    "ref": "wip/msgAnalize-2 8dfac14",
    "time": 1798133074
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "u16 total with -= (implicit narrowing), str[j] indexing, separate loop counter and code variables, str declared after flags, if/else for the language check",
+   "pct": 100.0,
+   "ref": "5fc4af1",
+   "time": 1798133323
   },
   "size": 6800
  },
