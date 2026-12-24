@@ -9660,16 +9660,24 @@
   "size": 1040
  },
  "framedrv:func_800680a4": {
-  "builds": 5,
-  "cap": 5,
+  "builds": 6,
+  "cap": 6,
   "good_enough": true,
   "last": "only numbering/labels/pool",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "int-to-float const needed local; case 10 float scheduling differs",
    "pct": 99.12037,
    "ref": "wip/func_800680a4 3db9bbd",
    "time": 1797075116
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "revived parked wip onto current master; new header fields x68/y6c/animState/animTimer; left: float register swap (frsp f0 vs f4) in case 10",
+   "pct": 99.12037,
+   "ref": "wip/func_800680a4-2 01b9519",
+   "time": 1798095049
   },
   "size": 432
  },
