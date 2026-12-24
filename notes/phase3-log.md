@@ -2021,3 +2021,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2867 | npcdrv.c | mtx_setup | large | 3172 | yes | 100 | 1 | 1a6a269 | 3172 B; compound-literal Vec3 zeros, matrices declared in stack order; exact on first build |
 | 2868 | npcdrv.c | func_801b0ed4 | large | 2832 | functionally complete | 99.99 | 7 | wip/func_801b0ed4 967289a | inline helpers for hit width/height/depth and anim position, saved registers by declaration order; left: one fmuls operand order in the 0.25f line, untested idea: write it as / 4.0f |
 | 2869 | npcdrv.c | func_801b4514 | large | 2744 | yes | 100 | 3 | d5dbe74 | same structure as mtx_setup; hitPos copy needed locals declared z,y,x |
+| 2870 | npcdrv.c | npcEntry | large | 2740 | yes | 100 | 19 | e7582d6 | wp/num registers fixed by an inline num getter; tribe loop uses npcGetTribe(i); temporary const-order helpers give the original rodata offsets |

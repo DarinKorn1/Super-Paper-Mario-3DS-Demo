@@ -15847,6 +15847,21 @@
   },
   "size": 596
  },
+ "npcdrv:npcEntry": {
+  "builds": 19,
+  "cap": 19,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "wp/num registers fixed by an inline num getter; tribe loop uses npcGetTribe(i); temporary const-order helpers give the original rodata offsets",
+   "pct": 100.0,
+   "ref": "e7582d6",
+   "time": 1798116708
+  },
+  "size": 2740
+ },
  "npcdrv:npcEntryFromSetupEnemy": {
   "builds": 8,
   "cap": 8,
