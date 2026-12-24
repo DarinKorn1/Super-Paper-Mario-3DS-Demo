@@ -14,13 +14,45 @@ from pathlib import Path
 dec = Path(__file__).resolve().parents[2] / 'spm-decomp'
 m2c = Path.home() / 'm2c'
 python = Path.home() / 'm2c-venv/Scripts/python.exe'
-args = [a for a in sys.argv[1:] if a != '--no-context']
+FULL = '--full' in sys.argv
+args = [a for a in sys.argv[1:] if a not in ('--no-context', '--full')]
 if len(args) != 2:
     sys.exit(__doc__)
 stem, fn = args[0].removesuffix('.c'), args[1]
 asm = dec / ('build/EU0/relF/asm' if (dec / 'rel' / f'{stem}.c').exists() else 'build/EU0/asm') / f'{stem}.s'
 if not (python.exists() and (m2c / 'm2c/main.py').exists() and asm.exists()):
     sys.exit(f'no draft: m2c or {asm.name} missing; carry on without it')
+
+
+# jump tables of a function often sit in a data file of their own (auto_*_data.s) and name their targets as func_XXXXXXXX+0xN;
+# m2c wants them in the input with .L_ labels, so build a combined temporary file (never committed, it holds game assembly)
+_tmpdir = tempfile.mkdtemp(prefix='m2c_')
+_text = asm.read_text(encoding='utf-8', errors='replace')
+_missing = {t for t in re.findall(r'(jumptable_[0-9A-Fa-f]+)@', _text) if f'.obj {t},' not in _text}
+if _missing:
+    _extra = ''
+    for _f in sorted(asm.parent.glob('*.s')):
+        if _f == asm:
+            continue
+        _t = _f.read_text(encoding='utf-8', errors='replace')
+        for t in _missing:
+            m = re.search(r'\.obj ' + t + r',.*?\.endobj ' + t, _t, re.S)
+            if m:
+                _extra += '\n' + m.group(0) + '\n'
+    _extra = re.sub(r'func_([0-9A-Fa-f]{8})\+0x([0-9A-Fa-f]+)',
+                    lambda m: '.L_%08X' % (int(m.group(1), 16) + int(m.group(2), 16)), _extra)
+    # the disassembler gave no labels for table targets: add them in front of the instruction at each address
+    _targets = set(re.findall(r'\.L_([0-9A-F]{8})', _extra))
+    _out = []
+    for _ln in _text.splitlines():
+        _m = re.match(r'/\* ([0-9A-F]{8}) ', _ln)
+        if _m and _m.group(1) in _targets and f'.L_{_m.group(1)}:' not in _text:
+            _out.append(f'.L_{_m.group(1)}:')
+        _out.append(_ln)
+    _text = '\n'.join(_out)
+    _comb = Path(_tmpdir) / asm.name
+    _comb.write_text(_text + '\n.section .data\n' + _extra, encoding='utf-8')
+    asm = _comb
 
 
 def run(extra):
@@ -65,6 +97,6 @@ with tempfile.TemporaryDirectory() as tmp:
     if out.returncode or not lines:
         sys.exit('no draft: ' + (out.stderr or out.stdout).strip()[-300:])
     print(f'// m2c draft ({"with" if used else "without"} header context)')
-    print('\n'.join(lines[:250]))
-    if len(lines) > 250:
+    print('\n'.join(lines[:(10**6 if FULL else 250)]))
+    if len(lines) > 250 and not FULL:
         print(f'// ... {len(lines) - 250} more lines cut')
