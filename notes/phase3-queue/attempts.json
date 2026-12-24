@@ -13219,23 +13219,24 @@
   "size": 116
  },
  "msgdrv:msgWindow_disp": {
-  "builds": 14,
-  "cap": 14,
+  "builds": 19,
+  "cap": 19,
   "good_enough": false,
   "last": "differs",
   "previous": {
-   "logged": true,
-   "note": "register allocation (window r29 vs r30) and stack layout mismatched",
-   "pct": 81.725296,
-   "ref": "wip/msgWindow_disp 569a0aa"
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "gave up at 14/14: full body from asm (no m2c draft: jump tables); header msgDisp s32 / msgDispKeyWait(WindowEntry*); left: r29/r30 swap of window vs keyWait, fog/GXColor stack slots (0x10 vs 0x18), fmadds operand order partly fixed by /2.0f",
    "pct": 98.24901,
    "ref": "wip/msgWindow_disp-2 2cf10e9",
    "time": 1798007372
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "void * param copied to a local, separate height local per case, compound-literal GXColors",
+   "pct": 100.0,
+   "ref": "c78ef38",
+   "time": 1798132046
   },
   "size": 2024
  },
@@ -13267,23 +13268,17 @@
  },
  "msgdrv:selectWindow_Disp": {
   "builds": 10,
-  "cap": 10,
+  "cap": 20,
   "good_enough": false,
   "last": "differs",
   "previous": {
-   "logged": true,
-   "note": "stack slots of GXColor temps and sdata2 consts differ; 5th float arg of ItemBox unknown",
-   "pct": 56.260563,
-   "ref": "wip/selectWindow_Disp aa8e09c"
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "gave up at 10/10: cap reached; left: stack slots of fog/colour copy (fog 0xc vs 0x10, colour 0x10 vs 0x8) not moved by declaration order; ItemBox called via cast for its 7th float arg 30.0; msgDisp header prototyped; local f32 y for selY lerp",
    "pct": 98.52817,
    "ref": "wip/selectWindow_Disp-2 18fc9e6",
    "time": 1798008314
   },
+  "regime": 2,
   "size": 568
  },
  "msgdrv:selectWindow_Main": {
