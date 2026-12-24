@@ -25,3 +25,4 @@
 - `classify_diff.py` on func_80182cc8 (93.39%): LOGIC. Opcode counts differ (li 89/87, add 7/6, addi 59/57, lwz 87/88, b 64/62, bge 34/32), call sequence differs, so the switch/loop structure is not the original's yet.
 - _fairyReInit: two more attempts (inline `work.` instead of `wp`: 90.46%; `wp = &work` assigned later: 94.14%). Both worse than wip/_fairyReInit-2 (98.23%, LOGIC). Not usable.
 - itemEntry: `wip/itemEntry-3` 99.94% REG_ONLY, in 15.8 (old wip's whole-file cherry-pick conflicted, took only the function; headers changed as noted in the row).
+- func_8004e4b0 (bgdrv): tried reading the two colours and the 0.0f from the original sdata2 labels (extern GXColor / u8 per byte / hoisted f32): official % fell from 96.16% to 80-82%, because `lbl+0x1` is not `lbl_805afabd` in the asm text, and per-byte externs lose the dead stack copy the original has. Kept wip/func_8004e4b0-2 (96.16%, LOGIC). Not usable.
