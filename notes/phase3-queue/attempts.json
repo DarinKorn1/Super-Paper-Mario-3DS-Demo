@@ -13612,15 +13612,23 @@
   "size": 2832
  },
  "npcdrv:func_801b19e4": {
-  "builds": 8,
-  "cap": 8,
+  "builds": 12,
+  "cap": 12,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "structure matches; only loop-variable register numbering differs",
    "pct": 99.17489,
    "ref": "wip/func_801b19e4 26de28b"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "local order (loop npc/n after i) fixed the loop registers; key||ctrl in one test",
+   "pct": 100.0,
+   "ref": "227f0e6",
+   "time": 1798140317
   },
   "size": 1784
  },
@@ -14091,15 +14099,23 @@
   "size": 1296
  },
  "npcdrv:func_801beed4": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 11,
+  "cap": 11,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "gave up at 6/8: large; prologue FPR count off by one (13 vs 14 saved), could not see full diff",
    "pct": 60.223557,
    "ref": "wip/func_801beed4 99e0dc3"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "npcAbs (f64 inline) for the x distance, Vec3 initialised copy, separate return for case 2, !timer for the zero test",
+   "pct": 100.0,
+   "ref": "6c06fbb",
+   "time": 1798152499
   },
   "size": 1664
  },
@@ -15128,15 +15144,23 @@
   "size": 12
  },
  "npcdrv:func_801cab2c": {
-  "builds": 8,
-  "cap": 8,
+  "builds": 13,
+  "cap": 13,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "register allocation off (skip/is2d regs, hoisted zero); inline asserts/cmd lookups modelled",
    "pct": 95.107994,
    "ref": "wip/func_801cab2c 3675592"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "separate local for the value negated into is2d fixed the saved-register order; goto for the dimension test",
+   "pct": 100.0,
+   "ref": "394a10a",
+   "time": 1798140020
   },
   "size": 1852
  },
