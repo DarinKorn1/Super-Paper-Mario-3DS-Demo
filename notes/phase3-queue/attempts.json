@@ -15646,6 +15646,21 @@
   },
   "size": 28
  },
+ "npcdrv:func_801d0640": {
+  "builds": 5,
+  "cap": 5,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "separate counter k and local copy of best in the insertion loop; partMin = partMax = pos copy gives the frsp; box corners are by-value Vec3",
+   "pct": 100.0,
+   "ref": "2ee5924",
+   "time": 1798138120
+  },
+  "size": 2584
+ },
  "npcdrv:func_801d1058": {
   "builds": 1,
   "cap": 1,
