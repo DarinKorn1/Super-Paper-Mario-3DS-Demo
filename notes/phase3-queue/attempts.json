@@ -13719,10 +13719,10 @@
   "size": 7248
  },
  "npcdrv:func_801ba124": {
-  "builds": 6,
-  "cap": 20,
+  "builds": 8,
+  "cap": 8,
   "good_enough": false,
-  "last": "only numbering/labels/pool",
+  "last": "differs",
   "previous": {
    "logged": true,
    "note": "structure exact; loop switch needs 'case 1: default:' (not case 0), separate count temp, partP local before the reach call; left: f2/f3 swap (height vs table value) in the 4 inlined npcPartHeight calls at the end",
@@ -13731,6 +13731,13 @@
    "time": 1798114290
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "f2/f3 swap fixed by a second height helper with h declared before v, used only in the final gravity switch",
+   "pct": 100.0,
+   "ref": "7a9c417",
+   "time": 1798123050
+  },
   "size": 5592
  },
  "npcdrv:func_801bb6fc": {
