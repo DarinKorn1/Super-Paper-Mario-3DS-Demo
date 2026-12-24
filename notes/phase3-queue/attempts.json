@@ -13863,6 +13863,21 @@
   },
   "size": 832
  },
+ "npcdrv:func_801bba3c": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gravity offsets needed one inline per direction (own constant, stack order); z-axis test written in the loop body for register order; order3 filler 0x1e4 to 0x1b4",
+   "pct": 100.0,
+   "ref": "c866ed6",
+   "time": 1798136989
+  },
+  "size": 2964
+ },
  "npcdrv:func_801bc5d0": {
   "builds": 3,
   "cap": 3,
