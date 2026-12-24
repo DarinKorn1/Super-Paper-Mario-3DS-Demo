@@ -12109,7 +12109,7 @@
   "size": 1588
  },
  "mapdrv:mapLoad": {
-  "builds": 20,
+  "builds": 30,
   "cap": 30,
   "good_enough": false,
   "last": "differs",
@@ -12121,6 +12121,13 @@
    "time": 1797968246
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 30/30: case 10 block fixed by local declaration order (77 register lines left, was 124); all six chunk searches as inline calls exceed MWCC's inlining limit, two written out by hand; left: ctx r29/r26 numbering in the chunk searches and size/obj registers around the inlined mapEntrySub",
+   "pct": 99.78733,
+   "ref": "wip/mapLoad-4 ff79e24",
+   "time": 1798126295
+  },
   "size": 8840
  },
  "mapdrv:mapSearchDmdJointSub2": {
