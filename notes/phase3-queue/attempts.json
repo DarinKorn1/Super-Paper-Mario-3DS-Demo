@@ -14807,6 +14807,21 @@
   },
   "size": 28
  },
+ "npcdrv:func_801c8d70": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "npcDelete chain inlined 3 deep; Mario distance inlines as nested ternaries taking the 1000.0f 'far' value as a parameter declared first in the loop (fixes hoisted constant order)",
+   "pct": 100.0,
+   "ref": "cea660b",
+   "time": 1798137693
+  },
+  "size": 2724
+ },
  "npcdrv:func_801c9874": {
   "builds": 1,
   "cap": 1,
