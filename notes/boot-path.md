@@ -1006,6 +1006,8 @@ A not attempted, s0 = first ran in stage 0.
 
 Same meaning as section 14: a function that is not exact but whose only difference to the original is register numbering, instruction order or label/pool naming (classifier `REG_ONLY`, `POOL_ONLY`, `ORDER_ONLY` or `COSMETIC_MIX`), or one that a hand review found logic-equivalent. Each row names the exact `wip/` branch (all pushed to `origin`; use the branch, not the older one of the same name). Anything with a logic difference stays out of this table. Sessions B and C: add a row here whenever you leave a near-miss that qualifies; keep rows in the order added.
 
+**SESSION D: take everything from the branch `wip/port-usable` (origin of `spm-decomp`).** It is the one cumulative integration branch of all usable near-miss functions below (it replaces `wip/port-msg-anim`), rebased on `origin/master` whenever master moves, built with both checksums OK, no exact function dropped, `check_values` clean (rule in `CLAUDE.md`). The per-function rows below stay as the record and give the individual branch and the reason. Contents and status of the branch are listed in `notes/resume-B.md`.
+
 | Function | Unit | Size | `wip/` branch | Label | Reason |
 | `evt_machi_set_elv_descs` | relf_02 | 376 | `wip/evt_machi_set_elv_descs` | ORDER_ONLY | Same calls, stores and loop; one `addi` (the loop counter) sits one instruction later than in the original. Uses `ElvTable`/`ElvEntry`/`ElvCtx` structs and the original assert label offsets (`lbl_80cb3484 + 8/0x14`). Builds on current master. |
 | `func_80c4c7b0` | relf_02 | 100 | `wip/func_80c4c7b0` | REG_ONLY | Same camera/sequence test (`projectionType == 1` gives 2, else 0, written as the original mask idiom); register numbers only. |

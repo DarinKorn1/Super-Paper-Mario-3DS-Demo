@@ -118,6 +118,16 @@ The coordinator reads no build output, diffs or source, and keeps **one line** p
   prints the helper. Only for units that are not linked (header says "not linked into the final dol"): the helper adds
   code to the unit, so delete it before a unit is flipped to `Matching`. Rule 10 applies to every string listed.
 
+## Integration branch for the port: `wip/port-usable` (decided 2026-12-24)
+
+Every near-miss that has been hand-reviewed as "usable for the port" (table 15.8 in `notes/boot-path.md`), from any session, goes
+into the one cumulative branch `wip/port-usable` of `spm-decomp` (pushed to `origin`; never `upstream`). Session B maintains it:
+a session that finishes a review adds its row to 15.8 and either splices the function into the branch itself or asks session B to.
+Rules: splice function by function, with the typedefs, macros and header lines it needs, never merge a `wip/` branch whole; rebase the
+branch on `origin/master` whenever master moves; after each change build with `fdiff.py --score`, both checksums OK, no exact
+function dropped against a clean-master snapshot, and `check_values.py --unit` clean on the touched units. Session D takes everything
+from `wip/port-usable`. It is never merged into master (master holds only exact functions).
+
 ## Antigravity (`spm-decomp-ag`, branch `ag/work`)
 
 Antigravity works its queue (`spm-decomp-ag/notes/ag-queue.md`) by its own `AGENTS.md`; its files are marked ANTIGRAVITY in the
