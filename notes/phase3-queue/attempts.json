@@ -9948,16 +9948,24 @@
   "size": 1572
  },
  "framedrv:func_8006a1b0": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 10,
+  "cap": 10,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "color temp struct layout/pool of white bytes not matched",
    "pct": 83.13386,
    "ref": "wip/func_8006a1b0 ba8b523",
    "time": 1797075342
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 10/10: revived onto current master (alpha98 at 0x98); only the shadow GXColor stack slot vs its by-value copy is swapped (0x10/0x14), compound literal fixed the white colour",
+   "pct": 99.96063,
+   "ref": "wip/func_8006a1b0-2 08c2e5b",
+   "time": 1798094624
   },
   "size": 508
  },
