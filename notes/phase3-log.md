@@ -2032,3 +2032,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2878 | npcdrv.c | npcDispMain | large | 4128 | functionally complete | 98.98 | 6 | wip/npcDispMain a9a94d7 | structure exact after build 6 (inlines for flip check, shadow clamp, screen depth); only r15/r16/r18/r19 numbering left (npc r16 is r18 in ours) |
 | 2879 | npcdrv.c | npcDispMain | large | 4128 | yes | 100 | 11 | 8760827 | const_order2 filler 0x234 -> 0x22c: npcDispMain now supplies its own 8-byte double in .rodata; restores npcEntry and func_801c5140 to exact |
 | 2880 | npcdrv.c | func_801b0ed4 | large | 2832 | yes | 100 | 10 | 7f9b9e2 | / 4.0f instead of * 0.25f fixes the last fmuls operand order; shared inlines npcPartHitPos/npcPartHitHeight |
+| 2881 | npcdrv.c | func_801cdb84 | large | 3972 | yes | 100 | 8 | 136f8b6 | fixed the frsp register hunk: distance computed first through the inline npcAbs (f64) helper, then h |

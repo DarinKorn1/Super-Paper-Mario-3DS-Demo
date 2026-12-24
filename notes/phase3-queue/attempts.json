@@ -15352,10 +15352,10 @@
   "size": 552
  },
  "npcdrv:func_801cdb84": {
-  "builds": 3,
-  "cap": 20,
+  "builds": 8,
+  "cap": 8,
   "good_enough": false,
-  "last": "only numbering/labels/pool",
+  "last": "differs",
   "previous": {
    "logged": true,
    "note": "inline helpers (offset turned by gravity angle, landing hit, npcHeight) and Vec3 compound literals gave the structure; left: one float-register hunk in the ceiling height calculation",
@@ -15364,6 +15364,13 @@
    "time": 1798114710
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "fixed the frsp register hunk: distance computed first through the inline npcAbs (f64) helper, then h",
+   "pct": 100.0,
+   "ref": "136f8b6",
+   "time": 1798122346
+  },
   "size": 3972
  },
  "npcdrv:func_801ceb08": {
