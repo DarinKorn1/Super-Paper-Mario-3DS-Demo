@@ -133,3 +133,11 @@ func_800513d0/func_80050684); table 0's real use; table 8's entry size. Exact me
 func_80053198, func_800531a0, func_80053214, func_800532a8, func_8005333c, func_80053384, func_80053cc8. Near-miss wips: func_80052158
 99.05% (origin/wip/func_80052158), func_80053d1c 98.26% (origin/wip/func_80053d1c). Stubs (huge, deferred): func_8004fa9c 3,048,
 func_80050684 3,172, func_800513d0 3,464, func_80052734 2,660, func_800533cc 2,300.
+
+## camera_road.bin: extra facts from matching func_800513d0 (2026-12-24, from the matcher; "likely" confidence)
+1. Area +0x20 is an s32 "fixed Y" flag and +0x24 an f32 Y (so the name field is char[0x20], not 0x28). With version mode 0x66 and +0x20 != 0 the camera target Y is +0x24 instead of the caller's target y.
+2. Area choice uses the player position: each group face is a triangle fan (indices[0], indices[m], indices[m+1]) tested by func_8004fa9c against a running best height starting at -1e8; an area with no groups is a candidate if floorY (+0x8C) <= py and higher than the best so far. The winner is then checked with func_80050684(0, area, target, &hit); failure means no area.
+3. func_80050684's result is 0x2C bytes: +0 t (clamped 0..1), +8 best height (start -1e6), +0xC position on the road (x/z used as camera target x/z), +0x18 direction; camera dir = (-d.z, d.y, d.x) normalised in XZ then negated; +0x24 s32 knot index, +0x28 flags (bits 0/1).
+4. Sub-roads (table 7) are re-evaluated in mode 1 at (x, 1e8, z) when area +0xB4 != 0. Work state struct is 0x70 bytes (work +0x68 current, +0xD8 previous).
+5. Zoom shift: offset = 0.01 * zoom * (640/480) * distance * tan(table0.x/2 in degrees->rad) along (-dir.z, dir.x); per-axis movement limited by |delta| + 60 * work+0x19C * elapsed_ms/1000 and 60 * work+0x1A0 * elapsed_ms/1000 (both 0 when Mario motionId == 0x49); work +0x1AC / +0x1B0 ramp by +0x1A4 / +0x1A8 per call, capped at 1.
+Status: func_800513d0 98.50% on wip/func_800513d0 (2afe24a): near-miss with fp temp register numbering plus a few scheduling spots (zoom-offset blocks, XZ normalisation temps): needs a hand-review before it is usable.
