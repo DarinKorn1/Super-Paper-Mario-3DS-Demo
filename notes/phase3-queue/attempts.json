@@ -1950,10 +1950,10 @@
   "size": 1384
  },
  "animdrv:renderProc": {
-  "builds": 18,
-  "cap": 28,
+  "builds": 24,
+  "cap": 24,
   "good_enough": false,
-  "last": "differs",
+  "last": "no differing lines",
   "previous": {
    "logged": true,
    "note": "gave up at 18/20: Second pass: tried a u32 index cast, a separate idx local, a 1-based k loop and texCount + ~k to make texMap[count-k-1] use lbzx like the original. None matched (u32 and ~k give lbzx but with a different index computation and frame; 1-based is worse). Kept the 426-line state; register allocation still differs",
@@ -1962,6 +1962,13 @@
    "time": 1797998797
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "index computed as a local with texMap[idx] used twice through a texBase pointer; RWORK->data re-read per index array; locals in saved-register order with separate loop counters; first = result copy; dont_inline",
+   "pct": 100.0,
+   "ref": "59e33f9",
+   "time": 1798135589
+  },
   "size": 3420
  },
  "animdrv:testAlloc": {
