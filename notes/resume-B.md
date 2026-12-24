@@ -181,3 +181,9 @@ mapdrv: mapSetMaterial, _mapDispMapObj, mapSetMaterialTev (wip branches SUPERSED
 framedrv: func_8006a3ac, func_8006a1b0, func_800680a4 (superseded). seq_load_sub: func_8017e880, func_8017e320 (superseded; unit 6/6 exact).
 hudDisp stays a near-miss: 99.38% on `wip/hudDisp` (ea7c484; -2 31d9873 identical); ~70 variants gave nothing: w=r30/.rodata base r29 swapped, one load in r4 vs r3, one white-colour constant label per number call. Untested: splitting the hp/xp/coin/time/token sections into inlines taking w, x, y.
 Cleanup additions before units are flipped/linked: mapdrv.c `mapdrv_c_rodata_order` (+ `mapdrv_c_string_order`); cam_road.c `cam_road_c_rodata_order` + `cam_road_c_string_order`; seq_load_sub.c: five loadMain placeholders plus the layout/string/rodata helpers added by func_8017e880/func_8017e320 (read the file header comments).
+
+## 2026-12-25 (B): status after the exact-ification pass
+Exact on master now (were near-misses): msgAnalize, msgDisp, msgWindow_disp, selectWindow_Disp, renderProc, func_8019b0dc, func_8006a3ac, func_80067c94, func_8006a1b0, func_800680a4, func_80069a48, mapSetMaterial, _mapDispMapObj, mapSetMaterialTev, marioReInit, func_8017e880, func_8017e320, + cam_road (all 19) + 15 npcdrv + npcHitMain/npcMain/npcDispMain.
+Still near-miss, in `wip/port-usable` (474d759, an `-s ours` merge, no force-push; the agent kept CLAUDE.md rule 9, so the branch is updated by merging master in, not rebasing: CLAUDE.md "rebase" wording should be changed to match): hudDisp 99.61, mapLoad 99.79, seq_mapChangeMain 99.11, getTag 99.55, parseGet1Next 99.71, animGroupBaseAsync 99.68.
+More TEMPORARY helpers to delete before flips: mario.c `mario_c_rodata_order_1/_2`; hud.c `hud_c_string_order` (12 names) etc. (see above sections).
+Next: remaining npcdrv stubs (102), largest first: func_801ad058 3,404, func_801bba3c 2,964, npcHitboxDisp 2,876, ...
