@@ -12087,10 +12087,10 @@
   "size": 200
  },
  "mapdrv:_mapDispMapObj": {
-  "builds": 4,
-  "cap": 20,
+  "builds": 7,
+  "cap": 7,
   "good_enough": false,
-  "last": "only numbering/labels/pool",
+  "last": "differs",
   "previous": {
    "logged": true,
    "note": "revived on current master; mapTestXLU really takes 3 alpha bytes (cast at call), if/else for isOpaque; remaining r27/r31 swap in the 0x80 loop + pool offset",
@@ -12099,6 +12099,13 @@
    "time": 1797969650
   },
   "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "loop counter declared before cam fixed the registers; strings 0x1b9-0x235 added to the temporary string order helper, cull table at file scope",
+   "pct": 100.0,
+   "ref": "3d3ae56",
+   "time": 1798125511
+  },
   "size": 1588
  },
  "mapdrv:mapLoad": {
