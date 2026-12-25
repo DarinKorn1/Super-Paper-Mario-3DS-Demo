@@ -13806,15 +13806,23 @@
   "size": 1120
  },
  "npcdrv:func_801b73cc": {
-  "builds": 8,
-  "cap": 8,
+  "builds": 9,
+  "cap": 9,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "large inline-heavy hitbox test; regalloc/frame off (extra fp const)",
    "pct": 87.94321,
    "ref": "wip/func_801b73cc 52f0c1f"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "shared npcPart inlines and an is2d local declared first; matched on the first build of this structure",
+   "pct": 100.0,
+   "ref": "62aeacd",
+   "time": 1798239873
   },
   "size": 1620
  },
@@ -13969,15 +13977,23 @@
   "size": 416
  },
  "npcdrv:func_801bce2c": {
-  "builds": 7,
-  "cap": 7,
+  "builds": 14,
+  "cap": 14,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "gave up at 7/8: large; zero-const hoisted into f28, base Vec3 in regs vs stack, frame 0x100 vs 0x110",
    "pct": 74.84615,
    "ref": "wip/func_801bce2c 76156fd"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "structure and stack exact; only one saved fp register number (base.y in f4 instead of f0) differs",
+   "pct": 99.95192,
+   "ref": "wip/func_801bce2c-2 3cc3d4a",
+   "time": 1798153052
   },
   "size": 1664
  },
@@ -14936,15 +14952,23 @@
   "size": 164
  },
  "npcdrv:func_801c9ae4": {
-  "builds": 8,
-  "cap": 8,
+  "builds": 13,
+  "cap": 13,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "structure matches; saved-reg numbering off (one fewer hoisted loop count reg, decl order tried)",
    "pct": 88.70803,
    "ref": "wip/func_801c9ae4 b8baafa"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "part height helper used twice, mario checks as early returns; plain truth test of the invincibility timer fixed the last compare",
+   "pct": 100.0,
+   "ref": "034b4b5",
+   "time": 1798239541
   },
   "size": 1644
  },

@@ -2073,3 +2073,6 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2919 | npcdrv.c | func_801b19e4 | large | 1784 | yes | 100 | 12 | 227f0e6 | local order (loop npc/n after i) fixed the loop registers; key//ctrl in one test |
 | 2920 | npcdrv.c | func_801beed4 | large | 1664 | yes | 100 | 11 | 6c06fbb | npcAbs (f64 inline) for the x distance, Vec3 initialised copy, separate return for case 2, !timer for the zero test |
 | 2921 | npcdrv.c | func_801cab2c | large | 1852 | yes | 100 | 13 | 394a10a | separate local for the value negated into is2d fixed the saved-register order; goto for the dimension test |
+| 2922 | npcdrv.c | func_801b73cc | large | 1620 | yes | 100 | 9 | 62aeacd | shared npcPart inlines and an is2d local declared first; matched on the first build of this structure |
+| 2923 | npcdrv.c | func_801bce2c | large | 1664 | incomplete | 99.95 | 14 | wip/func_801bce2c-2 3cc3d4a | structure and stack exact; only one saved fp register number (base.y in f4 instead of f0) differs |
+| 2924 | npcdrv.c | func_801c9ae4 | large | 1644 | yes | 100 | 13 | 034b4b5 | part height helper used twice, mario checks as early returns; plain truth test of the invincibility timer fixed the last compare |
