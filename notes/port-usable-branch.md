@@ -4,15 +4,16 @@ Cumulative branch of hand-reviewed "usable for the port" near-misses (rules: CLA
 Never merged into master. Session D takes everything from it.
 
 - Created: 2026-12-24 (session B); rebuilt 2026-12-24 on the current master
-- Base master commit: 59e33f9
-- Branch head: 474d759 (check `git log -1 origin/wip/port-usable` after later updates)
-- Last full build: checksums main.dol OK, relF.rel OK; 0 exact functions dropped against the clean-master snapshot (3,162 exact);
-  `check_values.py --unit` 0 findings on hud, mapdrv, seq_mapchange, parse, animdrv, evt_sub, treasuremap
+- Base master commit: 62aeacd (merged in 2026-12-25)
+- Branch head: 94523f1 (check `git log -1 origin/wip/port-usable` after later updates)
+- Last full build: checksums main.dol OK, relF.rel OK; 0 exact functions dropped against the clean-master snapshot (3,176 exact);
+  `check_values.py --unit` 0 findings on hitdrv, hud, mapdrv, seq_mapchange, parse, animdrv, npcdrv
 
 ## Functions
 
 | Function | Unit | Measured % | Source branch | Status |
 |---|---|---|---|---|
+| hitCalcVtxPosition | hitdrv | 96.67 | wip/hitCalcVtxPosition-3 (e7cd0b5) | USABLE, hand-reviewed; the port must replace its GQR5/psq_lx asm (boot-path 15.8) |
 | hudDisp | hud | 99.61 | wip/hudDisp-3 (d385e2f) | USABLE, hand-reviewed |
 | mapLoad | mapdrv | 99.79 | wip/mapLoad-4 (ff79e24) | USABLE, hand-reviewed |
 | seq_mapChangeMain | seq_mapchange | 99.11 | wip/seq_mapChangeMain (76347aa) | USABLE, hand-reviewed |
