@@ -2076,3 +2076,9 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2922 | npcdrv.c | func_801b73cc | large | 1620 | yes | 100 | 9 | 62aeacd | shared npcPart inlines and an is2d local declared first; matched on the first build of this structure |
 | 2923 | npcdrv.c | func_801bce2c | large | 1664 | incomplete | 99.95 | 14 | wip/func_801bce2c-2 3cc3d4a | structure and stack exact; only one saved fp register number (base.y in f4 instead of f0) differs |
 | 2924 | npcdrv.c | func_801c9ae4 | large | 1644 | yes | 100 | 13 | 034b4b5 | part height helper used twice, mario checks as early returns; plain truth test of the invincibility timer fixed the last compare |
+| 2925 | npcdrv.c | func_801b7a20 | large | 1604 | yes | 100 | 10 | e13a01d | shared inlines npcIs3d/npcPartHitPos/npcPartGetDefense; locals in saved-register order |
+| 2926 | npcdrv.c | func_801bd86c | large | 1460 | yes | 100 | 14 | 18af687 | ray start is a compound literal assignment (stack order); fabs through an f64 inline; position updated before the zeroes; fall assigned late |
+| 2927 | npcdrv.c | func_801c3050 | large | 1452 | yes | 100 | 11 | 0025947 | centre as an initialised Vec3 copy; two separate radius halves with / 2.0f; also shrinks npcdrv_c_const_order3 by 0x18 (constants of func_801bd86c) |
+| 2928 | npcdrv.c | func_801c4afc | large | 1604 | yes | 100 | 14 | 43ab0dc | switch tree pivots gave away an explicit empty case 0xb2-0xb3; w/d swap through a temp |
+| 2929 | npcdrv.c | func_801d1580 | large | 1564 | yes | 100 | 12 | fae3fa9 | struct {delta, query} for the frame, reversed inline args for load order, pool filler const_order4 |
+| 2930 | npcdrv.c | npcUpdateSetupFile5To6 | large | 1304 | yes | 100 | 9 | 6caec56 | version 5 enemy needs a nested misc struct (memberwise copy, which makes the compiler unroll the copy loop by 8); inner loop for unitWork |

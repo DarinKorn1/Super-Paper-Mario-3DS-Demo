@@ -10398,6 +10398,14 @@
   },
   "size": 1432
  },
+ "hitdrv:hitCalcVtxPosition": {
+  "builds": 8,
+  "cap": 14,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "size": 1260
+ },
  "homebuttondrv:func_802418c8": {
   "builds": 2,
   "cap": 2,
@@ -13827,15 +13835,23 @@
   "size": 1620
  },
  "npcdrv:func_801b7a20": {
-  "builds": 8,
-  "cap": 8,
+  "builds": 10,
+  "cap": 10,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "frame size off by 0x10, inlined cmd/part lookups; could not see later diff lines",
    "pct": 91.58354,
    "ref": "wip/func_801b7a20 6cdc63f"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "shared inlines npcIs3d/npcPartHitPos/npcPartGetDefense; locals in saved-register order",
+   "pct": 100.0,
+   "ref": "e13a01d",
+   "time": 1798243163
   },
   "size": 1604
  },
@@ -14037,15 +14053,23 @@
   "size": 144
  },
  "npcdrv:func_801bd86c": {
-  "builds": 8,
-  "cap": 8,
+  "builds": 14,
+  "cap": 14,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "register numbering/FPR allocation and 6 extra lines unresolved; logic reconstructed",
    "pct": 77.38904,
    "ref": "wip/func_801bd86c 760876b"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "ray start is a compound literal assignment (stack order); fabs through an f64 inline; position updated before the zeroes; fall assigned late",
+   "pct": 100.0,
+   "ref": "18af687",
+   "time": 1798244695
   },
   "size": 1460
  },
@@ -14359,15 +14383,23 @@
   "size": 2680
  },
  "npcdrv:func_801c3050": {
-  "builds": 8,
-  "cap": 8,
+  "builds": 11,
+  "cap": 11,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "frame size fixed via c=a copy; remaining: pose pointer kept in r26 (&part->animPoseId, vec at r26+0x138), flag2c reg, fp scheduling",
    "pct": 91.352615,
    "ref": "wip/func_801c3050 cf7b8fc"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "centre as an initialised Vec3 copy; two separate radius halves with / 2.0f; also shrinks npcdrv_c_const_order3 by 0x18 (constants of func_801bd86c)",
+   "pct": 100.0,
+   "ref": "0025947",
+   "time": 1798245162
   },
   "size": 1452
  },
@@ -14686,15 +14718,23 @@
   "size": 368
  },
  "npcdrv:func_801c4afc": {
-  "builds": 8,
-  "cap": 8,
-  "good_enough": false,
-  "last": "build failed",
-  "result": {
+  "builds": 14,
+  "cap": 14,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "previous": {
    "logged": true,
    "note": "large switch tree and ctr hoist not matched",
    "pct": null,
    "ref": "wip/func_801c4afc d2abafd"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "switch tree pivots gave away an explicit empty case 0xb2-0xb3; w/d swap through a temp",
+   "pct": 100.0,
+   "ref": "43ab0dc",
+   "time": 1798242705
   },
   "size": 1604
  },
@@ -15887,15 +15927,23 @@
   "size": 348
  },
  "npcdrv:func_801d1580": {
-  "builds": 8,
-  "cap": 8,
+  "builds": 12,
+  "cap": 12,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "stack layout: query at 0x78 vs orig 0x74, insn order diffs; 129 diff lines",
    "pct": 90.074165,
    "ref": "wip/func_801d1580 363bd2e"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "struct {delta, query} for the frame, reversed inline args for load order, pool filler const_order4",
+   "pct": 100.0,
+   "ref": "fae3fa9",
+   "time": 1798243695
   },
   "size": 1564
  },
@@ -16803,15 +16851,23 @@
   "size": 1196
  },
  "npcdrv:npcUpdateSetupFile5To6": {
-  "builds": 7,
-  "cap": 7,
+  "builds": 9,
+  "cap": 9,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "gave up at 7/8: unrolled copy loop reg numbering r7/r8 and tail differ",
    "pct": 76.48773,
    "ref": "wip/npcUpdateSetupFile5To6 c497b71"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "version 5 enemy needs a nested misc struct (memberwise copy, which makes the compiler unroll the copy loop by 8); inner loop for unitWork",
+   "pct": 100.0,
+   "ref": "6caec56",
+   "time": 1798245496
   },
   "size": 1304
  },

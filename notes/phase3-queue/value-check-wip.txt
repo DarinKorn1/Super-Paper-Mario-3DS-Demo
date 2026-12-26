@@ -1,2 +1,2 @@
 1 wip functions checked
-func_800e47a8  wip/func_800e47a8  NOTE 1: DUP    func_800e47a8: C defines its own evt_door_wp (.sbss, 0x4 bytes); the original code uses lbl_805ae020 (.
+hitCalcVtxPosition  wip/hitCalcVtxPosition-3  CLEAN

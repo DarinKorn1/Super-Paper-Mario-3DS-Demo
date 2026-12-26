@@ -1,1 +1,1 @@
-func_800e47a8  wip/func_800e47a8  DUP    func_800e47a8: C defines its own evt_door_wp (.sbss, 0x4 bytes); the original code uses lbl_805ae020 (.sdata 0x805ae020) - two variables
+
