@@ -81,3 +81,43 @@
 - Pose heap: `hostAnimHeapSize()`: game's 0x238000 on the New 3DS, 1 MB on the Original 3DS, logged ("animation pose heap: 1024 KB (reduced for the Original 3DS)").
 - Pose-file conversion: NOT written. The /a/ file header (AnimPoseData, 0x1B0 bytes) and the anim table are known, but the arrays behind it (shapes, polygons, groups, samplers, visibility groups, group transforms, the delta/keyframe data of each animation) have no struct definitions yet: they are defined only by the readers animPoseDrawShape, animPoseMain, animPaperPoseDispSub, which are not decompiled. A converter now would be guesswork I could not check; it comes right after those readers exist (Claims line updated). animPoseEntry is already in the tree under SPM3DS_REAL_ANIM (marked usable by session B); I left the switch off, the animGroupBaseAsync stand-in stays (PENDING #48).
 - mapMain: Claims line asking session B to review wip/mapMain into wip/port-usable.
+
+## 2026-12-25 (evening): Pose file layout (animation files in files/a/) and converter
+
+Source: the decompiled readers in `src/animdrv.c` (renderProc, materialProc, evalProc, animPoseGetShapeIdx/GroupIdx), `src/filemgr.c` (the relocation of type 5 files), and the assembly of `animPoseMain` (delta/keyframe reader), `animSetMaterial_Texture` (sampler/texture reader) and `animPoseDrawShape` (only a wrapper around animPoseMain + renderProc). `animPaperPoseDispSub` (paper-pose draw) reads the same arrays; I did not read its assembly line by line (see "uncertain").
+Check: all 872 non-texture files of `files/a/` of the disc copy were parsed with this layout (script outside the repo, 859 pass every check; the 13 that do not are listed below).
+
+**File = AnimPoseData header 0x1B0, then arrays.** Offsets in the header are file offsets (filemgr adds the file base on load). All numbers big-endian on disc.
+| Header | Content |
+|---|---|
+| 0x000 u32 | size field (not the file size; unused by the game) |
+| 0x004 / 0x044 / 0x084 | three char[64]: model name, texture name, build time |
+| 0x0C4..0x14C | u32 flags, radius, height, f32 bbox[6], then counts (see animdrv.h) |
+| 0x14C..0x1AC | 24 u32 file offsets: shapes, polygons, positions, position idx, normals, normal idx, colours, colour idx, 8x texcoord idx, texcoords, tc transforms, samplers, textures, subshapes, visibility groups, group transform data, groups; 0x1AC anim table |
+
+**Arrays (element size, fields)**
+- shapes 0xA8: char name[0x40]; ranges {start,count} s32 at 0x40 pos, 0x48 nrm, 0x50 col, 0x58..0x98 tex[8]; 0x98 subshapeStart, 0x9C subshapeCount, 0xA0 blendType (0..3), 0xA4 cullMode (0..3). (certain: renderProc + checked ranges)
+- polygons 8: s32 start, s32 count (a polygon has `count` vertices; start indexes the index arrays, offset by the subshape's base). (certain)
+- positions / normals 12: 3 x f32. texcoords 8: 2 x f32. colours 4: RGBA bytes (no swap). (certain)
+- index arrays (position, normal, colour, 8 texcoord) 4 bytes per entry: u32 whose value is in the LOW 16 bits; the game reads the u16 at +2 (`(u16*)(s32*)p + 1`). Converted per 16-bit half so that read stays right on the little-endian 3DS. (certain)
+- tc transforms 0x18: u8 texture-index delta at +0 (3 pad bytes), f32 at +4,+8 (translate), +0xC,+0x10 (scale), +0x14 (rotation). Per pose a copy is kept and animPoseMain adds deltas (`stb` at +0, `fadds` at +4/+8). (certain)
+- samplers 8: s32 textureIdx, s32 wrapFlags (bit 0/2 = S, bit 1/3 = T handling in animSetMaterial_Texture). (certain)
+- textures 0x40: s32 +0 (0, unused), s32 +4 TPL texture index, s32 +8 type (1/2 = skip, >=10 = variants), char path[0x34] at +0xC (a path ending in ".tga": text, not swapped). The path text comes from the disc; the port never stores it. (+0 and the rest of +8 semantics: probable)
+- subshapes 0x6C: s32 texCoordCount +0; s32 +4 (1 in samples, unread by the readers I saw); s32 +8 tev type; s32 +0xC (0); s32 samplerData[8] at 0x10 (sampler index per texcoord, -1 unused); s8 texMap[8] at 0x30; s32 polygonStart +0x38, polygonCount +0x3C, posBase +0x40, nrmBase +0x44, colBase +0x48, texBase[8] +0x4C. (certain except +4/+0xC)
+- visibility groups: bytes (one s8 per group; count in header 0x13C). group transform data: f32, count at 0x140. (certain)
+- groups 0x58: char name[0x40]; s32 next +0x40, child +0x44, +0x48 (an index or -1: parent, probable), visibilityIdx +0x4C, transformIdx +0x50, isJoint +0x54. (certain except the meaning of +0x48; all values in range)
+- anim table 0x40: char name[0x3C], u32 +0x3C offset (from file start) of the anim data.
+
+**Anim data (offsets inside it are relative to the anim data's own start)**: header 0x5C = u32 size, u32 (1 in samples), counts at 0x08 keyframes, 0x0C position deltas, 0x10 normal deltas, 0x14 tc-transform deltas, 0x18 visibility deltas, 0x1C group-transform deltas, 0x20 type-8 entries; offsets at 0x24 loop data, 0x28 keyframes, 0x2C pos deltas, 0x30 nrm deltas, 0x34 tc deltas, 0x38 vis deltas, 0x3C group-transform deltas, 0x40 type-8; 0x44..0x5C six more words (floats and an int; kept as words, meaning unknown).
+- loop data 12: s32 flag (0 = clamp at last keyframe, else wrap), f32 loopStart, f32 loopEnd. (probable)
+- keyframes 0x2C: f32 time (non-decreasing, checked), then 5 pairs of s32 {start,count} into the five pools: position (unit 4 bytes), normal (4), tc transform (0xC), visibility (2), group transform (4). (certain: animPoseMain)
+- position / normal pool entry 4 bytes: u8 vertex index, s8 dx, dy, dz (read by `psq_l ... qr4` = signed bytes, scaled by the interpolation factor). Visibility pool entry 2 bytes: u8 group index, u8 delta. Group-transform pool entry 4 bytes: u8 index, s8 delta (qr4). (certain; no swap needed, all bytes)
+- tc-transform pool entry 12: u8 index, u8 delta (+1), 2 pad, f32 at +4, f32 at +8. (certain)
+- type-8 data 8: f32 time, s32 value (stored to pose+0x88). (probable)
+
+**Not read line by line / uncertain**: the second half of animPoseMain (the "forward" branch from line ~760 of its assembly: same formats, checked only by pattern), animPaperPoseDispSub, anim data words 0x44..0x5C, subshape +4 and +0xC, group +0x48 meaning. Files that do not fit: 13 of 872: 2 are not pose files (ag2tg.bin, vivian.bin: the converter refuses them), 11 `EFF_inseki`, `OFF_*` have empty texcoord-index arrays whose offsets are junk (harmless: arrays with count 0 are never followed) and OFF_hei_01b's shape/group tables overlap the next table in my size model (its element sizes differ or the counts are odd: such a file would be refused by the converter if it does not fit; to look at when it is used).
+
+**Converter**: `platform/3ds/game/pose_swap3ds.cpp` (`poseFileSwap3ds`), called from `platform/3ds/rvl/dvd.cpp` readFile for every whole-file read from a directory named `a` whose name does not end in `-` (before filemgr relocates the pointers). Two passes: check every array and anim block against the file size (nothing changed if any check fails), then convert. Test aid: empty file `sdmc:/spm/posetest` makes startup convert every pose file of `files/a` and check it in little-endian (`pose selftest:` log line).
+Check in Dolphin: not done; I checked the layout on the disc files themselves (the bytes Dolphin would show after loading), which is the same data and needs no emulator run. A live check will come when real animation is switched on (SPM3DS_REAL_ANIM).
+
+**Result of the self test (Azahar `--old3ds`, C++ converter + little-endian re-check, all 872 files of files/a):** 870 converted, 2 refused (ag2tg.bin, vivian.bin: not pose files), 869 pass the little-endian check (indices < counts with the u16 at +2, shape/subshape/group ranges, keyframe times non-decreasing, position floats plausible). `OFF_hei_01b` converts but fails the shape-range check: its tables do not fit my size model (shape table 0x348 bytes long but the next table starts 0x208 after it); it is an `OFF_` file, look at it only if the game ever loads it. The converter is hooked into the file read (dvd.cpp); nothing uses pose files yet (animGroupBaseAsync stand-in, SPM3DS_REAL_ANIM off), so the live check waits for real animation.
