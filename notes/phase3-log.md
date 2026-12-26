@@ -2106,3 +2106,9 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2952 | npcdrv.c | func_801cb274 | large | 1248 | yes | 100 | 10 | 4a1c8c0 | typed parameter and a next pointer in the shift-down loop |
 | 2953 | npcdrv.c | func_801cc150 | large | 1268 | yes | 100 | 11 | 89dba0b | rewritten with the shared hitbox/defense/timer inlines |
 | 2954 | npcdrv.c | npcEntryFromTemplate | large | 1184 | yes | 100 | 11 | 855b238 | drop item loop counts with its own index, total added before the id is stored |
+| 2955 | npcdrv.c | func_801b5214 | large | 1120 | incomplete | 99.96 | 14 | wip/func_801b5214-2 9752d34 | gave up at 14/14: colours passed by value as compound literals, halves written as / 2.0f, width and height computed before the flip offsets; statement order of the last edit chosen from the variant diffs |
+| 2956 | npcdrv.c | func_801b8064 | large | 1136 | yes | 100 | 8 | 70edd07 | shared part inlines (hit pos, defense, hit size) gave the exact code on the first try |
+| 2957 | npcdrv.c | func_801c45a4 | large | 1000 | yes | 100 | 10 | da0f5fc | explicit case 0/1 next to default gave the branch order; square root in its own local fixed the product operand order |
+| 2958 | npcdrv.c | func_801c8760 | large | 996 | yes | 100 | 9 | 441e33e | shared inline for the end-of-spin check; absolute value through npcAbs (separate register for the double result) |
+| 2959 | npcdrv.c | func_801ceb08 | large | 932 | yes | 100 | 11 | 6932e07 | floating step in its own inline (local order fixed the stack slots); plain truth tests on the timers fixed the compare order; shake / 8.0f |
+| 2960 | npcdrv.c | npcEntryFromSetupEnemy | large | 1128 | yes | 100 | 13 | 957bfde | whole struct assignment to an uninitialised local, local tribe id set in a switch with default, local direction; template and anim fields typed s32 |
