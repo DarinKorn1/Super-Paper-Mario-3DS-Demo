@@ -2085,3 +2085,4 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2931 | animdrv.c | animPoseDrawShape | large | 852 | yes | 100 | 4 | b56f2db | same shape as func_8004d96c with renderProc instead of dispProc |
 | 2932 | animdrv.c | animPoseEntry | large | 2380 | yes | 100 | 19 | 2827d21 | pragmas for no CSE/invariant/strength reduction; switch-shaped assert; find helper with id and pose out-parameters |
 | 2933 | animdrv.c | animPoseMain | large | 5180 | yes | 100 | 14 | c24bacd | hand-expanded delta loops, declaration order, explicit byte offset for the next keyframe |
+| 2934 | animdrv.c | animPaperPoseDispSub | large | 2336 | yes | 100 | 12 | ef041e8 | whole-struct GXColor copies keep the saved colours on the stack; const local copy of the pose parameter fixes the register order |

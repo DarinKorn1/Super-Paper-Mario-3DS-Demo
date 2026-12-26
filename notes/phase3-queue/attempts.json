@@ -1057,6 +1057,21 @@
   },
   "size": 120
  },
+ "animdrv:animPaperPoseDispSub": {
+  "builds": 12,
+  "cap": 12,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "whole-struct GXColor copies keep the saved colours on the stack; const local copy of the pose parameter fixes the register order",
+   "pct": 100.0,
+   "ref": "ef041e8",
+   "time": 1798256394
+  },
+  "size": 2336
+ },
  "animdrv:animPaperPoseEntry": {
   "builds": 4,
   "cap": 4,
