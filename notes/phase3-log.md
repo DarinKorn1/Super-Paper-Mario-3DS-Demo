@@ -2101,3 +2101,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2947 | npcdrv.c | npcUpdateSetupFile2To3 | large | 1180 | yes | 100 | 9 | 645fea3 | same pattern as 3To4/5To6: nested misc struct |
 | 2948 | npcdrv.c | npcUpdateSetupFile3To4 | large | 1284 | yes | 100 | 9 | 50d2168 | nested misc struct in the old enemy type gives the 8x unrolled copy |
 | 2949 | npcdrv.c | npcUpdateSetupFile4To5 | large | 1196 | yes | 100 | 9 | 6647531 | same pattern as 3To4/5To6: nested misc struct |
+| 2950 | npcdrv.c | func_801bce2c | large | 1664 | yes | 100 | 16 | e32fd1e | a separate local for the 0.1f added to base.y gives the original fp register numbering |
+| 2951 | npcdrv.c | func_801be9c4 | large | 1296 | yes | 100 | 13 | ed7fea4 | separate locals for the sine and for limit - dist; constant pool offset fixed with a filler |
+| 2952 | npcdrv.c | func_801cb274 | large | 1248 | yes | 100 | 10 | 4a1c8c0 | typed parameter and a next pointer in the shift-down loop |
+| 2953 | npcdrv.c | func_801cc150 | large | 1268 | yes | 100 | 11 | 89dba0b | rewritten with the shared hitbox/defense/timer inlines |
+| 2954 | npcdrv.c | npcEntryFromTemplate | large | 1184 | yes | 100 | 11 | 855b238 | drop item loop counts with its own index, total added before the id is stored |
