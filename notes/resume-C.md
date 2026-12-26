@@ -38,3 +38,4 @@
 - func_80060bc8 (eff_sub): near-miss `wip/func_80060bc8-2` 90.00% (4 builds; cap). Original keeps w in r4/i in r5 and RELOADS effsub_wp for the first store of the second loop; our compiler reuses the cached w (r6) whatever the form (local w, no local, declaration order). Not usable.
 - func_801215f0 (guide): near-miss `wip/func_801215f0-2` 99.43%, only f0/f1 numbering (5 forms: operand swap, += form (94%), temp local); row added to 15.8 as usable.
 - runMode1Main (guide): 87.49% after 2 builds (old wip form + moved after guideSetAnim); original inlines guideSetAnim with only r30/r31 saved (param reg reused for the string pointer), ours needs r29-r31. Abandoned, no branch.
+- kanjiGetWidth (fontmgr): old wip form 75.83% (one build). Original compares tag with the magic held in a register (lis/addi before the loop, cmpw) instead of the folded subis/cmplwi range trick, so the magic is not a compile-time literal there; not found yet. Abandoned, no branch.
