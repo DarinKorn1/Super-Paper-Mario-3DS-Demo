@@ -40,3 +40,4 @@ Updated 2026-12-23. Session A = classifier/tools, relF, value checks, NW4R.
 - 2026-12-25: func_8004e10c re-applied on master (wip/func_8004e10c-2, near-miss, same branch as func_8004ec64), 15.8 row added.
 - 2026-12-25: func_8019c234 rewritten on master (wip/func_8019c234-2, REG_ONLY, 6 builds), 15.8 row added.
 - 2026-12-25: func_802498f4 re-applied (wip/func_802498f4-2, near-miss, constants from sdata2 bytes, 3 builds), 15.8 row added.
+- 2026-12-25: mapSetPaperAmbColor (ORDER_ONLY) and mapResetPaperAmbColor (label only) on wip/mapPaperAmbColor-2; the old wip had a wrong default colour (0xFFFFFFFF, real 0x707070ff), 15.8 rows added.
