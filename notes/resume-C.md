@@ -43,3 +43,4 @@
 - func_80068254 (framedrv): near-miss `wip/func_80068254-2` 99.09%, register-only (wp/num r31<->r30); row in 15.8.
 - LANDED func_80069284 (framedrv, 100%, CONTAINED, lost 0): frameFindOv + __assert2 (0x2ba) + fp->callback = cb. Next: func_80068358.
 - func_80068358 (framedrv, 944 B): near-miss `wip/func_80068358-2` 98.94% LOGIC, not usable. Fixed vs old wip: header now FrameEntry* (name,x,y,w,h,poseName,s2) + evt_frame.c call reordered (same registers); first assert text is the pool one (no "masu"). Left: saved-register numbering of the inlined lookup (wp r30/num r27/entry r26/i r31), x/y kept in f28/f29 by the original (x = x - 304.0f in place) where ours uses f2/f1, colour bytes read from 4 separate sdata2 labels.
+- func_8012167c (guide): near-miss `wip/func_8012167c-2` 99.72% REG_ONLY (declaring Vec3 out before grav fixed the stack slots; left: f0/f1/f2 numbering of the 1.0+table sums, same as func_801215f0); row in 15.8.
