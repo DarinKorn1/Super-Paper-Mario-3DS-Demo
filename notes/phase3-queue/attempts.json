@@ -15552,15 +15552,23 @@
   "size": 1268
  },
  "npcdrv:func_801cc644": {
-  "builds": 8,
-  "cap": 8,
+  "builds": 11,
+  "cap": 11,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "dead Vec3 temp stores and 0.5 mul operand order not matched",
    "pct": 97.29448,
    "ref": "wip/func_801cc644 41c1c7d"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "npcPartHitPos inline, right target field (0x65c), / 2.0f, s8 character; const_order4 filler shrunk by 0x18 for its two vectors",
+   "pct": 100.0,
+   "ref": "f3cebee",
+   "time": 1798273567
   },
   "size": 652
  },
@@ -16318,15 +16326,23 @@
   "size": 3172
  },
  "npcdrv:npcAddPart": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 8,
+  "cap": 8,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "color/Vec3 stack temps hard to reproduce; frame size mismatch",
    "pct": 79.74675,
    "ref": "wip/npcAddPart 0a52a80"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "npcEntry's colour/scale idioms, mode copied as u16; const_order3 filler shrunk by 0x18 for its two vectors",
+   "pct": 100.0,
+   "ref": "01b7b43",
+   "time": 1798273957
   },
   "size": 616
  },
@@ -16357,23 +16373,24 @@
   "size": 96
  },
  "npcdrv:npcDelete": {
-  "builds": 14,
-  "cap": 14,
+  "builds": 24,
+  "cap": 24,
   "good_enough": false,
   "last": "differs",
   "previous": {
-   "logged": true,
-   "note": "wip form; wp/num register swap r27/r28 in inlined name lookup unresolved",
-   "pct": null,
-   "ref": "wip/npcDelete-2 2c22e48"
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "gave up at 14/14: all instructions match; the npc work pointer and the entry count sit in each other's registers (r28/r27) in the name search, over 500 variants tried",
    "pct": 99.86239,
    "ref": "wip/npcDelete-3 d39a542",
    "time": 1798270731
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 24/24: about 1000 more variants: only wp/num swapped (r28/r27) in the name search. Closest other form: npcWorkGetNum(wp) for the count plus a block-local stepping pointer in the sfx loop puts wp in r28 and the sfx loop right, but then i and num swap (r30/r27)",
+   "pct": null,
+   "ref": "wip/npcDelete-4 8255561",
+   "time": 1798272695
   },
   "size": 872
  },
@@ -16413,15 +16430,23 @@
   "size": 4128
  },
  "npcdrv:npcDispSub": {
-  "builds": 8,
-  "cap": 8,
+  "builds": 14,
+  "cap": 14,
   "good_enough": false,
-  "last": "build failed",
-  "result": {
+  "last": "differs",
+  "previous": {
    "logged": true,
    "note": "gave up at 8/8: saved register numbering of params differs; header prototypes for npcDispSub/mtx_setup changed",
    "pct": null,
    "ref": "wip/npcDispSub 44c07bb"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 14/14: gave up at 14/14: only the order of two parameter copies at entry differs (original mr r25,r4 before mr r31,r3). Fixed on the way: ((char *) (name = buf))[len - 1] = 0, colour passed by address",
+   "pct": 99.89189,
+   "ref": "wip/npcDispSub-2 a7be029",
+   "time": 1798273319
   },
   "size": 740
  },
@@ -17017,28 +17042,44 @@
   "size": 176
  },
  "npcdrv:npcUpdateSetupFile0To1": {
-  "builds": 8,
-  "cap": 8,
-  "good_enough": false,
-  "last": "differs",
-  "result": {
+  "builds": 9,
+  "cap": 9,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "previous": {
    "logged": true,
    "note": "100-group copy loop matched; tail copy/regalloc after loop differs",
    "pct": 69.74619,
    "ref": "wip/npcUpdateSetupFile0To1 a37fdd9"
   },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "sibling pattern with SetupEnemyV0/V1; only r5/r6 swapped in the unrolled copy's remainder (index scaled in place vs into a new register)",
+   "pct": 99.467,
+   "ref": "wip/npcUpdateSetupFile0To1-2 d17a291",
+   "time": 1798272926
+  },
   "size": 788
  },
  "npcdrv:npcUpdateSetupFile1To2": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 7,
+  "cap": 7,
   "good_enough": false,
-  "last": "differs",
-  "result": {
+  "last": "no differing lines",
+  "previous": {
    "logged": true,
    "note": "struct copy loop emitted as 8-byte/iter not 0x70/iter; could not find source form",
    "pct": 49.20625,
    "ref": "wip/npcUpdateSetupFile1To2 8507dc2"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "sibling pattern: whole-struct copy to a local array, plain nested loops (the compiler unrolls)",
+   "pct": 100.0,
+   "ref": "f0bd6ab",
+   "time": 1798273752
   },
   "size": 640
  },
