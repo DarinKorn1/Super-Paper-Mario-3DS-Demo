@@ -42,3 +42,4 @@ Updated 2026-12-23. Session A = classifier/tools, relF, value checks, NW4R.
 - 2026-12-25: func_802498f4 re-applied (wip/func_802498f4-2, near-miss, constants from sdata2 bytes, 3 builds), 15.8 row added.
 - 2026-12-25: mapSetPaperAmbColor (ORDER_ONLY) and mapResetPaperAmbColor (label only) on wip/mapPaperAmbColor-2; the old wip had a wrong default colour (0xFFFFFFFF, real 0x707070ff), 15.8 rows added.
 - 2026-12-25: marioPaperOn re-applied (wip/marioPaperOn-2, ORDER_ONLY, 2 builds), 15.8 row added. func_8012244c re-applied: only labels differ per fdiff, merge dry-run of nw4r/land6 queued (waiting for the merge lock).
+- 2026-12-25: func_8012244c: merge dry-run REFUSED (marioReInit lost through pool shift, function itself not exact); kept as wip/func_8012244c-2, 15.8 row added. Nothing pushed to master.
