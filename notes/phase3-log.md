@@ -2097,3 +2097,7 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2943 | animdrv.c | animSetMaterial_Texture | large | 1644 | yes | 100 | 14 | f0acad9 | printf takes two more arguments (texture offset, texture id); locals at function scope in register order; unsigned k * 3 matrix index |
 | 2944 | animdrv.c | dispProc | large | 948 | yes | 100 | 4 | 042b44d | 3x3 smoothing matrix update is a nested loop that MWCC unrolls; that fixed the float registers |
 | 2945 | animdrv.c | func_8004cfa8 | medium | 288 | yes | 100 | 4 | 8847a67 | rotY tested as a plain float truth value, as in _animPoseDrawMtx |
+| 2946 | npcdrv.c | func_801be9c4 | large | 1296 | functionally complete | 99.91 | 10 | wip/func_801be9c4-2 0f9e6ae | dead-store Vec3 mids, npcHitWidth/Depth inline inside the sums, !(a < b) compare |
+| 2947 | npcdrv.c | npcUpdateSetupFile2To3 | large | 1180 | yes | 100 | 9 | 645fea3 | same pattern as 3To4/5To6: nested misc struct |
+| 2948 | npcdrv.c | npcUpdateSetupFile3To4 | large | 1284 | yes | 100 | 9 | 50d2168 | nested misc struct in the old enemy type gives the 8x unrolled copy |
+| 2949 | npcdrv.c | npcUpdateSetupFile4To5 | large | 1196 | yes | 100 | 9 | 6647531 | same pattern as 3To4/5To6: nested misc struct |

@@ -1,2 +1,2 @@
-3110 exact functions in 155 files checked; 0 findings
+3265 exact functions in 159 files checked; 0 findings
 
