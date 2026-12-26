@@ -4,9 +4,9 @@ Cumulative branch of hand-reviewed "usable for the port" near-misses (rules: CLA
 Never merged into master. Session D takes everything from it.
 
 - Created: 2026-12-24 (session B); rebuilt 2026-12-24 on the current master
-- Base master commit: c5f85e7 (merged in 2026-12-25)
-- Branch head: 694cbd0 (check `git log -1 origin/wip/port-usable` after later updates)
-- Last full build: checksums main.dol OK, relF.rel OK; 0 exact functions dropped against the clean-master snapshot (3,248 exact);
+- Base master commit: ff134fd (merged in 2026-12-25)
+- Branch head: 66ba9f7 (check `git log -1 origin/wip/port-usable` after later updates)
+- Last full build: checksums main.dol OK, relF.rel OK; 0 exact functions dropped (3,264 exact in the branch report);
   `check_values.py --unit` 0 findings on hitdrv, hud, mapdrv, seq_mapchange, parse, animdrv
 
 ## Functions
@@ -19,9 +19,8 @@ Never merged into master. Session D takes everything from it.
 | seq_mapChangeMain | seq_mapchange | 99.11 | wip/seq_mapChangeMain (76347aa) | USABLE, hand-reviewed |
 | getTag | parse | 99.55 | wip/getTag-2 (74a5848) | USABLE, hand-reviewed |
 | parseGet1Next | parse | 99.71 | wip/parseGet1Next-3 (0e926bf) | USABLE, hand-reviewed |
-| animGroupBaseAsync | animdrv | 99.68 | wip/animGroupBaseAsync-2 (795f2f9) | USABLE, hand-reviewed |
 
-All earlier members are now exact on master, so they come from master and are no longer spliced here: msgAnalize, msgDisp,
+All earlier members are now exact on master, so they come from master and are no longer spliced here: animGroupBaseAsync (bf54be7), msgAnalize, msgDisp,
 msgWindow_disp, selectWindow_Disp, renderProc, func_8019b0dc, func_8006a3ac, func_80067c94, func_8006a1b0, func_800680a4,
 func_80069a48. `mapMain` (655cab1), `animPoseEntry` (2827d21) and `animPoseDrawShape` (b56f2db) were finished exact on
 master on 2026-12-25 and arrive the same way (port notes: boot-path 15.8). Not included: msgDispKeyWait (below the bar, session C's).
