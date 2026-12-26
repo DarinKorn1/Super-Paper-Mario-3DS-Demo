@@ -38,3 +38,4 @@ Updated 2026-12-23. Session A = classifier/tools, relF, value checks, NW4R.
 - 2026-12-25 (user: move to first-map functions): func_8004ec64 (bgdrv background draw callback, 2,264 B) written from the m2c draft, near-miss 88 of 581 lines differ, COSMETIC_MIX (ORDER; REG), pushed as wip/func_8004ec64 and added to boot-path 15.8. Claim released.
 - 2026-12-25: lightEntry re-based on master (wip/lightEntry-2, 8 builds, LOGIC by classifier: attn table address computation; hand-reviewed same behaviour), 15.8 row added.
 - 2026-12-25: func_8004e10c re-applied on master (wip/func_8004e10c-2, near-miss, same branch as func_8004ec64), 15.8 row added.
+- 2026-12-25: func_8019c234 rewritten on master (wip/func_8019c234-2, REG_ONLY, 6 builds), 15.8 row added.
