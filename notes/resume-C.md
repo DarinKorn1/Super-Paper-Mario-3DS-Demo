@@ -41,3 +41,4 @@
 - kanjiGetWidth (fontmgr): old wip form 75.83% (one build). Original compares tag with the magic held in a register (lis/addi before the loop, cmpw) instead of the folded subis/cmplwi range trick, so the magic is not a compile-time literal there; not found yet. Abandoned, no branch.
 - LANDED mobjNameToPtr (mobjdrv, 100%, check_values 0 findings, CONTAINED, lost 0). The 99.96% was a pool offset: the real assert text is "i < n" (not "count") plus its own SJIS message ("... [ %s ]"), added as entry 19 to mobjdrv_c_string_order. Lesson: when the second string offset is off, compare the pool_list offsets against the original assert text.
 - func_80068254 (framedrv): near-miss `wip/func_80068254-2` 99.09%, register-only (wp/num r31<->r30); row in 15.8.
+- LANDED func_80069284 (framedrv, 100%, CONTAINED, lost 0): frameFindOv + __assert2 (0x2ba) + fp->callback = cb. Next: func_80068358.
