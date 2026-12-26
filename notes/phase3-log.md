@@ -2086,3 +2086,8 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2932 | animdrv.c | animPoseEntry | large | 2380 | yes | 100 | 19 | 2827d21 | pragmas for no CSE/invariant/strength reduction; switch-shaped assert; find helper with id and pose out-parameters |
 | 2933 | animdrv.c | animPoseMain | large | 5180 | yes | 100 | 14 | c24bacd | hand-expanded delta loops, declaration order, explicit byte offset for the next keyframe |
 | 2934 | animdrv.c | animPaperPoseDispSub | large | 2336 | yes | 100 | 12 | ef041e8 | whole-struct GXColor copies keep the saved colours on the stack; const local copy of the pose parameter fixes the register order |
+| 2935 | animdrv.c | _animPoseDrawMtx | large | 1888 | yes | 100 | 8 | 5f0c4a2 | reused wip -2; else-branch zero test is if (rotY): swaps the fcmpu operands |
+| 2936 | animdrv.c | animPoseSetEffect | large | 1412 | yes | 100 | 8 | 890e9e4 | two-level checked-pointer inline (check + getter) and the release step taking the pose pointer fixed the last register swap |
+| 2937 | animdrv.c | animPoseSetEffectAnim | medium | 540 | yes | 100 | 3 | 2637d40 | animPoseSetAnim body as a static inline; the effect id is read from pose->unknown_0x98 twice, not kept in a local |
+| 2938 | animdrv.c | animPoseSetLocalTime | medium | 520 | yes | 100 | 3 | 89d6e72 | pose pointers come from the checked-pointer inline and wp is not cached by hand (the compiler caches it) |
+| 2939 | animdrv.c | textureGroupEntry | medium | 320 | yes | 100 | 8 | 8212bd5 | the free slot has its own pointer local (freeGroup, declared last), not the search loop's group |

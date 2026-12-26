@@ -952,16 +952,24 @@
   "size": 1752
  },
  "animdrv:_animPoseDrawMtx": {
-  "builds": 7,
-  "cap": 7,
+  "builds": 8,
+  "cap": 8,
   "good_enough": true,
   "last": "only numbering/labels/pool",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "reused animDrawPoseMain inline (moved earlier); locals declared data,animData,param3,param4 then assigned; separate stage copy of xluStage; header prototype added",
    "pct": 99.97881,
    "ref": "wip/_animPoseDrawMtx 8d311e2",
    "time": 1797314468
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "reused wip -2; else-branch zero test is if (rotY): swaps the fcmpu operands",
+   "pct": 100.0,
+   "ref": "5f0c4a2",
+   "time": 1798257338
   },
   "size": 1888
  },
@@ -1462,10 +1470,10 @@
   "last": "differs",
   "result": {
    "logged": true,
-   "note": "register-only diff left (pose r31 vs effect id r30); helpers: animPaperPoseRelease and animPoseSetMaterialLightFlagOn/Off inlined, new inline for the paper pose entry",
-   "pct": 99.57507,
-   "ref": "wip/animPoseSetEffect de4ea6c",
-   "time": 1797313979
+   "note": "two-level checked-pointer inline (check + getter) and the release step taking the pose pointer fixed the last register swap",
+   "pct": 100.0,
+   "ref": "890e9e4",
+   "time": 1798258259
   },
   "size": 1412
  },
@@ -1476,10 +1484,10 @@
   "last": "only numbering/labels/pool",
   "result": {
    "logged": true,
-   "note": "animPoseSetAnim body inlined by hand under dont_inline (keeps func_80042ec8 as call); only register numbering differs for effect id/pose",
-   "pct": 99.14815,
-   "ref": "wip/animPoseSetEffectAnim 654105e",
-   "time": 1797139718
+   "note": "animPoseSetAnim body as a static inline; the effect id is read from pose->unknown_0x98 twice, not kept in a local",
+   "pct": 100.0,
+   "ref": "2637d40",
+   "time": 1798258504
   },
   "size": 540
  },
@@ -1560,10 +1568,10 @@
   "last": "only numbering/labels/pool",
   "result": {
    "logged": true,
-   "note": "register swap only (work ptr r30 / pose r31 swapped); inlined animTimeGetTime, (u64)(16.666666f*time), added OSTime unknown_0x90 to AnimPose",
-   "pct": 99.15385,
-   "ref": "wip/animPoseSetLocalTime 54d0d16",
-   "time": 1797139620
+   "note": "pose pointers come from the checked-pointer inline and wp is not cached by hand (the compiler caches it)",
+   "pct": 100.0,
+   "ref": "89d6e72",
+   "time": 1798257838
   },
   "size": 520
  },
@@ -2038,10 +2046,10 @@
   "regime": 2,
   "result": {
    "logged": true,
-   "note": "needed msl/stdio include; free-slot inline helper; group reg r29 vs r27 in free path only",
-   "pct": 99.625,
-   "ref": "wip/textureGroupEntry-2 efabe20",
-   "time": 1797915765
+   "note": "the free slot has its own pointer local (freeGroup, declared last), not the search loop's group",
+   "pct": 100.0,
+   "ref": "8212bd5",
+   "time": 1798257600
   },
   "size": 320
  },
