@@ -45,3 +45,4 @@ Updated 2026-12-23. Session A = classifier/tools, relF, value checks, NW4R.
 - 2026-12-25: func_8012244c: merge dry-run REFUSED (marioReInit lost through pool shift, function itself not exact); kept as wip/func_8012244c-2, 15.8 row added. Nothing pushed to master.
 - 2026-12-25: npcUpdateSetupFile re-applied (wip/npcUpdateSetupFile-2, branch layout near-miss), row added.
 - 2026-12-25: func_8002ea54 EXACT, landed (origin/master contains it; 3,269 exact, 0 lost). Fix: declaration order i,count,entry; string-order helper extended to the original pool layout.
+- 2026-12-25: mot_walk func_80119040 + func_80119584 re-applied on master as wip/mot_walk-2 (near-misses; fixed R_1/W_1 swap, string-order helper), rows added.
