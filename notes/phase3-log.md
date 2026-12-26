@@ -2082,3 +2082,6 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2928 | npcdrv.c | func_801c4afc | large | 1604 | yes | 100 | 14 | 43ab0dc | switch tree pivots gave away an explicit empty case 0xb2-0xb3; w/d swap through a temp |
 | 2929 | npcdrv.c | func_801d1580 | large | 1564 | yes | 100 | 12 | fae3fa9 | struct {delta, query} for the frame, reversed inline args for load order, pool filler const_order4 |
 | 2930 | npcdrv.c | npcUpdateSetupFile5To6 | large | 1304 | yes | 100 | 9 | 6caec56 | version 5 enemy needs a nested misc struct (memberwise copy, which makes the compiler unroll the copy loop by 8); inner loop for unitWork |
+| 2931 | animdrv.c | animPoseDrawShape | large | 852 | yes | 100 | 4 | b56f2db | same shape as func_8004d96c with renderProc instead of dispProc |
+| 2932 | animdrv.c | animPoseEntry | large | 2380 | yes | 100 | 19 | 2827d21 | pragmas for no CSE/invariant/strength reduction; switch-shaped assert; find helper with id and pose out-parameters |
+| 2933 | animdrv.c | animPoseMain | large | 5180 | yes | 100 | 14 | c24bacd | hand-expanded delta loops, declaration order, explicit byte offset for the next keyframe |

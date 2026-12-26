@@ -1142,16 +1142,24 @@
   "size": 1928
  },
  "animdrv:animPoseDrawShape": {
-  "builds": 3,
-  "cap": 3,
-  "good_enough": true,
-  "last": "only numbering/labels/pool",
-  "result": {
+  "builds": 4,
+  "cap": 4,
+  "good_enough": false,
+  "last": "no differing lines",
+  "previous": {
    "logged": true,
    "note": "functionally complete: register numbering only; inline paper-pose buffer setup around animPoseMain",
    "pct": 98.80282,
    "ref": "wip/animPoseDrawShape df65536",
    "time": 1797140455
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "same shape as func_8004d96c with renderProc instead of dispProc",
+   "pct": 100.0,
+   "ref": "b56f2db",
+   "time": 1798252289
   },
   "size": 852
  },
@@ -1163,10 +1171,10 @@
   "regime": 2,
   "result": {
    "logged": true,
-   "note": "gave up at 19/20: huge; testAlloc inlined 1 recursion level via macro + dont_inline; opt_common_subs/opt_loop_invariants off fix wp reloads and non-ctr loop; left: pose/releaseType register swap (r29/r31) and assert beq+b shape",
-   "pct": 94.65714,
-   "ref": "wip/animPoseEntry 378f6ae",
-   "time": 1797897922
+   "note": "pragmas for no CSE/invariant/strength reduction; switch-shaped assert; find helper with id and pose out-parameters",
+   "pct": 100.0,
+   "ref": "2827d21",
+   "time": 1798253206
   },
   "size": 2380
  },
@@ -1323,6 +1331,21 @@
    "time": 1797138460
   },
   "size": 316
+ },
+ "animdrv:animPoseMain": {
+  "builds": 14,
+  "cap": 14,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "hand-expanded delta loops, declaration order, explicit byte offset for the next keyframe",
+   "pct": 100.0,
+   "ref": "c24bacd",
+   "time": 1798255222
+  },
+  "size": 5180
  },
  "animdrv:animPosePeraOff": {
   "builds": 1,
@@ -12172,6 +12195,21 @@
    "time": 1798126295
   },
   "size": 8840
+ },
+ "mapdrv:mapMain": {
+  "builds": 1,
+  "cap": 1,
+  "good_enough": false,
+  "last": "only numbering/labels/pool",
+  "regime": 2,
+  "result": {
+   "logged": false,
+   "note": "time picked by an inline helper; declaration order; explicit byte offset for the material triples",
+   "pct": 100.0,
+   "ref": "655cab1",
+   "time": 1798252705
+  },
+  "size": 1228
  },
  "mapdrv:mapSearchDmdJointSub2": {
   "builds": 2,
