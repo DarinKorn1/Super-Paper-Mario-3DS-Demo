@@ -606,6 +606,7 @@ Not worked during phase 3. Older near-misses from before 2026-11-25 are the rows
 | msgAnalize | msgdrv.c | 6800 | 99.54%, wip/msgAnalize-2 8dfac14 |
 | func_801bce2c | npcdrv.c | 1664 | 99.95%, wip/func_801bce2c-2 3cc3d4a |
 | func_801b5214 | npcdrv.c | 1120 | 99.96%, wip/func_801b5214-2 9752d34 |
+| npcDelete | npcdrv.c | 872 | 99.86%, wip/npcDelete-3 d39a542 |
 <!-- retry-end -->
 
 - `seq_game.c`: `loadMapdataBin` is exact only with a made-up helper `seqGameStringPoolPad()` (holds the string "p_wii_" in place). Remove it once the earlier function using that string is decompiled, and before linking the file.

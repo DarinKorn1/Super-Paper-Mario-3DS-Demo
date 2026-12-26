@@ -13749,15 +13749,23 @@
   "size": 1784
  },
  "npcdrv:func_801b20dc": {
-  "builds": 8,
-  "cap": 8,
-  "good_enough": false,
-  "last": "differs",
-  "result": {
+  "builds": 13,
+  "cap": 13,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "previous": {
    "logged": true,
    "note": "float zero cmp order fixed with decl order; rest label/pool only; header UNKNOWN_FUNCTION changed to prototype",
    "pct": 94.68889,
    "ref": "wip/func_801b20dc 8b7ab0c"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "near-miss 94.69%; fabs casts, zero-first compare, and storing the distance back into the limit before keeping the player",
+   "pct": 100.0,
+   "ref": "46d32d7",
+   "time": 1798270283
   },
   "size": 900
  },
@@ -13909,23 +13917,24 @@
   "size": 252
  },
  "npcdrv:func_801b5214": {
-  "builds": 14,
-  "cap": 14,
+  "builds": 17,
+  "cap": 17,
   "good_enough": false,
   "last": "differs",
   "previous": {
-   "logged": true,
-   "note": "stack layout/frame 0x10 smaller than original; color temp slots and vec order not resolved",
-   "pct": 87.53214,
-   "ref": "wip/func_801b5214 f75fc5f"
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "gave up at 14/14: colours passed by value as compound literals, halves written as / 2.0f, width and height computed before the flip offsets; statement order of the last edit chosen from the variant diffs",
    "pct": 99.96429,
    "ref": "wip/func_801b5214-2 9752d34",
    "time": 1798268090
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "near-miss 99.96%; the half-height local had to be assigned twice (difference, then fabsf/2) so it gets f31",
+   "pct": 100.0,
+   "ref": "36be808",
+   "time": 1798269963
   },
   "size": 1120
  },
@@ -14037,15 +14046,23 @@
   "size": 5592
  },
  "npcdrv:func_801bb6fc": {
-  "builds": 8,
-  "cap": 8,
-  "good_enough": false,
-  "last": "differs",
-  "result": {
+  "builds": 10,
+  "cap": 10,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "previous": {
    "logged": true,
    "note": "Frame too big (extra Vec3 temps), stack layout and Vec3 copies not matched",
    "pct": 92.65385,
    "ref": "wip/func_801bb6fc f98be2e"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "near-miss 92.65%; the shared npcPartHitPos/npcPartFind inlines and declaring the part pointer after the best-hit values fixed it",
+   "pct": 100.0,
+   "ref": "da0cf7e",
+   "time": 1798270991
   },
   "size": 832
  },
@@ -14199,15 +14216,23 @@
   "size": 1460
  },
  "npcdrv:func_801bde20": {
-  "builds": 8,
-  "cap": 8,
+  "builds": 10,
+  "cap": 10,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "frame layout: dir/pos Vec3 slot order; hoisted copies",
    "pct": 74.82266,
    "ref": "wip/func_801bde20 8428ca3"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "near-miss 74.82%; compound literals for the start position and direction of each of the three hit checks",
+   "pct": 100.0,
+   "ref": "595809c",
+   "time": 1798271251
   },
   "size": 812
  },
@@ -14888,10 +14913,10 @@
   "regime": 2,
   "result": {
    "logged": true,
-   "note": "part box locals shared at function scope fixed the float registers; const_order3 filler fixes the pool offset",
+   "note": "re-measured after npcReadSetupFile: const_order3 filler 0x16c -> 0x14f restores the constant pool offsets",
    "pct": 100.0,
-   "ref": "148fcb9",
-   "time": 1798119419
+   "ref": "8911b31",
+   "time": 1798272085
   },
   "size": 5288
  },
@@ -16332,15 +16357,23 @@
   "size": 96
  },
  "npcdrv:npcDelete": {
-  "builds": 8,
-  "cap": 8,
+  "builds": 14,
+  "cap": 14,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "wip form; wp/num register swap r27/r28 in inlined name lookup unresolved",
    "pct": null,
    "ref": "wip/npcDelete-2 2c22e48"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 14/14: all instructions match; the npc work pointer and the entry count sit in each other's registers (r28/r27) in the name search, over 500 variants tried",
+   "pct": 99.86239,
+   "ref": "wip/npcDelete-3 d39a542",
+   "time": 1798270731
   },
   "size": 872
  },
@@ -16820,15 +16853,23 @@
   "size": 32
  },
  "npcdrv:npcReadSetupFile": {
-  "builds": 6,
-  "cap": 6,
-  "good_enough": false,
-  "last": "differs",
-  "result": {
+  "builds": 9,
+  "cap": 9,
+  "good_enough": true,
+  "last": "only numbering/labels/pool",
+  "previous": {
    "logged": true,
    "note": "gave up at 6/8: table copy inside loop; string pool base differs, 6 lines short unknown",
    "pct": 95.975,
    "ref": "wip/npcReadSetupFile f88a328"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "near-miss 95.97%; -1 compare as s32 and counter declared before the enemy pointer; also drops the constant-order filler that func_801bde20 now replaces",
+   "pct": 100.0,
+   "ref": "062674b",
+   "time": 1798271498
   },
   "size": 800
  },
