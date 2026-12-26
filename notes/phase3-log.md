@@ -2091,3 +2091,9 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2937 | animdrv.c | animPoseSetEffectAnim | medium | 540 | yes | 100 | 3 | 2637d40 | animPoseSetAnim body as a static inline; the effect id is read from pose->unknown_0x98 twice, not kept in a local |
 | 2938 | animdrv.c | animPoseSetLocalTime | medium | 520 | yes | 100 | 3 | 89d6e72 | pose pointers come from the checked-pointer inline and wp is not cached by hand (the compiler caches it) |
 | 2939 | animdrv.c | textureGroupEntry | medium | 320 | yes | 100 | 8 | 8212bd5 | the free slot has its own pointer local (freeGroup, declared last), not the search loop's group |
+| 2940 | animdrv.c | animGroupBaseAsync | medium | 328 | yes | 100 | 6 | bf54be7 | name lookup is an inline; loop steps the entry pointer before the counter |
+| 2941 | animdrv.c | animPoseDisp_MakeExtTexture | large | 4372 | yes | 100 | 7 | ff134fd | whole AnimPose saved by a member by member struct copy (needs the fully typed struct); search helper keeps the release type as bool |
+| 2942 | animdrv.c | animSetMaterial_ChangeTexture | medium | 324 | yes | 100 | 10 | 1e418de | printf takes the texture offset as argument; texture type kept in a local for the compare order |
+| 2943 | animdrv.c | animSetMaterial_Texture | large | 1644 | yes | 100 | 14 | f0acad9 | printf takes two more arguments (texture offset, texture id); locals at function scope in register order; unsigned k * 3 matrix index |
+| 2944 | animdrv.c | dispProc | large | 948 | yes | 100 | 4 | 042b44d | 3x3 smoothing matrix update is a nested loop that MWCC unrolls; that fixed the float registers |
+| 2945 | animdrv.c | func_8004cfa8 | medium | 288 | yes | 100 | 4 | 8847a67 | rotY tested as a plain float truth value, as in _animPoseDrawMtx |

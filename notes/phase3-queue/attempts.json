@@ -1002,10 +1002,10 @@
   "regime": 2,
   "result": {
    "logged": true,
-   "note": "good-enough: only stack-buffer order and loop increment order differ; likely fix: declare searchName before entryName and write entry += 0x20 before i += 0x20",
-   "pct": 99.68293,
-   "ref": "wip/animGroupBaseAsync-2 795f2f9",
-   "time": 1797915348
+   "note": "name lookup is an inline; loop steps the entry pointer before the counter",
+   "pct": 100.0,
+   "ref": "bf54be7",
+   "time": 1798259950
   },
   "size": 328
  },
@@ -1135,6 +1135,21 @@
    "time": 1797140996
   },
   "size": 996
+ },
+ "animdrv:animPoseDisp_MakeExtTexture": {
+  "builds": 7,
+  "cap": 7,
+  "good_enough": false,
+  "last": "differs",
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "whole AnimPose saved by a member by member struct copy (needs the fully typed struct); search helper keeps the release type as bool",
+   "pct": 100.0,
+   "ref": "ff134fd",
+   "time": 1798261298
+  },
+  "size": 4372
  },
  "animdrv:animPoseDraw": {
   "builds": 1,
@@ -1716,30 +1731,46 @@
   "size": 340
  },
  "animdrv:animSetMaterial_ChangeTexture": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 10,
+  "cap": 10,
   "good_enough": false,
-  "last": "differs",
-  "result": {
+  "last": "no differing lines",
+  "previous": {
    "logged": true,
    "note": "enum-like raw int args via function-pointer casts on GXLoadTexObj/GXSetTexCoordGen2; left: reversed index layerIds[count-i-1] codegen (add+lwz -4) and register order; variants hit cap",
    "pct": 95.987656,
    "ref": "wip/animSetMaterial_ChangeTexture 6585dcc",
    "time": 1797138782
   },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "printf takes the texture offset as argument; texture type kept in a local for the compare order",
+   "pct": 100.0,
+   "ref": "1e418de",
+   "time": 1798260455
+  },
   "size": 324
  },
  "animdrv:animSetMaterial_Texture": {
-  "builds": 8,
-  "cap": 8,
+  "builds": 14,
+  "cap": 14,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "jump table so no m2c draft; variants fixed switch and index forms; first-loop register order and one lwzx/add order remain",
    "pct": 98.80292,
    "ref": "wip/animSetMaterial_Texture 40f8768",
    "time": 1797314276
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "printf takes two more arguments (texture offset, texture id); locals at function scope in register order; unsigned k * 3 matrix index",
+   "pct": 100.0,
+   "ref": "f0acad9",
+   "time": 1798260654
   },
   "size": 1644
  },
@@ -1786,16 +1817,24 @@
   "size": 48
  },
  "animdrv:dispProc": {
-  "builds": 3,
-  "cap": 3,
+  "builds": 4,
+  "cap": 4,
   "good_enough": true,
   "last": "only numbering/labels/pool",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "registers fixed by local decl order mtx, smooth, ofs; left: 0.04 lerp constant goes to f0 instead of f2 in the 3x3 smoothing block (try other lerp form)",
    "pct": 98.12236,
    "ref": "wip/dispProc 3aa904d",
    "time": 1797140799
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "3x3 smoothing matrix update is a nested loop that MWCC unrolls; that fixed the float registers",
+   "pct": 100.0,
+   "ref": "042b44d",
+   "time": 1798259383
   },
   "size": 948
  },
@@ -1926,16 +1965,24 @@
   "size": 632
  },
  "animdrv:func_8004cfa8": {
-  "builds": 3,
-  "cap": 3,
+  "builds": 4,
+  "cap": 4,
   "good_enough": true,
   "last": "only numbering/labels/pool",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "only diff is fcmpu operand order on the rotY vs 0.0f compare; try zero in a local (z = 0.0f) per BRIEF trick",
    "pct": 99.861115,
    "ref": "wip/func_8004cfa8 f09597b",
    "time": 1797138197
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "rotY tested as a plain float truth value, as in _animPoseDrawMtx",
+   "pct": 100.0,
+   "ref": "8847a67",
+   "time": 1798260830
   },
   "size": 288
  },
