@@ -44,7 +44,20 @@ else:
 
 
 def run(cmd, timeout=3600, cwd=None):
-    return subprocess.run(cmd, cwd=cwd or dec, capture_output=True, text=True, errors='replace', timeout=timeout)
+    """Run a child; on timeout stop the whole process tree this script started (nothing else), release the lock, refuse."""
+    p = subprocess.Popen(cmd, cwd=cwd or dec, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, errors='replace')
+    try:
+        out, err = p.communicate(timeout=timeout)
+    except subprocess.TimeoutExpired:
+        # taskkill /T stops the tree rooted at our own child (ninja and its compilers), not any other process
+        subprocess.run(['taskkill', '/F', '/T', '/PID', str(p.pid)], capture_output=True)
+        try:
+            p.communicate(timeout=30)
+        except Exception:
+            pass
+        drop_lock()
+        sys.exit(f"REFUSED: {cmd[0]} timed out after {timeout}s; the process tree it started (pid {p.pid}) was stopped and the merge lock released. Nothing pushed.")
+    return subprocess.CompletedProcess(cmd, p.returncode, out, err)
 
 
 LOCK = Path('C:/Users/ender/SPM_harness/merge.lock')
