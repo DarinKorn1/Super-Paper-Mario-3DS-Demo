@@ -2131,3 +2131,11 @@ Rows 1-852 are in `notes/archive/phase3-results.md`. **Append only** (`python -I
 | 2977 | npcdrv.c | npcDelete | large | 872 | incomplete | 99.86 | 33 | wip/npcDelete-5 cd53bb3 | gave up at 33/34: only wp/num registers swapped (r28/r27); colouring depends on the sfx loop shape and wp/num/i declaration order, about 700 variants tried |
 | 2978 | npcdrv.c | npcDispSub | large | 740 | incomplete | 99.89 | 24 | wip/npcDispSub-3 59e11be | gave up at 24/24: only the order of two parameter copies at entry (mr r25,r4 before mr r31,r3); ~290 variants of copies, types, inlines, reuse tried; only an extra 2nd call argument computed from npc moves it |
 | 2979 | npcdrv.c | npcUpdateSetupFile0To1 | large | 788 | yes | 100 | 13 | faf13cb | an oldFile pointer local fixed the r5/r6 swap in the remainder loop |
+| 2980 | npcdrv.c | func_801b0264 | medium | 540 | functionally complete | 99.70 | 8 | wip/func_801b0264-2 4a7bef0 | gave up at 8/8: only r30/r31 swapped (mp and flip); locked by good-enough before the 84-variant build ran |
+| 2981 | npcdrv.c | func_801b33a0 | medium | 476 | yes | 100 | 9 | 0751301 | angle in a local stored before and after the timers; npcPartFind inline; chained zero |
+| 2982 | npcdrv.c | func_801be7c8 | medium | 508 | yes | 100 | 8 | bbc243d | npcIs3d inline twice; moveMode 5/6/7 as an or-list |
+| 2983 | npcdrv.c | func_801cd404 | medium | 484 | yes | 100 | 9 | 94a0665 | hit position dead stores (inline with y/z locals declared before v); compound literals; const_order4 filler -0x18 |
+| 2984 | npcdrv.c | func_801ceeac | medium | 500 | yes | 100 | 8 | 9d2431b | locals initialised after the early return; range switch on tribeId; if/else instead of ?: |
+| 2985 | npcdrv.c | func_801d1240 | medium | 484 | yes | 100 | 9 | 4f65737 | npcPartGetDefense inline; result local declared last |
+| 2986 | npcdrv.c | npcTimerDisp | medium | 464 | yes | 100 | 9 | 2d4db12 | NPCText entries; compound literal; const_order4 filler 0xdac to 0xd9f (odd size keeps 4-byte alignment) |
+| 2987 | npcdrv.c | npcTimerMain | medium | 476 | yes | 100 | 10 | cc3c502 | gave up at 10/10: u32 clock/milli/micro locals, gp read through a cast into its own local declared after clock |

@@ -13673,15 +13673,23 @@
   "size": 272
  },
  "npcdrv:func_801b0264": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 8,
+  "cap": 8,
   "good_enough": true,
   "last": "only numbering/labels/pool",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "register numbering only; u16 vs s32 flags for clrrwi",
    "pct": 99.07407,
    "ref": "wip/func_801b0264 98001fd"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 8/8: only r30/r31 swapped (mp and flip); locked by good-enough before the 84-variant build ran",
+   "pct": 99.703705,
+   "ref": "wip/func_801b0264-2 4a7bef0",
+   "time": 1798509189
   },
   "size": 540
  },
@@ -13866,15 +13874,23 @@
   "size": 2680
  },
  "npcdrv:func_801b33a0": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 9,
+  "cap": 9,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "loop over 4 slots at other+0x4c0 got unrolled or not ctr-based; locals order/regs differ",
    "pct": 86.78151,
    "ref": "wip/func_801b33a0 f066fb4"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "angle in a local stored before and after the timers; npcPartFind inline; chained zero",
+   "pct": 100.0,
+   "ref": "0751301",
+   "time": 1798511142
   },
   "size": 476
  },
@@ -14287,15 +14303,23 @@
   "size": 252
  },
  "npcdrv:func_801be7c8": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 8,
+  "cap": 8,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "be14c inline expansion and r3/r4 for flag10 differed; header prototype changed",
    "pct": 92.40157,
    "ref": "wip/func_801be7c8 7a1067f"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "npcIs3d inline twice; moveMode 5/6/7 as an or-list",
+   "pct": 100.0,
+   "ref": "bbc243d",
+   "time": 1798509565
   },
   "size": 508
  },
@@ -15779,15 +15803,23 @@
   "size": 40
  },
  "npcdrv:func_801cd404": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 9,
+  "cap": 9,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "dead Vec3 temp stores and savegpr count/frame not matched; arg3 is Vec3* pos, knockDir at 0x68c",
    "pct": 80.52892,
    "ref": "wip/func_801cd404 5e02d2f"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "hit position dead stores (inline with y/z locals declared before v); compound literals; const_order4 filler -0x18",
+   "pct": 100.0,
+   "ref": "94a0665",
+   "time": 1798510456
   },
   "size": 484
  },
@@ -15913,15 +15945,23 @@
   "size": 932
  },
  "npcdrv:func_801ceeac": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 8,
+  "cap": 8,
   "good_enough": false,
-  "last": "differs",
-  "result": {
+  "last": "no differing lines",
+  "previous": {
    "logged": true,
    "note": "switch case order and tribeId range check; leftover reg swaps r0/r4",
    "pct": 89.24,
    "ref": "wip/func_801ceeac ad3998e"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "locals initialised after the early return; range switch on tribeId; if/else instead of ?:",
+   "pct": 100.0,
+   "ref": "9d2431b",
+   "time": 1798509885
   },
   "size": 500
  },
@@ -16132,15 +16172,23 @@
   "size": 372
  },
  "npcdrv:func_801d1240": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 9,
+  "cap": 9,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "inline part lookup asserts; dead branches after first assert and id reg r8 not reproduced; unused args unnamed",
    "pct": 97.72727,
    "ref": "wip/func_801d1240 6f72a0c"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "npcPartGetDefense inline; result local declared last",
+   "pct": 100.0,
+   "ref": "4f65737",
+   "time": 1798510138
   },
   "size": 484
  },
@@ -17015,28 +17063,44 @@
   "size": 100
  },
  "npcdrv:npcTimerDisp": {
-  "builds": 5,
-  "cap": 5,
-  "good_enough": true,
-  "last": "only numbering/labels/pool",
-  "result": {
+  "builds": 9,
+  "cap": 9,
+  "good_enough": false,
+  "last": "differs",
+  "previous": {
    "logged": true,
    "note": "register order and Vec3i copy; only init order/pool diffs",
    "pct": 99.87069,
    "ref": "wip/npcTimerDisp 1e79990"
   },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "NPCText entries; compound literal; const_order4 filler 0xdac to 0xd9f (odd size keeps 4-byte alignment)",
+   "pct": 100.0,
+   "ref": "2d4db12",
+   "time": 1798511435
+  },
   "size": 464
  },
  "npcdrv:npcTimerMain": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 10,
+  "cap": 10,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "64-bit time math; only register numbering of locals (g/clk/off/t) off",
    "pct": 98.44538,
    "ref": "wip/npcTimerMain ae012bb"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 10/10: u32 clock/milli/micro locals, gp read through a cast into its own local declared after clock",
+   "pct": 100.0,
+   "ref": "cc3c502",
+   "time": 1798510849
   },
   "size": 476
  },
