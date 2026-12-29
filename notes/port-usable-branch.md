@@ -4,10 +4,10 @@ Cumulative branch of hand-reviewed "usable for the port" near-misses (rules: CLA
 Never merged into master. Session D takes everything from it.
 
 - Created: 2026-12-24 (session B); rebuilt 2026-12-24 on the current master
-- Base master commit: ff134fd (merged in 2026-12-25)
-- Branch head: 66ba9f7 (check `git log -1 origin/wip/port-usable` after later updates)
-- Last full build: checksums main.dol OK, relF.rel OK; 0 exact functions dropped (3,264 exact in the branch report);
-  `check_values.py --unit` 0 findings on hitdrv, hud, mapdrv, seq_mapchange, parse, animdrv
+- Base master commit: 2d4db12 (merged in 2026-12-28)
+- Branch head: aa91c51 (check `git log -1 origin/wip/port-usable` after later updates)
+- Last full build (2026-12-28): checksums main.dol OK, relF.rel OK; exact functions 3,300 in the branch and 3,300 on master, identical sets (0 dropped);
+  `check_values.py --unit` 0 findings on hitdrv, hud, mapdrv, seq_mapchange, parse
 
 ## Functions
 
