@@ -13492,15 +13492,23 @@
   "size": 1876
  },
  "npcdrv:_npcSetAnim": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 10,
+  "cap": 10,
   "good_enough": false,
-  "last": "differs",
-  "result": {
+  "last": "build failed",
+  "previous": {
    "logged": true,
    "note": "flags/string pool, add operand order, alpha branch layout left",
    "pct": 90.475174,
    "ref": "wip/_npcSetAnim ad47794"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 10/10: inline lookup taking the anim, result cleared before it; inline left/right name helper; the exact variant was built, the last build failed only on implicit conversions",
+   "pct": 100.0,
+   "ref": "7c2be62",
+   "time": 1798507672
   },
   "size": 564
  },
@@ -13809,15 +13817,23 @@
   "size": 204
  },
  "npcdrv:func_801b2640": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 10,
+  "cap": 10,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "switch case order 2,3,1 matched; 4 extra lines/label numbering unresolved near end",
    "pct": 92.13333,
    "ref": "wip/func_801b2640 49b2faa"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "zero/timer locals declared before dx/dy/dz, shared goto out at the end, npcGravityAngle inline",
+   "pct": 100.0,
+   "ref": "d54a787",
+   "time": 1798508033
   },
   "size": 540
  },
@@ -14169,15 +14185,23 @@
   "size": 216
  },
  "npcdrv:func_801bd584": {
-  "builds": 6,
-  "cap": 6,
+  "builds": 9,
+  "cap": 9,
   "good_enough": false,
   "last": "differs",
-  "result": {
+  "previous": {
    "logged": true,
    "note": "z-vector int zero stores and scheduling of vec swap not matched",
    "pct": 72.3,
    "ref": "wip/func_801bd584 3169589"
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "field-wise vector math instead of PSVECAdd/PSVECSubtract, Vec3 z = {0,0,0} initialiser, stack order of locals",
+   "pct": 100.0,
+   "ref": "01cc11e",
+   "time": 1798507261
   },
   "size": 600
  },
@@ -16373,24 +16397,24 @@
   "size": 96
  },
  "npcdrv:npcDelete": {
-  "builds": 24,
-  "cap": 24,
+  "builds": 33,
+  "cap": 33,
   "good_enough": false,
   "last": "differs",
   "previous": {
-   "logged": true,
-   "note": "gave up at 14/14: all instructions match; the npc work pointer and the entry count sit in each other's registers (r28/r27) in the name search, over 500 variants tried",
-   "pct": 99.86239,
-   "ref": "wip/npcDelete-3 d39a542",
-   "time": 1798270731
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "gave up at 24/24: about 1000 more variants: only wp/num swapped (r28/r27) in the name search. Closest other form: npcWorkGetNum(wp) for the count plus a block-local stepping pointer in the sfx loop puts wp in r28 and the sfx loop right, but then i and num swap (r30/r27)",
    "pct": null,
    "ref": "wip/npcDelete-4 8255561",
    "time": 1798272695
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 33/34: only wp/num registers swapped (r28/r27); colouring depends on the sfx loop shape and wp/num/i declaration order, about 700 variants tried",
+   "pct": 99.86239,
+   "ref": "wip/npcDelete-5 cd53bb3",
+   "time": 1798476146
   },
   "size": 872
  },
@@ -16430,23 +16454,24 @@
   "size": 4128
  },
  "npcdrv:npcDispSub": {
-  "builds": 14,
-  "cap": 14,
+  "builds": 24,
+  "cap": 24,
   "good_enough": false,
   "last": "differs",
   "previous": {
-   "logged": true,
-   "note": "gave up at 8/8: saved register numbering of params differs; header prototypes for npcDispSub/mtx_setup changed",
-   "pct": null,
-   "ref": "wip/npcDispSub 44c07bb"
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "gave up at 14/14: gave up at 14/14: only the order of two parameter copies at entry differs (original mr r25,r4 before mr r31,r3). Fixed on the way: ((char *) (name = buf))[len - 1] = 0, colour passed by address",
    "pct": 99.89189,
    "ref": "wip/npcDispSub-2 a7be029",
    "time": 1798273319
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "gave up at 24/24: only the order of two parameter copies at entry (mr r25,r4 before mr r31,r3); ~290 variants of copies, types, inlines, reuse tried; only an extra 2nd call argument computed from npc moves it",
+   "pct": 99.89189,
+   "ref": "wip/npcDispSub-3 59e11be",
+   "time": 1798274771
   },
   "size": 740
  },
@@ -17042,23 +17067,24 @@
   "size": 176
  },
  "npcdrv:npcUpdateSetupFile0To1": {
-  "builds": 9,
-  "cap": 9,
-  "good_enough": true,
-  "last": "only numbering/labels/pool",
+  "builds": 13,
+  "cap": 13,
+  "good_enough": false,
+  "last": "no differing lines",
   "previous": {
-   "logged": true,
-   "note": "100-group copy loop matched; tail copy/regalloc after loop differs",
-   "pct": 69.74619,
-   "ref": "wip/npcUpdateSetupFile0To1 a37fdd9"
-  },
-  "regime": 2,
-  "result": {
    "logged": true,
    "note": "sibling pattern with SetupEnemyV0/V1; only r5/r6 swapped in the unrolled copy's remainder (index scaled in place vs into a new register)",
    "pct": 99.467,
    "ref": "wip/npcUpdateSetupFile0To1-2 d17a291",
    "time": 1798272926
+  },
+  "regime": 2,
+  "result": {
+   "logged": true,
+   "note": "an oldFile pointer local fixed the r5/r6 swap in the remainder loop",
+   "pct": 100.0,
+   "ref": "faf13cb",
+   "time": 1798274289
   },
   "size": 788
  },
