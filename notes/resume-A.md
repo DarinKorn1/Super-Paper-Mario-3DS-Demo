@@ -48,3 +48,4 @@ Updated 2026-12-23. Session A = classifier/tools, relF, value checks, NW4R.
 - 2026-12-25: mot_walk func_80119040 + func_80119584 re-applied on master as wip/mot_walk-2 (near-misses; fixed R_1/W_1 swap, string-order helper), rows added.
 - 2026-12-28: marioTakeDamage re-applied (wip/marioTakeDamage-2, 99.94%, labels only), row added. safe_push.py: run() now stops its own child process tree on timeout and drops the lock (first dry-run hung 3600s, stuck ninja ended by user; retry passed normally).
 - 2026-12-28: func_8013b668 re-applied (wip/func_8013b668-2, 99.46%, loop addressing), row added.
+- 2026-12-28: func_80134dd8 re-applied (wip/func_80134dd8-2, 99.56%), row added.
